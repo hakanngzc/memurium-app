@@ -4,13 +4,13 @@
   "tagline": "Memuriyete açılan kapı",
   "mascot": "Foksi",
   "as_of": "2026-12-01",
-  "status": "planning_active",
+  "status": "planning_surveys_ended_prototype_next",
   "survey_counts": {
-    "completed": 28,
-    "questions": 759,
-    "answered": 758,
-    "unanswered": 1,
-    "next": 29
+    "completed": 29,
+    "questions": 783,
+    "answered": 781,
+    "unanswered": 2,
+    "next": null
   },
   "record_type": "Bölüm bazlı karar özeti; tam soru-cevap transkripti değildir. İlk anketler bağlam özetinden derlenmiştir.",
   "precedence": "En yeni açık kullanıcı kararı geçerlidir. 21. anket önceki çelişkileri, 23. anket görsel ayrıntıları günceller.",
@@ -503,16 +503,172 @@
         }
       ],
       "implementation_note": "Şifre gücü göstergesi olmayacak ancak sunucu tarafında şifre politikası ve güvenlik kontrolleri zorunlu. Telefon kodu otomatik doldurma platform desteğine bağlı; manuel giriş korunur. Apple/telefon giriş maliyet ve teknik uygunluğu araştırılmadı. Misafir seçeneği eşit görünürlükte, önceki yerel veri ve hesap yükseltme şartları korunur. Sağlayıcı ikonları marka kurallarına uygun kullanılır. Bunlar tasarım kararlarıdır, çalışan üyelik entegrasyonu değildir."
+    },
+    {
+      "survey": 29,
+      "question_count": 24,
+      "answered_count": 23,
+      "title": "İlk kurulum, KPSS profili ve hedef belirleme",
+      "summary": "1. Ad belirleme ekranı nasıl olsun? C) Ad ve soyad için ayrı alanlar, küçük Foksi\n2. Misafir kullanıcının adı? B) Aynı ad ekranı, zorunlu\n3. İlk kurulumun adım düzeni? B) İlişkili sorular aynı ekranda\n4. Kurulum ilerleme göstergesi? A) Üstte ince ilerleme çubuğu\n5. KPSS türü seçimi nasıl gösterilsin? A) Üç büyük kart: Ortaöğretim, Önlisans, Lisans\n6. KPSS türünün açıklaması? Henüz karar verilmedi\n7. Sınav yılı seçimi? A) Resmî takvime göre doğrulanmış seçenekler\n8. Hedef meslek seçimi? A) Aranabilir meslek listesi\n9. Henüz mesleğine karar vermeyen kullanıcı? B) Atla ve profilden belirle\n10. Hedef puan belirleme? B) 0–100 kaydırıcı\n11. Hedef sıralama belirleme? C) İsteğe bağlı hedef puan ve sıralama aynı ekran\n12. Başlangıç seviyesini belirleme? A) Başlangıç, orta, ileri kartları\n13. Zorlanılan dersler? B) İkonlu çoklu seçim listesi\n14. Günlük çalışma süresi? C) Hazır süre ve özel süre girişi\n15. Günlük soru hedefi? C) Hazır hedefler ve özel giriş\n16. Günlük konu hedefi? A) Hazır konu sayıları\n17. Çalışma zamanı önerisi? B) Kullanıcı saatini seçer, yerel öneri ayrı gösterilir\n18. Bildirim izni nasıl istenilsin? C) Hatırlatıcı saatini seçtikten sonra sistem izni\n19. Kurulum sırasında Premium tanıtımı? B) Atlanabilir fayda karşılaştırması\n20. Kurulumda geri dönme? A) Her adımda geri butonu\n21. Kurulum yarıda bırakılırsa? B) Açılışta devam et veya baştan başla seçeneği\n22. Son hedef özeti? A) Tek özet kartı\n23. Kurulum sonunda çalışma planı? C) Plan özeti atlanabilir, ana sayfaya geç\n24. Ana sayfa ilk kullanım rehberi? B) Atlanabilir adım adım işaretleme",
+      "answers": [
+        {
+          "number": 1,
+          "question": "Ad belirleme ekranı nasıl olsun",
+          "choice": "C",
+          "answer": "Ad ve soyad için ayrı alanlar, küçük Foksi"
+        },
+        {
+          "number": 2,
+          "question": "Misafir kullanıcının adı",
+          "choice": "B",
+          "answer": "Aynı ad ekranı, zorunlu"
+        },
+        {
+          "number": 3,
+          "question": "İlk kurulumun adım düzeni",
+          "choice": "B",
+          "answer": "İlişkili sorular aynı ekranda"
+        },
+        {
+          "number": 4,
+          "question": "Kurulum ilerleme göstergesi",
+          "choice": "A",
+          "answer": "Üstte ince ilerleme çubuğu"
+        },
+        {
+          "number": 5,
+          "question": "KPSS türü seçimi nasıl gösterilsin",
+          "choice": "A",
+          "answer": "Üç büyük kart: Ortaöğretim, Önlisans, Lisans"
+        },
+        {
+          "number": 6,
+          "question": "KPSS türünün açıklaması",
+          "choice": null,
+          "answer": null
+        },
+        {
+          "number": 7,
+          "question": "Sınav yılı seçimi",
+          "choice": "A",
+          "answer": "Resmî takvime göre doğrulanmış seçenekler"
+        },
+        {
+          "number": 8,
+          "question": "Hedef meslek seçimi",
+          "choice": "A",
+          "answer": "Aranabilir meslek listesi"
+        },
+        {
+          "number": 9,
+          "question": "Henüz mesleğine karar vermeyen kullanıcı",
+          "choice": "B",
+          "answer": "Atla ve profilden belirle"
+        },
+        {
+          "number": 10,
+          "question": "Hedef puan belirleme",
+          "choice": "B",
+          "answer": "0–100 kaydırıcı"
+        },
+        {
+          "number": 11,
+          "question": "Hedef sıralama belirleme",
+          "choice": "C",
+          "answer": "İsteğe bağlı hedef puan ve sıralama aynı ekran"
+        },
+        {
+          "number": 12,
+          "question": "Başlangıç seviyesini belirleme",
+          "choice": "A",
+          "answer": "Başlangıç, orta, ileri kartları"
+        },
+        {
+          "number": 13,
+          "question": "Zorlanılan dersler",
+          "choice": "B",
+          "answer": "İkonlu çoklu seçim listesi"
+        },
+        {
+          "number": 14,
+          "question": "Günlük çalışma süresi",
+          "choice": "C",
+          "answer": "Hazır süre ve özel süre girişi"
+        },
+        {
+          "number": 15,
+          "question": "Günlük soru hedefi",
+          "choice": "C",
+          "answer": "Hazır hedefler ve özel giriş"
+        },
+        {
+          "number": 16,
+          "question": "Günlük konu hedefi",
+          "choice": "A",
+          "answer": "Hazır konu sayıları"
+        },
+        {
+          "number": 17,
+          "question": "Çalışma zamanı önerisi",
+          "choice": "B",
+          "answer": "Kullanıcı saatini seçer, yerel öneri ayrı gösterilir"
+        },
+        {
+          "number": 18,
+          "question": "Bildirim izni nasıl istenilsin",
+          "choice": "C",
+          "answer": "Hatırlatıcı saatini seçtikten sonra sistem izni"
+        },
+        {
+          "number": 19,
+          "question": "Kurulum sırasında Premium tanıtımı",
+          "choice": "B",
+          "answer": "Atlanabilir fayda karşılaştırması"
+        },
+        {
+          "number": 20,
+          "question": "Kurulumda geri dönme",
+          "choice": "A",
+          "answer": "Her adımda geri butonu"
+        },
+        {
+          "number": 21,
+          "question": "Kurulum yarıda bırakılırsa",
+          "choice": "B",
+          "answer": "Açılışta devam et veya baştan başla seçeneği"
+        },
+        {
+          "number": 22,
+          "question": "Son hedef özeti",
+          "choice": "A",
+          "answer": "Tek özet kartı"
+        },
+        {
+          "number": 23,
+          "question": "Kurulum sonunda çalışma planı",
+          "choice": "C",
+          "answer": "Plan özeti atlanabilir, ana sayfaya geç"
+        },
+        {
+          "number": 24,
+          "question": "Ana sayfa ilk kullanım rehberi",
+          "choice": "B",
+          "answer": "Atlanabilir adım adım işaretleme"
+        }
+      ],
+      "implementation_note": "6. soru (KPSS türü kartlarındaki açıklamanın kapsamı) açık bırakıldı; kullanıcı adına onay verilmedi. Misafir ad/soyad bilgisi önceki gizlilik kararları uyarınca yerel saklanır; kişisel eğitim geçmişi AI sağlayıcısına aktarılmaz. Sınav yılları yalnız doğrulanmış resmî takvimle gösterilir. Hedef puan/sıralama isteğe bağlı; günlük hedefler üyelik erişim kotalarını değiştirmez. Akıllı kişisel rota Premium, ücretsiz standart rota. Bunlar tasarım şartlarıdır; henüz çalışan ekran yok."
     }
   ],
   "pending": [
     "Alan adı seçimi",
-    "29. anket ilk kurulum, KPSS profili ve hedef belirleme (24 soru, henüz yanıtlanmadı)",
+    "29. anket 6. soru: KPSS türü açıklaması kararsız",
+    "İlk çalışan HTML prototipi",
     "Marka/mağaza uygunluğu araştırması",
     "Gerçek görsel varlıklar ve prototip",
     "Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması",
     "Kesin yerel/online DB ve API seçimi",
     "Gerçek kod, APK, testler henüz yok"
   ],
-  "survey_format": "Tüm proje tercih anketleri tıklanabilir tek seçimli seçenekler ve onay düğmesi ile sunulur. Kullanıcıdan elle numara yazması istenmez."
+  "survey_format": "Rutin anketler sona erdi; sadece zorunlu önemli belirsizliklerde kısa, gerektiğinde tıklanabilir seçim. Kullanıcı adına kesin onay uydurulmaz.",
+  "workflow_policy": "Kullanıcı 29. anket sonunda uzun anketlerden sıkıldığını ve artık soru soru ilerlemek istemediğini açıkça belirtti. Rutin anket aşaması burada sona erer; 30. anket sunulmayacak. Önceden onaylanan bütün kararlar bağlayıcı kalır. Kalan küçük tasarım tercihleri, onaylı tasarım sistemi doğrultusunda geçici ve geri alınabilir varsayımlar olarak prototipte gösterilir; bunlar kullanıcı onayı sayılmaz. Kullanıcıdan yalnızca gerçekten gerekli ve önemli belirsizliklerde kısa seçim istenir. Soru sormak yerine somut görsel/çalışan prototiplerle ilerle. Bir sonraki üretim hedefi: açılış, karşılama, üyelik, ilk kurulum ve ana sayfa akışının çalışan HTML prototipi; önceki görsel onayların dosyaları mevcut değilse özgün taslak varlıklar üret ve açıkça belirt. Gerçek hesap, ödeme, atama verisi ve AI için araştırma/entegrasyon ayrı aşama; sahte canlı özellik gösterme. Kullanıcının üretim talimatı geldiğinde başla."
 }
