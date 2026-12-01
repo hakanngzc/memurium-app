@@ -6,11 +6,11 @@
   "as_of": "2026-12-01",
   "status": "planning_active",
   "survey_counts": {
-    "completed": 27,
-    "questions": 739,
-    "answered": 738,
+    "completed": 28,
+    "questions": 759,
+    "answered": 758,
     "unanswered": 1,
-    "next": 28
+    "next": 29
   },
   "record_type": "Bölüm bazlı karar özeti; tam soru-cevap transkripti değildir. İlk anketler bağlam özetinden derlenmiştir.",
   "precedence": "En yeni açık kullanıcı kararı geçerlidir. 21. anket önceki çelişkileri, 23. anket görsel ayrıntıları günceller.",
@@ -374,11 +374,140 @@
         }
       ],
       "implementation_note": "Tek ekran seçildiği için son ekran Premium bilgisi aynı tek karşılama ekranında küçük bilgi olarak yorumlanır; nokta göstergesi tek adımı temsil eder. Bu iki yerleşim ayrıntısı tasarım prototipinde kullanıcı onayına tabidir. Geç butonu üyelik seçimine ilerler; slogan kullanılmaz."
+    },
+    {
+      "survey": 28,
+      "question_count": 20,
+      "title": "Giriş, üyelik ve misafir kullanıcı",
+      "summary": "1. Üyelik seçim ekranı düzeni? A) Tek ekranda giriş, kayıt ve misafir seçenekleri\n2. Foksi'nin üyelik ekranındaki konumu? A) Üstte küçük Foksi\n3. Üyelik seçeneklerinin görünümü? B) Özgün ikonlu geniş butonlar\n4. Giriş yöntemleri nasıl sıralansın? A) Google, Apple, telefon, e-posta\n5. Yeni hesap oluşturma formu? B) E-posta, şifre ve şifre tekrarı\n6. E-posta giriş ve kayıt düzeni? C) Aynı form, giriş/kayıt arasında değişen alanlar\n7. Telefon giriş ekranı? A) Telefon numarası, ardından doğrulama kodu\n8. Doğrulama kodu alanı? C) Ayrı rakam kutuları, otomatik doldurma desteği\n9. Şifre gösterme ve güç kontrolü? A) Sadece göster/gizle\n10. Şifremi unuttum bağlantısı? A) Şifre alanının altında\n11. Hesap kurtarma ekranı? A) Kayıtlı e-posta veya telefon seçimi\n12. Misafir giriş seçeneği? A) Ana üyelik seçenekleriyle aynı büyüklükte\n13. Misafir girişinde bilgilendirme? B) Foksi ile kısa açıklama ve devam butonu\n14. Üyelikten sonra ad sorulması? A) Ayrı tek ekran\n15. Hata mesajları? A) Alan altında kısa açıklama\n16. Giriş işlemi yüklenirken? B) Küçük Foksi animasyonu ve durum mesajı\n17. İnternet yokken üyelik ekranı? A) Giriş ve kayıt için bağlantı uyarısı, misafir erişimi açık\n18. Gizlilik ve kullanım koşulları? B) Form altında bağlantılar ve kayıt sırasında açık onay\n19. Başarılı giriş animasyonu? C) Kısa Foksi animasyonu ve yumuşak geçiş\n20. Giriş/kayıt ekranı genel havası? B) Sıcak, premium ve ferah",
+      "answers": [
+        {
+          "number": 1,
+          "question": "Üyelik seçim ekranı düzeni",
+          "choice": "A",
+          "answer": "Tek ekranda giriş, kayıt ve misafir seçenekleri"
+        },
+        {
+          "number": 2,
+          "question": "Foksi'nin üyelik ekranındaki konumu",
+          "choice": "A",
+          "answer": "Üstte küçük Foksi"
+        },
+        {
+          "number": 3,
+          "question": "Üyelik seçeneklerinin görünümü",
+          "choice": "B",
+          "answer": "Özgün ikonlu geniş butonlar"
+        },
+        {
+          "number": 4,
+          "question": "Giriş yöntemleri nasıl sıralansın",
+          "choice": "A",
+          "answer": "Google, Apple, telefon, e-posta"
+        },
+        {
+          "number": 5,
+          "question": "Yeni hesap oluşturma formu",
+          "choice": "B",
+          "answer": "E-posta, şifre ve şifre tekrarı"
+        },
+        {
+          "number": 6,
+          "question": "E-posta giriş ve kayıt düzeni",
+          "choice": "C",
+          "answer": "Aynı form, giriş/kayıt arasında değişen alanlar"
+        },
+        {
+          "number": 7,
+          "question": "Telefon giriş ekranı",
+          "choice": "A",
+          "answer": "Telefon numarası, ardından doğrulama kodu"
+        },
+        {
+          "number": 8,
+          "question": "Doğrulama kodu alanı",
+          "choice": "C",
+          "answer": "Ayrı rakam kutuları, otomatik doldurma desteği"
+        },
+        {
+          "number": 9,
+          "question": "Şifre gösterme ve güç kontrolü",
+          "choice": "A",
+          "answer": "Sadece göster/gizle"
+        },
+        {
+          "number": 10,
+          "question": "Şifremi unuttum bağlantısı",
+          "choice": "A",
+          "answer": "Şifre alanının altında"
+        },
+        {
+          "number": 11,
+          "question": "Hesap kurtarma ekranı",
+          "choice": "A",
+          "answer": "Kayıtlı e-posta veya telefon seçimi"
+        },
+        {
+          "number": 12,
+          "question": "Misafir giriş seçeneği",
+          "choice": "A",
+          "answer": "Ana üyelik seçenekleriyle aynı büyüklükte"
+        },
+        {
+          "number": 13,
+          "question": "Misafir girişinde bilgilendirme",
+          "choice": "B",
+          "answer": "Foksi ile kısa açıklama ve devam butonu"
+        },
+        {
+          "number": 14,
+          "question": "Üyelikten sonra ad sorulması",
+          "choice": "A",
+          "answer": "Ayrı tek ekran"
+        },
+        {
+          "number": 15,
+          "question": "Hata mesajları",
+          "choice": "A",
+          "answer": "Alan altında kısa açıklama"
+        },
+        {
+          "number": 16,
+          "question": "Giriş işlemi yüklenirken",
+          "choice": "B",
+          "answer": "Küçük Foksi animasyonu ve durum mesajı"
+        },
+        {
+          "number": 17,
+          "question": "İnternet yokken üyelik ekranı",
+          "choice": "A",
+          "answer": "Giriş ve kayıt için bağlantı uyarısı, misafir erişimi açık"
+        },
+        {
+          "number": 18,
+          "question": "Gizlilik ve kullanım koşulları",
+          "choice": "B",
+          "answer": "Form altında bağlantılar ve kayıt sırasında açık onay"
+        },
+        {
+          "number": 19,
+          "question": "Başarılı giriş animasyonu",
+          "choice": "C",
+          "answer": "Kısa Foksi animasyonu ve yumuşak geçiş"
+        },
+        {
+          "number": 20,
+          "question": "Giriş/kayıt ekranı genel havası",
+          "choice": "B",
+          "answer": "Sıcak, premium ve ferah"
+        }
+      ],
+      "implementation_note": "Şifre gücü göstergesi olmayacak ancak sunucu tarafında şifre politikası ve güvenlik kontrolleri zorunlu. Telefon kodu otomatik doldurma platform desteğine bağlı; manuel giriş korunur. Apple/telefon giriş maliyet ve teknik uygunluğu araştırılmadı. Misafir seçeneği eşit görünürlükte, önceki yerel veri ve hesap yükseltme şartları korunur. Sağlayıcı ikonları marka kurallarına uygun kullanılır. Bunlar tasarım kararlarıdır, çalışan üyelik entegrasyonu değildir."
     }
   ],
   "pending": [
     "Alan adı seçimi",
-    "28. anket giriş, üyelik ve misafir kullanıcı (20 soru, henüz yanıtlanmadı)",
+    "29. anket ilk kurulum, KPSS profili ve hedef belirleme (24 soru, henüz yanıtlanmadı)",
     "Marka/mağaza uygunluğu araştırması",
     "Gerçek görsel varlıklar ve prototip",
     "Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması",
