@@ -1,7 +1,7 @@
 # Kaldığımız yer — 2026-12-01
 
-**Durum: anketler yeniden aktif.**
-28 anket tamamlandı; tamamlanan anketlerde 759 soru, 758 cevap, 1 kararsız alan adı. Bunlar soru sayısıdır; benzersiz gereksinim sayısı değildir. Marka ve slogan ayrı seçildi.
+**Durum: rutin anketler sona erdi; prototip aşamasına geçiş.**
+29 anket işlendi; 783 soru, 781 cevap, 2 kararsız soru (alan adı ve KPSS türü açıklaması). Bunlar soru sayısıdır; benzersiz gereksinim sayısı değildir. Marka ve slogan ayrı seçildi.
 
 Memurium / Foksi / Memuriyete açılan kapı. 24: Samimi Foksi; 25: maskot, ikon, renk, yazı logosu tasarım yönü onaylandı; gerçek görsel dosyaları doğrulanmadı.
 
@@ -76,12 +76,43 @@ Tek ekran seçildiği için son ekran Premium bilgisi aynı tek karşılama ekra
 
 Şifre gücü göstergesi olmayacak ancak sunucu tarafında şifre politikası ve güvenlik kontrolleri zorunlu. Telefon kodu otomatik doldurma platform desteğine bağlı; manuel giriş korunur. Apple/telefon giriş maliyet ve teknik uygunluğu araştırılmadı. Misafir seçeneği eşit görünürlükte, önceki yerel veri ve hesap yükseltme şartları korunur. Sağlayıcı ikonları marka kurallarına uygun kullanılır. Bunlar tasarım kararlarıdır, çalışan üyelik entegrasyonu değildir.
 
-## Devam noktası: 29. Anket — İlk kurulum, KPSS profili ve hedef belirleme
-SURVEY_29.md içindeki 24 soruyu tıklanabilir tek seçimli anket olarak sun. Her onaydan sonra GitHub karar arşivini güncelle ve doğrula. Ardından ana sayfa ve diğer ekranlar.
+
+## Anket 29 — İlk kurulum, KPSS profili ve hedef belirleme (24 soru, 23 cevap)
+
+1. Ad belirleme ekranı nasıl olsun? C) Ad ve soyad için ayrı alanlar, küçük Foksi
+2. Misafir kullanıcının adı? B) Aynı ad ekranı, zorunlu
+3. İlk kurulumun adım düzeni? B) İlişkili sorular aynı ekranda
+4. Kurulum ilerleme göstergesi? A) Üstte ince ilerleme çubuğu
+5. KPSS türü seçimi nasıl gösterilsin? A) Üç büyük kart: Ortaöğretim, Önlisans, Lisans
+6. KPSS türünün açıklaması? Henüz karar verilmedi
+7. Sınav yılı seçimi? A) Resmî takvime göre doğrulanmış seçenekler
+8. Hedef meslek seçimi? A) Aranabilir meslek listesi
+9. Henüz mesleğine karar vermeyen kullanıcı? B) Atla ve profilden belirle
+10. Hedef puan belirleme? B) 0–100 kaydırıcı
+11. Hedef sıralama belirleme? C) İsteğe bağlı hedef puan ve sıralama aynı ekran
+12. Başlangıç seviyesini belirleme? A) Başlangıç, orta, ileri kartları
+13. Zorlanılan dersler? B) İkonlu çoklu seçim listesi
+14. Günlük çalışma süresi? C) Hazır süre ve özel süre girişi
+15. Günlük soru hedefi? C) Hazır hedefler ve özel giriş
+16. Günlük konu hedefi? A) Hazır konu sayıları
+17. Çalışma zamanı önerisi? B) Kullanıcı saatini seçer, yerel öneri ayrı gösterilir
+18. Bildirim izni nasıl istenilsin? C) Hatırlatıcı saatini seçtikten sonra sistem izni
+19. Kurulum sırasında Premium tanıtımı? B) Atlanabilir fayda karşılaştırması
+20. Kurulumda geri dönme? A) Her adımda geri butonu
+21. Kurulum yarıda bırakılırsa? B) Açılışta devam et veya baştan başla seçeneği
+22. Son hedef özeti? A) Tek özet kartı
+23. Kurulum sonunda çalışma planı? C) Plan özeti atlanabilir, ana sayfaya geç
+24. Ana sayfa ilk kullanım rehberi? B) Atlanabilir adım adım işaretleme
+
+6. soru (KPSS türü kartlarındaki açıklamanın kapsamı) açık bırakıldı; kullanıcı adına onay verilmedi. Misafir ad/soyad bilgisi önceki gizlilik kararları uyarınca yerel saklanır; kişisel eğitim geçmişi AI sağlayıcısına aktarılmaz. Sınav yılları yalnız doğrulanmış resmî takvimle gösterilir. Hedef puan/sıralama isteğe bağlı; günlük hedefler üyelik erişim kotalarını değiştirmez. Akıllı kişisel rota Premium, ücretsiz standart rota. Bunlar tasarım şartlarıdır; henüz çalışan ekran yok.
+
+## Devam noktası: Somut prototip aşaması
+Kullanıcı 29. anket sonunda uzun anketlerden sıkıldığını ve artık soru soru ilerlemek istemediğini açıkça belirtti. Rutin anket aşaması burada sona erer; 30. anket sunulmayacak. Önceden onaylanan bütün kararlar bağlayıcı kalır. Kalan küçük tasarım tercihleri, onaylı tasarım sistemi doğrultusunda geçici ve geri alınabilir varsayımlar olarak prototipte gösterilir; bunlar kullanıcı onayı sayılmaz. Kullanıcıdan yalnızca gerçekten gerekli ve önemli belirsizliklerde kısa seçim istenir. Soru sormak yerine somut görsel/çalışan prototiplerle ilerle. Bir sonraki üretim hedefi: açılış, karşılama, üyelik, ilk kurulum ve ana sayfa akışının çalışan HTML prototipi; önceki görsel onayların dosyaları mevcut değilse özgün taslak varlıklar üret ve açıkça belirt. Gerçek hesap, ödeme, atama verisi ve AI için araştırma/entegrasyon ayrı aşama; sahte canlı özellik gösterme. Kullanıcının üretim talimatı geldiğinde başla.
 
 ## Açık konular
 - Alan adı seçimi
-- 29. anket ilk kurulum, KPSS profili ve hedef belirleme (24 soru, henüz yanıtlanmadı)
+- 29. anket 6. soru: KPSS türü açıklaması kararsız
+- İlk çalışan HTML prototipi
 - Marka/mağaza uygunluğu araştırması
 - Gerçek görsel varlıklar ve prototip
 - Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması
