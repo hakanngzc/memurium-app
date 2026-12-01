@@ -9,3 +9,5 @@ Bu yeni ve bağımsız KPSS Android projesidir. Eski Memurium kodu/kararları ot
 - Kaynakların lisans ve doğruluğunu incele. Canlı veride sahte kayıt yok; test verisi yalnız etiketli test ortamında. İstatistiksel tahmin garanti değildir.
 - Gerçek ölçüm yapılmadan performans, APK, beta veya üretim hazır iddiası yok. Kritik/yüksek hata kalırsa yayın yok.
 - Yeni onaylanan kararları depoya ekle, önceki kararları sessizce silme; tarih ve değişiklik gerekçesini CHANGELOG.md ve PROJECT_STATUS.md içine yaz.
+
+- Kullanıcının tüm proje seçim soruları tıklanabilir tek seçimli anket ve onay düğmesi biçiminde sunulur; düz metin A/B/C/D listesi ile cevapları elle yazması istenmez. Her onaydan sonra GitHub karar arşivi güncellenir ve doğrulanır.
