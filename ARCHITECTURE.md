@@ -17,3 +17,6 @@ Geçici bağımsız index.html: CSS, SVG, durum yönetimi, yerel depolama, ekran
 
 ## V0.1.1
 Ortak SVG rig ve CSS animasyonları tek HTML içinde; fiziksel modüler kaynak ayrımı açık.
+
+## V0.1.2 fiziksel kaynak ayrımı
+src/state.js (durum ve profil), components.js (Foksi/UI), onboarding.js, dashboard.js, controller.js (olaylar); styles.css ve shell.html. build.cjs sıralı birleştirme ile bağımsız index.html üretir. Henüz katmanlı üretim mimarisi veya Capacitor entegrasyonu yok.

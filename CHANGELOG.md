@@ -45,3 +45,13 @@
 - Geçici kararlar: sabit 4,8 sn koreografi, özgün vektör taslağı, geçici renk ve semboller; sağlayıcı ikonları resmî marka varlıkları değil. El/sırt temasının kesinliği ve nihai karakter onayı açık.
 - file:// erişimi yönetici politikası ile engelli. Playwright set_content ile gerçek Chromium render ve tıklama, localStorage taklidi. Gerçek origin kalıcılığı, fiziksel Android, FPS/RAM, kapsamlı erişilebilirlik, gerçek servisler ve APK test edilmedi.
 - Gerçek üyelik/bildirim/ödeme/AI/atama/ders entegrasyonları, modüler kaynak ve çoklu profil açık. Üretim yayını yok. Sıradaki hedef V0.1.2: modüler kaynak, kurulum/profil ve ana sayfa.
+
+## V0.1.2 — 2026-12-01
+
+- 29 anket, 781 cevap, iki açık karar ve MASTER_PROMPT korunur; karar arşivi değişmedi.
+- Beş fiziksel JS modülü (state, components, onboarding, dashboard, controller), CSS ve HTML şablonu; node build.cjs ile ağsız tek dosya üretilir. Klasik JS modülleri sıralı birleştirilir; nihai Clean Architecture / ES modül altyapısı değildir.
+- Ana sayfa yeniden düzenlendi, özgün SVG ikonlar, hedef kartı, dört hızlı erişim, haftalık boş durum, işaretlemeli tur, bölüm araması, bildirim boş ekranı.
+- Üç KPSS türü için ayrı hedef profilleri, profil oluşturma/geçiş/iptal, eski v010 verisi uyumu, günlük hedefleri düzenleme, açık/koyu tema, hazır hedefler. Öğrenme verisi henüz yok; gerçek ilerleme istatistikleri üretilmez.
+- 19/19 Node VM, 12/12 önceki Chromium etkileşim ve 10/10 yeni Chromium profil/tema/arama kontrolü başarılı; build çıktısı teslim edilen HTML ile byte düzeyinde eşleşti. Dört viewport için ana sayfada yatay taşma yok. Gerçek origin localStorage taklit edildi, file:// kısıtı devam ediyor; Android, erişilebilirlik, FPS/RAM, gerçek servis ve yük testleri yapılmadı.
+- Geçici kararlar: klasik JS birleştirme, renk ve ikon taslakları, yalnız bir profil/tür, yerel profil verisi; bölüm araması henüz içerik araması değil. Tema renkleri tüm ekranlarda kapsamlı görsel doğrulamadan geçmedi. Foksi ve sabit açılış süresi önceki taslak olarak korunur.
+- Sıradaki hedef V0.1.3: dersler bilgi mimarisi, kaynaklı ilk eğitim modülü, soru motoru altyapısı ve gerçek eğitim faaliyeti kaydı. Üretim yayını yok.

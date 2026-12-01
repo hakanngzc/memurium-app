@@ -1,0 +1,3 @@
+# V0.1.2 test raporu
+
+Node 22: 19/19 VM kontrolü; sözdizimi geçti. Chromium/Playwright: 12/12 regresyon (karşılama, sağlayıcı uyarısı, misafir, kurulum, hedefler, navigasyon, dört viewport, JS hatası, açılış), 10/10 profil testi (eski veri, doğrulamalı düzenleme, iptal, tema, ikinci profil ve hazır hedef, ayrı hedefler, üçüncü profil iptali, arama ve boş durum, bildirim ekranı, JS hatası ve ekran görüntüsü). Gerçek DOM/etkileşim, mock localStorage. `node build.cjs` çıktısı teslim edilen HTML ile aynı. HTML blob: 423b513db2b00fe6409db8d2d82807f862b1149e. Fiziksel Android, gerçek origin kalıcılığı, servisler, performans, kapsamlı erişilebilirlik ve yük testi yapılmadı.
