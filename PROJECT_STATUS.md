@@ -1,5 +1,17 @@
 # Memurium — güncel durum
 
+## V0.1.1 — 2026-12-01
+- 29 anket, 781 onaylı cevap ve iki açık konu korunuyor.
+- Ortak özgün SVG Foksi rig'i: ayrı baş, gövde, kol, bacak, kuyruk, göz ve ağız. CSS yürüyüş, itme, dönüş, rahatlama ve gülümseme taslağı. Karşılama ekranı ve üyelik seçenekleri yenilendi; küçük ekran düzeni iyileştirildi.
+- Önceki misafir akışı ve veri anahtarı korundu. 19/19 Node VM ve 12/12 Chromium DOM/etkileşim kontrolü geçti; dört viewport'ta ana sayfada yatay taşma yok.
+- Geçici kararlar: sabit 4,8 sn koreografi, özgün vektör taslağı, geçici renk ve semboller; sağlayıcı ikonları resmî marka varlıkları değil. El/sırt temasının kesinliği ve nihai karakter onayı açık.
+- file:// erişimi yönetici politikası ile engelli. Playwright set_content ile gerçek Chromium render ve tıklama, localStorage taklidi. Gerçek origin kalıcılığı, fiziksel Android, FPS/RAM, kapsamlı erişilebilirlik, gerçek servisler ve APK test edilmedi.
+- Gerçek üyelik/bildirim/ödeme/AI/atama/ders entegrasyonları, modüler kaynak ve çoklu profil açık. Üretim yayını yok. Sıradaki hedef V0.1.2: modüler kaynak, kurulum/profil ve ana sayfa.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.1.0 — 2026-12-01 — ilk HTML prototipi
 
 - development tabanı main üzerindeki 29. anket arşivine taşındı; 29 anket, 783 soru, 781 cevap, 2 kararsız alan. Karar defterleri ve anket belgeleri aynen korunur.

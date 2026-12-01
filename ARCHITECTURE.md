@@ -14,3 +14,6 @@ Kesin DB, JS/TS, bulut ve API teknolojisi araştırma sonrası seçilir. Firebas
 ## V0.1.0 uygulama iskeleti
 
 Geçici bağımsız index.html: CSS, SVG, durum yönetimi, yerel depolama, ekran üretimi ve olay yönetimi tek dosyada. Bu bir tarayıcı prototipi; planlanan modüler mimari ve Capacitor henüz uygulanmadı. Parola ve telefon bilgileri saklanmaz veya gönderilmez. Misafir profil verisi localStorage'da; bu üretim güvenlik/DB mimarisi değildir.
+
+## V0.1.1
+Ortak SVG rig ve CSS animasyonları tek HTML içinde; fiziksel modüler kaynak ayrımı açık.

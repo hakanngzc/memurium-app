@@ -37,3 +37,11 @@
 - Node 22 sözdizimi ve 19/19 VM mantık/HTML üretimi kontrolü geçti. Gerçek Chromium E2E file:// ve test origin yönetici politikası ERR_BLOCKED_BY_ADMINISTRATOR nedeniyle engellendi. Görsel, Android, gerçek cihaz, performans ve erişilebilirlik testi yok.
 - Açık: modüler mimari, nihai Foksi ve tam koreografi, gerçek Firebase Auth/SMS/Apple, profil çoklama ve hesap aktarımı, bildirim izni, gerçek içerik/atama/AI/ödeme, genel arama, karanlık tema, görsel tur, APK. Ana sayfadaki tamamlanmamış modüller etiketli. Üretim yayını yok.
 - Sıradaki geliştirme: ilk akışın görsel ve animasyon kalitesi, modüler kaynak ayrımı, gerçek tarayıcı E2E, profil ve yerel veri yönetimi.
+
+## V0.1.1 — 2026-12-01
+- 29 anket, 781 onaylı cevap ve iki açık konu korunuyor.
+- Ortak özgün SVG Foksi rig'i: ayrı baş, gövde, kol, bacak, kuyruk, göz ve ağız. CSS yürüyüş, itme, dönüş, rahatlama ve gülümseme taslağı. Karşılama ekranı ve üyelik seçenekleri yenilendi; küçük ekran düzeni iyileştirildi.
+- Önceki misafir akışı ve veri anahtarı korundu. 19/19 Node VM ve 12/12 Chromium DOM/etkileşim kontrolü geçti; dört viewport'ta ana sayfada yatay taşma yok.
+- Geçici kararlar: sabit 4,8 sn koreografi, özgün vektör taslağı, geçici renk ve semboller; sağlayıcı ikonları resmî marka varlıkları değil. El/sırt temasının kesinliği ve nihai karakter onayı açık.
+- file:// erişimi yönetici politikası ile engelli. Playwright set_content ile gerçek Chromium render ve tıklama, localStorage taklidi. Gerçek origin kalıcılığı, fiziksel Android, FPS/RAM, kapsamlı erişilebilirlik, gerçek servisler ve APK test edilmedi.
+- Gerçek üyelik/bildirim/ödeme/AI/atama/ders entegrasyonları, modüler kaynak ve çoklu profil açık. Üretim yayını yok. Sıradaki hedef V0.1.2: modüler kaynak, kurulum/profil ve ana sayfa.

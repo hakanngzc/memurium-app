@@ -14,3 +14,7 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 ## V0.1.0 gerçekleşen test
 
 `node tests/prototype.cjs index.html` — Node 22; 19/19 VM kontrolü. HTML dosyası içindeki JavaScript ayrıca `node --check` ile doğrulandı. DOM ve depolama mock; tarayıcı E2E değil. Chromium dosya/test origin erişimini yönetici politikası engelledi. Android, performans, erişilebilirlik ve görsel testler yapılmadı. Üretim kabul kapısı açık.
+
+## V0.1.1
+
+19/19 Node VM ve 12/12 Chromium DOM. Ayrıntı TEST_REPORT_V0.1.1.md.
