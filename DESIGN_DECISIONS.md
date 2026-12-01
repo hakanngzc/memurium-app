@@ -126,9 +126,32 @@ Foksi görünümü, uygulama ikonu, renk paleti, Memurium yazı logosu onayland�
 
 Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir.
 
+## Anket 27 — İlk karşılama ekranı (18 soru)
+
+1. Karşılama ekranı yapısı? A) Tek ekran
+2. Foksi kullanıcıyı nasıl karşılasın? A) Kısa selam
+3. İlk cümlenin tonu? B) Samimi
+4. Kullanıcının adı ne zaman sorulsun? C) Üyelikten sonra
+5. İlk karşılama ekranlarında ne vurgulansın? A) KPSS hazırlık
+6. Foksi'nin konuşmaları nasıl görünsün? D) Konuşma balonu ve küçük animasyon
+7. Karşılama ekranlarındaki görseller? D) Foksi ve premium illüstrasyonlar
+8. Memuriyete açılan kapı sloganı burada kullanılsın mı? A) Hiç kullanılmasın
+9. Ekran geçiş animasyonu? D) Ekrana özel akıcı geçişler
+10. Kullanıcı ekranları nasıl ilerletsin? A) Sadece ileri butonuyla
+11. Geç butonu? A) Evet, baştan görünsün
+12. İlerleme göstergesi? A) Noktalar
+13. İlk karşılama butonunun yazısı? D) Memuriyete başla
+14. Üyelik seçimine geçiş? B) Foksi yönlendirsin
+15. Premium'dan söz edilsin mi? C) Son ekranda küçük bilgi
+16. Hangi duygu ağır bassın? D) Güven ve heyecan
+17. Foksi'nin ilk tanışma pozu? C) Hafif eğilerek selam veren
+18. Karşılama ekranının sonunda? A) Üyelik ekranına geç
+
+Tek ekran seçildiği için son ekran Premium bilgisi aynı tek karşılama ekranında küçük bilgi olarak yorumlanır; nokta göstergesi tek adımı temsil eder. Bu iki yerleşim ayrıntısı tasarım prototipinde kullanıcı onayına tabidir. Geç butonu üyelik seçimine ilerler; slogan kullanılmaz.
+
 ## Bekleyenler
 - Alan adı seçimi
-- 27. anket ilk karşılama ekranı (18 soru, henüz yanıtlanmadı)
+- 28. anket giriş, üyelik ve misafir kullanıcı (20 soru, henüz yanıtlanmadı)
 - Marka/mağaza uygunluğu araştırması
 - Gerçek görsel varlıklar ve prototip
 - Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması
