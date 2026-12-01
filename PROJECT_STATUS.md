@@ -21,12 +21,17 @@ Memurium / Foksi / Memuriyete açılan kapı. 24: Samimi Foksi; 25: maskot, ikon
 13. Açılış ekranından diğer ekrana geçiş? C) Kapı açılma animasyonu
 14. Açılış ekranının genel havası? B) Sevimli ve eğlenceli
 
+
+### Kullanıcı tarafından eklenen özel açılış koreografisi
+
+Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir.
+
 ## Devam noktası: 27. Anket — İlk karşılama ekranı
-SURVEY_27.md içindeki 16 seçenekli soruyu kullanıcıya tıklanabilir tek seçimli anket biçiminde sun. İlk karşılama ve atlama, ardından üyelik seçimi; önceki onboarding kararlarını koru. Sonra giriş/kayıt, hedefler, ana sayfa, dersler, soru, deneme, koç, profil, atanma ve diğer ekranlar. Her onaydan sonra GitHub karar arşivini ve devam noktasını güncelle.
+SURVEY_27.md içindeki 18 seçenekli soruyu kullanıcıya tıklanabilir tek seçimli anket biçiminde sun. İlk karşılama ve atlama, ardından üyelik seçimi; önceki onboarding kararlarını koru. Sonra giriş/kayıt, hedefler, ana sayfa, dersler, soru, deneme, koç, profil, atanma ve diğer ekranlar. Her onaydan sonra GitHub karar arşivini ve devam noktasını güncelle.
 
 ## Açık konular
 - Alan adı seçimi
-- 27. anket ilk karşılama ekranı (16 soru, henüz yanıtlanmadı)
+- 27. anket ilk karşılama ekranı (18 soru, henüz yanıtlanmadı)
 - Marka/mağaza uygunluğu araştırması
 - Gerçek görsel varlıklar ve prototip
 - Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması
