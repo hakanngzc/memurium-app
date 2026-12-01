@@ -1,4 +1,4 @@
-# 27. Anket — İlk karşılama ekranı (beklemede)
+# 27. Anket — İlk karşılama ekranı (onaylandı)
 
 1. Karşılama ekranı yapısı nasıl olsun?
 A) Tek ekran
@@ -108,4 +108,27 @@ B) Sınav profili oluşturmaya geç
 C) Seni tanıyalım ekranına geç
 D) Foksi'nin yönlendirdiği kurulum akışına geç
 
-Henüz cevap yok. 18 soru, tıklanabilir tek seçimli anket. Önceki üyelik sırası, atlanabilir karşılama ve slogan kararlarıyla çelişen seçimler son kullanıcı onayına göre ele alınır.
+18 cevap onaylandı. 18 soru, tıklanabilir tek seçimli anket. Önceki üyelik sırası, atlanabilir karşılama ve slogan kararlarıyla çelişen seçimler son kullanıcı onayına göre ele alınır.
+
+## Onaylanan cevaplar
+
+1. Karşılama ekranı yapısı? A) Tek ekran
+2. Foksi kullanıcıyı nasıl karşılasın? A) Kısa selam
+3. İlk cümlenin tonu? B) Samimi
+4. Kullanıcının adı ne zaman sorulsun? C) Üyelikten sonra
+5. İlk karşılama ekranlarında ne vurgulansın? A) KPSS hazırlık
+6. Foksi'nin konuşmaları nasıl görünsün? D) Konuşma balonu ve küçük animasyon
+7. Karşılama ekranlarındaki görseller? D) Foksi ve premium illüstrasyonlar
+8. Memuriyete açılan kapı sloganı burada kullanılsın mı? A) Hiç kullanılmasın
+9. Ekran geçiş animasyonu? D) Ekrana özel akıcı geçişler
+10. Kullanıcı ekranları nasıl ilerletsin? A) Sadece ileri butonuyla
+11. Geç butonu? A) Evet, baştan görünsün
+12. İlerleme göstergesi? A) Noktalar
+13. İlk karşılama butonunun yazısı? D) Memuriyete başla
+14. Üyelik seçimine geçiş? B) Foksi yönlendirsin
+15. Premium'dan söz edilsin mi? C) Son ekranda küçük bilgi
+16. Hangi duygu ağır bassın? D) Güven ve heyecan
+17. Foksi'nin ilk tanışma pozu? C) Hafif eğilerek selam veren
+18. Karşılama ekranının sonunda? A) Üyelik ekranına geç
+
+Tek ekran seçildiği için son ekran Premium bilgisi aynı tek karşılama ekranında küçük bilgi olarak yorumlanır; nokta göstergesi tek adımı temsil eder. Bu iki yerleşim ayrıntısı tasarım prototipinde kullanıcı onayına tabidir. Geç butonu üyelik seçimine ilerler; slogan kullanılmaz.
