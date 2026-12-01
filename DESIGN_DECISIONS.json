@@ -6,11 +6,11 @@
   "as_of": "2026-12-01",
   "status": "planning_active",
   "survey_counts": {
-    "completed": 26,
-    "questions": 721,
-    "answered": 720,
+    "completed": 27,
+    "questions": 739,
+    "answered": 738,
     "unanswered": 1,
-    "next": 27
+    "next": 28
   },
   "record_type": "Bölüm bazlı karar özeti; tam soru-cevap transkripti değildir. İlk anketler bağlam özetinden derlenmiştir.",
   "precedence": "En yeni açık kullanıcı kararı geçerlidir. 21. anket önceki çelişkileri, 23. anket görsel ayrıntıları günceller.",
@@ -257,11 +257,128 @@
         }
       ],
       "animation_choreography": "Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir."
+    },
+    {
+      "survey": 27,
+      "question_count": 18,
+      "title": "İlk karşılama ekranı",
+      "summary": "1. Karşılama ekranı yapısı? A) Tek ekran\n2. Foksi kullanıcıyı nasıl karşılasın? A) Kısa selam\n3. İlk cümlenin tonu? B) Samimi\n4. Kullanıcının adı ne zaman sorulsun? C) Üyelikten sonra\n5. İlk karşılama ekranlarında ne vurgulansın? A) KPSS hazırlık\n6. Foksi'nin konuşmaları nasıl görünsün? D) Konuşma balonu ve küçük animasyon\n7. Karşılama ekranlarındaki görseller? D) Foksi ve premium illüstrasyonlar\n8. Memuriyete açılan kapı sloganı burada kullanılsın mı? A) Hiç kullanılmasın\n9. Ekran geçiş animasyonu? D) Ekrana özel akıcı geçişler\n10. Kullanıcı ekranları nasıl ilerletsin? A) Sadece ileri butonuyla\n11. Geç butonu? A) Evet, baştan görünsün\n12. İlerleme göstergesi? A) Noktalar\n13. İlk karşılama butonunun yazısı? D) Memuriyete başla\n14. Üyelik seçimine geçiş? B) Foksi yönlendirsin\n15. Premium'dan söz edilsin mi? C) Son ekranda küçük bilgi\n16. Hangi duygu ağır bassın? D) Güven ve heyecan\n17. Foksi'nin ilk tanışma pozu? C) Hafif eğilerek selam veren\n18. Karşılama ekranının sonunda? A) Üyelik ekranına geç",
+      "answers": [
+        {
+          "number": 1,
+          "question": "Karşılama ekranı yapısı",
+          "choice": "A",
+          "answer": "Tek ekran"
+        },
+        {
+          "number": 2,
+          "question": "Foksi kullanıcıyı nasıl karşılasın",
+          "choice": "A",
+          "answer": "Kısa selam"
+        },
+        {
+          "number": 3,
+          "question": "İlk cümlenin tonu",
+          "choice": "B",
+          "answer": "Samimi"
+        },
+        {
+          "number": 4,
+          "question": "Kullanıcının adı ne zaman sorulsun",
+          "choice": "C",
+          "answer": "Üyelikten sonra"
+        },
+        {
+          "number": 5,
+          "question": "İlk karşılama ekranlarında ne vurgulansın",
+          "choice": "A",
+          "answer": "KPSS hazırlık"
+        },
+        {
+          "number": 6,
+          "question": "Foksi'nin konuşmaları nasıl görünsün",
+          "choice": "D",
+          "answer": "Konuşma balonu ve küçük animasyon"
+        },
+        {
+          "number": 7,
+          "question": "Karşılama ekranlarındaki görseller",
+          "choice": "D",
+          "answer": "Foksi ve premium illüstrasyonlar"
+        },
+        {
+          "number": 8,
+          "question": "Memuriyete açılan kapı sloganı burada kullanılsın mı",
+          "choice": "A",
+          "answer": "Hiç kullanılmasın"
+        },
+        {
+          "number": 9,
+          "question": "Ekran geçiş animasyonu",
+          "choice": "D",
+          "answer": "Ekrana özel akıcı geçişler"
+        },
+        {
+          "number": 10,
+          "question": "Kullanıcı ekranları nasıl ilerletsin",
+          "choice": "A",
+          "answer": "Sadece ileri butonuyla"
+        },
+        {
+          "number": 11,
+          "question": "Geç butonu",
+          "choice": "A",
+          "answer": "Evet, baştan görünsün"
+        },
+        {
+          "number": 12,
+          "question": "İlerleme göstergesi",
+          "choice": "A",
+          "answer": "Noktalar"
+        },
+        {
+          "number": 13,
+          "question": "İlk karşılama butonunun yazısı",
+          "choice": "D",
+          "answer": "Memuriyete başla"
+        },
+        {
+          "number": 14,
+          "question": "Üyelik seçimine geçiş",
+          "choice": "B",
+          "answer": "Foksi yönlendirsin"
+        },
+        {
+          "number": 15,
+          "question": "Premium'dan söz edilsin mi",
+          "choice": "C",
+          "answer": "Son ekranda küçük bilgi"
+        },
+        {
+          "number": 16,
+          "question": "Hangi duygu ağır bassın",
+          "choice": "D",
+          "answer": "Güven ve heyecan"
+        },
+        {
+          "number": 17,
+          "question": "Foksi'nin ilk tanışma pozu",
+          "choice": "C",
+          "answer": "Hafif eğilerek selam veren"
+        },
+        {
+          "number": 18,
+          "question": "Karşılama ekranının sonunda",
+          "choice": "A",
+          "answer": "Üyelik ekranına geç"
+        }
+      ],
+      "implementation_note": "Tek ekran seçildiği için son ekran Premium bilgisi aynı tek karşılama ekranında küçük bilgi olarak yorumlanır; nokta göstergesi tek adımı temsil eder. Bu iki yerleşim ayrıntısı tasarım prototipinde kullanıcı onayına tabidir. Geç butonu üyelik seçimine ilerler; slogan kullanılmaz."
     }
   ],
   "pending": [
     "Alan adı seçimi",
-    "27. anket ilk karşılama ekranı (18 soru, henüz yanıtlanmadı)",
+    "28. anket giriş, üyelik ve misafir kullanıcı (20 soru, henüz yanıtlanmadı)",
     "Marka/mağaza uygunluğu araştırması",
     "Gerçek görsel varlıklar ve prototip",
     "Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması",
