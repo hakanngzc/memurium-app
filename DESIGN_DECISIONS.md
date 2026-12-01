@@ -104,9 +104,26 @@ A: Samimi Foksi. Konsept yönü seçildi; görsel dosyası mevcut bağlamda doğ
 
 Foksi görünümü, uygulama ikonu, renk paleti, Memurium yazı logosu onaylandı. Onaylanan tasarım yönü kaydedilir; gerçek görsel dosyaları mevcut bağlamda doğrulanmadı, üretilmiş gibi gösterilmez.
 
+## Anket 26 — Açılış ekranı (14 soru)
+
+1. Açılış ekranının arka planı? D) Petrol mavisi ve turkuaz renk geçişi
+2. Foksi'nin ekrandaki konumu? A) Tam ortada
+3. Açılış animasyonu? A) Foksi yürüyerek gelsin
+4. Memurium yazısının görünmesi? C) Yumuşak geçişle Foksi ile birlikte
+5. Sloganın konumu? C) Animasyon tamamlandıktan sonra ortada
+6. Açılış animasyonunun süresi? D) Yükleme süresine göre otomatik
+7. Yükleme göstergesi? B) Üç hareketli nokta
+8. Arka plan detayları? B) Hafif ışık efektleri
+9. Açılış ekranı sesleri? A) Tamamen sessiz
+10. İlk açılış ve sonraki açılışlar? A) Her zaman aynı animasyon
+11. Koyu tema açılış ekranı? A) Açık temayla aynı
+12. İnternet bağlantısı olmadığında? A) Açılış normal devam etsin
+13. Açılış ekranından diğer ekrana geçiş? C) Kapı açılma animasyonu
+14. Açılış ekranının genel havası? B) Sevimli ve eğlenceli
+
 ## Bekleyenler
 - Alan adı seçimi
-- 26. anket açılış ekranı (14 soru, henüz yanıtlanmadı)
+- 27. anket ilk karşılama ekranı (16 soru, henüz yanıtlanmadı)
 - Marka/mağaza uygunluğu araştırması
 - Gerçek görsel varlıklar ve prototip
 - Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması

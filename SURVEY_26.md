@@ -1,4 +1,4 @@
-# 26. Anket — Açılış ekranı (beklemede)
+# 26. Anket — Açılış ekranı (onaylandı)
 
 1. Arka plan: A Petrol mavisi | B Turkuaz | C Krem | D Petrol-turkuaz geçişi
 2. Foksi konumu: A Ortada | B Biraz üstte | C Altta
@@ -15,4 +15,19 @@
 13. Geçiş: A Doğrudan | B Yumuşak kararma | C Kapı açılışı | D Yakınlaşma
 14. Hava: A Minimal kurumsal | B Sevimli eğlenceli | C Premium profesyonel | D Premium sıcak sevimli
 
-Yanıt yok. Kullanıcı anketleri durdurdu. Sonraki sohbet kullanıcı talep ederse seçilebilir tek seçimli anket olarak sunmalı.
+## Onaylanan cevaplar
+
+1. Açılış ekranının arka planı? D) Petrol mavisi ve turkuaz renk geçişi
+2. Foksi'nin ekrandaki konumu? A) Tam ortada
+3. Açılış animasyonu? A) Foksi yürüyerek gelsin
+4. Memurium yazısının görünmesi? C) Yumuşak geçişle Foksi ile birlikte
+5. Sloganın konumu? C) Animasyon tamamlandıktan sonra ortada
+6. Açılış animasyonunun süresi? D) Yükleme süresine göre otomatik
+7. Yükleme göstergesi? B) Üç hareketli nokta
+8. Arka plan detayları? B) Hafif ışık efektleri
+9. Açılış ekranı sesleri? A) Tamamen sessiz
+10. İlk açılış ve sonraki açılışlar? A) Her zaman aynı animasyon
+11. Koyu tema açılış ekranı? A) Açık temayla aynı
+12. İnternet bağlantısı olmadığında? A) Açılış normal devam etsin
+13. Açılış ekranından diğer ekrana geçiş? C) Kapı açılma animasyonu
+14. Açılış ekranının genel havası? B) Sevimli ve eğlenceli

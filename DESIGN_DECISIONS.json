@@ -4,13 +4,13 @@
   "tagline": "Memuriyete açılan kapı",
   "mascot": "Foksi",
   "as_of": "2026-12-01",
-  "status": "planning_paused",
+  "status": "planning_active",
   "survey_counts": {
-    "completed": 25,
-    "questions": 707,
-    "answered": 706,
+    "completed": 26,
+    "questions": 721,
+    "answered": 720,
     "unanswered": 1,
-    "next": 26
+    "next": 27
   },
   "record_type": "Bölüm bazlı karar özeti; tam soru-cevap transkripti değildir. İlk anketler bağlam özetinden derlenmiştir.",
   "precedence": "En yeni açık kullanıcı kararı geçerlidir. 21. anket önceki çelişkileri, 23. anket görsel ayrıntıları günceller.",
@@ -164,11 +164,103 @@
       "question_count": 4,
       "title": "Görsel onay",
       "summary": "Foksi görünümü, uygulama ikonu, renk paleti, Memurium yazı logosu onaylandı. Onaylanan tasarım yönü kaydedilir; gerçek görsel dosyaları mevcut bağlamda doğrulanmadı, üretilmiş gibi gösterilmez."
+    },
+    {
+      "survey": 26,
+      "question_count": 14,
+      "title": "Açılış ekranı",
+      "summary": "Petrol mavisi ve turkuaz renk geçişi; Tam ortada; Foksi yürüyerek gelsin; Yumuşak geçişle Foksi ile birlikte; Animasyon tamamlandıktan sonra ortada; Yükleme süresine göre otomatik; Üç hareketli nokta; Hafif ışık efektleri; Tamamen sessiz; Her zaman aynı animasyon; Açık temayla aynı; Açılış normal devam etsin; Kapı açılma animasyonu; Sevimli ve eğlenceli",
+      "answers": [
+        {
+          "number": 1,
+          "question": "Açılış ekranının arka planı",
+          "choice": "D",
+          "answer": "Petrol mavisi ve turkuaz renk geçişi"
+        },
+        {
+          "number": 2,
+          "question": "Foksi'nin ekrandaki konumu",
+          "choice": "A",
+          "answer": "Tam ortada"
+        },
+        {
+          "number": 3,
+          "question": "Açılış animasyonu",
+          "choice": "A",
+          "answer": "Foksi yürüyerek gelsin"
+        },
+        {
+          "number": 4,
+          "question": "Memurium yazısının görünmesi",
+          "choice": "C",
+          "answer": "Yumuşak geçişle Foksi ile birlikte"
+        },
+        {
+          "number": 5,
+          "question": "Sloganın konumu",
+          "choice": "C",
+          "answer": "Animasyon tamamlandıktan sonra ortada"
+        },
+        {
+          "number": 6,
+          "question": "Açılış animasyonunun süresi",
+          "choice": "D",
+          "answer": "Yükleme süresine göre otomatik"
+        },
+        {
+          "number": 7,
+          "question": "Yükleme göstergesi",
+          "choice": "B",
+          "answer": "Üç hareketli nokta"
+        },
+        {
+          "number": 8,
+          "question": "Arka plan detayları",
+          "choice": "B",
+          "answer": "Hafif ışık efektleri"
+        },
+        {
+          "number": 9,
+          "question": "Açılış ekranı sesleri",
+          "choice": "A",
+          "answer": "Tamamen sessiz"
+        },
+        {
+          "number": 10,
+          "question": "İlk açılış ve sonraki açılışlar",
+          "choice": "A",
+          "answer": "Her zaman aynı animasyon"
+        },
+        {
+          "number": 11,
+          "question": "Koyu tema açılış ekranı",
+          "choice": "A",
+          "answer": "Açık temayla aynı"
+        },
+        {
+          "number": 12,
+          "question": "İnternet bağlantısı olmadığında",
+          "choice": "A",
+          "answer": "Açılış normal devam etsin"
+        },
+        {
+          "number": 13,
+          "question": "Açılış ekranından diğer ekrana geçiş",
+          "choice": "C",
+          "answer": "Kapı açılma animasyonu"
+        },
+        {
+          "number": 14,
+          "question": "Açılış ekranının genel havası",
+          "choice": "B",
+          "answer": "Sevimli ve eğlenceli"
+        }
+      ]
     }
   ],
   "pending": [
     "Alan adı seçimi",
-    "26. anket açılış ekranı (14 soru, henüz yanıtlanmadı)",
+    "27. anket ilk karşılama ekranı (16 soru, henüz yanıtlanmadı)",
     "Marka/mağaza uygunluğu araştırması",
     "Gerçek görsel varlıklar ve prototip",
     "Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması",
