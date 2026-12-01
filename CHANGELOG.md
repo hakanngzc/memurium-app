@@ -17,3 +17,7 @@
 ## 2026-12-01 — Anket 27 onayı
 - Karşılama ekranı 18 cevabı kaydedildi; toplam 738 cevap.
 - Anket 28 giriş, üyelik ve misafir kullanıcı sırada.
+
+## 2026-12-01 — Anket 28 onayı
+- Giriş, üyelik ve misafir kullanıcı tasarımı: 20 cevap kaydedildi; toplam 758 cevap.
+- Anket 29 ilk kurulum ve hedef belirleme sırada. Üyelik entegrasyonu yapılmadı.
