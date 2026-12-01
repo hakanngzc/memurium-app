@@ -1,0 +1,12 @@
+# Test ve kalite planı
+
+Profesyonel tüm sistem QA; tüm test edilebilir modüller birim, bağlı sistem entegrasyon, bütün kullanıcı akış E2E; manuel/otomatik görsel, telefon/tablet, Chrome/WebView ve gerekli tarayıcılar, emülatör/farklı gerçek cihaz; kritik iş mantığı %100 kapsam hedefi, diğer yüksek; soru cevap/çözüm/özgünlük/kazanım/çeldirici; matematik bağımsız çözüm/işlem/seçenek; tarih/coğrafya bilgi/tarih/konum/kaynak; vatandaşlık güncel mevzuat; ders bilgi/pedagoji/kaynak/kapsam; deneme motor/dağılım/süre/net/sonuç simülasyon; atama tüm kaynak/bütünlük; hesap/cihaz/oturum/veri; ödeme satın alma/yenileme/iptal/iade/yetki; reklam gösterim/sıklık/ödül/başarısızlık; offline kesinti/veri/sync; AI örnek doğruluk/güvenlik/kota/maliyet/bağlantı; 1000+ yük/stres; güvenlik tarama/yetki/saldırı senaryoları; admin güvenlik; yedek/geri yükleme/bozuk veri/kesinti; eski sürüm veri kayıpsız geçiş; pil/RAM karşılaştırma; kritik/yüksek/orta/düşük/görsel hata; kritik modül yayın durur; işlev/entegrasyon/tasarım/kalite tamamlanma kriteri; kaynak+önizleme+rapor+eksikler teslim; kayıt/ölçüm/görüntü kanıt; sahte veri sadece etiketli test; kapalı/açık beta; ekran görüntülü hata formu; regresyon; kritik/yüksek hata yok ve zorunlu kriterler sağlanırsa yayın; doğrulanmamış tamamlanmış sayılmaz.
+
+## Kabul kapısı
+- Kritik ve yüksek öncelikli açık hata yok.
+- Birim, entegrasyon, E2E, görsel, erişilebilirlik, gerçek cihaz ve emülatör test kanıtları; ilgili modüllerde regresyon.
+- Kritik iş mantığı %100 kapsam hedefi, kapsam tek başına doğruluk kanıtı değildir.
+- 1000 ve üzeri eşzamanlı yük/stres, ölçülmüş cihaz performansı, gerçek veri doğrulaması.
+- Her teslimatta test komutu/ortam/çıktı, gerçekleştirilemeyen testler ve nedenleri.
+
+Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır, test raporu değildir.
