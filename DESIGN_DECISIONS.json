@@ -1,0 +1,178 @@
+{
+  "project": "Memurium",
+  "independent_project": true,
+  "tagline": "Memuriyete açılan kapı",
+  "mascot": "Foksi",
+  "as_of": "2026-12-01",
+  "status": "planning_paused",
+  "survey_counts": {
+    "completed": 25,
+    "questions": 707,
+    "answered": 706,
+    "unanswered": 1,
+    "next": 26
+  },
+  "record_type": "Bölüm bazlı karar özeti; tam soru-cevap transkripti değildir. İlk anketler bağlam özetinden derlenmiştir.",
+  "precedence": "En yeni açık kullanıcı kararı geçerlidir. 21. anket önceki çelişkileri, 23. anket görsel ayrıntıları günceller.",
+  "sections": [
+    {
+      "survey": 1,
+      "question_count": 15,
+      "title": "Temel kimlik",
+      "summary": "KPSS öncelikli, diğer sınavlar sonra; Android; dijital sınıf + eğlenceli öğrenme + kişisel asistan; modern premium renkli özgün arayüz; marka/maskot ayrı seçim; ortaöğretim/önlisans/lisans; misafir ve isteğe bağlı gerçek hesap; Google/Apple/telefon/e-posta giriş hedefi; online/offline hibrit; ücretsiz/abonelik/süresiz Premium; AI öğretmen; kapsamlı KPSS platformu. Marka sonradan Memurium olarak seçildi; eski projeden kod veya karar devralınmayacak."
+    },
+    {
+      "survey": 2,
+      "question_count": 20,
+      "title": "Marka ve tasarım",
+      "summary": "Petrol mavisi/turkuaz/krem; ferah, yuvarlak ve hafif gölgeli kartlar; özgün iki tonlu ikonlar; samimi yuvarlak tipografi; maskot mikro animasyonları; ekran/temaya göre arka plan; maskot simgesi logo; hazır temalar; derslere özgü renk, ikon, illüstrasyon; ses ve titreşim yok; dersler profesyonel, diğer ekranlar samimi; alternatif tasarım, onay, prototip, test, iyileştirme. Maskot koç/animasyon/motivasyon/etkileşim ve kıyafet/aksesuar/ilerleme/kişiselleştirme. Son marka kararları 22–25'te."
+    },
+    {
+      "survey": 3,
+      "question_count": 23,
+      "title": "Karşılama ve kayıt",
+      "summary": "Animasyonlu marka girişi; atlanabilir maskotlu interaktif konuşma balonları; önce üyelik (misafir mümkün); gerçek ad, KPSS düzeyi/yılı, hedef puan/sıralama/meslek, öz değerlendirme, günlük soru/süre/konu hedefi; kişisel plan; AI süre önerisi/manüel seçim (kişisel veri AI sağlayıcısına aktarılmaz, öneri yerel); zayıf dersler kullanıcı ve testler; ilk bildirim izni; atlanabilir Premium tanıtımı; misafirden hesaba tüm veri aktarımı; ana sayfaya geçiş ve atlanabilir eğitim; ayarlar değiştirilebilir; birden çok sınav profili, ayrı ilerleme/plan; hazır temalar ve açık/koyu mod, özel editör yok."
+    },
+    {
+      "survey": 4,
+      "question_count": 25,
+      "title": "Ana sayfa ve navigasyon",
+      "summary": "Öğrenme yolu; sabit alt menü Ana sayfa/Dersler/Denemeler/Koç/Profil; selamlama, profil, küçük köşe maskotu, bildirimler; ayrıntılı geri sayım ve günlük yüzde ilerleme; ders listesi yalnız Dersler; dört sabit hızlı erişim (son karar: soru çöz, atanma, laboratuvar, bilgi kartları); ana sayfa düzeni özelleştirilemez; seri ateşi, XP/başarı üstte; AI maskot ve koç; genel arama; okundu/okunmadı bildirimi; diğer özellikler ana sayfadaki küçük menü; ana sayfada Premium reklamı yok; offline tasarım aynı; yumuşak geçiş, motivasyon, küçük haftalık grafik, mobil erişilebilirlik."
+    },
+    {
+      "survey": 5,
+      "question_count": 30,
+      "title": "Dersler",
+      "summary": "Ders kitabı düzeyi, metin/görsel/etkileşim; ünite/konu/alt konu/mikro ders, adım kartları, özel öğretmen tonu, temel/orta/ileri, kısa özet/tam anlatım, yeterli çözümlü örnek, adım çözümü, bilgi kutuları/ipuçları/yaygın hatalar, kapsama göre mini test, okundu işareti; tüm konular açık (üyelik yetkisine tabi), öneri rotası ayrı; zengin not/vurgulama/klasör, hazır ve özel bilgi kartları, tıklanabilir sözlük; tarih kronoloji, coğrafya harita/grafik/etkinlik, matematik/geometri/Türkçe laboratuvarı (paragraf klasik); vatandaşlık güncel mevzuat/kaynak/kavram haritası/vaka, kaynaklı güncel bilgi ve test; AI kapsamı son kararlara göre yalnız uygun genel destek/çözüm; güvenilir kaynak, tarih, offline metin/görsel/test; ortak müfredat gerçek sınav kapsamına göre; doğruluk/pedagoji/kaynak/bağımsız kontrol, ders sonu analiz."
+    },
+    {
+      "survey": 6,
+      "question_count": 36,
+      "title": "Soru bankası",
+      "summary": "İlk sayı müfredat kapsamına göre; uzun vadede 50.000 özgün ÖSYM tarzı soru, 5 seçenek, klasik/etkileşimli/AI çözüm modları; harita/grafik/eşleştirme/sıralama gibi uygun türler; kolay/orta/zor eşit, anlamlı çeldirici; metin/yapı/anlam/mantık özgünlüğü; adım çözümü ve yalnız seçilen yanlış seçeneği açıklama; doğrudan cevap vermeyen ipucu; doğru/yanlış renk (erişilebilirlik korunur); klasik kitapçık ve modern UI; öğrenmede anlık, testte sonda sonuç; toplam süre; basit karalama, eleme yok; ders/konu filtresi; yanlış defteri ve manüel tekrar (Premium); favori yok, hazır test, çözülmüşler varsayılan hariç; uyarlanır günlük görev; hata bildirimi; AI çözüm, AI soru üretme özelliği yok; ortak banka; özgün mobil görseller; metadata/revizyon/QC; kapsamlı otomatik QC, zorunlu gerçek öğretmen incelemesi yok; sınırlı offline paketler; bağımsız sürümlü içerik; net/süre/başarı sonuçları."
+    },
+    {
+      "survey": 7,
+      "question_count": 34,
+      "title": "Denemeler",
+      "summary": "İlk sayı sabit değil, uzun vadede 250; tam/branş/mini/Türkiye geneli ve ders/konu/karma; gerçek format/zorluk/süre, modern UI, başlangıç süre/sayı, duraklatma yok; son karar: uygulamadan çıkınca süre devam, geri dönüş mümkün; ileri/geri/numara, dijital optik, işaretle/boş kısayolu, sabit sayaç, süre bitince otomatik sonlandır; serbest pratik yok; erken bitirme uyarısı; ipucu yok; gerçek ÖSYM net kuralı; geçmişten tahmini puan, resmî değil; ayrıntılı analiz, yalnız yanlış çözümü, yanlış defterine otomatik (yetki kontrolü); yalnız son 20 sonuç saklanır; ayrı girişimler, deneme özel soruları, tam denemeler arasında özgün; zamanlanmış ulusal online sınav, ülke/il/seviye sıralama; sınırlı offline; kişisel analiz yerel; haftalık yeni denemeler; QC ve simülasyon."
+    },
+    {
+      "survey": 8,
+      "question_count": 30,
+      "title": "Akıllı öğrenme",
+      "summary": "Başarı oranı, offline yerel algoritma (Premium), online AI genel destek; test/deneme hakimiyeti günceller, yakın testlere dayalı yüzde; genel aralıklı tekrar/unutma yok; günlük rota açık/ hedef/süre/geçmiş ve müfredat önceliği, günlük güncelleme, ön koşul yok; yanlış bilgi/kavram sınıfları, tekrarlı yanlış yalnız defter, manüel tekrar; tamamlanan konular yalnız kullanıcı isterse önerilir; zorlanınca zorluk önerisi, başarılıysa normal; hedef tutmaz/uzun ara yeni plan önerisi; kapasite kullanıcı süresi; sınav yakınında deneme/tekrar; gerekçe gösterimi yok, rota düzenlenebilir, eğitim faaliyet kayıtları (deneme saklama sınırı korunur), haftalık rapor; yeterli veri varsa hedef ihtimali; algoritma geri bildirimi yok, sabit hatırlatıcı, veri yoksa standart müfredat, sıfırlama."
+    },
+    {
+      "survey": 9,
+      "question_count": 30,
+      "title": "Koç ve AI",
+      "summary": "Samimi maskot sohbeti, KPSS/kariyer/çalışma/tavsiye; kategorili arşiv, ekran görüntüsü/kamera tanıma (kamera Premium), ses yok; adım çözüm/formül/grafik/etkileşim, AI yanıtı kaynak zorunluluğu yok (eğitim içeriğinde kaynak zorunlu); haftalık takvim, hedef/açık görevleri yerel, ayarlanabilir Pomodoro/manüel sayaç/odak, AI öneri, motivasyon/stres egzersizi, basit haftalık istatistik; AI yanlış çözümü, özel ders oluşturma yok, hazır içerik kullanım özelliği yok; offline yerel koç; kota, ücretsiz model önceliği, oturum bazlı AI hafızası, puanlama yok. Son karar: AI kişisel eğitim geçmişine erişmez; güvenli sunucu aracılığıyla, gizli anahtar istemcide olmaz."
+    },
+    {
+      "survey": 10,
+      "question_count": 33,
+      "title": "Laboratuvarlar",
+      "summary": "Ders içinde ve ayrı ekran; 2D, geometride sabit 3D; Türkiye haritası ayrıntılı katmanlar ve etkinlik, oluşum simülasyonu, iklim grafik; tarih yakınlaştırma/filtre kronoloji, resimli ayrıntı/statik harita/sıralama/eşleştirme/kısa biyografi; matematik adım animasyonu, fonksiyon çizimi, sayı doğrusu, kesir/oran/yüzde, hız/yaş/iş/karışım; geometri ayarlı şekil/açı/görsel ispat/sabit 3D; klasik paragraf, dilbilgisi etkinlikleri; vatandaşlık tıklanabilir harita/kurum şeması/vaka; bilgi kartı biliyorum/bilmiyorum, aralıklı tekrar yok; tamamlama/başarı/XP/rozet, mümkünse offline, tam ekran/yatay, kalite otomatik, uygun konularda."
+    },
+    {
+      "survey": 11,
+      "question_count": 34,
+      "title": "Profil ve oyunlaştırma",
+      "summary": "Profil ve istatistik, maskot avatar, bütün eğitimde XP (zorluk/başarı/tür), XP kaybı yok (yarışmalar kaldırıldı); sınırsız sayısal seviye/unvan/ödül; özgün kategorili ve bazı gizli rozetler; seri en az bir faaliyet, ücretsiz/kazanılan seri koruma; günlük giriş ödülü, sabit haftalık görev, tek sanal para; gerçek parayla doğrudan yalnız kozmetik; maskot görünümü, meslek/mevsim/özel kıyafet, şapka/gözlük/çanta; oda/ihtiyaç yok; kıyafet mağazası ve seviye/görev/para açma; kapsamlı durum animasyonları; faaliyet istatistikleri/son30 takvim/son rozetler, profil görünürlüğü kullanıcı, sınav başına XP/ödül, oyunlaştırma kapatılamaz, başarılar sadece profil, uzun vadeli ekonomi, rastgele kutu yok."
+    },
+    {
+      "survey": 12,
+      "question_count": 34,
+      "title": "Sosyal",
+      "summary": "Arkadaş kodu, maskot ve XP, DM yok; ders toplulukları soru/not/tartışma/deneyim paylaşımı, yanıtlar, görselli soru; XP gün/hafta/ay/tüm zaman, ülke/il/seviye, XP/başarı/doğrulanmış faaliyet sıralaması; lig ve özel soru yarışmaları yok; arkadaş davetli çalışma odası; dışarıda paylaşılabilir başarı kartı, arkadaş bildirimi, engel/şikayet, sunucu doğrulama/anomali; misafir yalnız sıralama görüntüleme; sosyal isteğe bağlı; gerçek ad, sıralamada ad+soyad baş harfi; eğitimden sonra ayrı aşama; ücretsiz yalnız sıralama ve arkadaşlık."
+    },
+    {
+      "survey": 13,
+      "question_count": 32,
+      "title": "Hesap ve güvenlik",
+      "summary": "Maskotlu premium giriş; kayıt e-posta doğrulaması zorunlu değil, telefon isteğe bağlı ek güvenlik, telefonla giriş/kurtarmada sahiplik doğrulama; kayıtlı e-posta/SMS kurtarma; normal kullanıcı 2FA/biyometri yok; güvenli kalıcı oturum, tek etkin cihaz, cihaz görüntüleme, şüpheli giriş bildirimi; yerel DB/bulut otomatik sync, offline kuyruk, aynı kayıtta son yazan kazanır; oto/manüel yedek, yalnız son yedeği geri yükleme; kişisel veri dışa aktarım, hesap silme 7 gün geri alma; ayarlar/güvenlik, profil düzenleme, sınav profili geçişi, analitik opt-in, manuel il; AI'ya kişisel eğitim verisi yok; hesap/oturum logu, destek, anonim hata, sürümlü koşul/gizlilik/izin; misafir yerel, kaldırmada kayıp, hesap yükseltmede aktarım."
+    },
+    {
+      "survey": 14,
+      "question_count": 35,
+      "title": "Premium",
+      "summary": "Ücretsiz, aylık 49,99 TL, yıllık %30 indirimli, süresiz 299,99 TL; 3 gün deneme; ücretsiz 50/gün, Premium 100/gün (son karar); ücretsiz yalnız ders başlangıç konuları, sınırlı lab, haftada 1 tam deneme, branş Premium, bazı ulusal ücretsiz; AI ücretsiz 5/gün, aylık/yıllık Premium 50/gün, süresiz 5/gün ve ayrı ek AI paketi; kamera/akıllı öğrenme/kişisel koç/yanlış defteri Premium; ücretsiz sınırlı Pomodoro/odak, ücretsiz not/kart; offline eşit erişim ama normal üyelik kota/yetkileri geçerli; atanma rehberi ücretsiz; sosyal ücretsiz yalnız sıralama/arkadaş; ortak mağaza + özel Premium koleksiyonu, %25 ek XP sıralamaya da dahil, günlük ek sanal para; ücretsiz sınırlı ve ödüllü reklam (ek soru), Premium reklamsız; profil küçük rozet, maskotlu satın alma, sınav/özel gün indirimleri, 1 ay hediye, davet geçici Premium; bitince ilerleme korunur içerik kilitlenir; maliyete göre fiyat değişimi. Fiyat/AI maliyeti doğrulanmadı."
+    },
+    {
+      "survey": 15,
+      "question_count": 30,
+      "title": "Atanma rehberi",
+      "summary": "Tamamen ücretsiz kapsamlı kariyer platformu; ÖSYM/Kariyer Kapısı/resmî kaynak, son 5 yıl, merkezi/kurumsal/sözleşmeli; tablo/grafik/karşılaştırma; yıl/puan/il/kurum/mezuniyet/nitelik filtreleri, mezuniyete kod eşleme, bölüm/sertifika/özel şart, uygun kadro eşleme; çoklu tercih listeleri/uygunluk; yeterli veride istatistiksel tahmin/belirsizlik, garanti yok; meslek görev/şart/maaş/atama, yaklaşık maaş listesi; kurum rehberi yok; il interaktif harita/kadro/puan, iki meslek karşılaştırma; resmî ilan otomatik düzenli aktarım, kullanıcı kriteri bildirim; takvim/hatırlatıcı, şart/kadro/resmî link, mülakat rehberi/örnek/pratik, kaynaklı güncel mevzuat, sınavdan göreve süreç; otomatik doğrulama, eksik veri ve kaynak göster; AI genel danışmanlık, offline yalnız meslek bilgileri; ana sayfa/diğer özellikler; KPSS başvuru/geç başvuru/sınav/sonuç; kaynak/bütünlük/tekrar/kod QC."
+    },
+    {
+      "survey": 16,
+      "question_count": 39,
+      "title": "Yönetici",
+      "summary": "Android içinde basit panel, tek yönetici/tam yetki, 2FA ve güvenli oturum (sunucu doğrulaması); kullanıcı/gelir/eğitim/sistem/içerik istatistiği; görsel soru editörü/formül/görsel/mobil önizleme, JSON/Excel/CSV toplu aktarım, taslak/QC/önizleme/yayın, tüm revizyonlar/geri dönüş, hata öncelik/inceleme/çözüm; basit metin ders editörü; manuel deneme seçimi, kalite denetimi korunur; ulusal plan/katılım/sonuç/sıralama; toplu kart düzenleme; lab veri/içerik/ayar; atama otomatik/manüel/doğrulama; ilan otomatik/doğrulama/yayın; güncel bilgi kaynak/zamanlama/test; hesap/üyelik/güvenlik/destek; Premium kampanya/hediye/yetki, mağazayla uyumlu fiyat; kontrollü sürümlü kotalar; maskot koleksiyon/fiyat/ödül/zamanlama; ekonomi denge; grup/zamanlı bildirim; moderasyon kuyruğu/geçmiş/itiraz; otomatik hile/inceleme; destek takibi; AI model/kota/maliyet/durum; reklam yerleşim/sıklık/ödül; uzaktan özellik aç/kapa; modül/genel bakım; kritik işlem kaydı; otomatik/manüel yedek/geri yükleme; ayrı test ortamı, Excel/CSV/rapor; içerikten önce temel altyapı, paralel genişleme."
+    },
+    {
+      "survey": 17,
+      "question_count": 37,
+      "title": "Mimari",
+      "summary": "HTML5/CSS/JS/Capacitor; modüler Clean Architecture/katmanlı sistem; JS/TS nihai seçim araştırma; profesyonel durum/bağımsız veri; uygun yerel DB, çevrimiçi DB araştırma, karma sunucu maliyet/performans; ücretsiz başlangıç, Firebase Authentication; API ihtiyaca göre; soru/ders yerel, uygun paket biçimleri, otomatik/manüel paket; temel görsel yerel ek koleksiyon bulut; normal API/gerçek zamanlı ihtiyaca göre; ulusal sınav bağımsız ölçeklenebilir; sınav/XP sunucu doğrulama; AI güvenli sunucu (21 güncel); atama/ilan sunucu zamanlama/doğrulama kuyruğu; RevenueCat/Google Play Billing, AdMob, yerel+sunucu bildirim; özel GitHub, main/development/özellik dalları, SemVer, Actions test/Android derleme, dev/test/prod; mimari/API/modül belge; lisans/güvenlik/performans kontrolü, özgün+lisanslı asset; modül modül test, ilk tarayıcı önizleme; doğrudan development, test sonra main; engelde kök neden/alternatif/kanıt; önemli sürümler/geçmiş; master/karar/şartname/test/geçmiş; sınırsız artımlı geliştirme."
+    },
+    {
+      "survey": 18,
+      "question_count": 35,
+      "title": "Performans",
+      "summary": "Android 12 minimum; mümkün en düşük donanım/boyut/açılış süresi, kalite korunur; cihaz uyarlamalı 30/60/120 FPS, tek standart mod, otomatik animasyon; SVG/WebP/AVIF ve uygun format, akıllı ön yükleme/istekte yükleme, maskot animasyon tekniği testle; sanal liste, 50k indeksli DB ve sürümlü paket, Türkçe arama, mikro ders yükleme; ağ tasarruf modu, fark güncellemesi, Wi-Fi/mobil tercih, kesintide devam+bütünlük; otomatik/kullanıcı önbellek, ders bazlı boyut/silme, düşük depolama uyarı; pil/arka plan optimizasyon, gereksiz işlemler durur; zayıf ağ hibrit, cache/toplu istek/yeniden deneme; ulusal 1000 eşzamanlı hedef; telefon/tablet, tüm ekranlarda dikey/yatay; FPS/RAM/açılış/depolama/ağ ölçümü; her modül bellek sızıntısı, gerçek cihaz/emülatör, otomatik regresyon; kullanıcı teknik performans ekranı yok; kalite/performans dengesi, ilk günden optimizasyon."
+    },
+    {
+      "survey": 19,
+      "question_count": 38,
+      "title": "QA",
+      "summary": "Profesyonel tüm sistem QA; tüm test edilebilir modüller birim, bağlı sistem entegrasyon, bütün kullanıcı akış E2E; manuel/otomatik görsel, telefon/tablet, Chrome/WebView ve gerekli tarayıcılar, emülatör/farklı gerçek cihaz; kritik iş mantığı %100 kapsam hedefi, diğer yüksek; soru cevap/çözüm/özgünlük/kazanım/çeldirici; matematik bağımsız çözüm/işlem/seçenek; tarih/coğrafya bilgi/tarih/konum/kaynak; vatandaşlık güncel mevzuat; ders bilgi/pedagoji/kaynak/kapsam; deneme motor/dağılım/süre/net/sonuç simülasyon; atama tüm kaynak/bütünlük; hesap/cihaz/oturum/veri; ödeme satın alma/yenileme/iptal/iade/yetki; reklam gösterim/sıklık/ödül/başarısızlık; offline kesinti/veri/sync; AI örnek doğruluk/güvenlik/kota/maliyet/bağlantı; 1000+ yük/stres; güvenlik tarama/yetki/saldırı senaryoları; admin güvenlik; yedek/geri yükleme/bozuk veri/kesinti; eski sürüm veri kayıpsız geçiş; pil/RAM karşılaştırma; kritik/yüksek/orta/düşük/görsel hata; kritik modül yayın durur; işlev/entegrasyon/tasarım/kalite tamamlanma kriteri; kaynak+önizleme+rapor+eksikler teslim; kayıt/ölçüm/görüntü kanıt; sahte veri sadece etiketli test; kapalı/açık beta; ekran görüntülü hata formu; regresyon; kritik/yüksek hata yok ve zorunlu kriterler sağlanırsa yayın; doğrulanmamış tamamlanmış sayılmaz."
+    },
+    {
+      "survey": 20,
+      "question_count": 37,
+      "title": "Yayın",
+      "summary": "Google Play yalnız; bireysel sonra şirket, kapalı beta 12 hedef (güncel koşullar araştırılacak), açık beta kaliteye dek, genel yayın doğrudan, Türkiye, Türkçe sonra genişleme; profesyonel mağaza görselleri, ASO rakip/anahtar kelime/düzenli; tanıtım sitesi yok, alan adı kararsız, sosyal hesap yok, organik büyüme; hazır/doğrulanmış güncelleme, kritik güvenlik öncelik, zorunlu yalnız kritik güvenlik/uyum; görselli kategorili yenilikler, destek önerisi, yorum düzenli cevap/analiz, uygun anda puanlama; destek uygulama/e-posta/SSS, küçük destek sitesi ve gizlilik/silme sayfaları (21); hizmet durumu hata mesajı, aylık manuel maliyet; ücretsiz alternatif sonra düşük maliyet değerlendirme (21); gelir altyapı/içerik/büyüme, müfredat/kaynak değiştikçe, ilan resmî erişime göre otomatik; tematik etkinlik, aylık maskot koleksiyonu; diğer sınav sonra araştırma, ortak altyapı ayrı/birleşik; ekip büyümeye göre, düzenli rakip takibi; aktif kullanıcı başarı ölçütü; kapsamlı eğitim ve sürdürülebilir gelir, sürüm sınırı yok (21)."
+    },
+    {
+      "survey": 21,
+      "question_count": 23,
+      "title": "Nihai karar denetimi",
+      "summary": "Sürüm sınırı yok; kapsamlı eğitim+sürdürülebilir gelir; hızlı erişim soru/atanma/lab/kart; diğer özellikler küçük ana sayfa menüsü; tamamlanan konu kullanıcı isterse tekrar; deneme süre devam ederek dönüş; serbest pratik yok; yalnız son20 deneme; eğitim geçmişi yalnız yerel koç; güvenli ücretsiz sunucu AI; Premium 100 soru/gün, reklamsız, %25 XP sıralamaya dahil; süresiz Premium 5 AI/gün, ek ayrı paket; ücretsiz sosyal yalnız sıralama/arkadaş; offline normal kota; ücretsiz ders başlangıç konuları; lab otomatik; development doğrudan, test sonra main; küçük destek sitesi/gizlilik/silme; ücretsiz yetmezse düşük maliyet değerlendirme; sınırsız seviye; marka ve maskot birlikte."
+    },
+    {
+      "survey": 22,
+      "question_count": 24,
+      "title": "Foksi",
+      "summary": "Foksi, cinsiyetsiz, zeki/eğlenceli/samimi, genç, ince/çevik, büyük parlak gözler, hafif gölgeli premium 2D, doğal kızıl turuncu, krem göğüs ve kuyruk ucu, turkuaz atkı, iki ayak; yüz odaklı ikon petrol-turkuaz geçiş, Memurium yazımı, ince modern yazı (23 ayrıntılandırdı); dengeli ekran rengi, ders farklı renk, yakın arkadaş, kapsamlı mimik, nefes/göz/kulak/kuyruk, ekrana özel yükleme; slogan kullanımında 23 geçerli; 5 alternatif, profesyonel karakter paftası."
+    },
+    {
+      "survey": 23,
+      "question_count": 28,
+      "title": "Tasarım sistemi",
+      "summary": "Kare logo yalnız Foksi simgesi; açılış Foksi+Memurium yazı, logo yalnız açılış; özgün modern yumuşak yazı, Memurium; slogan açılış/tanıtım görselleri; ikon yüz+atkı, canlı çizgi film; petrol kurumsal, turkuaz vurgu/maskot, krem açık yüzey, koyu petrol özgün tema, açık krem+beyaz, ders renkleri ayırt edilebilir; yuvarlak gölgeli mikro animasyon buton, duruma göre köşe, kontrollü katman gölge; özgün+lisanslı ikon; Foksi uyumlu premium illüstrasyon; ekrana özel Foksi yükleme+ilerleme; boş durum maskot+samimi yönlendirme; hata çözüm odaklı; bildirim önemine göre; profesyonel çok kademeli tipografi, modern/okunaklı/samimi başlık, estetik/okunabilirlik dengesi; logo/renk/bileşen/prototip iteratif."
+    },
+    {
+      "survey": 24,
+      "question_count": 1,
+      "title": "Maskot seçimi",
+      "summary": "A: Samimi Foksi. Konsept yönü seçildi; görsel dosyası mevcut bağlamda doğrulanmış değil."
+    },
+    {
+      "survey": 25,
+      "question_count": 4,
+      "title": "Görsel onay",
+      "summary": "Foksi görünümü, uygulama ikonu, renk paleti, Memurium yazı logosu onaylandı. Onaylanan tasarım yönü kaydedilir; gerçek görsel dosyaları mevcut bağlamda doğrulanmadı, üretilmiş gibi gösterilmez."
+    }
+  ],
+  "pending": [
+    "Alan adı seçimi",
+    "26. anket açılış ekranı (14 soru, henüz yanıtlanmadı)",
+    "Marka/mağaza uygunluğu araştırması",
+    "Gerçek görsel varlıklar ve prototip",
+    "Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması",
+    "Kesin yerel/online DB ve API seçimi",
+    "Gerçek kod, APK, testler henüz yok"
+  ]
+}
