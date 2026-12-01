@@ -1,7 +1,7 @@
 # Kaldığımız yer — 2026-12-01
 
 **Durum: anketler yeniden aktif.**
-27 anket tamamlandı; tamamlanan anketlerde 739 soru, 738 cevap, 1 kararsız alan adı. Bunlar soru sayısıdır; benzersiz gereksinim sayısı değildir. Marka ve slogan ayrı seçildi.
+28 anket tamamlandı; tamamlanan anketlerde 759 soru, 758 cevap, 1 kararsız alan adı. Bunlar soru sayısıdır; benzersiz gereksinim sayısı değildir. Marka ve slogan ayrı seçildi.
 
 Memurium / Foksi / Memuriyete açılan kapı. 24: Samimi Foksi; 25: maskot, ikon, renk, yazı logosu tasarım yönü onaylandı; gerçek görsel dosyaları doğrulanmadı.
 
@@ -50,12 +50,38 @@ Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak bi
 
 Tek ekran seçildiği için son ekran Premium bilgisi aynı tek karşılama ekranında küçük bilgi olarak yorumlanır; nokta göstergesi tek adımı temsil eder. Bu iki yerleşim ayrıntısı tasarım prototipinde kullanıcı onayına tabidir. Geç butonu üyelik seçimine ilerler; slogan kullanılmaz.
 
-## Devam noktası: 28. Anket — Giriş, üyelik ve misafir kullanıcı
-SURVEY_28.md içindeki 20 soruyu tıklanabilir tek seçimli anket olarak sun. Her onaydan sonra GitHub karar arşivini güncelle ve doğrula. Ardından hedef belirleme ve diğer ekranlar.
+
+## Anket 28 — Giriş, üyelik ve misafir kullanıcı (20 soru)
+
+1. Üyelik seçim ekranı düzeni? A) Tek ekranda giriş, kayıt ve misafir seçenekleri
+2. Foksi'nin üyelik ekranındaki konumu? A) Üstte küçük Foksi
+3. Üyelik seçeneklerinin görünümü? B) Özgün ikonlu geniş butonlar
+4. Giriş yöntemleri nasıl sıralansın? A) Google, Apple, telefon, e-posta
+5. Yeni hesap oluşturma formu? B) E-posta, şifre ve şifre tekrarı
+6. E-posta giriş ve kayıt düzeni? C) Aynı form, giriş/kayıt arasında değişen alanlar
+7. Telefon giriş ekranı? A) Telefon numarası, ardından doğrulama kodu
+8. Doğrulama kodu alanı? C) Ayrı rakam kutuları, otomatik doldurma desteği
+9. Şifre gösterme ve güç kontrolü? A) Sadece göster/gizle
+10. Şifremi unuttum bağlantısı? A) Şifre alanının altında
+11. Hesap kurtarma ekranı? A) Kayıtlı e-posta veya telefon seçimi
+12. Misafir giriş seçeneği? A) Ana üyelik seçenekleriyle aynı büyüklükte
+13. Misafir girişinde bilgilendirme? B) Foksi ile kısa açıklama ve devam butonu
+14. Üyelikten sonra ad sorulması? A) Ayrı tek ekran
+15. Hata mesajları? A) Alan altında kısa açıklama
+16. Giriş işlemi yüklenirken? B) Küçük Foksi animasyonu ve durum mesajı
+17. İnternet yokken üyelik ekranı? A) Giriş ve kayıt için bağlantı uyarısı, misafir erişimi açık
+18. Gizlilik ve kullanım koşulları? B) Form altında bağlantılar ve kayıt sırasında açık onay
+19. Başarılı giriş animasyonu? C) Kısa Foksi animasyonu ve yumuşak geçiş
+20. Giriş/kayıt ekranı genel havası? B) Sıcak, premium ve ferah
+
+Şifre gücü göstergesi olmayacak ancak sunucu tarafında şifre politikası ve güvenlik kontrolleri zorunlu. Telefon kodu otomatik doldurma platform desteğine bağlı; manuel giriş korunur. Apple/telefon giriş maliyet ve teknik uygunluğu araştırılmadı. Misafir seçeneği eşit görünürlükte, önceki yerel veri ve hesap yükseltme şartları korunur. Sağlayıcı ikonları marka kurallarına uygun kullanılır. Bunlar tasarım kararlarıdır, çalışan üyelik entegrasyonu değildir.
+
+## Devam noktası: 29. Anket — İlk kurulum, KPSS profili ve hedef belirleme
+SURVEY_29.md içindeki 24 soruyu tıklanabilir tek seçimli anket olarak sun. Her onaydan sonra GitHub karar arşivini güncelle ve doğrula. Ardından ana sayfa ve diğer ekranlar.
 
 ## Açık konular
 - Alan adı seçimi
-- 28. anket giriş, üyelik ve misafir kullanıcı (20 soru, henüz yanıtlanmadı)
+- 29. anket ilk kurulum, KPSS profili ve hedef belirleme (24 soru, henüz yanıtlanmadı)
 - Marka/mağaza uygunluğu araştırması
 - Gerçek görsel varlıklar ve prototip
 - Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması
