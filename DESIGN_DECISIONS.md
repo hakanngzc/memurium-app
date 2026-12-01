@@ -121,9 +121,14 @@ Foksi görünümü, uygulama ikonu, renk paleti, Memurium yazı logosu onayland�
 13. Açılış ekranından diğer ekrana geçiş? C) Kapı açılma animasyonu
 14. Açılış ekranının genel havası? B) Sevimli ve eğlenceli
 
+
+### Kullanıcı tarafından eklenen özel açılış koreografisi
+
+Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir.
+
 ## Bekleyenler
 - Alan adı seçimi
-- 27. anket ilk karşılama ekranı (16 soru, henüz yanıtlanmadı)
+- 27. anket ilk karşılama ekranı (18 soru, henüz yanıtlanmadı)
 - Marka/mağaza uygunluğu araştırması
 - Gerçek görsel varlıklar ve prototip
 - Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması
