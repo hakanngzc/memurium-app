@@ -1,0 +1,12 @@
+# Teknik mimari — planlama taslağı
+
+HTML5/CSS/JS/Capacitor; modüler Clean Architecture/katmanlı sistem; JS/TS nihai seçim araştırma; profesyonel durum/bağımsız veri; uygun yerel DB, çevrimiçi DB araştırma, karma sunucu maliyet/performans; ücretsiz başlangıç, Firebase Authentication; API ihtiyaca göre; soru/ders yerel, uygun paket biçimleri, otomatik/manüel paket; temel görsel yerel ek koleksiyon bulut; normal API/gerçek zamanlı ihtiyaca göre; ulusal sınav bağımsız ölçeklenebilir; sınav/XP sunucu doğrulama; AI güvenli sunucu (21 güncel); atama/ilan sunucu zamanlama/doğrulama kuyruğu; RevenueCat/Google Play Billing, AdMob, yerel+sunucu bildirim; özel GitHub, main/development/özellik dalları, SemVer, Actions test/Android derleme, dev/test/prod; mimari/API/modül belge; lisans/güvenlik/performans kontrolü, özgün+lisanslı asset; modül modül test, ilk tarayıcı önizleme; doğrudan development, test sonra main; engelde kök neden/alternatif/kanıt; önemli sürümler/geçmiş; master/karar/şartname/test/geçmiş; sınırsız artımlı geliştirme.
+
+## Önerilen katmanlar (henüz kodlanmadı)
+- presentation: ekran, tema, Foksi, navigasyon, erişilebilirlik
+- application: kullanım senaryoları, durum yönetimi
+- domain: soru, ders, deneme, öğrenme, hesap, kariyer, ekonomi kuralları
+- data: yerel içerik/veritabanı, sürümlü paket, sync, API adaptörleri
+- backend: hesap yetki, kota, XP, sınav, ödeme, yönetici, AI proxy, veri aktarım
+
+Kesin DB, JS/TS, bulut ve API teknolojisi araştırma sonrası seçilir. Firebase Authentication, RevenueCat + Play Billing, AdMob kararları var; bağlantı kurulmadı. Güvenli AI proxy, offline kota ve ödeme yetkisi, sunucu doğrulaması, tek cihaz oturumu, içerik güncellemesi ve veri silme için güvenlik tasarımı gerekli. Gizli anahtarlar depoya konmaz. Ücretsiz planların 1000 eşzamanlı sınav hedefini karşılaması henüz doğrulanmadı. Android 12+, telefon/tablet, dikey/yatay, cihaz uyarlamalı 30/60/120 FPS hedefi. Gerçek ölçüm yok.
