@@ -55,3 +55,14 @@
 - 19/19 Node VM, 12/12 önceki Chromium etkileşim ve 10/10 yeni Chromium profil/tema/arama kontrolü başarılı; build çıktısı teslim edilen HTML ile byte düzeyinde eşleşti. Dört viewport için ana sayfada yatay taşma yok. Gerçek origin localStorage taklit edildi, file:// kısıtı devam ediyor; Android, erişilebilirlik, FPS/RAM, gerçek servis ve yük testleri yapılmadı.
 - Geçici kararlar: klasik JS birleştirme, renk ve ikon taslakları, yalnız bir profil/tür, yerel profil verisi; bölüm araması henüz içerik araması değil. Tema renkleri tüm ekranlarda kapsamlı görsel doğrulamadan geçmedi. Foksi ve sabit açılış süresi önceki taslak olarak korunur.
 - Sıradaki hedef V0.1.3: dersler bilgi mimarisi, kaynaklı ilk eğitim modülü, soru motoru altyapısı ve gerçek eğitim faaliyeti kaydı. Üretim yayını yok.
+
+## V0.1.3 — 2026-12-01
+
+- 29 anket, 781 cevap, iki açık karar ve MASTER_PROMPT korunur. Karar arşivi değişmedi.
+- content.js ve education.js ile toplam yedi JS kaynak modülü. Matematik / Temel matematik ünitesi / üç konu / dokuz mikro ders ve çözümlü örnek. Açık kaynak kavram referansları: OpenStax Prealgebra 2e 4. bölüm özeti, 5.3, 6.1, 6.5 ve 6. bölüm özeti. Özgün Türkçe anlatım ve soru metinleri.
+- 18 özgün soru, 6 kolay/6 orta/6 zor, beş seçenek, dengeli doğru cevap konumu, ipucu, anlık cevap ve seçilen yanlış seçeneğe özel açıklama. Soru zorluğu editoryal tahmin; kalibre edilmedi. Tam KPSS müfredatı ve ikinci test modu yok.
+- Yerel profil bazlı eğitim olayları, tekil soru/konu kaydı, günlük hedef/seri/haftalık faaliyet/XP hesapları. Ücretsiz 50 soru kotası profiller arasında ortak; çözülmüş sorular varsayılan olarak tekrar sunulmaz. Yerel istemci kontrolü üretim sunucu yetkilendirmesi değildir.
+- Geçici kararlar: XP 10/konu, doğru soruda 3/5/8, yanlışta 1; ilerleme üç günlük hedefin eşit ağırlıklı ortalaması; süre tamamlanan faaliyetlerde geçen görünür ekran süresi, aktif dikkat ölçümü değildir. Cihaz tarihi ve localStorage kullanılır; değiştirilebilir, sunucu sıralamasına aktarılmaz.
+- 19/19 önceki Node VM, 27/27 yeni eğitim VM, 12/12 önceki Chromium, 10/10 profil, 12/12 eğitim Chromium: toplam 80/80. 18 cevap bağımsız hesapla kontrol edildi. Gerçek Chromium DOM/tıklama ve dört viewport; mock localStorage. Ekran görüntüleri teslim edildi. Android, gerçek origin, erişilebilirlik, gerçek sunucu, performans ve yük testleri açık.
+- Açık: diğer dersler ve kapsam, klasik test modu, gelişmiş interaktif soru türleri, ders notları/kartlar, gerçek kimlik ve sunucu kota, atama/AI/ödeme, Android APK ve Foksi nihai çizim. Üretim yayını yok.
+- Sırada V0.1.4: eğitim kapsamını büyüt, soru filtreleri ve klasik test akışı, kayıt ve kalite denetimini geliştir.

@@ -21,3 +21,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.1.2
 19/19 Node VM + 12/12 Chromium regresyon + 10/10 Chromium profil testi. Gerçek origin depolaması mock. Ayrıntı TEST_REPORT_V0.1.2.md.
+
+## V0.1.3
+46/46 Node VM ve 34/34 Chromium DOM. Ayrıntı TEST_REPORT_V0.1.3.md. Üretim kabul kapısı açık.

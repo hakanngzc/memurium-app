@@ -20,3 +20,6 @@ Ortak SVG rig ve CSS animasyonları tek HTML içinde; fiziksel modüler kaynak a
 
 ## V0.1.2 fiziksel kaynak ayrımı
 src/state.js (durum ve profil), components.js (Foksi/UI), onboarding.js, dashboard.js, controller.js (olaylar); styles.css ve shell.html. build.cjs sıralı birleştirme ile bağımsız index.html üretir. Henüz katmanlı üretim mimarisi veya Capacitor entegrasyonu yok.
+
+## V0.1.3 eğitim katmanı
+content.js statik sürümlü içerik, education.js öğrenme ve soru akışları, state.js ile temizlenen profil bazlı activity olayları. Yerel kota, XP ve saat güvenilir sunucu doğrulaması değildir. Klasik birleştirme ile yedi modül.
