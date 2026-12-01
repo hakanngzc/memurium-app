@@ -10,3 +10,7 @@ Profesyonel tüm sistem QA; tüm test edilebilir modüller birim, bağlı sistem
 - Her teslimatta test komutu/ortam/çıktı, gerçekleştirilemeyen testler ve nedenleri.
 
 Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır, test raporu değildir.
+
+## V0.1.0 gerçekleşen test
+
+`node tests/prototype.cjs index.html` — Node 22; 19/19 VM kontrolü. HTML dosyası içindeki JavaScript ayrıca `node --check` ile doğrulandı. DOM ve depolama mock; tarayıcı E2E değil. Chromium dosya/test origin erişimini yönetici politikası engelledi. Android, performans, erişilebilirlik ve görsel testler yapılmadı. Üretim kabul kapısı açık.

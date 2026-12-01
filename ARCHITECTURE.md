@@ -10,3 +10,7 @@ HTML5/CSS/JS/Capacitor; modüler Clean Architecture/katmanlı sistem; JS/TS niha
 - backend: hesap yetki, kota, XP, sınav, ödeme, yönetici, AI proxy, veri aktarım
 
 Kesin DB, JS/TS, bulut ve API teknolojisi araştırma sonrası seçilir. Firebase Authentication, RevenueCat + Play Billing, AdMob kararları var; bağlantı kurulmadı. Güvenli AI proxy, offline kota ve ödeme yetkisi, sunucu doğrulaması, tek cihaz oturumu, içerik güncellemesi ve veri silme için güvenlik tasarımı gerekli. Gizli anahtarlar depoya konmaz. Ücretsiz planların 1000 eşzamanlı sınav hedefini karşılaması henüz doğrulanmadı. Android 12+, telefon/tablet, dikey/yatay, cihaz uyarlamalı 30/60/120 FPS hedefi. Gerçek ölçüm yok.
+
+## V0.1.0 uygulama iskeleti
+
+Geçici bağımsız index.html: CSS, SVG, durum yönetimi, yerel depolama, ekran üretimi ve olay yönetimi tek dosyada. Bu bir tarayıcı prototipi; planlanan modüler mimari ve Capacitor henüz uygulanmadı. Parola ve telefon bilgileri saklanmaz veya gönderilmez. Misafir profil verisi localStorage'da; bu üretim güvenlik/DB mimarisi değildir.
