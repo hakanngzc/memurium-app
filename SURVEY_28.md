@@ -1,4 +1,4 @@
-# 28. Anket — Giriş, üyelik ve misafir kullanıcı (beklemede)
+# 28. Anket — Giriş, üyelik ve misafir kullanıcı (onaylandı)
 
 1. Üyelik seçim ekranı düzeni?
 A) Tek ekranda giriş, kayıt ve misafir seçenekleri
@@ -99,4 +99,29 @@ A) Sade ve profesyonel
 B) Sıcak, premium ve ferah
 C) Minimal ve maskot odaklı
 
-Henüz cevap yok. Önceki Firebase Auth, doğrulanmış telefon sahipliği, isteğe bağlı e-posta doğrulaması, güvenli oturum, tek cihaz ve misafirden hesaba veri aktarımı kararları korunur; Apple/telefon girişinin teknik ve maliyet uygunluğu henüz araştırılmadı.
+20 cevap onaylandı. Önceki Firebase Auth, doğrulanmış telefon sahipliği, isteğe bağlı e-posta doğrulaması, güvenli oturum, tek cihaz ve misafirden hesaba veri aktarımı kararları korunur; Apple/telefon girişinin teknik ve maliyet uygunluğu henüz araştırılmadı.
+
+## Onaylanan cevaplar
+
+1. Üyelik seçim ekranı düzeni? A) Tek ekranda giriş, kayıt ve misafir seçenekleri
+2. Foksi'nin üyelik ekranındaki konumu? A) Üstte küçük Foksi
+3. Üyelik seçeneklerinin görünümü? B) Özgün ikonlu geniş butonlar
+4. Giriş yöntemleri nasıl sıralansın? A) Google, Apple, telefon, e-posta
+5. Yeni hesap oluşturma formu? B) E-posta, şifre ve şifre tekrarı
+6. E-posta giriş ve kayıt düzeni? C) Aynı form, giriş/kayıt arasında değişen alanlar
+7. Telefon giriş ekranı? A) Telefon numarası, ardından doğrulama kodu
+8. Doğrulama kodu alanı? C) Ayrı rakam kutuları, otomatik doldurma desteği
+9. Şifre gösterme ve güç kontrolü? A) Sadece göster/gizle
+10. Şifremi unuttum bağlantısı? A) Şifre alanının altında
+11. Hesap kurtarma ekranı? A) Kayıtlı e-posta veya telefon seçimi
+12. Misafir giriş seçeneği? A) Ana üyelik seçenekleriyle aynı büyüklükte
+13. Misafir girişinde bilgilendirme? B) Foksi ile kısa açıklama ve devam butonu
+14. Üyelikten sonra ad sorulması? A) Ayrı tek ekran
+15. Hata mesajları? A) Alan altında kısa açıklama
+16. Giriş işlemi yüklenirken? B) Küçük Foksi animasyonu ve durum mesajı
+17. İnternet yokken üyelik ekranı? A) Giriş ve kayıt için bağlantı uyarısı, misafir erişimi açık
+18. Gizlilik ve kullanım koşulları? B) Form altında bağlantılar ve kayıt sırasında açık onay
+19. Başarılı giriş animasyonu? C) Kısa Foksi animasyonu ve yumuşak geçiş
+20. Giriş/kayıt ekranı genel havası? B) Sıcak, premium ve ferah
+
+Şifre gücü göstergesi olmayacak ancak sunucu tarafında şifre politikası ve güvenlik kontrolleri zorunlu. Telefon kodu otomatik doldurma platform desteğine bağlı; manuel giriş korunur. Apple/telefon giriş maliyet ve teknik uygunluğu araştırılmadı. Misafir seçeneği eşit görünürlükte, önceki yerel veri ve hesap yükseltme şartları korunur. Sağlayıcı ikonları marka kurallarına uygun kullanılır. Bunlar tasarım kararlarıdır, çalışan üyelik entegrasyonu değildir.
