@@ -9,3 +9,7 @@
 ## 2026-12-01 — Anket 26 onayı
 - Açılış ekranı için 14 seçimin tamamı kaydedildi; toplam 720 cevap.
 - Anket 27 ilk karşılama ekranı sırada; tasarım veya kod üretimi henüz yok.
+
+## 2026-12-01 — Açılış koreografisi ek kararı
+- Foksi'nin Memurium yazısını elleriyle ve sırtıyla itmesi, rahatlama mimiği ve gülümsemesi kaydedildi.
+- 27. anketin son sunulan 18 sorusu arşivlendi. Tüm anketler tıklanabilir tek seçimli biçimde sunulacak.
