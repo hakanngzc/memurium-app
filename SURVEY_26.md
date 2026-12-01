@@ -31,3 +31,8 @@
 12. İnternet bağlantısı olmadığında? A) Açılış normal devam etsin
 13. Açılış ekranından diğer ekrana geçiş? C) Kapı açılma animasyonu
 14. Açılış ekranının genel havası? B) Sevimli ve eğlenceli
+
+
+### Kullanıcı tarafından eklenen özel açılış koreografisi
+
+Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir.
