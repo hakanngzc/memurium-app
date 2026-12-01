@@ -169,7 +169,7 @@
       "survey": 26,
       "question_count": 14,
       "title": "Açılış ekranı",
-      "summary": "Petrol mavisi ve turkuaz renk geçişi; Tam ortada; Foksi yürüyerek gelsin; Yumuşak geçişle Foksi ile birlikte; Animasyon tamamlandıktan sonra ortada; Yükleme süresine göre otomatik; Üç hareketli nokta; Hafif ışık efektleri; Tamamen sessiz; Her zaman aynı animasyon; Açık temayla aynı; Açılış normal devam etsin; Kapı açılma animasyonu; Sevimli ve eğlenceli",
+      "summary": "Petrol mavisi ve turkuaz renk geçişi; Tam ortada; Foksi yürüyerek gelsin; Yumuşak geçişle Foksi ile birlikte; Animasyon tamamlandıktan sonra ortada; Yükleme süresine göre otomatik; Üç hareketli nokta; Hafif ışık efektleri; Tamamen sessiz; Her zaman aynı animasyon; Açık temayla aynı; Açılış normal devam etsin; Kapı açılma animasyonu; Sevimli ve eğlenceli\nFoksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir.",
       "answers": [
         {
           "number": 1,
@@ -255,16 +255,18 @@
           "choice": "B",
           "answer": "Sevimli ve eğlenceli"
         }
-      ]
+      ],
+      "animation_choreography": "Foksi yürüyerek sahneye gelir ve Memurium yazısı onunla birlikte yumuşak biçimde görünür. Yazıyı önce elleriyle yavaş yavaş iter, biraz zorlanır; sonra sırtını yazıya dayayarak geri geri iter. Yazı tam ortalandığında sessizce rahatlama ('oh') mimiği yapar, kullanıcıya döner ve gülümser. Slogan animasyon sonunda ortada görünür; üç hareketli nokta yüklemeyi gösterir, hazır olunca kapı açılma geçişi yapılır. Ses efekti yok. Bu kullanıcı onaylı koreografi şartıdır; animasyon henüz üretilmemiştir."
     }
   ],
   "pending": [
     "Alan adı seçimi",
-    "27. anket ilk karşılama ekranı (16 soru, henüz yanıtlanmadı)",
+    "27. anket ilk karşılama ekranı (18 soru, henüz yanıtlanmadı)",
     "Marka/mağaza uygunluğu araştırması",
     "Gerçek görsel varlıklar ve prototip",
     "Teknik ücretsiz servis, AI, SMS, mağaza ve kapasite araştırması",
     "Kesin yerel/online DB ve API seçimi",
     "Gerçek kod, APK, testler henüz yok"
-  ]
+  ],
+  "survey_format": "Tüm proje tercih anketleri tıklanabilir tek seçimli seçenekler ve onay düğmesi ile sunulur. Kullanıcıdan elle numara yazması istenmez."
 }
