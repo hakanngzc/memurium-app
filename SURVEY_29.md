@@ -1,4 +1,4 @@
-# 29. Anket — İlk kurulum, KPSS profili ve hedef belirleme (beklemede)
+# 29. Anket — İlk kurulum, KPSS profili ve hedef belirleme (23 cevap onaylandı, 1 kararsız)
 
 1. Ad belirleme ekranı nasıl olsun?
 A) Foksi üstte, ortada tek ad alanı
@@ -116,4 +116,33 @@ A) Atlanabilir kısa Foksi turu
 B) Atlanabilir adım adım işaretleme
 C) Atlanabilir Foksi konuşma balonları ve işaretleme
 
-Henüz cevap yok. Önceki ayrı sınav profili, düzenlenebilir tercihler, üyelik kotaları, kişisel geçmişin AI sağlayıcısına aktarılmaması, yerel koç ve akıllı rota Premium yetkisi korunur. Takvim doğrulanmadan resmî tarih gösterilmez.
+23 cevap onaylandı; 6. soru kararsız. Önceki ayrı sınav profili, düzenlenebilir tercihler, üyelik kotaları, kişisel geçmişin AI sağlayıcısına aktarılmaması, yerel koç ve akıllı rota Premium yetkisi korunur. Takvim doğrulanmadan resmî tarih gösterilmez.
+
+## Onaylanan cevaplar
+
+1. Ad belirleme ekranı nasıl olsun? C) Ad ve soyad için ayrı alanlar, küçük Foksi
+2. Misafir kullanıcının adı? B) Aynı ad ekranı, zorunlu
+3. İlk kurulumun adım düzeni? B) İlişkili sorular aynı ekranda
+4. Kurulum ilerleme göstergesi? A) Üstte ince ilerleme çubuğu
+5. KPSS türü seçimi nasıl gösterilsin? A) Üç büyük kart: Ortaöğretim, Önlisans, Lisans
+6. KPSS türünün açıklaması? Henüz karar verilmedi
+7. Sınav yılı seçimi? A) Resmî takvime göre doğrulanmış seçenekler
+8. Hedef meslek seçimi? A) Aranabilir meslek listesi
+9. Henüz mesleğine karar vermeyen kullanıcı? B) Atla ve profilden belirle
+10. Hedef puan belirleme? B) 0–100 kaydırıcı
+11. Hedef sıralama belirleme? C) İsteğe bağlı hedef puan ve sıralama aynı ekran
+12. Başlangıç seviyesini belirleme? A) Başlangıç, orta, ileri kartları
+13. Zorlanılan dersler? B) İkonlu çoklu seçim listesi
+14. Günlük çalışma süresi? C) Hazır süre ve özel süre girişi
+15. Günlük soru hedefi? C) Hazır hedefler ve özel giriş
+16. Günlük konu hedefi? A) Hazır konu sayıları
+17. Çalışma zamanı önerisi? B) Kullanıcı saatini seçer, yerel öneri ayrı gösterilir
+18. Bildirim izni nasıl istenilsin? C) Hatırlatıcı saatini seçtikten sonra sistem izni
+19. Kurulum sırasında Premium tanıtımı? B) Atlanabilir fayda karşılaştırması
+20. Kurulumda geri dönme? A) Her adımda geri butonu
+21. Kurulum yarıda bırakılırsa? B) Açılışta devam et veya baştan başla seçeneği
+22. Son hedef özeti? A) Tek özet kartı
+23. Kurulum sonunda çalışma planı? C) Plan özeti atlanabilir, ana sayfaya geç
+24. Ana sayfa ilk kullanım rehberi? B) Atlanabilir adım adım işaretleme
+
+6. soru (KPSS türü kartlarındaki açıklamanın kapsamı) açık bırakıldı; kullanıcı adına onay verilmedi. Misafir ad/soyad bilgisi önceki gizlilik kararları uyarınca yerel saklanır; kişisel eğitim geçmişi AI sağlayıcısına aktarılmaz. Sınav yılları yalnız doğrulanmış resmî takvimle gösterilir. Hedef puan/sıralama isteğe bağlı; günlük hedefler üyelik erişim kotalarını değiştirmez. Akıllı kişisel rota Premium, ücretsiz standart rota. Bunlar tasarım şartlarıdır; henüz çalışan ekran yok.
