@@ -1,81 +1,111 @@
 # 27. Anket — İlk karşılama ekranı (beklemede)
 
-1. Karşılama ekranının düzeni?
-A) Tek ekran, kısa tanıtım
-B) Foksi ile konuşma şeklinde ilerleyen ekran
-C) Üç aşamalı görsel tanıtım ve Foksi konuşması
+1. Karşılama ekranı yapısı nasıl olsun?
+A) Tek ekran
+B) 2 ekran
+C) 3 ekran
+D) 4+ ekran
 
-2. Karşılama ekranının arka planı?
-A) Krem ve beyaz
-B) Petrol mavisi
-C) Turkuaz ve krem
-D) Temaya göre açık/koyu
+2. Foksi kullanıcıyı nasıl karşılasın?
+A) Kısa selam
+B) Samimi mini konuşma
+C) Eğlenceli mini diyalog
+D) Uygulamalı tanışma
 
-3. Foksi'nin konumu?
-A) Üst ortada
-B) Ekranın ortasında
-C) Konuşma balonunun yanında
+3. İlk cümle tonu nasıl olsun?
+A) Resmî
+B) Samimi
+C) Motive edici
+D) Samimi ve motive edici
 
-4. Foksi'nin ilk hareketi?
-A) El sallama
-B) Gülümseme ve göz kırpma
-C) Küçük sevinç zıplaması
+4. Kullanıcının adı ne zaman sorulsun?
+A) İlk ekranda
+B) 2. ekranda
+C) Üyelikten sonra
+D) Kurulumun sonunda
 
-5. İlk karşılama metni?
-A) Merhaba! Ben Foksi.
-B) Merhaba! Memuriyet yolculuğunda birlikteyiz.
-C) Selam! Ben Foksi, yeni çalışma arkadaşın.
+5. İlk karşılama ekranlarında ne vurgulansın?
+A) KPSS hazırlık
+B) Memuriyet hedefi
+C) Kişisel çalışma sistemi
+D) Üçü birlikte
 
-6. Konuşma balonunun görünümü?
-A) Beyaz/krem yuvarlak balon
-B) Turkuaz çerçeveli balon
-C) Temaya göre değişen premium balon
+6. Foksi konuşmaları nasıl görünsün?
+A) Konuşma balonu
+B) Kart içinde metin
+C) Alttan çıkan mesaj alanı
+D) Konuşma balonu + küçük animasyon
 
-7. Konuşma metni nasıl belirsin?
-A) Bir anda
-B) Harf harf, dokununca tamamlanır
-C) Cümle cümle yumuşak geçiş
+7. İlk karşılama ekranlarında görseller nasıl olsun?
+A) Sadece Foksi
+B) Foksi + ikonlar
+C) Foksi + küçük sahneler
+D) Foksi + premium illüstrasyonlar
 
-8. İlk tanıtımda hangi vurgu?
-A) KPSS hedefi
-B) Ders, soru ve deneme
-C) Eğitim, çalışma koçu ve atanma rehberi
+8. Memuriyete açılan kapı sloganı burada kullanılsın mı?
+A) Hiç kullanılmasın
+B) Sadece ilk ekranda
+C) Son karşılama ekranında
+D) İlk ve son ekranda
 
-9. Ana devam butonunun yazısı?
+9. Karşılama ekranlarında geçiş animasyonu?
+A) Kaydırma
+B) Yumuşak fade
+C) Kart geçişi
+D) Ekrana özel akıcı geçişler
+
+10. Kullanıcı ekranları nasıl ilerletsin?
+A) Sadece ileri butonuyla
+B) Kaydırarak
+C) Hem kaydırma hem buton
+D) Foksi'ye dokunarak
+
+11. Geç butonu olsun mu?
+A) Evet, baştan görünsün
+B) Evet, küçük şekilde
+C) Sadece son ekranda
+D) Hiç olmasın
+
+12. İlerleme göstergesi?
+A) Noktalar
+B) Çubuk
+C) Adım numarası
+D) Nokta + kısa başlık
+
+13. İlk karşılama ekranında hangi buton önde olsun?
 A) Başla
-B) Hadi başlayalım
-C) Yolculuğumu başlat
+B) Hemen devam et
+C) Hedefimi oluştur
+D) Memuriyete başla
 
-10. Atlama düğmesinin konumu?
-A) Sağ üst
-B) Alt bölüm
-C) Devam butonunun yanında
+14. Üyelik seçimine geçiş?
+A) Doğrudan butonla
+B) Foksi yönlendirsin
+C) Küçük açıklama sonrası
+D) Kısa özet + yönlendirme
 
-11. İlerleme göstergesi?
-A) Olmasın
-B) Küçük noktalar
-C) İnce ilerleme çubuğu
+15. Premium'dan söz edilsin mi?
+A) Hiç edilmesin
+B) Çok kısa değinilsin
+C) Son ekranda küçük bilgi
+D) Ayrı ekrana bırak, burada olmasın
 
-12. Ekranlar arası geçiş?
-A) Yatay kaydırma
-B) Yumuşak kararma
-C) Foksi hareketiyle yumuşak geçiş
+16. Hangi duygu ağır bassın?
+A) Ciddiyet
+B) Güven
+C) Heyecan
+D) Güven ve heyecan
 
-13. Karşılama ekranı ne zaman gösterilsin?
-A) Sadece ilk kullanımda
-B) İlk kullanımda, ayarlardan tekrar açılabilir
+17. Foksi'nin ilk tanışma pozu?
+A) El sallayan
+B) Gülümseyen ayakta
+C) Hafif eğilerek selam veren
+D) Bize doğru yaklaşan
 
-14. İnternet yoksa?
-A) Misafir olarak devam edilebilsin
-B) Misafir devam etsin, çevrimiçi üyelik bağlantı gelince mümkün olsun
+18. Karşılama ekranı sonunda hangi aksiyon olsun?
+A) Üyelik ekranına geç
+B) Sınav profili oluşturmaya geç
+C) Seni tanıyalım ekranına geç
+D) Foksi'nin yönlendirdiği kurulum akışına geç
 
-15. Karşılama sonrası nereye geçilsin?
-A) Üyelik seçim ekranına doğrudan
-B) Foksi'nin kısa üyelik açıklaması, ardından üyelik seçimi
-
-16. Görsel yerleşim yoğunluğu?
-A) Bol boşluk, tek odak
-B) Foksi ve birkaç küçük eğitim illüstrasyonu
-C) Foksi ve kısa özellik kartları
-
-Henüz cevap yok.
+Henüz cevap yok. 18 soru, tıklanabilir tek seçimli anket. Önceki üyelik sırası, atlanabilir karşılama ve slogan kararlarıyla çelişen seçimler son kullanıcı onayına göre ele alınır.
