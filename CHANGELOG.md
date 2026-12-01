@@ -21,3 +21,8 @@
 ## 2026-12-01 — Anket 28 onayı
 - Giriş, üyelik ve misafir kullanıcı tasarımı: 20 cevap kaydedildi; toplam 758 cevap.
 - Anket 29 ilk kurulum ve hedef belirleme sırada. Üyelik entegrasyonu yapılmadı.
+
+## 2026-12-01 — Anket 29 ve rutin anketlerin sona ermesi
+- 24 sorunun 23 cevabı kaydedildi. 6. soru kararsız; toplam 781 cevap, 783 soru.
+- Kullanıcı artık uzun anket istemiyor. Sonraki aşama somut prototip; rutin 30. anket yok.
+- Henüz yeni uygulama kaynak kodu, görsel varlık veya APK üretilmedi.
