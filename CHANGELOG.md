@@ -13,3 +13,7 @@
 ## 2026-12-01 — Açılış koreografisi ek kararı
 - Foksi'nin Memurium yazısını elleriyle ve sırtıyla itmesi, rahatlama mimiği ve gülümsemesi kaydedildi.
 - 27. anketin son sunulan 18 sorusu arşivlendi. Tüm anketler tıklanabilir tek seçimli biçimde sunulacak.
+
+## 2026-12-01 — Anket 27 onayı
+- Karşılama ekranı 18 cevabı kaydedildi; toplam 738 cevap.
+- Anket 28 giriş, üyelik ve misafir kullanıcı sırada.
