@@ -13,5 +13,5 @@ with sync_playwright() as p:
  for w,h in [(320,568),(390,844),(768,1024),(844,390)]:
   page.set_viewport_size({'width':w,'height':h});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');print('PASS responsive',w,h)
  page.set_viewport_size({'width':390,'height':844});page.evaluate('showExamLobby()');assert page.locator('.exam-entry').count()==7;page.locator('.exam-entry').filter(has_text='Türk ve Osmanlı tarihi').get_by_role('button',name='Başla').click();assert page.evaluate('activeExam().answers.length')==6;assert page.locator('.quiz-option').count()==5;print('PASS history exam')
- page.evaluate('finishExam(activeExam());sourcesView()');assert page.get_by_role('link',name='Orhon yazıtları',exact=True).count()==1;assert 'gerçek ÖSYM sınav sorusu değildir' in page.locator('body').inner_text();print('PASS central sources and provenance')
+ page.evaluate('finishExam(activeExam());sourcesView()');assert page.get_by_role('link',name='MEB · Defterim Tarih 9 · Kök Türkler ve Uygurlar',exact=True).count()==1;assert 'gerçek ÖSYM sınav sorusu değildir' in page.locator('body').inner_text();print('PASS central sources and provenance')
  assert not errors,errors;print('PASS no JS errors');b.close()

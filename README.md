@@ -1,4 +1,4 @@
-# Memurium V0.3.3
+# Memurium V0.3.4
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
 Eğitim içeriği: 28 konu, 84 mikro ders, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu, 84 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
@@ -25,3 +25,5 @@ V0.3.2: Paragrafın yapısı, akarsular ve havzalar, temel haklar. 18 klasik (6 
 
 
 V0.3.3: 28 konu, 84 mikro ders/kart, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu (231), 7 mini deneme. Yeni tarih konuları ve gerçek 2025/1 ÖSYM arşivinden türetilen grafik/tablo soruları. 20/20 yüklenen PDF dosya özeti yeniden eşleşti. 394 VM + 234 Chromium + 4 sentetik PDF = 632/632. Kaynak denetimi ve sınırlar: TEST_REPORT_V0.3.3.md.
+
+V0.3.4: 28 konu resmî kaynak kaydı, 84 mikro ders metni gözden geçirme, 11 ifade iyileştirmesi. 640 kontrol. Yeni kaynak kuralı: OFFICIAL_SOURCE_POLICY.md. Denetim: TEST_REPORT_V0.3.4.md ve tools/source-audit-034.json.

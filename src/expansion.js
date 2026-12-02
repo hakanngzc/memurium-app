@@ -1,7 +1,7 @@
 // V0.1.4 original lesson material; references checked 2026-12-02.
 for(const t of educationContent.topics){t.subject='Matematik';t.unit='Temel matematik'}
 const newTopics=[
-['equations','Matematik','Cebir','Birinci dereceden denklemler','Bilinmeyeni eşitliği koruyarak bul.','https://openstax.org/books/prealgebra-2e/pages/8-key-concepts','OpenStax · Prealgebra 2e, 8. bölüm',[
+['equations','Matematik','Cebir','Birinci dereceden denklemler','Bilinmeyeni eşitliği koruyarak bul.','https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page34.html','MEB · Matematik 9 · Denklemler ve eşitsizlikler, s. 34',[
 ['Eşitliğin iki tarafı','Denklem, iki ifadenin eşitliğini bildirir. Bilinmeyenin değerini bulmak için her iki tarafa aynı işlemi uygula. Sıfırla bölme yapılamaz.','x+a=b ise x=b−a','x+9=24','Her iki taraftan 9 çıkar.','x=24−9.','x=15; 15+9=24.','Yalnız bir taraftan sayı çıkarma.'],
 ['Katsayı ve parantez','Çarpanları açarken parantezin her terimini çarp. Benzer terimleri topla. Bilinmeyenin katsayısı sıfır değilse iki tarafı o katsayıya böl.','a(b+c)=ab+ac','3(x−2)=21','İki tarafı 3’e böl: x−2=7.','Her iki tarafa 2 ekle.','x=9.','3(x−2) ifadesi 3x−2 değildir.'],
 ['Sözel ifadeden denklem','Önce bilinmeyeni tanımla. Sözel ilişkiyi cebirsel ifadeye çevir. Sonucu problemde yerine koyarak kontrol et.','Bir sayının k katı: kx','Bir sayının iki katının 5 fazlası 31 ise sayı?','Sayı x olsun; 2x+5=31.','2x=26.','x=13; 2×13+5=31.','Kat ve fazlalık sırasını karıştırma.']]],

@@ -242,3 +242,10 @@
 - 394/394 Node VM, 234/234 Chromium DOM, 4/4 sentetik PDF, toplam 632/632. Yeni 29 mantık + 12 tarayıcı kontrolü. 231 benzersiz soru kimliği; klasik/deneme köklerinde normalize birebir tekrar yok. Bu, anlamsal benzerlik veya uzman onayı anlamına gelmez. Yeni grafik cevapları bağımsız hesaplandı. Ayrıntı TEST_REPORT_V0.3.3.md ve tools/source-audit-033.json.
 - Açık: tam müfredat, soru çeldiricilerinin ve tüm eski tarih/coğrafya/vatandaşlık iddialarının tek tek kaynak denetimi, zorluk kalibrasyonu, hazır görsel assetler, tam denemeler, gerçek Android ve origin depolama testleri, sunucu ve APK. 781 onaylı karar dosyası değişmedi. 8 dakikalık yeni mini deneme süresi geçici. HTML blob d3825d80972411c70813b2751884da1ff1262ddb.
 - Sonraki öncelik: sistematik madde bazlı kaynak denetimi, eğitim kapsamı ve kaliteli görsel materyaller, daha uzun denemeler.
+
+## V0.3.4 — 2026-12-02
+
+- 28 konu, 84 mikro ders/kart, 231 özgün soru ve 2.497 gerçek kadro korunur.
+- 28/28 konu resmî kaynak envanteri, 56 referans; 11 anlatım ifadesi düzeltildi. Geçmiş ve gelecek eğitim içeriğinde yalnız resmî kurum referansları. OFFICIAL_SOURCE_POLICY.md bağlayıcı. 781 onaylı cevap ve ana dal korunur.
+- 402 Node VM + 234 Chromium + 4 sentetik PDF = 640/640. Kaynak kayıt denetimi bilimsel doğruluk garantisi değildir. 231 sorunun tek tek bağımsız doğrulaması, tam müfredat, genel kültürel/sosyoekonomik konular, uzman incelemesi ve gerçek Android testleri açık.
+- Sonraki geliştirme: resmî kaynaklardan konu kapsamı matrisi ve madde bazında soru/cevap doğrulaması.

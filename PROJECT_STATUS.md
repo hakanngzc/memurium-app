@@ -1,5 +1,16 @@
 # Memurium — güncel durum
 
+## V0.3.4 — 2026-12-02
+
+- 28 konu, 84 mikro ders/kart, 231 özgün soru ve 2.497 gerçek kadro korunur.
+- 28/28 konu resmî kaynak envanteri, 56 referans; 11 anlatım ifadesi düzeltildi. Geçmiş ve gelecek eğitim içeriğinde yalnız resmî kurum referansları. OFFICIAL_SOURCE_POLICY.md bağlayıcı. 781 onaylı cevap ve ana dal korunur.
+- 402 Node VM + 234 Chromium + 4 sentetik PDF = 640/640. Kaynak kayıt denetimi bilimsel doğruluk garantisi değildir. 231 sorunun tek tek bağımsız doğrulaması, tam müfredat, genel kültürel/sosyoekonomik konular, uzman incelemesi ve gerçek Android testleri açık.
+- Sonraki geliştirme: resmî kaynaklardan konu kapsamı matrisi ve madde bazında soru/cevap doğrulaması.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.3.3 — 2026-12-02
 
 - 28 konu, 84 mikro ders/örnek/kart, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu = 231. Yeni 18 klasik ve 6 ayrı deneme sorusu; 7 mini deneme. Göktürkler/Uygurlar, Orhan Gazi ve gerçek ÖSYM verisiyle grafik/tablo okuma.
