@@ -5,9 +5,21 @@ function eligibleQuestions(f=filterState){return questionBank.filter(q=>!isDone(
 const selectOptions=(values,selected)=>values.map(([v,t])=>'<option value="'+esc(v)+'" '+(v===selected?'selected':'')+'>'+esc(t)+'</option>').join('');
 function topicOptions(){return [['all','Tüm konular'],...educationContent.topics.filter(t=>filterState.subject==='all'||t.subject===filterState.subject).map(t=>[t.id,t.title])]}
 function filterPanel(){return '<section class="card filter-panel"><small>TEST OLUŞTUR</small><h2>Nasıl çalışalım?</h2><label for="filterMode">Çözüm modu</label><select id="filterMode">'+selectOptions([['learn','Öğrenme · anlık geri bildirim'],['classic','Klasik · sonuçta geri bildirim']],filterState.mode)+'</select><div class="filter-grid"><div><label for="filterSubject">Ders</label><select id="filterSubject">'+selectOptions([['all','Tüm dersler'],...subjects.map(x=>[x,x])],filterState.subject)+'</select></div><div><label for="filterDifficulty">Zorluk</label><select id="filterDifficulty">'+selectOptions([['all','Tümü'],...['Kolay','Orta','Zor'].map(x=>[x,x])],filterState.difficulty)+'</select></div></div><label for="filterTopic">Konu</label><select id="filterTopic">'+selectOptions(topicOptions(),filterState.topic)+'</select><label for="filterCount">Soru sayısı</label><select id="filterCount">'+selectOptions([5,10,15,20,50].map(x=>[String(x),String(x)]),String(filterState.count))+'</select><p id="filterSummary" class="muted" role="status">'+filterSummary()+'</p>'+eduBtn('Testi başlat','filterStart','','wide primary')+'</section>'}
-function filterSummary(){return Math.min(eligibleQuestions().length,filterState.count,Math.max(0,50-todayQuota()))+' soru hazır · '+Math.max(0,50-todayQuota())+' günlük hak kaldı.'}
+function filterSummary(){return Math.min(eligibleQuestions().length,filterState.count,Math.max(0,50-todayQuota()))+' soru hazır · '+Math.max(0,50-todayQuota())+' günlük hak kaldı. Karma testlerde ders ve konular dönüşümlü seçilir.'}
 function updateFilters(id){const k={filterSubject:'subject',filterTopic:'topic',filterDifficulty:'difficulty',filterMode:'mode',filterCount:'count'}[id];filterState[k]=k==='count'?Number($(id).value):$(id).value;if(k==='subject'){filterState.topic='all';$('filterTopic').innerHTML=selectOptions(topicOptions(),'all')} $('filterSummary').textContent=filterSummary()}
-function startFiltered(){const ids=eligibleQuestions().slice(0,Math.min(filterState.count,Math.max(0,50-todayQuota()))).map(q=>q.id);if(filterState.mode==='classic'&&ids.length)startClassic(ids);else startQuiz('all',ids)}
+// V0.5.2: interleave subjects and topics instead of exhausting the first bank entries.
+function balancedQuestionIds(rows,limit,random=Math.random){
+ const shuffle=a=>{const out=[...a];for(let i=out.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}return out};
+ const groups=new Map();
+ for(const q of rows){const subject=topicBy(q.topic)?.subject||'Diğer';if(!groups.has(subject))groups.set(subject,new Map());const topics=groups.get(subject);if(!topics.has(q.topic))topics.set(q.topic,[]);topics.get(q.topic).push(q.id)}
+ const subjects=shuffle([...groups.values()]).map(topics=>shuffle([...topics.values()]).map(shuffle));
+ const result=[];let remaining=rows.length;
+ while(result.length<Math.min(limit,rows.length)&&remaining>0){
+  for(const topics of subjects){if(result.length>=limit)break;if(!topics.length)continue;const ids=topics.shift();result.push(ids.pop());remaining--;if(ids.length)topics.push(ids);}
+ }
+ return result;
+}
+function startFiltered(){const ids=balancedQuestionIds(eligibleQuestions(),Math.min(filterState.count,Math.max(0,50-todayQuota())));if(filterState.mode==='classic'&&ids.length)startClassic(ids);else startQuiz('all',ids)}
 function startClassic(ids){leaveEducation();classicSession={level:s.level,ids,index:0,answers:ids.map(()=>null),seconds:ids.map(()=>0)};beginStudy();renderClassic()}
 function classicRecordTime(){if(classicSession){const z=classicSession;z.seconds[z.index]=Math.min(7200,z.seconds[z.index]+stopStudy())}}
 function classicPick(i){const z=classicSession;if(!z||!(i===null||Number.isInteger(i)&&i>=0&&i<5))return;z.answers[z.index]=i;renderClassic()}
