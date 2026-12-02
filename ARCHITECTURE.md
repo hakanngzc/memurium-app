@@ -50,3 +50,6 @@ review.js ayrı tekrar durumu ve planı, lab-progress.js tekil profil görev kay
 
 ## V0.2.2
 extension022.js alan/çevre; interactive.js dört ortak soru türü ve profil bazlı tekrar. İlk çözüm eğitim/koç istatistiklerine birleşir; klasik/deneme şemaları korunur.
+
+## V0.2.3
+career-data.js kaynaklı tarihî arşiv, career.js filtreler ve profil bazlı yerel favoriler; state.js normalizasyonu; merkezi kaynakça. Otomatik PDF aktarımı ve canlı sunucu yok.

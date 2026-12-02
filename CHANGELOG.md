@@ -154,3 +154,13 @@
 - 232/232 Node VM, 150/150 Chromium DOM/tıklama; toplam 382/382. Mock localStorage. Android, gerçek origin, sunucu, kapsamlı erişilebilirlik ve performans testleri açık.
 - Merkezi kaynakça, 81 illi MIT haritası, sade tasarım korunur. Yeni harici asset eklenmedi. Üretim yayını yok.
 - V0.2.3 önerisi: atanma rehberi, resmi veri aktarım temeli ve eğitim genişletme.
+
+## V0.2.3 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki açık karar korunur.
+- 29 JS modülü. Eğitim kapsamı korunur: 16 konu, 48 mikro ders ve örnek, 96 klasik banka + 12 interaktif + 15 deneme = 123 özgün soru, 48 hazır kart, 7 laboratuvar.
+- Atanma rehberi: ÖSYM sonuç tablolarından elle aktarılan 132 tarihî kadro; 2026/1 ortaöğretim 55 ve önlisans 37, 2025/1 lisans 40. 55 ortaöğretim kaydının nitelik kodu grupları tercih tablosuyla eşleştirildi. Tam dönem arşivi değildir. Doğrudan PDF indirme DNS engeli ve 2026/1 lisans PDF erişim hatası nedeniyle diğer kayıtlar ve nitelikler açık.
+- Kurum, il, unvan, dönem, nitelik kodu ve taban puan filtreleri; arama, sayfalama, kadro ayrıntısı, beş ondalık taban/tavan, kontenjan, profil bazlı favoriler. Merkezi Kaynaklar korunur. Mezuniyet uygunluğu ve atanma ihtimali hesaplanmaz.
+- 241/241 Node VM ve 163/163 Chromium DOM/tıklama kontrolü, toplam 404/404. 9 yeni mantık ve 12 yeni tarayıcı kontrolü; dört viewport, koyu tema, profil izolasyonu. Mock localStorage; gerçek origin ve Android, performans ve sunucu testleri açık.
+- Geçici kararlar: 12 kadro/sayfa, düşük puan varsayılan sıralaması, sınırlı tarihî arşiv. Yeni eğitim içeriği eklenmedi; gerçek üyelik ve ödeme, AI, bildirim, APK ve üretim kabul kapısı açık.
+- V0.2.4 hedefi: atama arşivini büyütme, dönem ve nitelik açıklamalarını genişletme, tercih karşılaştırması, eğitim içeriğini artırma.

@@ -51,3 +51,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.2.2
 232/232 Node VM, 150/150 Chromium DOM/tıklama. Ayrıntı TEST_REPORT_V0.2.2.md. Üretim kabul kapısı açık.
+
+## V0.2.3
+241/241 Node VM, 163/163 Chromium DOM. Atanma verisi kısmi; tüm satırların bağımsız denetimi ve cihaz testleri açık. TEST_REPORT_V0.2.3.md.
