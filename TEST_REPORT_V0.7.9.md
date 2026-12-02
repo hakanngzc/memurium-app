@@ -1,0 +1,5 @@
+# Memurium V0.7.9 — 2026-12-03
+
+- 25 previous exam answers audited using retrieved MEB HTML textbook pages and official AYM indexed excerpts (full constitutional page unavailable); pending 109 → 84. MEB pages cover agriculture, industry, sectors, migration and Küçük Kaynarca. Some answers are inferences from the cited principles, not verbatim statements. Ambiguous software-support sector item full051096 remains pending. 24 difficulty tags reviewed with individual notes (319 → 295 provisional). No old answer or identity changed. Eight worked micro-lessons/cards with official sources added. Editorial estimates, not calibrated difficulty or teacher review.
+- 2,154 questions (829 practice, 1,253 exam, 72 interactive), 103 topics, 467 cards, 29 exams (8 full), 21 labs, 2,497 appointments. 8787 V8 mock-DOM assertions, 2318781 lexical comparisons, zero threshold flags/exact duplicates; legacy ledger passed. No new lab or UI change in this release. Real browser/device, full filesystem build and new CI/APK not yet verified. Main unchanged.
+
