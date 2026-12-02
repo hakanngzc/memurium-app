@@ -101,3 +101,6 @@
 
 /* V0.7.1 personal progress */
 .progress-tabs071{display:flex;gap:8px;margin:12px 0}.progress-tabs071 button{flex:1;min-height:44px}.progress-tabs071 [aria-pressed=true]{border:2px solid #159b8b}.progress-subject071 h2{font-size:17px;margin:0}.progress-grid071{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}.progress-grid071>div{border:1px solid var(--line);border-radius:10px;padding:8px;min-width:0}.progress-grid071 small,.progress-grid071 b{display:block;overflow-wrap:anywhere}.progress-grid071 small{font-size:11px}.progress-grid071 b{font-size:14px;margin:5px 0}.progress-subject071 p{font-size:13px}
+
+/* V0.7.2 topic report */
+.topic-filters072,.topic-actions072{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.topic-filters072 button,.topic-actions072 button{flex:1 1 40%;min-height:44px;white-space:normal}.topic-filters072 [aria-pressed=true]{border:2px solid #159b8b}.topic-actions072 button{font-size:13px}
