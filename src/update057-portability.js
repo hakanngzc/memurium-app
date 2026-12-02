@@ -1,7 +1,7 @@
 function nextLesson057(){const pending=educationContent.topics.filter(t=>!isDone('lesson',t.id));return pending.find(t=>lessonStep(t.id)>0)||pending[0]}
 const BACKUP_FORMAT057='memurium-local-backup',BACKUP_MAX057=10*1024*1024;
 let pendingBackup057=null;
-function packBackup057(){return {format:BACKUP_FORMAT057,schema:1,appVersion:'0.5.8',exportedAt:new Date().toISOString(),data:JSON.parse(JSON.stringify(s))}}
+function packBackup057(){return {format:BACKUP_FORMAT057,schema:1,appVersion:'0.5.9',exportedAt:new Date().toISOString(),data:JSON.parse(JSON.stringify(s))}}
 function parseBackup057(text){
  if(typeof text!=='string'||text.length>BACKUP_MAX057)throw Error('Dosya çok büyük.');
  let pack;try{pack=JSON.parse(text)}catch{throw Error('Geçerli bir JSON dosyası değil.')}

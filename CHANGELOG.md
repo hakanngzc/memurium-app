@@ -409,3 +409,9 @@ V0.5.6 development tabanına V0.5.7 yedekleme/geri yükleme, profil istatistikle
 - Yerel Node sözdizimi ve 20 davranış/veri testi geçti. Chromium başlatma denemesi zaman aşımına uğradı; fiziksel Android/APK testi yok.
 - Kaynak denetimi bekleyen 99 ve zorluk değerlendirmesi bekleyen 441 soru açık. Akıllı çalışma kural tabanlı, aday verileriyle kalibre edilmiş değil.
 - Sonraki öncelik: tarih/coğrafya resmi kaynak denetimi, ders derinliği, deneme analizi ve Android doğrulaması.
+
+# Memurium V0.5.9 (2026-12-02)
+
+23 mevcut deneme sorusuna ayrıntılı resmî kaynak dayanağı, 14 özgün soru ve 9 çözümlü mikro ders eklendi. Deneme analizi konu bazında net, cevap filtreleri ve konu bağlantıları içeriyor.
+
+1214 soru (595 bağımsız, 599 deneme, 20 interaktif), 90 konu, 293 mikro ders/kart, 19 deneme, 2497 atama kaydı. 76 ayrıntılı dayanak ve 424 editoryal zorluk incelemesi bekliyor. Önceki yerel Node VM test sonucu 32/32; fiziksel Android ve APK testi yok. Tam HTML blobu yerel teslimat ile eşleşti. Kararlı main dalı korunuyor.
