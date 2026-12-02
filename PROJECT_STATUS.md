@@ -563,3 +563,11 @@ Kullanıcı 29. anket sonunda uzun anketlerden sıkıldığını ve artık soru 
 681 soru, 70 konu, 210 kart, 16 deneme. Kalan 42 eski konu referansı cevap dayanağına dönüştürüldü. Sırada ikinci tam deneme, 800+ soru, laboratuvar ve gerçek cihaz testleri.
 
 V0.4.5 ikinci paket tamamlandı: 801 soru, 70 konu, 210 kart, 17 deneme (2 tam). Yeni denemede 69 ayrıntılı kaynak kontrolü bekliyor. İşlem önceliği 6 etkinlik. Gerçek tarayıcı/cihaz, APK ve uzman kontrolü açık.
+
+## V0.4.6 — 2026-12-02
+
+- 831 soru, 73 konu, 219 kart, 17 deneme (2 tam), 9 laboratuvar, 2497 gerçek atama kaydı.
+- 30 yeni soru: 24 Osmanlı kültür/medeniyeti, 6 özgün paragraf. Üç yeni ders, altı etkileşimli kurum eşleştirme etkinliği.
+- 18 önceki deneme sorusu TDK/MEB metinleri ve erişilebilen AYM resmî arama metinlerine dayandırıldı; 51 soru açık. AYM tam sayfası açılmadı. Bir sıfat sorusunun kökü netleştirildi.
+- V8 benzetimli DOM üzerinde 15 yapısal ve işlevsel kontrol çalıştırıldı: soru kimliği, seçenek, kaynak, kart, kapsam, mevcut veri, iki tam denemede 120 net, laboratuvar doğru/yanlış akışı. Başarılı. Node regresyon paketi, gerçek tarayıcı, cihaz, APK ve uzman testi çalıştırılmadı.
+- 1000 soru ve üçüncü tam deneme henüz tamamlanmadı.

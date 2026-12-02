@@ -15443,6 +15443,598 @@ const full045Rows=[
 const full045Questions=full045Rows.map((r,i)=>{const [topicId,prompt,correct,...rest]=r,solution=rest.pop(),t=educationContent.topics.find(t=>t.id===topicId);if(!t)throw Error('Missing topic '+topicId);const answer=(i*3+2)%5,options=[...rest];options.splice(answer,0,correct);const direct=t.subject==='Matematik'||(t.subject==='Türkçe'&&!['spelling','punctuation','capitals','verbals','verbTense','wordTypes'].includes(topicId))||(topicId==='powerStats');return {id:'full045'+String(i+1).padStart(3,'0'),subject:t.subject,topic:t.title,topicId,prompt,options,answer,solution,sourceRefs:officialTopicSources[topicId].map(x=>x[0]),sourceStatus:direct?(t.subject==='Türkçe'?'passage-evidence':'calculation-reviewed'):'topic-reference'};});
 const full045Exam={...full043Exam,id:'full045',title:'KPSS GY–GK tam deneme 02',ids:full045Questions.map(q=>q.id)};
 examQuestions.push(...full045Questions);exams.push(full045Exam);
+// MODULE: review046.js
+// V0.4.6 — answer-level checks against inspected TDK/MEB and official indexed constitutional text.
+const reviewed046={
+  "full045015": {
+    "topic": "spelling",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Bağlaç olan de ayrı yazılır ve kesme işareti almaz."
+  },
+  "full045016": {
+    "topic": "spelling",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Soru eki ayrı, ardından gelen kişi eki bitişik yazılır."
+  },
+  "full045017": {
+    "topic": "spelling",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/bulunma-durumu-eki-da-de-ta-tenin-yazilisi/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Bulunma eki sözcüğe bitişik yazılır."
+  },
+  "full045018": {
+    "topic": "punctuation",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "İki nokta kendisinden sonra gelecek açıklamayı ve listeyi bildirir."
+  },
+  "full045019": {
+    "topic": "capitals",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/",
+      "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Coğrafi özel adın iki sözcüğü de büyük harfle başlar; çekim eki ayrılır."
+  },
+  "full045020": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Koşarak, zarf-fiil eki almıştır."
+  },
+  "full045021": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page58.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Okunacak sözcüğü kitapları niteler."
+  },
+  "full045022": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "−mek ekiyle eylem adı oluşturulmuştur."
+  },
+  "full045023": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "−ecek gelecek zaman ekidir."
+  },
+  "full045024": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "−ür geniş zaman, −üm birinci tekil kişi ekidir."
+  },
+  "full045025": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Ağır sözcüğü çanta adını niteliyor."
+  },
+  "full045026": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Fiilin nasıl gerçekleştiğini belirtir."
+  },
+  "full045068": {
+    "topic": "ottomanTimar",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page131.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Miri arazi mülkiyeti devlette kalır; hizmet karşılığı gelir tahsis edilir."
+  },
+  "full045106": {
+    "topic": "powers",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Anayasa m.7 yasama yetkisini TBMM'ye verir."
+  },
+  "full045108": {
+    "topic": "basicRights",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "https://www.anayasa.gov.tr/tr/mahkeme-gundemi/genel-kurul/201076-e-sayili-dosyaya-ait-eskisehir-5-sulh-ceza-mahkemesinin-1272010-tarihli-basvuru-karari"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "20. madde özel hayatın gizliliğini düzenler."
+  },
+  "full045110": {
+    "topic": "parliament",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "75. madde 600 milletvekili öngörür."
+  },
+  "full045112": {
+    "topic": "president",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "101. madde kırk yaşını doldurmuş olmayı şart koşar."
+  },
+  "full045114": {
+    "topic": "lawIntro",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/?v=1.0.26"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Anayasa üstün ve bağlayıcı temel normdur."
+  }
+};
+for(const [id,r] of Object.entries(reviewed046)){const q=examQuestions.find(x=>x.id===id);if(!q)throw Error('Missing '+id);q.sourceRefs=r.sourceRefs;q.sourceStatus=r.review==='tdk_rule'?'tdk-rule-reviewed':'official-answer-reference';if(id==='full045025'){q.prompt='“Ağır çantayı masaya bıraktı.” cümlesinde ağır sözcüğünün türü nedir?';q.solution=r.evidence;}const t=educationContent.topics.find(x=>x.id===r.topic);for(const u of r.sourceRefs){if(!approvedEducationalSource(u))throw Error('Unapproved source '+u);if(!officialTopicSources[r.topic].some(x=>x[0]===u)){const x=[u,'Resmî cevap dayanağı · V0.4.6'];officialTopicSources[r.topic].push(x);t.additionalSources.push(x);}}}
+validateOfficialTopicSources();
+// MODULE: extension046.js
+// V0.4.6 — original Osmanlı culture lessons and paragraph practice.
+const topics046=[
+  {
+    "id": "ottomanDivan",
+    "subject": "Tarih",
+    "unit": "Osmanlı tarihi",
+    "title": "Divan-ı Hümayun ve merkez yönetimi",
+    "summary": "Klasik dönemde merkez yönetimi, görev dağılımı ve Divan üyeleri.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page283.html",
+    "sourceName": "MEB · Defterim Tarih 10 · Divan",
+    "sections": [
+      {
+        "title": "Karar ve yönetim",
+        "text": "Divan, klasik Osmanlı merkez yönetiminde üst düzey devlet meselelerinin görüşüldüğü kuruldur. Fatih döneminden itibaren toplantılara veziriazam başkanlık etmiştir. Veziriazam padişah adına devlet işlerini yürütür; vezirler kendisine yardımcı olur.",
+        "rule": "Veziriazam → merkezî yürütme",
+        "example": "Padişahın vekili ve klasik dönemde Divan başkanı kimdir?",
+        "steps": [
+          "Görevin yönetimle ilgisini belirle.",
+          "Veziriazamı seç."
+        ],
+        "pitfall": "Divan'ı modern bir parlamentoyla özdeşleştirme."
+      },
+      {
+        "title": "Hukuk ve eğitim",
+        "text": "Kazasker, yargı ve eğitim teşkilatındaki görevlerle bağlantılıdır. Kadı ve müderrislerin atanması ve yükselmesi gibi işlerde rol oynar. Şeyhülislam dinî-hukukî konularda fetva verir; klasik Divan'ın sürekli üyesi sayılmaz.",
+        "rule": "Kazasker → yargı ve eğitim",
+        "example": "Bir müderrisin atanması hangi görev alanına girer?",
+        "steps": [
+          "Eğitim teşkilatını tanı.",
+          "Kazaskerin görevleriyle eşleştir."
+        ],
+        "pitfall": "Fetva verme ile kadı ve müderris atamasını aynı görev sanma."
+      },
+      {
+        "title": "Maliye ve kayıt",
+        "text": "Defterdar devletin mali işlerini yürütür. Nişancı ferman ve beratlara tuğra çekme, arazi kayıtları ve yazışmalarla ilgilenir. Yeniçeri ağası yeniçeri teşkilatının, kaptanıderya donanmanın başındaki görevlidir.",
+        "rule": "Defterdar → maliye; nişancı → tuğra ve kayıt",
+        "example": "Bir beratın tuğrasıyla kim ilgilenir?",
+        "steps": [
+          "Belgenin mali hesap değil resmî kayıt niteliğini belirle.",
+          "Nişancıyı seç."
+        ],
+        "pitfall": "Defterdar ile nişancıyı karıştırma."
+      }
+    ]
+  },
+  {
+    "id": "ottomanClasses",
+    "subject": "Tarih",
+    "unit": "Osmanlı tarihi",
+    "title": "Seyfiye, ilmiye ve kalemiye",
+    "summary": "Yönetici sınıflar ve reaya arasındaki işlevsel ayrım.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page169.html",
+    "sourceName": "MEB · Defterim Tarih 10 · Askerî sınıf",
+    "sections": [
+      {
+        "title": "Seyfiye",
+        "text": "Klasik yönetim düzeninde seyfiye, yönetim ve askerlik görevlerini üstlenen gruptur. Beylerbeyi, sancak beyi ve vezirler bu sınıfın örnekleridir.",
+        "rule": "Seyfiye → yönetim ve askerlik",
+        "example": "Sancak beyi hangi sınıftadır?",
+        "steps": [
+          "Taşra yönetimi görevini belirle.",
+          "Seyfiye ile eşleştir."
+        ],
+        "pitfall": "Askerî sınıf terimini yalnız savaşan askerler olarak yorumlama."
+      },
+      {
+        "title": "İlmiye",
+        "text": "Medrese kökenli ulemanın yer aldığı ilmiye; eğitim, yargı ve dinî görevlerle bağlantılıdır. Kadı, müderris ve müftü bu grupta değerlendirilir.",
+        "rule": "İlmiye → yargı, öğretim, din",
+        "example": "Bir kadının yargılama görevi hangi sınıfa aittir?",
+        "steps": [
+          "Yargı işlevini belirle.",
+          "İlmiye sonucuna ulaş."
+        ],
+        "pitfall": "Kadı ile sancak beyinin yetkilerini birbirine karıştırma."
+      },
+      {
+        "title": "Kalemiye ve reaya",
+        "text": "Kalemiye idarî yazışma, kayıt ve maliye işlerinde çalışan görevlileri kapsar. Defterdar ve nişancı buna örnektir. Reaya ise yönetilen ve vergi yükümlülüğü bulunan halkı ifade eden toplumsal kategoridir; yalnız bir dinî topluluğu anlatmaz.",
+        "rule": "Kalemiye → kayıt ve maliye; reaya → yönetilenler",
+        "example": "Mali kayıtları tutan görevliler hangi sınıftadır?",
+        "steps": [
+          "Mali-idarî görevi ayırt et.",
+          "Kalemiye grubuna yerleştir."
+        ],
+        "pitfall": "Reayanın yalnız gayrimüslimlerden oluştuğunu düşünme."
+      }
+    ]
+  },
+  {
+    "id": "ottomanVakif",
+    "subject": "Tarih",
+    "unit": "Osmanlı tarihi",
+    "title": "Vakıf, külliye ve sosyal kurumlar",
+    "summary": "Eğitim, sağlık ve yardımlaşma kurumlarının işlevleri.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page267.html",
+    "sourceName": "MEB · Tarih 10 Kavram Öğretimi · Vakıf",
+    "sections": [
+      {
+        "title": "Vakıfların işleyişi",
+        "text": "Vakıf, bir malın veya gelir kaynağının belirli bir hayır amacına tahsis edilmesine dayanır. Osmanlı'da dükkân, han ve benzeri gelir getirici varlıklar aracılığıyla sosyal hizmetlerin devamı desteklenebilirdi. Vakıf yönetiminde mütevelli görev alırdı.",
+        "rule": "Gelir kaynağı → belirlenmiş hizmet",
+        "example": "Bir dükkânın kira geliri neden bir imarete tahsis edilebilir?",
+        "steps": [
+          "Dükkânın gelir üretmesini belirle.",
+          "Gelirin yemek hizmetinin giderlerini karşılayabileceğini ilişkilendir."
+        ],
+        "pitfall": "Vakıf gelirinin yalnız dinî hizmetlere ayrıldığını varsayma."
+      },
+      {
+        "title": "Sosyal hizmet kurumları",
+        "text": "İmaret yemek hizmeti, darüşşifa tedavi hizmeti, kervansaray yolcuların konaklaması ile bağlantılıdır. Sebiller içecek dağıtımı gibi kamusal ihtiyaçlara hizmet edebilir.",
+        "rule": "İmaret → yemek; darüşşifa → sağlık; kervansaray → konaklama",
+        "example": "Hasta bir kişinin tedavi gördüğü kurum hangisidir?",
+        "steps": [
+          "Hizmetin sağlıkla ilgili olduğunu belirle.",
+          "Darüşşifayı seç."
+        ],
+        "pitfall": "İmareti medreseyle karıştırma."
+      },
+      {
+        "title": "Külliye ve eğitim",
+        "text": "Külliye, cami çevresinde veya bir yapı topluluğu içinde çeşitli hizmetleri bir araya getirebilir. Medrese eğitim, mektep okul, kütüphane bilgi kaynaklarına erişim işlevi taşır. Külliyelerin bütün bileşenleri her örnekte aynı olmak zorunda değildir.",
+        "rule": "Külliye → birden fazla hizmetin ortak yapı topluluğu",
+        "example": "Cami, medrese ve imaretin birlikte yer aldığı yapı grubu nedir?",
+        "steps": [
+          "Farklı hizmetleri tanı.",
+          "Külliye kavramıyla eşleştir."
+        ],
+        "pitfall": "Her külliyede aynı yapıların mutlaka bulunduğunu düşünme."
+      }
+    ]
+  }
+];
+for(const t of topics046){t.additionalSources=[];t.sourceReview='topic-reference';officialTopicSources[t.id]=[[t.source,t.sourceName]];educationContent.topics.push(t);scope035[3][3].push(t.id);}
+const rows046=[
+  [
+    "ottomanDivan",
+    "Klasik dönemde padişah adına Divan'a başkanlık eden görevli hangisidir?",
+    "Veziriazam",
+    "Nişancı",
+    "Kazasker",
+    "Defterdar",
+    "Müderris",
+    "Veziriazam, merkez yönetiminde padişahın vekilidir."
+  ],
+  [
+    "ottomanDivan",
+    "Bir fermanın üzerinde padişahın tuğrasının bulunması hangi görevliyi doğrudan ilgilendirir?",
+    "Nişancı",
+    "Kazasker",
+    "Müftü",
+    "Defterdar",
+    "Sancak beyi",
+    "Tuğra ve resmî kayıt işlemleri nişancının görev alanındadır."
+  ],
+  [
+    "ottomanDivan",
+    "Devlet gelirleriyle giderlerine ilişkin hesapların görüşülmesinde hangi Divan görevlisinin uzmanlığı öne çıkar?",
+    "Defterdar",
+    "Kazasker",
+    "Kaptanıderya",
+    "Şeyhülislam",
+    "Yeniçeri ağası",
+    "Mali işlerden sorumlu görevli defterdardır."
+  ],
+  [
+    "ottomanDivan",
+    "Kadı ve müderrislerin atama işlemleri hangi makamın görev alanındadır?",
+    "Kazasker",
+    "Nişancı",
+    "Defterdar",
+    "Kaptanıderya",
+    "Reisülküttap",
+    "Kazasker eğitim ve yargı teşkilatıyla ilgilenir."
+  ],
+  [
+    "ottomanDivan",
+    "I. Tuğra çekmek II. Mali hesap tutmak III. Müderris ataması. Görevlerin sıralaması hangisidir?",
+    "Nişancı – defterdar – kazasker",
+    "Defterdar – nişancı – kazasker",
+    "Kazasker – defterdar – nişancı",
+    "Nişancı – kazasker – defterdar",
+    "Kazasker – nişancı – defterdar",
+    "İşlevler sırasıyla belge, maliye ve eğitimdir."
+  ],
+  [
+    "ottomanDivan",
+    "Divan'ın hem mali hem yargısal konuları görüşmesi hangi çıkarımı destekler?",
+    "Farklı yönetim işlevlerini aynı kurumda birleştirmiştir.",
+    "Yalnız maliye kurumu olarak çalışmıştır.",
+    "Yalnız dinî eğitim vermiştir.",
+    "Taşra yönetimini tamamen kaldırmıştır.",
+    "Üyeleri halk tarafından seçilmiştir.",
+    "Divan farklı türde devlet meselelerini birlikte ele almıştır."
+  ],
+  [
+    "ottomanDivan",
+    "Donanma komutanlığı ile doğrudan ilişkili klasik Osmanlı görevi hangisidir?",
+    "Kaptanıderya",
+    "Kazasker",
+    "Nişancı",
+    "Defterdar",
+    "Mütevelli",
+    "Kaptanıderya deniz kuvvetlerinin başındaki görevlidir."
+  ],
+  [
+    "ottomanDivan",
+    "Klasik Divan üyeleri arasında sürekli yer almamakla birlikte fetva veren makam hangisidir?",
+    "Şeyhülislam",
+    "Veziriazam",
+    "Nişancı",
+    "Defterdar",
+    "Kazasker",
+    "Şeyhülislam fetva işleviyle ilişkilidir; klasik Divan'ın sürekli üyesi değildir."
+  ],
+  [
+    "ottomanClasses",
+    "Sancak beyi ile kadının görev alanları sırasıyla hangi sınıflara girer?",
+    "Seyfiye – ilmiye",
+    "Kalemiye – seyfiye",
+    "İlmiye – kalemiye",
+    "Seyfiye – kalemiye",
+    "Kalemiye – ilmiye",
+    "Sancak beyi yönetim, kadı yargı görevindedir."
+  ],
+  [
+    "ottomanClasses",
+    "Bir müderrisin görevi aşağıdaki yönetici gruplardan hangisiyle ilişkilidir?",
+    "İlmiye",
+    "Seyfiye",
+    "Kalemiye",
+    "Reaya",
+    "Tüccarlar",
+    "Müderrisin eğitim işlevi ilmiye kapsamındadır."
+  ],
+  [
+    "ottomanClasses",
+    "Nişancı ve defterdar hangi ortak işlev üzerinden aynı sınıfta değerlendirilir?",
+    "İdari kayıt ve mali işlemler",
+    "Donanma yönetimi",
+    "Medrese öğretimi",
+    "Dinî fetva",
+    "Tarım işçiliği",
+    "İki görevli kalemiyenin kayıt ve maliye işlevlerini temsil eder."
+  ],
+  [
+    "ottomanClasses",
+    "Klasik Osmanlı toplumsal düzeninde reaya kavramı öncelikle kimi ifade eder?",
+    "Yönetilen ve vergi yükümlülüğü bulunan halkı",
+    "Yalnız vezirleri",
+    "Yalnız yeniçerileri",
+    "Sadece müderrisleri",
+    "Sadece gayrimüslim devlet görevlilerini",
+    "Reaya yönetilen toplumsal gruptur."
+  ],
+  [
+    "ottomanClasses",
+    "Bir görevliden mahkemede hüküm vermesi bekleniyorsa hangi sınıfın alanındadır?",
+    "İlmiye",
+    "Seyfiye",
+    "Kalemiye",
+    "Reaya",
+    "Lonca",
+    "Yargı görevi ilmiye sınıfının alanıdır."
+  ],
+  [
+    "ottomanClasses",
+    "Devlet yazışmalarının ve arazi kayıtlarının sürdürülmesi öncelikle hangi gruba dayanır?",
+    "Kalemiye",
+    "Reaya",
+    "İlmiye",
+    "Seyfiye",
+    "Esnaf",
+    "Kayıt ve yazışma kalemiye işlevlerindendir."
+  ],
+  [
+    "ottomanClasses",
+    "Askerî sınıf kavramının kadıları da kapsaması neyi gösterir?",
+    "Yönetici statüsünün yalnız askerlikten ibaret olmadığını",
+    "Bütün kadıların savaşçı olduğunu",
+    "Yargı kurumunun bulunmadığını",
+    "Reayanın tümünün asker olduğunu",
+    "Kalemiyenin kaldırıldığını",
+    "Askerî sınıf burada devlet hizmetindeki yönetici grupları kapsar."
+  ],
+  [
+    "ottomanClasses",
+    "Beylerbeyi, müderris ve defterdar sırasıyla hangi işlevleri temsil eder?",
+    "Yönetim – eğitim – maliye",
+    "Eğitim – maliye – yönetim",
+    "Maliye – yönetim – eğitim",
+    "Yönetim – maliye – eğitim",
+    "Eğitim – yönetim – maliye",
+    "Görevler seyfiye, ilmiye ve kalemiye ile bağlantılıdır."
+  ],
+  [
+    "ottomanVakif",
+    "Bir yolcunun konaklama ihtiyacını karşılayan klasik kurum hangisidir?",
+    "Kervansaray",
+    "Darüşşifa",
+    "Medrese",
+    "Nişancılık",
+    "Divan",
+    "Kervansaray yolculara konaklama olanağı sağlar."
+  ],
+  [
+    "ottomanVakif",
+    "İhtiyaç sahiplerine yemek dağıtan kurumun adı nedir?",
+    "İmaret",
+    "Medrese",
+    "Darüşşifa",
+    "Kütüphane",
+    "Sebil",
+    "İmaret yemek hizmeti verir."
+  ],
+  [
+    "ottomanVakif",
+    "Sağlık hizmeti için ayrılmış bir vakıf yapısı hangi adla anılır?",
+    "Darüşşifa",
+    "Bedesten",
+    "Mektep",
+    "İmaret",
+    "Kervansaray",
+    "Darüşşifa tedavi amacı taşır."
+  ],
+  [
+    "ottomanVakif",
+    "Bir vakıf dükkânının kira gelirinin bir eğitim kurumuna ayrılması hangi ilişkiyi gösterir?",
+    "Gelir kaynağının sosyal hizmeti finanse etmesini",
+    "Bütün eğitim kurumlarının ticarethane olmasını",
+    "Eğitim hizmetinin kaldırılmasını",
+    "Mülkiyetin her gün değişmesini",
+    "Yargı görevlerinin esnafa verilmesini",
+    "Vakıf varlıklarından elde edilen gelir belirlenen hizmete yönlendirilir."
+  ],
+  [
+    "ottomanVakif",
+    "Cami, medrese ve hamamın bir arada yer aldığı yapı topluluğu için hangi kavram kullanılır?",
+    "Külliye",
+    "Dirlik",
+    "Sancak",
+    "Tahrir",
+    "Ferman",
+    "Külliye birden çok işlevli yapılardan oluşabilir."
+  ],
+  [
+    "ottomanVakif",
+    "Vakıf kurumunu yöneten görevliye verilen ad hangisidir?",
+    "Mütevelli",
+    "Kazasker",
+    "Nişancı",
+    "Kaptanıderya",
+    "Cebelü",
+    "Mütevelli vakfın yönetimiyle ilgilenir."
+  ],
+  [
+    "ottomanVakif",
+    "I. Darüşşifa II. Medrese III. İmaret. Hizmetlerin doğru sırası hangisidir?",
+    "Tedavi – eğitim – yemek",
+    "Yemek – tedavi – eğitim",
+    "Eğitim – yemek – tedavi",
+    "Tedavi – yemek – eğitim",
+    "Eğitim – tedavi – yemek",
+    "Kurumların görevleri birbirinden farklıdır."
+  ],
+  [
+    "ottomanVakif",
+    "Vakıfların sağlık, eğitim ve yardım alanlarında faaliyet yürütmesi hangi toplumsal amaca katkı sağlar?",
+    "Sosyal hizmetlerin sürekliliğine",
+    "Tüm kamu kayıtlarının ortadan kalkmasına",
+    "Her ticari faaliyetin yasaklanmasına",
+    "Yalnız askerî giderlerin karşılanmasına",
+    "Şehirler arası ulaşımın engellenmesine",
+    "Vakıf kurumu farklı sosyal ihtiyaçları karşılamaya yardımcı olur."
+  ],
+  [
+    "paragraph",
+    "Bir şehrin eski haritalarını inceleyen araştırmacı, değişimin yalnız yeni binalarla açıklanamayacağını fark eder. Sokakların adları, meydanların işlevleri ve ulaşım güzergâhları da toplumun geçmişine dair ipuçları taşır. Bu parçadan hangi yargıya ulaşılabilir?",
+    "Kentsel geçmiş birden çok türde veriden anlaşılabilir.",
+    "Haritalar yalnız binaların yüksekliğini gösterir.",
+    "Sokak adları hiçbir zaman değişmez.",
+    "Ulaşım tarihi yalnız yeni araçlarla ilgilidir.",
+    "Eski haritalar güncel şehir planlamasında kullanılamaz.",
+    "Parça, farklı kentsel unsurların tarihsel bilgi sağladığını vurgular."
+  ],
+  [
+    "paragraph",
+    "Bir ekip, projenin sonunda yapılan hataları belirlemek yerine her aşamada kısa değerlendirmeler yapmaya başladı. Başlangıçta bu toplantılar zaman kaybı gibi görünse de sonraki aşamalarda aynı sorunların tekrarlanması azaldı. Bu parçanın ana düşüncesi nedir?",
+    "Süreç içindeki değerlendirmeler tekrar eden hataları azaltabilir.",
+    "Her toplantı mutlaka zaman kaybıdır.",
+    "Projenin sonunda değerlendirme yapmak yasaktır.",
+    "Başarılı projelerde hiç hata olmaz.",
+    "Bir ekip yalnızca hızlı çalışarak gelişebilir.",
+    "Ara değerlendirmelerin tekrar eden sorunları azalttığı belirtiliyor."
+  ],
+  [
+    "paragraph",
+    "Bir bitkiyi tanımak için yaprak biçimini bilmek yeterli olmayabilir. Aynı biçime sahip iki tür farklı ortamlarda yaşayabilir; bu yüzden gözlemci yetişme koşullarını ve diğer özellikleri de incelemelidir. Yazarın eleştirdiği yaklaşım hangisidir?",
+    "Tek bir özelliğe dayanarak kesin sonuca varmak",
+    "Farklı gözlemleri birlikte değerlendirmek",
+    "Yetişme koşullarını araştırmak",
+    "Türler arasındaki benzerlikleri fark etmek",
+    "Birden fazla kanıtı incelemek",
+    "Yaprak biçimi tek başına yeterli sayılmıyor."
+  ],
+  [
+    "paragraph",
+    "Bir sanatçı yeni tekniğini tanıtırken bunun önceki yöntemlerden tümüyle üstün olduğunu söylemez. Bazı işlerde eski tekniğin daha iyi sonuç verdiğini, yeni tekniğin ise farklı amaçlar için yararlı olduğunu belirtir. Sanatçının tutumu nasıl nitelendirilebilir?",
+    "Yöntemleri kullanım amacına göre değerlendiren",
+    "Yenilikleri bütünüyle reddeden",
+    "Eski yöntemleri değersiz sayan",
+    "Kendi görüşünü kesin gerçek kabul eden",
+    "Bütün teknikleri eşit koşullarda etkisiz bulan",
+    "Sanatçı üstünlüğü mutlak değil amaca bağlı ele alır."
+  ],
+  [
+    "paragraph",
+    "Bir arşivci, belgenin okunabilirliğini artırmak için sayısal kopya oluşturur; ancak özgün belgeyi korumaya da devam eder. Böylece hem erişim kolaylaşır hem de ileride yeni inceleme yöntemleri için orijinal malzeme saklanmış olur. Bu parçaya göre sayısallaştırmanın işlevi nedir?",
+    "Korumanın yanında erişimi desteklemek",
+    "Özgün belgenin gerekliliğini tamamen ortadan kaldırmak",
+    "Belgenin geçmişini değiştirmek",
+    "Araştırmayı yalnız tek kişiye açmak",
+    "Tüm belge türlerini aynılaştırmak",
+    "Sayısallaştırma özgün malzemenin korunmasıyla birlikte uygulanıyor."
+  ],
+  [
+    "paragraph",
+    "Bir köyde su tüketimi düşmesine rağmen depodaki su miktarı aynı oranda artmadı. Bunun üzerine yönetim yalnız tüketimi değil, kaynak girişini ve sızıntıları da ölçmeye başladı. Bu örnek hangi ilkeyi destekler?",
+    "Bir sistemde sonucu etkileyen farklı değişkenler birlikte incelenmelidir.",
+    "Tüketimin azalması her zaman su kaynağını artırır.",
+    "Tek ölçüm bütün sorunları açıklar.",
+    "Sızıntıların ölçülmesi gereksizdir.",
+    "Su miktarı ölçülemez.",
+    "Depodaki miktar hem giriş, hem çıkış, hem kayıplara bağlıdır."
+  ]
+];
+const questions046=rows046.map((r,i)=>{const [topic,prompt,correct,...rest]=r,solution=rest.pop(),answer=(i*3+2)%5,options=[...rest];options.splice(answer,0,correct);return{id:'q046'+String(i+1).padStart(3,'0'),topic,prompt,options,answer,solution,difficulty:topic==='paragraph'?'Orta':i%4===0?'Kolay':'Orta',hint:topic==='paragraph'?'Metinde verilen bilgilerle sınırlı kal.':'Kurum ve işlev ayrımını yap.',feedback:options.map((_,j)=>j===answer?'':solution),sourceRefs:officialTopicSources[topic].map(x=>x[0]),sourceStatus:topic==='paragraph'?'passage-evidence':'official-answer-reference'};});questionBank.push(...questions046);validateOfficialTopicSources();
 // MODULE: exam.js
 // Deadline-based, locally persisted exam sessions. No server score or production entitlement.
 const examNow=()=>Date.now();
@@ -15517,7 +16109,7 @@ function reviewCheck(){const z=reviewSession;if(!z||z.level!==s.level||z.result)
 function reviewNext(){const z=reviewSession;if(!z?.result)return;if(++z.index>=z.ids.length){reviewSession=null;set('<div class="hero"><h1>Tekrar tamamlandı!</h1><p>Bir sonraki çalışma günlerin planlandı.</p>'+eduBtn('Yanlış defterine dön','reviewView','','wide primary')+'</div>'+nav())}else{z.selected=null;z.result=null;renderReview()}}
 // MODULE: lab-progress.js
 // Completed activities, not page visits. Unique task IDs keep repeated attempts from inflating progress.
-const labTaskCounts={line:1,fraction:1,order:6,map:4,timeline:4,civics:3,spellingLab:4,workLab:6};
+const labTaskCounts={line:1,fraction:1,order:6,map:4,timeline:4,civics:3,spellingLab:4,workLab:6,ottomanLab:6};
 function validLabTask(tool,task){return Object.prototype.hasOwnProperty.call(labTaskCounts,tool)&&Number.isInteger(task)&&task>=0&&task<labTaskCounts[tool]}
 function cleanLabProgress(input){const out=[],seen=new Set();for(const x of Array.isArray(input)?input:[]){if(!x||!levels.includes(x.level)||!validLabTask(x.tool,x.task)||!/^\d{4}-\d{2}-\d{2}$/.test(x.day))continue;const key=x.level+'|'+x.tool+'|'+x.task;if(seen.has(key))continue;seen.add(key);out.push({level:x.level,tool:x.tool,task:x.task,day:x.day})}return out}
 function labRecord(tool,task){if(!s.done||!validLabTask(tool,task)||s.labProgress.some(x=>x.level===s.level&&x.tool===tool&&x.task===task))return false;s.labProgress.push({level:s.level,tool,task,day:dayKey()});save();return true}
@@ -15748,6 +16340,8 @@ function sourcesView(){leaveEducation();const lessons=subjects.map(subject=>{con
 // MODULE: lab-humanities.js
 const humanitiesTools=[{id:'map',title:'Türkiye harita atölyesi',desc:'Denizleri ve 81 ili keşfet',topic:'climate',symbol:'◈',subject:'Coğrafya'},{id:'timeline',title:'Tarih kronolojisi',desc:'Millî Mücadele olaylarını sırala',topic:'congresses',symbol:'↗',subject:'Tarih'},{id:'civics',title:'Devletin yetkileri',desc:'Görevleri doğru organla eşleştir',topic:'powers',symbol:'§',subject:'Vatandaşlık'},{id:'spellingLab',title:'Yazım atölyesi',desc:'Doğru-yanlış ve boşluk doldurma',topic:'spelling',symbol:'Aa',subject:'Türkçe'}];
 humanitiesTools.push({id:'workLab',title:'İş ve havuz atölyesi',desc:'Altı hız ve iş alıştırması',topic:'work',symbol:'1/t',subject:'Matematik'});
+humanitiesTools.push({id:'ottomanLab',title:'Osmanlı kurumları atölyesi',desc:'Görevleri ve kurumları eşleştir',topic:'ottomanDivan',symbol:'◎',subject:'Tarih'});
+const ottomanPrompts046=[{"text":"Bir fermanın tuğrasını kim çeker?","choices":["Nişancı","Defterdar","Kazasker"],"answer":"Nişancı","note":"Nişancı belge ve kayıt işleriyle ilgilenir."},{"text":"Devletin mali hesapları kimin görev alanındadır?","choices":["Kazasker","Defterdar","Nişancı"],"answer":"Defterdar","note":"Defterdar mali işleri yürütür."},{"text":"Kadı ve müderris ataması hangi görevliye aittir?","choices":["Kazasker","Kaptanıderya","Mütevelli"],"answer":"Kazasker","note":"Kazasker yargı ve eğitim teşkilatıyla ilişkilidir."},{"text":"Klasik dönemde sancak beyi hangi sınıftadır?","choices":["İlmiye","Kalemiye","Seyfiye"],"answer":"Seyfiye","note":"Sancak beyi taşra yönetiminde görev alır."},{"text":"Yemek dağıtan vakıf kurumu hangisidir?","choices":["Medrese","İmaret","Darüşşifa"],"answer":"İmaret","note":"İmaret yemek hizmeti verir."},{"text":"Tedavi hizmeti hangi kurumda görülür?","choices":["Darüşşifa","Kervansaray","İmaret"],"answer":"Darüşşifa","note":"Darüşşifa sağlık hizmeti sağlar."}];
 const workPrompts042=[{"text":"Bir iş 14 saatte bitiyor. 7 saatte hangi kısmı yapılır?","choices":["1/4","1/2","3/4"],"answer":"1/2","note":"7/14=1/2."},{"text":"Birlikte çalışanların hızları 1/5 ve 1/20 iş/saat. Toplam hız?","choices":["1/4","1/10","1/25"],"answer":"1/4","note":"1/5+1/20=5/20=1/4."},{"text":"Bir işçi 20 saatte, diğeri 5 saatte bitirir. Birlikte süre?","choices":["4 saat","5 saat","10 saat"],"answer":"4 saat","note":"1/20+1/5=1/4; süre 4 saat."},{"text":"Doldurma 8, boşaltma 24 saat. Net hız?","choices":["1/12","1/6","1/32"],"answer":"1/12","note":"1/8−1/24=2/24=1/12."},{"text":"Bir işin 3/5’i bitti. Kalan oran?","choices":["1/5","2/5","3/5"],"answer":"2/5","note":"1−3/5=2/5."},{"text":"Birlikte süre 2 saat, ilk işçinin süresi 6 saat. İkinci süre?","choices":["3 saat","4 saat","8 saat"],"answer":"3 saat","note":"1/b=1/2−1/6=1/3."}];
 const seaPins=[{id:'black',name:'Karadeniz',x:169,y:30,desc:'Türkiye’nin kuzeyindeki deniz.'},{id:'marmara',name:'Marmara Denizi',x:59,y:78,desc:'Boğazlar aracılığıyla Karadeniz ile Ege arasında bağlantı kurar.'},{id:'aegean',name:'Ege Denizi',x:29,y:121,desc:'Batı kıyıları boyunca uzanır.'},{id:'med',name:'Akdeniz',x:163,y:183,desc:'Türkiye’nin güney kıyılarında yer alır.'}];
 const historyEvents=[{id:'amasya',label:'Amasya Genelgesi',date:'22 Haziran 1919',order:0,note:'Millî direnişin gerekçesi ve yöntemi açıklandı.'},{id:'erzurum',label:'Erzurum Kongresi',date:'23 Temmuz 1919',order:1,note:'Millî sınırlar ve bağımsızlık vurgulandı.'},{id:'sivas',label:'Sivas Kongresi',date:'4 Eylül 1919',order:2,note:'Müdafaa-i Hukuk örgütleri birleştirildi.'},{id:'tbmm',label:'TBMM’nin açılması',date:'23 Nisan 1920',order:3,note:'Ankara’da Meclis açıldı.'}];
@@ -15755,9 +16349,9 @@ const civicsPrompts=[{text:'Kanun yapma yetkisi',answer:'TBMM',note:'Anayasa m.7
 const spellingPrompts=[{text:'“Ben de geliyorum.” cümlesinde de doğru yazılmıştır.',choices:['Doğru','Yanlış'],answer:'Doğru',note:'Bağlaç olan de ayrı yazılır.'},{text:'“Ev de kaldım.” cümlesinde bulunma eki doğru yazılmıştır.',choices:['Doğru','Yanlış'],answer:'Yanlış',note:'Bulunma eki bitişik: Evde kaldım.'},{text:'“Geldin ___?” cümlesindeki soru ekini tamamla.',choices:[],answer:'mi',note:'Soru eki ayrı yazılır ve ünlü uyumuna uyar.'},{text:'“Biliyorum ___ başaracaksın.” boşluğuna bağlaç yaz.',choices:[],answer:'ki',note:'Bağlaç olan ki ayrı yazılır.'}];
 let humanities={index:0,ordered:[],message:'',answered:false,correct:0};
 function humanReset(){humanities={index:0,ordered:[],message:'',answered:false,correct:0}}
-function humanPick(value){const h=humanities;if(labMode==='timeline'){const e=historyEvents.find(x=>x.id===value);if(!e||h.ordered.includes(value))return false;if(e.order!==h.ordered.length){h.message='Bu olay sırada değil. Daha erken gerçekleşeni seç.';return false}h.ordered.push(value);labRecord('timeline',e.order);h.message=e.date+' · '+e.note;return true}if(h.answered)return false;let p,answer;if(labMode==='map'){p=seaPins[h.index];answer=p?.id;if(!p||!seaPins.some(x=>x.id===value))return false}else if(labMode==='civics'){p=civicsPrompts[h.index];answer=p?.answer;if(!p||!['TBMM','Cumhurbaşkanı','Mahkemeler'].includes(value))return false}else if(labMode==='spellingLab'||labMode==='workLab'){p=(labMode==='workLab'?workPrompts042:spellingPrompts)[h.index];answer=p?.answer;if(!p||typeof value!=='string'||!value.trim())return false;value=p.choices.length?value:value.trim().toLocaleLowerCase('tr-TR');if(p.choices.length&&!p.choices.includes(value))return false}else return false;h.answered=true;const ok=value===answer;if(ok){h.correct++;labRecord(labMode,h.index)}h.message=(ok?'Doğru! ':'Yanlış. ')+(p.desc||p.note)+' Doğru cevap: '+(p.name||answer)+'.';return ok}
+function humanPick(value){const h=humanities;if(labMode==='timeline'){const e=historyEvents.find(x=>x.id===value);if(!e||h.ordered.includes(value))return false;if(e.order!==h.ordered.length){h.message='Bu olay sırada değil. Daha erken gerçekleşeni seç.';return false}h.ordered.push(value);labRecord('timeline',e.order);h.message=e.date+' · '+e.note;return true}if(h.answered)return false;let p,answer;if(labMode==='map'){p=seaPins[h.index];answer=p?.id;if(!p||!seaPins.some(x=>x.id===value))return false}else if(labMode==='civics'){p=civicsPrompts[h.index];answer=p?.answer;if(!p||!['TBMM','Cumhurbaşkanı','Mahkemeler'].includes(value))return false}else if(labMode==='spellingLab'||labMode==='workLab'||labMode==='ottomanLab'){p=(labMode==='ottomanLab'?ottomanPrompts046:labMode==='workLab'?workPrompts042:spellingPrompts)[h.index];answer=p?.answer;if(!p||typeof value!=='string'||!value.trim())return false;value=p.choices.length?value:value.trim().toLocaleLowerCase('tr-TR');if(p.choices.length&&!p.choices.includes(value))return false}else return false;h.answered=true;const ok=value===answer;if(ok){h.correct++;labRecord(labMode,h.index)}h.message=(ok?'Doğru! ':'Yanlış. ')+(p.desc||p.note)+' Doğru cevap: '+(p.name||answer)+'.';return ok}
 function humanNext(){if(!humanities.answered)return false;humanities.index++;humanities.answered=false;humanities.message='';return true}
-function humanBody(){if(labMode==='map')return mapBody();const h=humanities;let body='';if(labMode==='timeline'){body='<div class="card human-board"><h2>Eskiden yeniye sırala</h2><div class="human-steps">'+Array.from({length:4},(_,i)=>'<div class="human-step"><b>'+(i+1)+'</b><span>'+ (h.ordered[i]?esc(historyEvents.find(x=>x.id===h.ordered[i]).label)+' · '+esc(historyEvents.find(x=>x.id===h.ordered[i]).date):'Olay seç')+'</span></div>').join('')+'</div><p role="status">'+esc(h.message||'İlk gerçekleşen olayı seç.')+'</p>'+([2,0,3,1].filter(i=>!h.ordered.includes(historyEvents[i].id)).map(i=>eduBtn(historyEvents[i].label,'humanPick',historyEvents[i].id,'wide choice')).join('')||'<h2>4/4 olay sıralandı!</h2>')+'</div>';return body}const list=labMode==='map'?seaPins:labMode==='civics'?civicsPrompts:labMode==='workLab'?workPrompts042:spellingPrompts,p=list[h.index];if(!p)return '<div class="card human-board"><h2>Alıştırma tamamlandı</h2><div class="lab-equation">'+h.correct+' / '+list.length+'</div><p>Yeniden denemek için sıfırla.</p></div>';body='<div class="card human-board"><small>ALIŞTIRMA '+(h.index+1)+' / '+list.length+'</small><h2>'+esc(labMode==='map'?p.name+' nerede?':p.text)+'</h2>';{const choices=labMode==='civics'?['TBMM','Cumhurbaşkanı','Mahkemeler']:p.choices;body+=choices.length?choices.map(x=>'<button class="wide choice" data-a="humanPick" data-v="'+esc(x)+'" '+(h.answered?'disabled':'')+'>'+esc(x)+'</button>').join(''):'<label for="humanText">Cevabın</label><input id="humanText" maxlength="30" autocomplete="off" '+(h.answered?'disabled':'')+'>'+(!h.answered?eduBtn('Kontrol et','humanText','','wide primary'):'')}body+='<p role="status" class="human-feedback">'+esc(h.message||'Cevabını seç.')+'</p>'+(h.answered?eduBtn(h.index===list.length-1?'Sonucu gör':'Sonraki alıştırma','humanNext','','wide primary'):'')+'</div>';return body}
+function humanBody(){if(labMode==='map')return mapBody();const h=humanities;let body='';if(labMode==='timeline'){body='<div class="card human-board"><h2>Eskiden yeniye sırala</h2><div class="human-steps">'+Array.from({length:4},(_,i)=>'<div class="human-step"><b>'+(i+1)+'</b><span>'+ (h.ordered[i]?esc(historyEvents.find(x=>x.id===h.ordered[i]).label)+' · '+esc(historyEvents.find(x=>x.id===h.ordered[i]).date):'Olay seç')+'</span></div>').join('')+'</div><p role="status">'+esc(h.message||'İlk gerçekleşen olayı seç.')+'</p>'+([2,0,3,1].filter(i=>!h.ordered.includes(historyEvents[i].id)).map(i=>eduBtn(historyEvents[i].label,'humanPick',historyEvents[i].id,'wide choice')).join('')||'<h2>4/4 olay sıralandı!</h2>')+'</div>';return body}const list=labMode==='map'?seaPins:labMode==='civics'?civicsPrompts:labMode==='ottomanLab'?ottomanPrompts046:labMode==='workLab'?workPrompts042:spellingPrompts,p=list[h.index];if(!p)return '<div class="card human-board"><h2>Alıştırma tamamlandı</h2><div class="lab-equation">'+h.correct+' / '+list.length+'</div><p>Yeniden denemek için sıfırla.</p></div>';body='<div class="card human-board"><small>ALIŞTIRMA '+(h.index+1)+' / '+list.length+'</small><h2>'+esc(labMode==='map'?p.name+' nerede?':p.text)+'</h2>';{const choices=labMode==='civics'?['TBMM','Cumhurbaşkanı','Mahkemeler']:p.choices;body+=choices.length?choices.map(x=>'<button class="wide choice" data-a="humanPick" data-v="'+esc(x)+'" '+(h.answered?'disabled':'')+'>'+esc(x)+'</button>').join(''):'<label for="humanText">Cevabın</label><input id="humanText" maxlength="30" autocomplete="off" '+(h.answered?'disabled':'')+'>'+(!h.answered?eduBtn('Kontrol et','humanText','','wide primary'):'')}body+='<p role="status" class="human-feedback">'+esc(h.message||'Cevabını seç.')+'</p>'+(h.answered?eduBtn(h.index===list.length-1?'Sonucu gör':'Sonraki alıştırma','humanNext','','wide primary'):'')+'</div>';return body}
 // MODULE: lab.js
 // Local exploratory tools, no quota, XP or lesson completion side effects.
 const labTools=[{id:'line',title:'Sayı doğrusu',desc:'Tam sayılarda toplama ve çıkarma',topic:'integers',symbol:'− 0 +'},{id:'fraction',title:'Kesir atölyesi',desc:'Bütünleri böl, kesirleri karşılaştır',topic:'fractions',symbol:'¾'},{id:'order',title:'İşlem sırası',desc:'İşlemleri doğru sırada çöz',topic:'exponents',symbol:'× ÷'}];

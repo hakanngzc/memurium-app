@@ -338,3 +338,9 @@
 42 cevap dayanağı, 14 yeni soru, eşitsizlikler ve tımar sistemi. 681 soru; gerçek tarayıcı/APK testi yapılmadı.
 
 - V0.4.5 ikinci paket: 120 yeni deneme sorusu, toplam 801; işlem önceliği 3→6 deney.
+
+## V0.4.6 — 2026-12-02
+
+- 831 soru, 73 konu, 219 kart, 17 deneme (2 tam), 9 laboratuvar, 2497 gerçek atama kaydı.
+- 30 yeni soru: 24 Osmanlı kültür/medeniyeti, 6 özgün paragraf. Üç yeni ders, altı etkileşimli kurum eşleştirme etkinliği.
+- 18 önceki deneme sorusu TDK/MEB metinleri ve erişilebilen AYM resmî arama metinlerine dayandırıldı; 51 soru açık. AYM tam sayfası açılmadı. Bir sıfat sorusunun kökü netleştirildi.
