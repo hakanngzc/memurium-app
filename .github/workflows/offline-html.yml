@@ -11,7 +11,7 @@ on:
       - '.github/workflows/offline-html.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -26,8 +26,20 @@ jobs:
           cp index.html dist/Memurium.html
           git archive --format=zip --output=dist/Memurium-source.zip HEAD
           (cd dist && sha256sum Memurium.html Memurium-source.zip > SHA256SUMS)
-      - uses: actions/upload-artifact@v4
+      - id: archive
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
         with:
           name: memurium-offline-html
           path: dist/
           if-no-files-found: error
+      - name: Deliver archives via prerelease if artifact storage is unavailable
+        if: steps.archive.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="offline-test-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          gh release create "$tag" dist/Memurium.html dist/Memurium-source.zip dist/SHA256SUMS \
+            --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "Memurium offline test ($GITHUB_RUN_NUMBER)" \
+            --notes "Verified offline HTML and source for $GITHUB_SHA"
