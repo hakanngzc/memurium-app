@@ -1,7 +1,7 @@
 # Memurium V0.3.8
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Eğitim içeriği: 46 konu, 138 mikro ders, 276 klasik + 12 interaktif + 63 ayrı deneme sorusu, 138 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
+Eğitim içeriği: 53 konu, 159 mikro ders, 318 klasik + 12 interaktif + 83 ayrı deneme sorusu, 159 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
 Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları ve nitelik kodları tam; otomatik uygunluk kararı veya güncel ilan yok.
 
@@ -56,4 +56,12 @@ V0.3.8: Genel kültür çalışma kategorisi, KTB Dünya Miras Listesi kaynaklı
 - Önceki 14 açık soruya TBMM, MEB, Tarım ve Orman Bakanlığı, TTK, VGM ve valilik referansları eklendi; eski 231 sorunun ilk kaynak/cevap incelemesi tamamlandı. Uzman incelemesi yok; referans eşlemesi uzman onayı değildir.
 - 13 kapsam başlığı kısmen içerikli, 2.497 gerçek kadro ve karar dosyaları korunur. Tam müfredat veya tam KPSS denemesi değildir.
 - HTML JavaScript sahte DOM/depolama ile yürütüldü; benzersiz kimlik, seçenek, konu, kaynak, kart, deneme bağlantısı kontrolleri başarılı. Tam Node/Chromium ve fiziksel Android testleri çalıştırılmadı.
+
+
+## V0.4.1 — 2026-12-02
+
+- 53 konu, 159 mikro ders/kart, 318 klasik + 12 interaktif + 83 deneme = 413 soru. 7 yeni konu, 42 klasik ve 20 ayrı deneme sorusu. 11 mini deneme; yeni Türkçe 14 dakika ve matematik 16 dakika (editoryal süre seçimi).
+- Yavuz, Kanuni, ovalar/platolar, cümlede anlam, sözel mantık, kümeler, köklü sayılar. Yedi görsel özet, 21 açılır kendini dene alıştırması. SVG Venn diyagramı özgün; harici asset yok. Alıştırmalar puanlanan yeni laboratuvar değildir.
+- Eski 351 sorunun denetim durumu korunur. 11 yeni cümlede anlam sorusunun konu referansı mevcut; bağımsız dil uzmanı denetimi açık. 13 kapsam başlığı kısmi, tam müfredat değil. 2.497 kadro ve karar arşivi değişmedi.
+- JavaScript sahte DOM/depolama ile çalıştırıldı; içerik, kaynak, görsel üretimi, deneme bağlantıları ve tam doğru neti kontrol edildi. Gerçek Chromium, fiziksel Android ve APK çalıştırılmadı.
 

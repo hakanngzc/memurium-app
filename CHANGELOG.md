@@ -1,3 +1,10 @@
+## V0.4.1 — 2026-12-02
+
+- 53 konu, 159 mikro ders/kart, 318 klasik + 12 interaktif + 83 deneme = 413 soru. 7 yeni konu, 42 klasik ve 20 ayrı deneme sorusu. 11 mini deneme; yeni Türkçe 14 dakika ve matematik 16 dakika (editoryal süre seçimi).
+- Yavuz, Kanuni, ovalar/platolar, cümlede anlam, sözel mantık, kümeler, köklü sayılar. Yedi görsel özet, 21 açılır kendini dene alıştırması. SVG Venn diyagramı özgün; harici asset yok. Alıştırmalar puanlanan yeni laboratuvar değildir.
+- Eski 351 sorunun denetim durumu korunur. 11 yeni cümlede anlam sorusunun konu referansı mevcut; bağımsız dil uzmanı denetimi açık. 13 kapsam başlığı kısmi, tam müfredat değil. 2.497 kadro ve karar arşivi değişmedi.
+- JavaScript sahte DOM/depolama ile çalıştırıldı; içerik, kaynak, görsel üretimi, deneme bağlantıları ve tam doğru neti kontrol edildi. Gerçek Chromium, fiziksel Android ve APK çalıştırılmadı.
+
 ## V0.4.0 — 2026-12-02
 
 - 46 konu, 138 mikro ders/kart, 276 klasik + 12 interaktif + 63 deneme = 351 özgün soru. Altı konu, 36 klasik ve 12 bağımsız deneme sorusu; 9 mini deneme. Yeni tarih ve ekonomi mini sınavları 8'er dakika (editoryal seçim).

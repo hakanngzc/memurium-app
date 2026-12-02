@@ -59,3 +59,5 @@
 .archive-chart .chart-row{display:grid;grid-template-columns:1fr auto;gap:6px;margin:10px 0}.archive-chart .chart-row .track{grid-column:1/-1}.archive-chart table{width:100%;font-size:12px;border-collapse:collapse}.archive-chart th,.archive-chart td{text-align:left;padding:6px 2px;border-bottom:1px solid var(--line,#d0d7d5)}.archive-chart details{margin-top:12px}.archive-chart figcaption{font-weight:700}
 
 .scope-card{margin:10px 0}.scope-title{display:flex;justify-content:space-between;gap:12px;align-items:start}.scope-title span{white-space:nowrap;font-weight:800;color:var(--accent,#139b8c)}.scope-card details{margin-top:8px}.scope-card summary{cursor:pointer;padding:8px 0}.scope-card button{margin-top:6px}
+
+.study041 .recall041{margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:10px}.study041 .recall041 summary{cursor:pointer;font-size:14px;font-weight:700;line-height:1.45}.study041 .recall041 li{margin:5px 0}.study041 .visual-flow{grid-template-columns:minmax(76px,auto) minmax(0,1fr)}.study041 .visual-flow b{overflow-wrap:anywhere}.study041 svg{margin-bottom:12px}
