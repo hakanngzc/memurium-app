@@ -1,3 +1,10 @@
+## V0.3.9 — 2026-12-02
+
+- 40 konu, 120 mikro ders/kart, 240 klasik + 12 interaktif + 51 deneme sorusu = 303. Altı konu, 36 özgün soru eklendi.
+- Beş eski soru için cevap dayanağı yeniden karşılaştırıldı; 14 eski soru ayrıntılı teyit bekliyor. Uzman incelemesi yok. ETKB verileri 2025 üretimi ve Ekim 2026 kurulu gücü olarak ayrı işlenir.
+- 13 kapsam başlığı kısmen içerikli; tam müfredat değil. 2.497 kadro ve karar dosyaları değişmedi.
+- Derlenmiş HTML JavaScript sahte DOM/depolama ile çalıştırıldı; veri bütünlüğü kontrolü başarılı. Tam Node/Chromium regresyonu ve fiziksel Android/ APK çalıştırılmadı.
+
 # Değişiklik geçmişi
 
 ## 2026-12-01 — planlama arşivi
