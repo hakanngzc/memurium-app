@@ -1,5 +1,17 @@
 # Memurium — güncel durum
 
+## V0.3.1 — 2026-12-02
+
+- 22 konu, 66 mikro ders/örnek/kart; 132 klasik, 12 interaktif, 25 ayrı deneme sorusu (toplam 169). 18 normal ve 10 deneme sorusu yeni. Paragrafta anlam, Mudanya ve Lozan, iklim tipleri ve yağış rejimi.
+- 6 normal ve 5 deneme paragraf metni; öğrenme, klasik, deneme ve yanlış tekrar bağlamında ayrı okuma kartı. İki yeni 5 soruluk mini branş denemesi (Türkçe 8 dk, tarih 6 dk; geçici süre seçimi). Toplam 4 kısa deneme, tam sınav yok.
+- 104 sıralı JavaScript kaynak modülü. 323/323 Node VM, 211/211 Chromium DOM, 4/4 sentetik PDF = 538/538 kontrol. Son konu adı değişikliği sonrası not defteri ve yeni mantık testi tekrar geçti. Depolama taklit; gerçek Android, performans ve sunucu testleri yok.
+- 2.497 kadro, 81 il haritası, dönem sözlükleri ve merkezi Kaynaklar korunur. 781 onaylı cevap ve açık kararlar değişmedi. MEB, Atatürk Ansiklopedisi ve MGM kavram referansları; yeni üçüncü taraf görsel asset yok. Zorluklar editoryal tahmin; öğretmen incelemesi yok.
+- Sıradaki öneri V0.3.2: coğrafya/vatandaşlık branş denemeleri, uzun paragraf setleri ve lisanslı eğitim görselleri.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.3.0 — 2026-12-02
 
 - 7 gerçek ÖSYM 2025/1 tercih/nitelik PDF, 68 sayfa, 1391/1391 kadro eşleşmesi. Kurum/unvan/il/teşkilat/kontenjan ve kodlar doğrulandı. 1181 dönem açıklaması, 935 öğrenim nitelik kodu alan/dal eşleşmesi, 259 kullanılan kod ve eksik açıklama yok. 2026/1 1106 kayıt ve 1187 açıklama korunur. Toplam 2497 kadro; dönem sözlükleri ayrı (14 metin farklılığı).

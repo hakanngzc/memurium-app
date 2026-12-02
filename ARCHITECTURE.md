@@ -71,3 +71,5 @@ V0.2.8: extension028.js mevcut eğitim ve kart motoruna 3 konu / 18 soru ekler, 
 Sözlük kodlu 2025/1 tarihî sonuç parçaları, dönem+kod benzersiz anahtarı, Poppler ve PyMuPDF ile bağımsız doğrulama. 69 JS modülü; 2025/1 nitelik kodları bilinmiyor.
 
 V0.3.0: 102 sıralı JS modülü; career-guide25 serisi dönem bazlı nitelik ve alan/dal verisi, career-archive birleştirme, dönem bazlı seçim. 2026/1 tercih provası ayrı tutulur.
+
+V0.3.1: extension031.js konu ve paragraf verisi, questionPassage ortak güvenli metin gösterimi; exam031.js ayrı deneme içerikleri. Eğitim, klasik test, deneme ve tekrar renderer ortak okuma kartını kullanır.
