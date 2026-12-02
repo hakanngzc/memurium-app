@@ -1,3 +1,9 @@
+# Memurium V0.6.0 — 2026-12-02
+
+- 80 original new questions, 2 new independent branch exams, 16 worked lesson/card additions; 1,294 questions, 90 topics, 309 cards, 21 exams (4 full), 2,497 real appointment records.
+- Adaptive first exam analytics, profile isolation, due review priority and fallback when first topic group exhausts. Existing identifiers and source ledger preserved.
+- 2984 V8 mock-DOM assertions and 836571 lexical comparisons; 50 independently recalculated mathematics answers. 76 old source evidence items and 424 provisional difficulty estimates remain. Full HTML source updated; CI/device verification pending.
+
 # Memurium V0.5.6 — 2026-12-02
 
 - Tam çevrimdışı uygulama. 90 konu, 284 mikro ders ve hazır kart, 1.200 soru, 19 deneme, 2.497 atama kaydı.
