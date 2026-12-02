@@ -13,6 +13,138 @@ const interactiveBank=[
 {id:'ix10',type:'order',topic:'congresses',difficulty:'Zor',prompt:'Olayları en eskiden en yeniye sırala.',items:['Sivas Kongresi','Amasya Genelgesi','Erzurum Kongresi','Havza Genelgesi'],answer:[3,1,2,0],solution:'Havza (28 Mayıs), Amasya (22 Haziran), Erzurum (23 Temmuz), Sivas (4 Eylül 1919).'},
 {id:'ix11',type:'order',topic:'fractions',difficulty:'Zor',prompt:'Kesirleri küçükten büyüğe sırala.',items:['3/4','1/6','5/12','2/3'],answer:[1,2,3,0],solution:'Ortak payda 12: 2/12 < 5/12 < 8/12 < 9/12.'},
 {id:'ix12',type:'order',topic:'absolutevalue',difficulty:'Orta',prompt:'Sayıları küçükten büyüğe sırala.',items:['|−9|','−|4|','|−2|','0'],answer:[1,3,2,0],solution:'−4 < 0 < 2 < 9.'}];
+const interactive043=[
+  {
+    "id": "ix04301",
+    "type": "tf",
+    "topic": "soils",
+    "difficulty": "Kolay",
+    "prompt": "Alüvyal topraklar akarsuların taşıdığı malzemelerle oluşabilir.",
+    "answer": true,
+    "solution": "Akarsu birikimi alüvyal toprak oluşturur."
+  },
+  {
+    "id": "ix04302",
+    "type": "tf",
+    "topic": "wordTypes",
+    "difficulty": "Orta",
+    "prompt": "Bir sözcüğün türü bütün cümlelerde mutlaka aynıdır.",
+    "answer": false,
+    "solution": "Sözcüğün görevi bağlama göre değişebilir."
+  },
+  {
+    "id": "ix04303",
+    "type": "fill",
+    "topic": "fronts",
+    "difficulty": "Orta",
+    "prompt": "1921 Ankara Antlaşması Türkiye ile ___ arasında imzalandı.",
+    "answer": [
+      "Fransa"
+    ],
+    "solution": "Güney cephesiyle ilişkili antlaşmanın karşı tarafı Fransa'dır."
+  },
+  {
+    "id": "ix04304",
+    "type": "fill",
+    "topic": "mixture",
+    "difficulty": "Orta",
+    "prompt": "240 g %25 tuzlu karışımda ___ gram tuz vardır.",
+    "answer": [
+      "60"
+    ],
+    "solution": "240×0,25=60."
+  },
+  {
+    "id": "ix04305",
+    "type": "match",
+    "topic": "vegetation",
+    "difficulty": "Orta",
+    "prompt": "Bitki topluluklarını yaygın görüldükleri koşullarla eşleştir.",
+    "left": [
+      "Maki",
+      "Bozkır",
+      "Nemli kıyı ormanı"
+    ],
+    "right": [
+      "Nemli Karadeniz kıyısı",
+      "Akdeniz yaz kuraklığı",
+      "Yarı kurak iç kesim"
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ],
+    "solution": "Maki Akdeniz, bozkır yarı kurak iç kesim, nemli orman Karadeniz kıyı kuşağıyla ilişkilidir."
+  },
+  {
+    "id": "ix04306",
+    "type": "match",
+    "topic": "sentenceParts",
+    "difficulty": "Zor",
+    "prompt": "'Ada dün kitabı okudu.' cümlesindeki ögeleri eşleştir.",
+    "left": [
+      "Ada",
+      "Dün",
+      "Kitabı",
+      "Okudu"
+    ],
+    "right": [
+      "Yüklem",
+      "Nesne",
+      "Özne",
+      "Zarf tümleci"
+    ],
+    "answer": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "solution": "Ada özne, dün zarf, kitabı nesne, okudu yüklemdir."
+  },
+  {
+    "id": "ix04307",
+    "type": "order",
+    "topic": "fronts",
+    "difficulty": "Zor",
+    "prompt": "Millî Mücadele gelişmelerini kronolojik sıraya koy.",
+    "items": [
+      "Mudanya Ateşkesi",
+      "Sakarya Muharebesi",
+      "Büyük Taarruz",
+      "I. İnönü Muharebesi"
+    ],
+    "answer": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "solution": "I. İnönü, Sakarya, Büyük Taarruz, Mudanya."
+  },
+  {
+    "id": "ix04308",
+    "type": "order",
+    "topic": "radicals",
+    "difficulty": "Orta",
+    "prompt": "Pozitif köklü sayıları küçükten büyüğe sırala.",
+    "items": [
+      "√49",
+      "√2",
+      "√25",
+      "√9"
+    ],
+    "answer": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "solution": "√2 < 3 < 5 < 7."
+  }
+];
+interactiveBank.push(...interactive043);
 const interactiveBy=id=>interactiveBank.find(q=>q.id===id);
 const interactiveText=x=>String(x).normalize('NFC').trim().toLocaleLowerCase('tr-TR').replace(/\s+/g,' ');
 function interactiveValid(q,a){if(!q)return false;if(q.type==='tf')return typeof a==='boolean';if(q.type==='fill')return typeof a==='string'&&a.trim().length>0&&a.length<=100;const n=q.answer.length;return Array.isArray(a)&&a.length===n&&new Set(a).size===n&&a.every(v=>Number.isInteger(v)&&v>=0&&v<n)}

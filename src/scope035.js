@@ -1,12 +1,12 @@
 // Official 2026 associate-degree guide, printed p. 30, Table 1. Local topic mapping is editorial.
 const scope035=[
- ['Genel Yetenek','Sözel bölüm',50,['spelling','punctuation','capitals','paragraph','paragraphStructure','sentenceMeaning','verbalLogic','verbals','verbTense'],'Dil bilgisi, sözcük anlamı, sözel mantık ve cümle anlamının diğer türleri'],
+ ['Genel Yetenek','Sözel bölüm',50,['spelling','punctuation','capitals','paragraph','paragraphStructure','sentenceMeaning','verbalLogic','verbals','verbTense','wordTypes','sentenceParts'],'Dil bilgisi, sözcük anlamı, sözel mantık ve cümle anlamının diğer türleri'],
  ['Genel Yetenek','Sayısal bölüm',50,['fractions','ratio','percent','equations','integers','exponents','divisibility','gcdlcm','absolutevalue','geometryarea','circle','motion','officialCharts','logicOrder','sets','radicals','age','work','mixture'],'Sayısal mantık ve diğer problem/geometri türleri; kümeler ve köklü sayılarda ek alıştırmalar'],
  ['Genel Kültür','Osmanlı öncesi Türk devletleri tarihi',5,['earlyTurks','seljuk','karahan','gazne','anatSeljuk'],'Hunlar, diğer Türk-İslam devletleri, kültür ve medeniyet'],
  ['Genel Kültür','Osmanlı tarihi',15,['ottomanOrhan','conquest','yavuz','kanuni'],'Kuruluşun devamı, yükselme, değişim, dağılma, kültür ve medeniyet'],
- ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923','reforms','principles'],'Cepheler, diğer inkılaplar ve dış politika'],
+ ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923','reforms','principles','fronts'],'Cephelerin ayrıntıları, diğer inkılaplar ve dış politika'],
  ['Genel Kültür','Çağdaş Türk ve dünya tarihi',5,['postwarTurkey'],'Soğuk Savaş, diğer 20. yüzyıl gelişmeleri'],
- ['Genel Kültür','Türkiye’nin fiziki özellikleri',12,['climate','climateTurkey','riverBasins','landforms'],'Yer şekilleri, toprak, bitki örtüsü ve diğer fiziki özellikler'],
+ ['Genel Kültür','Türkiye’nin fiziki özellikleri',12,['climate','climateTurkey','riverBasins','landforms','mountains','soils','vegetation'],'Diğer fiziki özellikler, dağ, toprak ve bitki dağılışının ayrıntıları'],
  ['Genel Kültür','Türkiye’nin beşerî özellikleri',5,['populationMigration'],'Yerleşme türleri, nüfusun yapısı ve daha ayrıntılı göç analizi'],
  ['Genel Kültür','Türkiye’nin ekonomik özellikleri',13,['economicSectors','agri','stock','energy','mining','industry'],'Tarım, hayvancılık, maden, sanayi, ulaşım ve ticaret ayrıntıları'],
  ['Genel Kültür','Hukuk başlangıcı',5,['lawIntro'],'Hukukun dalları, kaynakları ve diğer temel kavramlar'],
