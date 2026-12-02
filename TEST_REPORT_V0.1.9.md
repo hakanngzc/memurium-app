@@ -1,0 +1,9 @@
+# V0.1.9 test raporu — 2026-12-02
+
+- 178/178 Node VM: önceki 166 + 12 yeni (harita geometri/nokta şeması, cevap kilidi, sonuç, kronoloji sırası, yetki eşleştirme, Türkçe doğru-yanlış/boşluk, sıfırlama, kota/XP değişmemesi, 6 bağımsız EBOB/EKOK hesabı). Artan sayı beklentileri güncellendi.
+- 114/114 gerçek Chromium DOM ve tıklama: önceki 102 + 12 yeni (7 araç, haritada yanlış/kilit, sonuç, kronoloji, vatandaşlık, Türkçe, sıfırlama/kota/XP, 4 viewport, JS hatası). localStorage mock. Toplam 292/292. Test betikleri repo içinde yeniden çalıştırılabilir.
+- 84 bağımsız soru, 15 ayrı deneme sorusu, 14 konu, 42 mikro ders ve hazır kart. 7 laboratuvar aracı, 5 ders. Yeni araçlar 4 deniz, 4 kronoloji olayı, 3 organ görevi, 4 yazım alıştırması (2 doğru-yanlış, 2 boşluk). Bunlar soru bankası sayısına eklenmedi.
+- Harita: kurulu pyogrio test fixture naturalearth_lowres, TUR admin-0 poligonundan offline SVG üretildi. 1:110 milyon genelleştirilmiş veri, kamu malı. Geometri güncel resmî ülke sınırı/il sınırı değildir; Marmara gibi küçük ayrıntılar genelleşir, noktalar yaklaşık. https://www.naturalearthdata.com/about/terms-of-use/ ve https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/.
+- Kaynak doğrulaması: OpenStax Prealgebra 2e §2.5 ve bölüm özeti; Atatürk Ansiklopedisi kongreler ve Amasya; TBMM açılış tarihi; Anayasa Mahkemesi Anayasa m.7–9; TDK Yazım Kılavuzu. Kısa özgün anlatım ve örnekler.
+- Geçici kararlar: sabit alıştırma sırası, yaklaşık deniz işaretleri, tarih sıralaması kongre başlangıç tarihleri, laboratuvar oturumları geçici bellek; XP/kota/konu tamamlanması etkilenmez. İnteraktif türler laboratuvarda; ortak soru motoruna henüz taşınmadı. İller, coğrafi bölgeler, ayrıntılı iklim, kapsamlı tarih/vatandaşlık ve içerik editörü yok. Fiziksel Android, gerçek origin depolama, FPS/RAM, erişilebilirlik ve sunucu yük testleri yapılmadı. Üretim yayını değil.
+- HTML blob SHA: 4b7e0ed7991dc902b0a0c8754db9ad37359f8a8c.

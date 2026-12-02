@@ -1,0 +1,4 @@
+// V0.4.8 independent full mock exam (not official ÖSYM questions).
+const full048Rows=[...gy048,...gk048];
+const full048Questions=full048Rows.map((r,i)=>{const [topicId,prompt,correct,...rest]=r,solution=rest.pop(),t=educationContent.topics.find(t=>t.id===topicId);if(!t)throw Error(topicId);const answer=(i*3+Math.floor(i/5))%5,options=[...rest];options.splice(answer,0,correct);const calc=t.subject==='Matematik'||topicId==='powerStats',passage=['paragraph','paragraphStructure','sentenceMeaning','verbalLogic'].includes(topicId);return{id:'full048'+String(i+1).padStart(3,'0'),subject:t.subject,topic:t.title,topicId,prompt,options,answer,solution,sourceRefs:officialTopicSources[topicId].map(x=>x[0]),sourceStatus:calc?'calculation-reviewed':passage?'passage-evidence':'topic-reference'}});
+const full048Exam={...full043Exam,id:'full048',title:'KPSS GY–GK tam deneme 03',ids:full048Questions.map(q=>q.id)};examQuestions.push(...full048Questions);exams.push(full048Exam);

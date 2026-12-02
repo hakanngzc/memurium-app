@@ -1,0 +1,196 @@
+{
+  "period": "2026/1",
+  "files": {
+    "tablo3_t1d03072026.pdf": {
+      "sha256": "c91c0365327d4c6451bf48eed59bfac05ef91914bbcea743a0e532e1314a3ff5",
+      "page_counts": [
+        35,
+        30,
+        31,
+        30,
+        37,
+        41,
+        44,
+        30,
+        30,
+        30,
+        30,
+        39,
+        35,
+        30,
+        30,
+        34,
+        19
+      ],
+      "rows": 555,
+      "first_column_issues": 0
+    },
+    "tablo1_t1d03072026.pdf": {
+      "sha256": "f7862609714fd3a2a33d3bc7c98267a2dd98c7c7273e3e0b2a22568de6f4f489",
+      "page_counts": [
+        23,
+        32,
+        23,
+        24,
+        22,
+        17
+      ],
+      "rows": 141,
+      "first_column_issues": 0
+    },
+    "tablo2_t1d03062026.pdf": {
+      "sha256": "fb06eee91ad305cf74c45acf8063f8f8975e52e650fad966636abfc3faef4526",
+      "page_counts": [
+        30,
+        36,
+        42,
+        42,
+        29,
+        34,
+        37,
+        38,
+        36,
+        40,
+        29,
+        17
+      ],
+      "rows": 410,
+      "first_column_issues": 0
+    },
+    "kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-on-lsans-24zbk8tg.pdf": {
+      "sha256": "a3c1a300af32dc26b60c4c9ff2caf95a2738bb3ea2d8125ad8aacb54db4a36c1",
+      "page_counts": [
+        37,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        22
+      ],
+      "rows": 410,
+      "first_column_issues": 0
+    },
+    "lisans-nitelik_t1d03072026.pdf": {
+      "sha256": "670bca9887bbd797e13d97927d53ad9f4674b01d030ac3cac810af441d15f1f6",
+      "page_counts": [
+        52,
+        35,
+        39,
+        32,
+        29,
+        34,
+        46,
+        29,
+        31,
+        35,
+        36,
+        35,
+        35,
+        32,
+        24
+      ],
+      "rows": 524,
+      "first_column_issues": 0
+    },
+    "ozelkosullar_t1d03072026.pdf": {
+      "sha256": "6d2cf01880ece5fd1d346b57381be03a2ac899363cfb9c522373b57582158b0a",
+      "page_counts": [
+        57,
+        57,
+        57,
+        50,
+        31
+      ],
+      "rows": 252,
+      "first_column_issues": 0
+    },
+    "kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-ortaogretm-2477sk0t.pdf": {
+      "sha256": "7082ee582542d31cfa3ff5a67c3cb1fceb5a1a1ea7d4b477b6b39fb0b35c0ae2",
+      "page_counts": [
+        35,
+        37,
+        37,
+        32
+      ],
+      "rows": 141,
+      "first_column_issues": 0
+    },
+    "kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-lsans-24q42vum.pdf": {
+      "sha256": "920a9597eb645a4a8fe96c79d21f3dc25baa36b9a4fea338ae6335df300efc8c",
+      "page_counts": [
+        39,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        36
+      ],
+      "rows": 555,
+      "first_column_issues": 0
+    },
+    "ortaogretim-nitelik_t1d03072026.pdf": {
+      "sha256": "bcb45ca1dbd1a1b434932033e3d891d88317ac700d5e1c249929ce4931667785",
+      "page_counts": [
+        20,
+        13,
+        22,
+        23,
+        21,
+        17,
+        23,
+        19
+      ],
+      "rows": 158,
+      "first_column_issues": 0
+    },
+    "onlisans-nitelik_t1d03072026.pdf": {
+      "sha256": "804358f0d8eb10bdaac6b575425a506da6c0f151eccf3490d6a3542ed25372f2",
+      "page_counts": [
+        62,
+        48,
+        45,
+        54,
+        52,
+        55
+      ],
+      "rows": 316,
+      "first_column_issues": 0
+    }
+  },
+  "stats": {
+    "Ortaöğretim": {
+      "records": 141,
+      "quota": 278,
+      "placed": 278,
+      "vacant": 0
+    },
+    "Önlisans": {
+      "records": 410,
+      "quota": 828,
+      "placed": 828,
+      "vacant": 0
+    },
+    "Lisans": {
+      "records": 555,
+      "quota": 977,
+      "placed": 976,
+      "vacant": 1
+    }
+  },
+  "descriptions": 1187,
+  "used_codes": 207,
+  "missing_codes": []
+}

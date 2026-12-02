@@ -1,0 +1,126 @@
+{
+  "pdf_hash_checks": [
+    {
+      "file": "nitelik-lisans_d16072025.pdf",
+      "expected": "57824def6b81c0995e2f28667abe46618f5ac58d3489db07b84c33492ff93fc1",
+      "actual": "57824def6b81c0995e2f28667abe46618f5ac58d3489db07b84c33492ff93fc1",
+      "match": true
+    },
+    {
+      "file": "nitelik-onlisans_d10072025.pdf",
+      "expected": "c7de3439ecfc23cb2c9050c29890680b95c3f14b0b7646a8b3c8447daf9290db",
+      "actual": "c7de3439ecfc23cb2c9050c29890680b95c3f14b0b7646a8b3c8447daf9290db",
+      "match": true
+    },
+    {
+      "file": "nitelik-ortaogretim_d10072025.pdf",
+      "expected": "138959581706ab282401c1495c09619cf79ed648ef56744bda31baa19275e0c2",
+      "actual": "138959581706ab282401c1495c09619cf79ed648ef56744bda31baa19275e0c2",
+      "match": true
+    },
+    {
+      "file": "ozelkosullar_d10072025.pdf",
+      "expected": "a13db20cea2529d14e9a473765f03d3aa2177b0526e996de58c9a1c607aa1602",
+      "actual": "a13db20cea2529d14e9a473765f03d3aa2177b0526e996de58c9a1c607aa1602",
+      "match": true
+    },
+    {
+      "file": "tablo1_d10072025.pdf",
+      "expected": "9140156e52a9d57339597563795780e2705efb4a5576ab7e489cc4119a78402c",
+      "actual": "9140156e52a9d57339597563795780e2705efb4a5576ab7e489cc4119a78402c",
+      "match": true
+    },
+    {
+      "file": "tablo2_d10072025.pdf",
+      "expected": "8b18b145c2bb5e834ca2a3c4fbdd104bc8ac737fcb86734475c1994adf20db85",
+      "actual": "8b18b145c2bb5e834ca2a3c4fbdd104bc8ac737fcb86734475c1994adf20db85",
+      "match": true
+    },
+    {
+      "file": "tablo3_d10072025.pdf",
+      "expected": "d4d930c62caeb13969aac41400dad06435dad895d899d64ddc870ca6efe86a84",
+      "actual": "d4d930c62caeb13969aac41400dad06435dad895d899d64ddc870ca6efe86a84",
+      "match": true
+    },
+    {
+      "file": "minmaxort23072025.pdf",
+      "expected": "0496e1c3222cddd8e97ed0ab90795e21ca8f983cb312bffff0e4f91754956dbc",
+      "actual": "0496e1c3222cddd8e97ed0ab90795e21ca8f983cb312bffff0e4f91754956dbc",
+      "match": true
+    },
+    {
+      "file": "minmaxonl23072025.pdf",
+      "expected": "96daaf8508b4ddbcf028f0a58f53d24c801a35893c516083668bbc48fa203d10",
+      "actual": "96daaf8508b4ddbcf028f0a58f53d24c801a35893c516083668bbc48fa203d10",
+      "match": true
+    },
+    {
+      "file": "minmaxlisans23072025.pdf",
+      "expected": "61f5312e925f22676fb22f970d1a8275d713c7602c3c515703a8d34e28720515",
+      "actual": "61f5312e925f22676fb22f970d1a8275d713c7602c3c515703a8d34e28720515",
+      "match": true
+    },
+    {
+      "file": "tablo3_t1d03072026.pdf",
+      "expected": "c91c0365327d4c6451bf48eed59bfac05ef91914bbcea743a0e532e1314a3ff5",
+      "actual": "c91c0365327d4c6451bf48eed59bfac05ef91914bbcea743a0e532e1314a3ff5",
+      "match": true
+    },
+    {
+      "file": "tablo1_t1d03072026.pdf",
+      "expected": "f7862609714fd3a2a33d3bc7c98267a2dd98c7c7273e3e0b2a22568de6f4f489",
+      "actual": "f7862609714fd3a2a33d3bc7c98267a2dd98c7c7273e3e0b2a22568de6f4f489",
+      "match": true
+    },
+    {
+      "file": "tablo2_t1d03062026.pdf",
+      "expected": "fb06eee91ad305cf74c45acf8063f8f8975e52e650fad966636abfc3faef4526",
+      "actual": "fb06eee91ad305cf74c45acf8063f8f8975e52e650fad966636abfc3faef4526",
+      "match": true
+    },
+    {
+      "file": "kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-on-lsans-24zbk8tg.pdf",
+      "expected": "a3c1a300af32dc26b60c4c9ff2caf95a2738bb3ea2d8125ad8aacb54db4a36c1",
+      "actual": "a3c1a300af32dc26b60c4c9ff2caf95a2738bb3ea2d8125ad8aacb54db4a36c1",
+      "match": true
+    },
+    {
+      "file": "lisans-nitelik_t1d03072026.pdf",
+      "expected": "670bca9887bbd797e13d97927d53ad9f4674b01d030ac3cac810af441d15f1f6",
+      "actual": "670bca9887bbd797e13d97927d53ad9f4674b01d030ac3cac810af441d15f1f6",
+      "match": true
+    },
+    {
+      "file": "ozelkosullar_t1d03072026.pdf",
+      "expected": "6d2cf01880ece5fd1d346b57381be03a2ac899363cfb9c522373b57582158b0a",
+      "actual": "6d2cf01880ece5fd1d346b57381be03a2ac899363cfb9c522373b57582158b0a",
+      "match": true
+    },
+    {
+      "file": "kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-ortaogretm-2477sk0t.pdf",
+      "expected": "7082ee582542d31cfa3ff5a67c3cb1fceb5a1a1ea7d4b477b6b39fb0b35c0ae2",
+      "actual": "7082ee582542d31cfa3ff5a67c3cb1fceb5a1a1ea7d4b477b6b39fb0b35c0ae2",
+      "match": true
+    },
+    {
+      "file": "kpss-20261-yerlestirme-sonuclarina-liskin-en-kucuk-ve-en-buyuk-puanlar-lsans-24q42vum.pdf",
+      "expected": "920a9597eb645a4a8fe96c79d21f3dc25baa36b9a4fea338ae6335df300efc8c",
+      "actual": "920a9597eb645a4a8fe96c79d21f3dc25baa36b9a4fea338ae6335df300efc8c",
+      "match": true
+    },
+    {
+      "file": "ortaogretim-nitelik_t1d03072026.pdf",
+      "expected": "bcb45ca1dbd1a1b434932033e3d891d88317ac700d5e1c249929ce4931667785",
+      "actual": "bcb45ca1dbd1a1b434932033e3d891d88317ac700d5e1c249929ce4931667785",
+      "match": true
+    },
+    {
+      "file": "onlisans-nitelik_t1d03072026.pdf",
+      "expected": "804358f0d8eb10bdaac6b575425a506da6c0f151eccf3490d6a3542ed25372f2",
+      "actual": "804358f0d8eb10bdaac6b575425a506da6c0f151eccf3490d6a3542ed25372f2",
+      "match": true
+    }
+  ],
+  "archive_changed": false,
+  "historical_qualification_status": "unchanged"
+}

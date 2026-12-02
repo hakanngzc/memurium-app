@@ -1,0 +1,7 @@
+# Memurium V0.5.3 — 2026-12-02
+- Yanlış tekrar kuyruğu: oturum başına 20, gecikmiş tarih ve düşük seviye önceliği, eşitlikte deneme sayısı. Ders filtresi özet ile uyumlu. Oturum sonunda doğru/yanlış ve başarı oranı. Önceki yerel kayıt şeması, 1/3/7/14/30 günlük aralıklar korunur. Öncelik ve 20 sınırı editoryal seçimdir.
+- 18 açık soru için cevap anahtarı ve TDK/MEB/AYM resmî kaynak dayanağı karşılaştırıldı. 139 → 121 açık. 1079/1200 defterde ayrıntılı dayanaklı; uzman incelemesi değil. AYM web sayfasının tam metin erişimi başarısız; indeks metni ve 2025 Temel Metinler PDF metni kullanıldı, ekran görüntüsü alınamadı. Eski ledger ve runtime etiket farkı tamamen giderilmedi.
+- 1200 soru, 90 konu, 270 kart, 19 deneme (4 tam), 11 laboratuvar ve atama arşivi korunur.
+- 36 V8 sahte DOM kontrolü başarılı: cevap anahtarı, kaynaklar, tekrar aralıkları, yanlış sonrası sıfırlama, kota, ders filtresi, hazır olmayan soru. Yeni tam kaynak CI/Android/APK henüz doğrulanmadı.
+- Sohbete ayrı 17 soruluk HTML önizlemesi üretildi. Gerçek Chromium 390×844 set_content: 5 yanlışın deftere alınması, 5 doğru tekrar, özet, sonraki gün planı ve 0 JS hata doğrulandı. Bu bağımsız test dosyası tam uygulama değildir; gerçek Android ve kalıcı origin depolama testi yok.
+- Tam HTML GitHub blob 54d99cca9e5599697d48509634074a49ca9b11b7. Yerel raw.githubusercontent.com DNS çözümlemesi tekrar başarısız. GitHub Actions artefakt kotası önceki çalışmada aşılmıştı; tam dosya sohbet eki olarak aktarılmadı. Main değişmedi.

@@ -1,0 +1,6 @@
+# V0.3.8 — 2026-12-02
+
+- 34 konu, 102 mikro ders/kart, 204 klasik + 12 interaktif + 51 ayrı deneme sorusu = 267. 7 mini deneme ve 7 laboratuvar korunur. 2.497 gerçek kadro, iki dönem arşivi değişmedi.
+- Genel kültür altıncı çalışma kategorisi. İlk konu Türkiye’nin dünya mirası; Kültür ve Turizm Bakanlığı Dünya Miras Listesi doğrudan incelendi (2026-12-02). Seçili mirasların il, tür ve liste yılı, altı özgün soru; değişken dünya mirası toplamı kullanılmadı. KTB alan adı resmî kaynak listesine eklendi. 13/13 ÖSYM kapsam başlığı kısmi; tam müfredat değil. TÜİK bülteni tam sayfası JS gerektirdiğinden nüfus sayısı eklenmedi.
+- 30 eski sorunun cevap dayanağı MGM Türkiye iklimi, MEB Coğrafya 9 ve 10, Defterim Tarih 9, Tarih 10 ve Türk Kültür ve Medeniyet Tarihi 11 ile karşılaştırıldı. 116 resmî cevap referansı (80+30+6), 93 hesap, 22 TDK, 17 paragraf, 19 ayrıntılı teyit bekliyor. İnceleme uzman onayı değildir. tools/question-audit-038.json; eski raporlar korunur.
+- 602 Node VM + 278 Chromium DOM/tıklama + 4 sentetik PDF = 884/884. Yeni 9 mantık ve 9 Chromium kontrolü. Eski testlerde güncel içerik/kart/konu sayıları, kaynakça grup sayısı ve önceki denemenin 5 derslik dağılımı dikkate alındı. Chromium depolama mock; fiziksel Android, gerçek origin ve uzman denetimi açık. Görsel asset eklenmedi.

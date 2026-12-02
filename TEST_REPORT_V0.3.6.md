@@ -1,0 +1,7 @@
+# V0.3.6 — 2026-12-02
+
+- 3 yeni konu, 9 mikro ders, 18 özgün klasik soru, 9 otomatik bilgi kartı. MEB Coğrafya 10 (nüfus, göç), Liseye Hoş Geldin Coğrafya s.42 (sektörler) ve AYM Anayasa m.123,126,127. AYM tam sayfası açılamadı, resmî arama indeksindeki ilgili madde alıntıları karşılaştırıldı. Yeni içerik özgün açıklama; örnek faaliyet senaryoları gerçek istatistik iddiası taşımaz.
+- 31 konu, 93 mikro ders/kart, 186 klasik, 12 interaktif, 51 deneme sorusu. 7 deneme ve 7 laboratuvar korunur. 13 ÖSYM kapsam başlığından 10'u kısmi, 3'ü boş; tam müfredat değildir.
+- Önceki 99 soru arasından 24 tarih sorusunun cevap dayanağı MEB ve TBMM/AYM kaynaklarıyla incelendi. 18 yeni soruyla birlikte 42 resmî cevap referansı, 93 hesap, 22 TDK, 17 paragraf ve 75 ayrıntılı teyit bekleyen soru. 249 toplam. Bu sınıflama uzman onayı değil. Tarih kaynaklarındaki iki tarih yazım hatası raporlandı, uygulamaya kopyalanmadı. `tools/question-audit-036.json` madde kayıtları.
+- 553 Node VM, 258 Chromium DOM/tıklama, 4 sentetik PDF = 815 başarılı kontrol. Eski testlerde yalnız içerik sayıları ve kart çalışma uzunluğu güncellendi. Chromium depolama mock; fiziksel Android, gerçek origin, erişilebilirlik ve uzman incelemesi yok.
+- 2.497 kadro kaydı, atama modülleri ve 781 karar korunur. Yeni harici asset veya üretim yayını yok. Eksik alanlar çağdaş tarih, hukuk başlangıcı, genel kültür; Ortaöğretim ayrıntılı kılavuzu teyidi de açık.

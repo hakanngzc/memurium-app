@@ -1,0 +1,26 @@
+{
+  "version": "0.5.1",
+  "algorithm": "Normalized Turkish prompt and passage; Jaccard ≥0.75, min 5 unique tokens. Not semantic originality.",
+  "checks": 1877,
+  "questions": 1200,
+  "pairs": 719400,
+  "flags": [],
+  "exact": 0,
+  "topics": 90,
+  "cards": 270,
+  "fullExams": 4,
+  "exams": 19,
+  "provisionalDifficulty": 479,
+  "difficultyCounts": {
+    "Kolay": 653,
+    "Orta": 396,
+    "Zor": 151
+  },
+  "sourceAuditCounts": {
+    "calculation": 382,
+    "tdk_rule": 36,
+    "official_answer_reference": 555,
+    "passage_evidence": 88,
+    "topic_reference_only": 139
+  }
+}

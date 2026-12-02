@@ -1,0 +1,5 @@
+# V0.3.0 — 2026-12-02
+- 7 kullanıcı PDF, 68 sayfa. 1.391 tercih kodu, kontenjan, kurum, unvan, il ve teşkilat sonuç verisiyle eşleşti. 1.181 nitelik açıklaması, 935 eğitim nitelik kodu alan/dal haritası, 259 kullanılan kod; eksik açıklama yok. Önceki 1.106 kadronun ve 1.187 açıklamanın verileri değiştirilmedi. Toplam 2.497 kadro. Aynı kod için 14 farklı metin; dönem sözlükleri ayrı.
+- 292/292 Node VM, 201/201 Chromium DOM (14 diğer test dosyası + history, studio, analysis), 4/4 sentetik PDF; toplam 497 kontrol. PDF tabloları ile bağımsız sol sütun sözcük sayımı, SHA256 ve tam kod/kontenjan join. Gerçek Android, gerçek origin ve performans testleri yok.
+- 2025/1 ilçe, istihdam, nitelik açıklamaları ve mezuniyet alan/dal eşleşmesi. Ek kod filtresi ve karşılaştırma iki dönem. 30 tercih provası yalnız 2026/1 (geçici tasarım kararı). Kod listesi yönlendirmelerindeki özel koşulların tam kılavuz metni yok, tam başvuru uygunluğu denetlenmez. Eğitim içeriği V0.2.8 ile aynı, yeni asset yok.
+- HTML blob f4f3ca82ba2113ade54efbefbfc6965eb3d575ff. 781 onaylı karar dosyaları değiştirilmedi.

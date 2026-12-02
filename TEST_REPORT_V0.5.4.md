@@ -1,0 +1,7 @@
+# Memurium V0.5.4 — 2026-12-02
+- Tam HTML teslimatı kullanıcı tarafından kalıcı şart olarak belirtildi ve MASTER_PROMPT.md güncellendi. Demo dosyası tam sürüm yerine geçmez.
+- 6 matematik konusu (sayma, permütasyon, kombinasyon, olasılık, istatistik, çokgen) için 18 mevcut anlatım ve örnek çözümü geliştirildi, 6 yeni anlatım/örnek eklendi. 276 mikro ders ve 276 bilgi kartı. MEB OGM konu referansları kaydedildi; permütasyon ve kombinasyon ek referansı içindekiler sayfasıdır, ayrıntılı editoryal kaynak teyidi devam eder.
+- Ders gezinme, ilerleme ve bitirme mantığı 3 sabit adım yerine gerçek adım sayısına göre çalışıyor. Altı konuyu 4 adım yaptık; eski üç adımlı akışlar korunuyor. 4 adım seçimi geçici editoryal tasarımdır.
+- 98 yeni mantık/render kontrolü ve 1877 mevcut veri/puan/benzerlik kontrolü V8 sahte DOM üzerinde başarılı. 719400 sözcük benzerliği karşılaştırmasında eşik üstü uyarı yok. Gerçek tarayıcı, Android ve tam kaynak CI derlemesi bu sürümde teyit edilmedi.
+- 1200 soru, 90 konu, 19 deneme (4 tam), 2497 atama kaydı korunuyor; 121 kaynak denetimi ve 479 geçici zorluk etiketi açık.
+- Tam HTML blob 6098443da3cda4cc74545ed8881c4c4d6402c0f6, commit a891b1f2bac2d65439755ca9535e41692d8c3648. GitHub bağlantısı çalışıyor. Yerel DNS ve eski Library ham dosya aktarımı başarısız. Depo özel bırakıldı. Tam HTML'nin sohbet eki olarak aktarımı yapılamadı; sabit GitHub raw indirme bağlantısı sunuldu. Demo oluşturulmadı.

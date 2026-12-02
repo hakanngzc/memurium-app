@@ -1,0 +1,121 @@
+{
+  "period": "2025/1",
+  "records": 1391,
+  "descriptions": 1181,
+  "area_codes": 935,
+  "used_codes": 259,
+  "missing_codes": [],
+  "text_differences": [],
+  "files": {
+    "nitelik-lisans_d16072025.pdf": {
+      "pages": [
+        74,
+        63,
+        55,
+        69,
+        60,
+        66,
+        61,
+        63,
+        13
+      ],
+      "sha256": "57824def6b81c0995e2f28667abe46618f5ac58d3489db07b84c33492ff93fc1",
+      "issues": []
+    },
+    "nitelik-onlisans_d10072025.pdf": {
+      "pages": [
+        34,
+        31,
+        27,
+        20,
+        23,
+        20,
+        25,
+        27,
+        24,
+        27,
+        41,
+        17
+      ],
+      "sha256": "c7de3439ecfc23cb2c9050c29890680b95c3f14b0b7646a8b3c8447daf9290db",
+      "issues": []
+    },
+    "nitelik-ortaogretim_d10072025.pdf": {
+      "pages": [
+        21,
+        15,
+        23,
+        24,
+        20,
+        19,
+        27,
+        9
+      ],
+      "sha256": "138959581706ab282401c1495c09619cf79ed648ef56744bda31baa19275e0c2",
+      "issues": []
+    },
+    "ozelkosullar_d10072025.pdf": {
+      "pages": [
+        57,
+        56,
+        57,
+        49,
+        27
+      ],
+      "sha256": "a13db20cea2529d14e9a473765f03d3aa2177b0526e996de58c9a1c607aa1602",
+      "issues": []
+    },
+    "tablo1_d10072025.pdf": {
+      "pages": [
+        35,
+        34,
+        43,
+        25,
+        38
+      ],
+      "sha256": "9140156e52a9d57339597563795780e2705efb4a5576ab7e489cc4119a78402c",
+      "issues": []
+    },
+    "tablo2_d10072025.pdf": {
+      "pages": [
+        36,
+        39,
+        56,
+        56,
+        52,
+        32,
+        34,
+        39,
+        56,
+        18
+      ],
+      "sha256": "8b18b145c2bb5e834ca2a3c4fbdd104bc8ac737fcb86734475c1994adf20db85",
+      "issues": []
+    },
+    "tablo3_d10072025.pdf": {
+      "pages": [
+        42,
+        44,
+        32,
+        49,
+        52,
+        57,
+        65,
+        50,
+        47,
+        37,
+        32,
+        32,
+        41,
+        36,
+        32,
+        32,
+        32,
+        38,
+        48
+      ],
+      "sha256": "d4d930c62caeb13969aac41400dad06435dad895d899d64ddc870ca6efe86a84",
+      "issues": []
+    }
+  }
+}

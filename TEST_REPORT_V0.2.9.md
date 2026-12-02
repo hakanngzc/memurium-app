@@ -1,0 +1,6 @@
+# V0.2.9 — 2026-12-02
+- 3 kullanıcı PDF, 36 sayfa; Poppler layout ve MuPDF sayfa kodları birebir. 2025/1: ortaöğretim 175/391/391, önlisans 418/689/689, lisans 798/1593/1575 (kadro/kontenjan/yerleşen). Toplam 1391/2673/2655; 18 boş kontenjan. Önceki 40 kısmi kayıt tam sonuçlarla değiştirildi; 1351 net yeni kayıt.
+- 2026/1 1106 sonuç ve 1187 nitelik açıklaması korunur. Toplam 2497 benzersiz dönem+kod, 4756 kontenjan, 4737 yerleşen. 2025/1 kodlar bilinmiyor, 2026/1 kodlarından tahmin edilmiyor; tercih provası ve karşılaştırma yalnız 2026/1. Puan/şehir analizi iki dönemde çalışır. Harita ve Kaynaklar korunur.
+- 288 Node VM (280 eski, 8 yeni), 200 Chromium (195 eski, 5 yeni), 4 sentetik PDF = 492/492. Ek olarak 36 sayfa çift okuyucu kontrolü, satır aritmetiği, puan sınırları ve kaynak SHA256. Chromium localStorage taklidi; gerçek origin, Android ve performans testi yok.
+- Eğitim V0.2.8: 19 konu, 57 mikro ders/kart, 141 toplam özgün soru. Bu sürümde yeni içerik/asset eklenmedi. 781 onaylı cevap korunur. 2025/1 tercih/nitelik tabloları eksik; kaynak verisi olmayan şartlar gösterilmez. Dönem grafiği grup minimumu, aynı kadronun trendi değil.
+- HTML blob: eadb3b808094edf57e6a277e922846921762cda6.
