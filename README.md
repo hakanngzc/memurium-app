@@ -1,7 +1,7 @@
-# Memurium V0.2.7
+# Memurium V0.2.8
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Eğitim içeriği ve önceki sistemler V0.2.4 ile aynı: 16 konu, 48 mikro ders, 96 klasik + 12 interaktif + 15 ayrı deneme sorusu, 48 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
+Eğitim içeriği: 19 konu, 57 mikro ders, 114 klasik + 12 interaktif + 15 ayrı deneme sorusu, 57 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
 Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 lisans 40 tarihî kayıtla birlikte 1.146. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 kısmi ve kodları doğrulanmamış; otomatik uygunluk kararı veya güncel ilan yok.
 
@@ -12,3 +12,5 @@ Test: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; tarayıcı 
 Tercih Stüdyosu: 2026/1 için öğrenim alan/dal kodu eşleşmesi, ayrı gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması, profil bazlı yerel kayıt. Ek koşulların tamamı denetlenmez; 2025/1 uygunluğu belirsizdir. `node tests/studio.cjs index.html` ve `python tests/studio_browser.py index.html`.
 
 Atama analizi: 81 ilde kadro, kontenjan ve taban puan haritası; dönem/unvan seçimi, şehir özeti, filtreli listeye geçiş ve ek şart kodu filtresi. 2025/1 kısmi arşiv; dönem karşılaştırması aynı kadronun trendi değildir. `node tests/analysis.cjs index.html` ve `python tests/analysis_browser.py index.html`.
+
+V0.2.8: Çember ve daire, hareket problemleri, büyük harflerin kullanımı. 18 yeni özgün soru ve 9 mikro ders/kart. TEST_REPORT_V0.2.8.md. 2025/1 arşivi kısmi kalır.

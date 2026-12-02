@@ -194,3 +194,11 @@
 - 1.146 gerçek kadro: 2026/1 tam 1.106, 2025/1 lisans kısmi 40. Yeni tarihî kayıt yok; ham 2025/1 PDF indirme başarısız. Dönem grafiği grup minimumu, aynı kadronun trendi değil.
 - 261 Node VM + 186 Chromium DOM + 4 sentetik PDF = 451/451. Gerçek depolama ve Android testleri açık.
 - Önceden yarım kalan GitHub aktarımı V0.2.8 çalışması sırasında hash eşleşmesi doğrulanarak tamamlandı. 781 onaylı cevap korunur.
+
+## V0.2.8 — 2026-12-02
+
+- V0.2.7 aktarımı ayrı, hash doğrulanmış commit ile tamamlandı.
+- 19 konu, 57 mikro ders/örnek, 114 klasik + 12 interaktif + 15 deneme = 141 soru, 57 kart. Çember/daire, hareket ve büyük harfler; özgün 18 soru, OpenStax ve TDK kaynakları merkezi kaynakçada. Zorluklar ve sıra editoryal prototip tercihidir.
+- 280/280 VM + 195/195 Chromium (186 önceki ve 9 yeni; son tek soru metni değişikliğinden sonra yeni tarayıcı testi tekrar geçti) + 4/4 sentetik PDF = 479 kontrol. Gerçek origin mock; cihaz ve öğretmen testleri açık.
+- 1.146 arşiv kaydı, 1.187 nitelik açıklaması, 81 il haritası, 781 onaylı cevap korunur. 2025/1 kısmi; yeni tarihî PDF ve hazır asset yok.
+- Sonraki hedef: Türkçe paragraf, tarih ve coğrafya konu genişletmesi; branş denemeleri ve görsel materyaller; tarihî PDF paketi erişirse toplu doğrulama.

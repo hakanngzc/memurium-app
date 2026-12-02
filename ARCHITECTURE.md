@@ -64,3 +64,5 @@ career-data.js sözlükler ve tarihî kaynaklar; career-rows, career-codes, care
 studio.js alan/dal kodu eşleşmesi, gerçek puan farkı, tercih ve karşılaştırma listeleri; state.js profil bazlı yerel studio kayıtları. ÖSYM'ye gönderim yok.
 
 V0.2.7: career-analysis.js, 81 il ortak vektör haritası ve seçili arşiv grubu istatistiği.
+
+V0.2.8: extension028.js mevcut eğitim ve kart motoruna 3 konu / 18 soru ekler, 58 sıralı JS modülü. Merkezi kaynakça korunur.
