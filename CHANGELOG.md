@@ -210,3 +210,10 @@
 - 288/288 Node VM, 200/200 Chromium ve 4/4 sentetik PDF, toplam 492/492. 36 gerçek PDF sayfasının bağımsız kod denetimi ayrıca tamamlandı. Android ve gerçek origin depolama testleri yok.
 - Eğitim içerikleri değişmedi: 19 konu, 57 mikro ders/kart, 141 soru. Yeni asset yok. 781 onaylı cevap korunur.
 - Sıradaki hedef: 2025/1 tercih tabloları/nitelik kılavuzları, paragraf ve tarih/coğrafya eğitim içeriği. Üretim yayını yok.
+
+## V0.3.0 — 2026-12-02
+
+- 7 gerçek ÖSYM 2025/1 tercih/nitelik PDF, 68 sayfa, 1391/1391 kadro eşleşmesi. Kurum/unvan/il/teşkilat/kontenjan ve kodlar doğrulandı. 1181 dönem açıklaması, 935 öğrenim nitelik kodu alan/dal eşleşmesi, 259 kullanılan kod ve eksik açıklama yok. 2026/1 1106 kayıt ve 1187 açıklama korunur. Toplam 2497 kadro; dönem sözlükleri ayrı (14 metin farklılığı).
+- İki dönemde mezuniyet/ek koşul kodu filtresi ve karşılaştırma; tercih provası yalnız 2026/1. ÖSYM başvuru veya tam uygunluk kontrolü değildir.
+- 292 Node VM, 201 Chromium DOM/tıklama, 4 sentetik PDF = 497/497. Android/gerçek origin/performans testleri açık. Eğitim içerikleri ve harita korunur, bu sürümde yeni soru veya asset eklenmedi. 781 onaylı karar dosyaları korunur.
+- Sırada eğitim içeriği, paragraf, yeni branş denemeleri; daha eski dönemler için kaynak belgeleri gerekir.

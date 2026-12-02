@@ -1,5 +1,16 @@
 # Memurium — güncel durum
 
+## V0.3.0 — 2026-12-02
+
+- 7 gerçek ÖSYM 2025/1 tercih/nitelik PDF, 68 sayfa, 1391/1391 kadro eşleşmesi. Kurum/unvan/il/teşkilat/kontenjan ve kodlar doğrulandı. 1181 dönem açıklaması, 935 öğrenim nitelik kodu alan/dal eşleşmesi, 259 kullanılan kod ve eksik açıklama yok. 2026/1 1106 kayıt ve 1187 açıklama korunur. Toplam 2497 kadro; dönem sözlükleri ayrı (14 metin farklılığı).
+- İki dönemde mezuniyet/ek koşul kodu filtresi ve karşılaştırma; tercih provası yalnız 2026/1. ÖSYM başvuru veya tam uygunluk kontrolü değildir.
+- 292 Node VM, 201 Chromium DOM/tıklama, 4 sentetik PDF = 497/497. Android/gerçek origin/performans testleri açık. Eğitim içerikleri ve harita korunur, bu sürümde yeni soru veya asset eklenmedi. 781 onaylı karar dosyaları korunur.
+- Sırada eğitim içeriği, paragraf, yeni branş denemeleri; daha eski dönemler için kaynak belgeleri gerekir.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.2.9 — 2026-12-02
 
 - Kullanıcının 3 ÖSYM KPSS 2025/1 sonuç PDF'si, 36 sayfa, 1.391 kayıt: 175 ortaöğretim, 418 önlisans, 798 lisans. 2.673 kontenjan, 2.655 yerleşen, 18 boş. İki ayrı PDF okuyucu ile sayfa kodları karşılaştırıldı. Önceki 40 kayıt yerine tam sonuç; toplam 2.497 benzersiz dönem+kod, 4.756 kontenjan, 4.737 yerleşen. 2026/1 arşivi ve 1.187 nitelik açıklaması korunur.

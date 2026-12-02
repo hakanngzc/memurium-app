@@ -70,3 +70,5 @@ V0.2.8: 479 kontrol; TEST_REPORT_V0.2.8.md. Fiziksel Android, gerçek origin, pe
 
 ## V0.2.9
 288/288 Node VM, 200/200 Chromium DOM, 4/4 sentetik PDF. Gerçek PDF sayfa doğrulaması ayrı. TEST_REPORT_V0.2.9.md.
+
+V0.3.0: 497/497; TEST_REPORT_V0.3.0.md. Üretim kabul kapısı açık.

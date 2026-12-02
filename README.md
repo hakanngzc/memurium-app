@@ -1,18 +1,20 @@
-# Memurium V0.2.9
+# Memurium V0.3.0
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
 Eğitim içeriği: 19 konu, 57 mikro ders, 114 klasik + 12 interaktif + 15 ayrı deneme sorusu, 57 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
-Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları tam fakat nitelik kodları aktarılmadı; otomatik uygunluk kararı veya güncel ilan yok.
+Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları ve nitelik kodları tam; otomatik uygunluk kararı veya güncel ilan yok.
 
 PDF aktarımını yeniden doğrulama: 10 orijinal PDF'yi ayrı bir klasöre koy. `python tools/extract_osym_2026.py PDF_KLASORU extracted.json` ardından `python tools/merge_osym.py extracted.json merged.json`. `tools/osym-2026-1-manifest.json` dosyasındaki SHA256, sayfa ve satır sayılarını karşılaştır. Kaynak modüllerini `node build.cjs` ile derle. Aktarım araçları JSON üretir, otomatik yayımlamaz. PDF tablolarındaki özel koşulların yönlendirdiği ek kılavuz metinleri bu pakette yok.
 
-Test: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; tarayıcı testleri Python Playwright/Chromium ile, PDF sentetik testleri `python tests/import_osym_test.py`. Ayrıntı TEST_REPORT_V0.2.9.md. Fiziksel Android ve gerçek origin depolama henüz doğrulanmadı.
+Test: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; tarayıcı testleri Python Playwright/Chromium ile, PDF sentetik testleri `python tests/import_osym_test.py`. Ayrıntı TEST_REPORT_V0.3.0.md. Fiziksel Android ve gerçek origin depolama henüz doğrulanmadı.
 
-Tercih Stüdyosu: 2026/1 için öğrenim alan/dal kodu eşleşmesi, ayrı gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması, profil bazlı yerel kayıt. Ek koşulların tamamı denetlenmez; 2025/1 uygunluğu belirsizdir. `node tests/studio.cjs index.html` ve `python tests/studio_browser.py index.html`.
+Tercih Stüdyosu: 2026/1 için öğrenim alan/dal kodu eşleşmesi, ayrı gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması, profil bazlı yerel kayıt. Ek koşulların tamamı denetlenmez; mezuniyet eşleşmesi iki dönemin ayrı sözlüğüyle hesaplanır; tercih listesi 2026/1 ile sınırlıdır. `node tests/studio.cjs index.html` ve `python tests/studio_browser.py index.html`.
 
 Atama analizi: 81 ilde kadro, kontenjan ve taban puan haritası; dönem/unvan seçimi, şehir özeti, filtreli listeye geçiş ve ek şart kodu filtresi. 2025/1 tam sonuç arşivi; dönem karşılaştırması aynı kadronun trendi değildir. `node tests/analysis.cjs index.html` ve `python tests/analysis_browser.py index.html`.
 
-V0.2.8: Çember ve daire, hareket problemleri, büyük harflerin kullanımı. 18 yeni özgün soru ve 9 mikro ders/kart. TEST_REPORT_V0.2.8.md. V0.2.9: 2025/1 tam sonuç arşivi ve 81 il analiz entegrasyonu. Nitelik kodları için 2025/1 tercih tabloları gerekli.
+V0.2.8: Çember ve daire, hareket problemleri, büyük harflerin kullanımı. 18 yeni özgün soru ve 9 mikro ders/kart. TEST_REPORT_V0.2.8.md. V0.2.9: 2025/1 tam sonuç arşivi ve 81 il analiz entegrasyonu. V0.3.0: 2025/1 tercih tabloları ve nitelik sözlükleri işlendi.
 
 2025/1 yeniden aktarım: `python tools/extract_osym_2025.py PDF_KLASORU CIKTI_KLASORU` (Poppler pdftotext ve PyMuPDF). Çıktıları `tools/osym-2025-1-manifest.json` ile doğrula; JS dosyalarını src altına inceleyerek taşı. `node tests/history.cjs index.html` ve `python tests/history_browser.py index.html`.
+
+2025/1 kılavuz aktarımı: `python tools/extract_guides_2025.py KILAVUZ_PDF_KLASORU guides.json` ve `python tools/merge_guides_2025.py guides.json src tools/osym-2025-1-guides-manifest.json`. Yedi PDF; önce sonuç modülleri mevcut olmalı. Dönem bazlı kod açıklamaları; karşılaştırma iki dönemde, tercih provası yalnız 2026/1.
