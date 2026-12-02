@@ -1,3 +1,8 @@
+# Memurium V0.7.5 — 2026-12-02
+
+- Seventh independent 120-item GY–GK full mock, 130 minutes, 30 Turkish, 30 mathematics, 27 history, 18 geography, 9 citizenship and 6 general culture. All 30 math answers independently recalculated. 24 new factual items linked to supporting retrieved official MEB/KTB pages or AYM indexed excerpts; 36 new factual items have official topic references but await answer-level audit. AYM full page inaccessible. 44 older pending items unchanged; 80 total pending. Editorial difficulty, not expert calibration.
+- 2,004 questions (799 practice, 1,133 exam, 72 interactive), 103 topics, 449 cards, 28 exams (7 full), 21 labs, 2,497 appointment records. 8154 V8 mock-DOM assertions, 2007006 lexical comparisons, zero threshold warnings and exact normalized duplicates; legacy audit ledger passed. Lexical similarity test is not semantic originality clearance. V0.7.4 CI HTML and Android build succeeded; no artifact returned. V0.7.5 physical device/real browser and filesystem CI/APK pending. Main unchanged.
+
 # Memurium V0.7.4 — 2026-12-02
 
 - 42 original Turkish questions: 12 practice and 30-item, 40-minute independent branch mock. 12 worked lessons/cards. Existing MEB curriculum links retained; original passages and language reasoning, no claim of independent teacher review.
