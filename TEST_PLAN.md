@@ -42,3 +42,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.1.9
 178/178 VM, 114/114 Chromium DOM; TEST_REPORT_V0.1.9.md. Üretim kabul kapısı açık.
+
+## V0.2.0
+186/186 VM, 126/126 Chromium; TEST_REPORT_V0.2.0.md. Üretim kabul kapısı açık.

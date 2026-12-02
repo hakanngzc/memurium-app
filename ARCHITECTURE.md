@@ -41,3 +41,6 @@ lab.js geçici etkileşim durumu ve saf hesap fonksiyonları, extension018.js e�
 
 ## V0.1.9
 extension019.js eğitim verisi; lab-humanities.js çevrimdışı harita ve etkileşimli alıştırmalar; lab.js ortak yönlendirme. Oturum bellekte, ortak soru bankası ve XP/kota ayrı. 19 sıralı kaynak modülü.
+
+## V0.2.0
+map-asset.js hazır SVG'den adapte edilmiş 81 il geometrisi; map-view.js etkileşim; sources.js merkezi kaynakça ve MIT lisans metni. 22 sıralı JS modülü.

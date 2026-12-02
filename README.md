@@ -1,6 +1,7 @@
-# Memurium V0.1.9
+# Memurium V0.2.0
 
-Çevrimdışı geliştirme prototipi: `index.html`. Derleme: `node build.cjs`.
-5 ders, 14 konu, 42 mikro ders ve hazır bilgi kartı, 84 bağımsız soru, 15 ayrı deneme sorusu, 2 kısa deneme ve 7 laboratuvar aracı. Yeni: EBOB/EKOK, Türkiye harita atölyesi, tarih kronolojisi, anayasal yetki eşleştirmesi, Türkçe doğru-yanlış/boşluk doldurma. Harita Natural Earth düşük çözünürlüklü admin-0 verisinden türetilmiştir; il/bölge sınırı değildir. Tam müfredat, gerçek üyelik/AI, sunucu hizmetleri ve tam deneme henüz yok.
+Geliştirme prototipi. `index.html` çevrimdışı tek dosya; `node build.cjs` ile 22 sıralı JS kaynak modülünden üretilir.
 
-Testler: `node tests/humanities.cjs index.html`, `python tests/humanities_browser.py index.html` ve diğer tüm `tests/*.cjs`, `tests/*.py`. Python testleri Playwright + Chromium gerektirir. Tarayıcı depolaması mock. Ayrıntı TEST_REPORT_V0.1.9.md.
+Türkiye haritası: 81 il, il seçimi ve 1–3x yakınlaştırma; Ali Han Turkey-SVG-Map (MIT). Kaynaklar Profil altında. `ASSET_LICENSES.md`, `DESIGN_POLICY_V0.2.0.md`, `TEST_REPORT_V0.2.0.md`.
+
+Testler: `for f in tests/*.cjs; do node "$f" index.html; done`; Chromium ve Python Playwright ile `for f in tests/*.py; do python "$f" index.html; done`. Gerçek origin depolaması taklit edilir. Android APK, gerçek üyelik, ödeme ve tam müfredat henüz yok.

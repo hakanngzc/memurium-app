@@ -1,5 +1,19 @@
 # Memurium — güncel durum
 
+## V0.2.0 — 2026-12-02
+
+- Kullanıcı talimatıyla harita ve kaynakça önceliklendirildi; 29 anket ve 781 onaylı cevap korunur.
+- Ali Han Turkey-SVG-Map MIT lisanslı hazır assetinden 81 il; 22 JS modülü. Orijinal SVG blob 3fde749b4bcbd4969f4db82f1bd976e104ea7408; kübik eğriler örneklenip 1.1 SVG birimi toleransla sadeleştirildi ve tam koordinatlara yuvarlandı. Eğitim amaçlı; resmi sınır değildir. Deniz noktaları yaklaşık, küçük adalar ve detaylar genelleşebilir.
+- Denizleri bulma ve il keşfi, il listesi, plaka, klavye seçimi, 1–3x yakınlaştırma ve sığdırma. Kaynaklar Profil altında; 14 konu kaynakları, laboratuvar kaynakları ve harita lisansının tam metni ayrı ekran. Ders ve laboratuvar satırlarından kaynak metinleri kaldırıldı; gerçek servis ve veri güvenliği uyarıları korunur. DESIGN_POLICY_V0.2.0.md ve ASSET_LICENSES.md.
+- 14 konu, 42 mikro ders/örnek, 84 normal soru, 15 deneme sorusu, 42 kart, 7 laboratuvar korunur. Yeni soru ve konu eklenmedi.
+- 186/186 Node VM ve 126/126 gerçek Chromium DOM/etkileşim, toplam 312/312. Gerçek origin localStorage mock; Android, performans ve kapsamlı erişilebilirlik açık.
+- Geçici tercihler: vektör renkleri, zoom 1–3x, yaklaşık deniz konumları. Bölge/yer şekilleri, il sınavı, yanlış soru defteri, ortak interaktif soru motoru, aralıklı tekrar, laboratuvar ilerleme kaydı, gerçek hesap/ödeme/AI/atama ve APK açık. Üretim yayını yok.
+- V0.2.1: yanlış soru defteri ve aralıklı tekrar temeli, içerik büyütme.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.1.9 — 2026-12-02
 
 - 29 anket, 781 onaylı cevap ve iki açık karar korundu; karar dosyaları değiştirilmedi.
