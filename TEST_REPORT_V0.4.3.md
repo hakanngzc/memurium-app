@@ -51,3 +51,8 @@
   ]
 }
 ```
+
+## Regresyon
+
+- Seçilmiş 11 JavaScript test dosyası uyumluluk katmanında başarıyla yürütüldü: 313 PASS satırı. Okuma soruları benzersizliği metin + soru kökü üzerinden kontrol edilir. Eski 5 metinlik deneme testi 16 yeni toplam metne uyarlandı.
+- Hız birimi km/sa olarak açıklaştırıldı. Önceki sürümlerin denetim filtreleri güncellendi, bu adımda yürütülmedi. 113 soru konu referansı seviyesindedir; ayrıntılı cevap kaynak denetimi açık.
