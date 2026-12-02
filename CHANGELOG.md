@@ -180,3 +180,10 @@
 - 244/244 Node VM, 163/163 Chromium, 4/4 sentetik PDF kontrolü; toplam 411/411. Gerçek 10 dosya aktarımı ayrıca doğrulandı. Mock localStorage; Android, gerçek origin, performans ve sunucu testleri açık. Eğitim içeriği değişmedi.
 - Kaynak PDF'ler repoya konulmadı. Belge SHA256 ve sayfa sayımları manifestte. Tam dönem geçmiş verisi güncel ilan veya otomatik uygunluk değildir; özel koşul referansları için ek kılavuz gerekebilir.
 - Sonraki: tercih listesi, kadro karşılaştırma ve bölüm/alan bazlı filtreleme; 2025/1 tamamlama. Üretim yayını yok.
+
+## V0.2.6 — 2026-12-02
+- 29 anket ve 781 onaylı cevap korunuyor. Arşiv 1146, nitelik açıklaması 1187; eğitim içeriği değişmedi.
+- Tercih Stüdyosu: 2026/1 mezuniyet alan/dal kodu eşleşmesi, kod araması, öğrenim filtresi; kişisel gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması; profile özel yerel kayıt.
+- Alternatif öğrenim kodları OR; özel koşullar otomatik doğrulanmaz. Kodun kullanıcı tarafından doğrulanması gerekir. 2025/1 uygunluğu belirsiz, puansız kadro farkı gösterilmez. Geçmiş dönem simülasyonu; başvuru yapılmaz. 30/3 liste sınırı prototip tercihidir.
+- 255 Node VM, 175 Chromium DOM/tıklama, 4 sentetik PDF; 434/434 yerel kontrol. Mock localStorage; gerçek Android ve origin kalıcılığı, kapsamlı performans/erişilebilirlik testleri açık.
+- Açık: geçmiş dönem arşivleri, ek özel koşul metinleri, gerçek cihaz, üyelik/AI/ödeme, tam müfredat ve denemeler. Üretim yayını yok.

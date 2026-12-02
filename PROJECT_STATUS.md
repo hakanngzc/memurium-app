@@ -1,5 +1,16 @@
 # Memurium — güncel durum
 
+## V0.2.6 — 2026-12-02
+- 29 anket ve 781 onaylı cevap korunuyor. Arşiv 1146, nitelik açıklaması 1187; eğitim içeriği değişmedi.
+- Tercih Stüdyosu: 2026/1 mezuniyet alan/dal kodu eşleşmesi, kod araması, öğrenim filtresi; kişisel gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması; profile özel yerel kayıt.
+- Alternatif öğrenim kodları OR; özel koşullar otomatik doğrulanmaz. Kodun kullanıcı tarafından doğrulanması gerekir. 2025/1 uygunluğu belirsiz, puansız kadro farkı gösterilmez. Geçmiş dönem simülasyonu; başvuru yapılmaz. 30/3 liste sınırı prototip tercihidir.
+- 255 Node VM, 175 Chromium DOM/tıklama, 4 sentetik PDF; 434/434 yerel kontrol. Mock localStorage; gerçek Android ve origin kalıcılığı, kapsamlı performans/erişilebilirlik testleri açık.
+- Açık: geçmiş dönem arşivleri, ek özel koşul metinleri, gerçek cihaz, üyelik/AI/ödeme, tam müfredat ve denemeler. Üretim yayını yok.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.2.5 — 2026-12-02
 - 29 anket ve 781 onaylı cevap korunuyor; karar arşivi değiştirilmedi.
 - Kullanıcıdan alınan 10 ÖSYM PDF'nin 98 sayfası işlendi. 2026/1 tam dönem arşivi: 141 ortaöğretim, 410 önlisans, 555 lisans, toplam 1106 program; 2083 kontenjan, 2082 yerleşen, 1 boş. Sonuç ve tercih kod kümeleri birebir eşleşti. Tüm 1106 kaydın kodları mevcut, kullanılan 207 farklı kod açıklanıyor. 1187 ayrı nitelik açıklaması ve öğrenim alanı kod eşlemeleri. 40 eski 2025/1 lisans kaydı korunuyor, o dönem için şartlar doğrulanmadı. Toplam 1146 kayıt.

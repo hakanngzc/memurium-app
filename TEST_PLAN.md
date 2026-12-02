@@ -60,3 +60,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.2.5
 244 Node VM + 163 Chromium + 4 sentetik PDF, toplam 411 başarılı kontrol. 10 gerçek PDF, 98 sayfa, kod/puan/kota eşleştirme denetimi. Üretim kabul kapısı açık.
+
+## V0.2.6
+255 VM + 175 Chromium + 4 sentetik PDF. Yerel testler; gerçek origin/Android açık.

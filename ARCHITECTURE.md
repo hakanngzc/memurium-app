@@ -59,3 +59,6 @@ Yerel Python/pdfplumber PDF grid okuyucusu ayrı geliştirici aracı; doğrulama
 
 ## V0.2.5
 career-data.js sözlükler ve tarihî kaynaklar; career-rows, career-codes, career-areas modülleri ile çevrimdışı veri; career-archive.js birleştirir. Null puan boş kadro içindir. Alan eşleme veri olarak saklanır, uygunluk hesabı yapılmaz. 55 sıralı JS modülü.
+
+## V0.2.6
+studio.js alan/dal kodu eşleşmesi, gerçek puan farkı, tercih ve karşılaştırma listeleri; state.js profil bazlı yerel studio kayıtları. ÖSYM'ye gönderim yok.
