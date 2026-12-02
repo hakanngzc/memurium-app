@@ -86,3 +86,6 @@
 
 /* V0.6.6: filtered exam search and comfortable focus targets. */
 #examQuery066{margin:0 0 12px;min-height:48px}#examResults066{min-width:0}#examCount066{margin:9px 0}.exam-live small{display:block;margin:7px 0}.exam-optical-shell064 summary{min-height:44px;cursor:pointer}.exam-optical-shell064[open] summary{border-bottom:1px solid var(--line);margin-bottom:8px}#app button:focus-visible{outline-offset:3px}
+
+/* V0.6.7 review recovery and pagination */
+.recovery067 h2{font-size:18px;margin:0 0 8px}.recovery067 small{display:block;line-height:1.5;margin-bottom:10px}.recovery067 button{min-height:44px;margin-top:6px}.review-tabs067{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}.review-tabs067 button{flex:1;min-width:0;min-height:44px;padding:8px;font-size:13px}.review-tabs067 button[aria-pressed=true]{border:2px solid #159b8b}.review-entry h2{font-size:16px;line-height:1.4;overflow-wrap:anywhere}
