@@ -1,7 +1,7 @@
 # Memurium V0.3.8
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Eğitim içeriği: 40 konu, 120 mikro ders, 240 klasik + 12 interaktif + 51 ayrı deneme sorusu, 120 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
+Eğitim içeriği: 46 konu, 138 mikro ders, 276 klasik + 12 interaktif + 63 ayrı deneme sorusu, 138 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
 Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları ve nitelik kodları tam; otomatik uygunluk kararı veya güncel ilan yok.
 
@@ -48,4 +48,12 @@ V0.3.8: Genel kültür çalışma kategorisi, KTB Dünya Miras Listesi kaynaklı
 - Beş eski soru için cevap dayanağı yeniden karşılaştırıldı; 14 eski soru ayrıntılı teyit bekliyor. Uzman incelemesi yok. ETKB verileri 2025 üretimi ve Ekim 2026 kurulu gücü olarak ayrı işlenir.
 - 13 kapsam başlığı kısmen içerikli; tam müfredat değil. 2.497 kadro ve karar dosyaları değişmedi.
 - Derlenmiş HTML JavaScript sahte DOM/depolama ile çalıştırıldı; veri bütünlüğü kontrolü başarılı. Tam Node/Chromium regresyonu ve fiziksel Android/ APK çalıştırılmadı.
+
+
+## V0.4.0 — 2026-12-02
+
+- 46 konu, 138 mikro ders/kart, 276 klasik + 12 interaktif + 63 deneme = 351 özgün soru. Altı konu, 36 klasik ve 12 bağımsız deneme sorusu; 9 mini deneme. Yeni tarih ve ekonomi mini sınavları 8'er dakika (editoryal seçim).
+- Önceki 14 açık soruya TBMM, MEB, Tarım ve Orman Bakanlığı, TTK, VGM ve valilik referansları eklendi; eski 231 sorunun ilk kaynak/cevap incelemesi tamamlandı. Uzman incelemesi yok; referans eşlemesi uzman onayı değildir.
+- 13 kapsam başlığı kısmen içerikli, 2.497 gerçek kadro ve karar dosyaları korunur. Tam müfredat veya tam KPSS denemesi değildir.
+- HTML JavaScript sahte DOM/depolama ile yürütüldü; benzersiz kimlik, seçenek, konu, kaynak, kart, deneme bağlantısı kontrolleri başarılı. Tam Node/Chromium ve fiziksel Android testleri çalıştırılmadı.
 

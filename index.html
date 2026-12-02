@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.3.9</title>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.4.0</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#123f48;font:16px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de8c39;outline-offset:2px}#app{max-width:640px;min-height:100dvh;margin:auto;background:#fffcf5;padding:24px 22px 32px}h1{font-size:30px;letter-spacing:-1.1px;margin:12px 0}h2{font-size:20px;margin:12px 0}p{line-height:1.55;color:#567178}small{color:#567178}button,.choice{border:1px solid #dce8e4;border-radius:16px;background:white;color:#123f48;min-height:48px;padding:12px 16px;font-weight:650}button.primary{background:#087e79;color:white;border:0;box-shadow:0 4px 0 #075e5b}.wide{width:100%;margin:8px 0}.plain{background:transparent;border:0;box-shadow:none;color:#08716d}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:10px}.card{background:white;border:1px solid #e4e9e2;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #123f4809}.hero{background:#e1f3eb;border-radius:26px;text-align:center;padding:18px}.fox{width:126px;height:144px;display:inline-block;vertical-align:middle}.hero .fox{width:186px;height:202px;animation:bow .8s ease both}.tiny .fox{width:60px;height:70px}.bubble{background:white;border-radius:18px;padding:13px;margin:12px 0;text-align:left}.track{height:6px;background:#dfebe5;border-radius:9px;overflow:hidden}.track i{display:block;background:#159b8b;height:100%;transition:width .3s}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:block;text-align:left;width:100%}.choice[aria-pressed=true]{background:#d9f2e9;border:2px solid #09867c}label{display:block;margin:12px 0 5px;font-weight:600}input:not([type=checkbox]):not([type=range]),select{width:100%;padding:13px;border:1px solid #cbded8;border-radius:13px;background:#fff;color:#123f48}input[type=checkbox]{accent-color:#087e79;width:18px;height:18px}input[type=range]{width:100%;accent-color:#087e79}.muted{color:#567178;font-size:13px}.error{color:#a62b27;min-height:20px;font-size:14px}.nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#fffcf5;padding:10px 0 max(10px,env(safe-area-inset-bottom));border-top:1px solid #e3e9e2}.nav button{padding:5px 1px;border:0;background:none;font-size:11px}.nav b{display:block;font-size:20px}.nav [aria-current=page]{color:#087e79;background:#e0f1e9}.route{border-left:3px solid #abd9cc;padding-left:16px}.route p{margin:6px 0}.week{display:flex;justify-content:space-between;text-align:center}.week i{display:block;width:23px;height:23px;background:#e1ebe5;border-radius:7px;margin:5px auto}.splash{position:fixed;inset:0;background:radial-gradient(circle at 70% 25%,#269e99,transparent 45%),linear-gradient(145deg,#103e4c,#087d80);color:white;display:grid;place-content:center;text-align:center;overflow:hidden;z-index:5}.stage{position:relative;width:min(90vw,350px);height:218px;display:flex;align-items:center;justify-content:center}.stage .fox{position:absolute;left:0;top:0;animation:walk 3s ease both}.stage strong{position:absolute;top:145px;left:0;width:100%;font-size:37px;letter-spacing:-2px;animation:word 3s ease both}.splash p{color:#fff;animation:appear 3.4s both}.dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:white;margin:4px;animation:pulse .9s infinite alternate}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}.door:before,.door:after{content:'';position:absolute;top:0;bottom:0;width:50%;background:#104e57;animation:open .5s forwards}.door:before{left:0;transform-origin:left}.door:after{right:0;transform-origin:right}@keyframes open{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes walk{0%{transform:translateX(-180px) rotate(-7deg)}25%{transform:translateX(25px) rotate(7deg)}48%{transform:translateX(47px) rotate(15deg)}70%{transform:translateX(73px) scaleX(-1) rotate(-12deg)}100%{transform:translateX(108px) rotate(0)}}@keyframes word{0%{opacity:0;transform:translateX(75px)}25%{opacity:1;transform:translateX(75px)}100%{opacity:1;transform:translateX(0)}}@keyframes appear{0%,75%{opacity:0}100%{opacity:1}}@keyframes pulse{to{opacity:.25;transform:translateY(-5px)}}@keyframes bow{from{transform:rotate(8deg)}to{transform:rotate(0)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}@media(min-width:700px){#app{border-inline:1px solid #e2e8e0}} 
 
@@ -2127,6 +2127,1385 @@ const questions039=[
   }
 ];
 educationContent.topics.push(...topics039);questionBank.push(...questions039);
+// MODULE: extension040.js
+// V0.4.0 · Original study material; government references.
+const refs040={
+  "karahan": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "MEB · Tarih 9 · Karahanlılar ve Gazneliler"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html",
+      "MEB · Türk-İslam kültürü"
+    ]
+  ],
+  "gazne": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "MEB · Tarih 9 · Gazneliler"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html",
+      "MEB · Devlet teşkilatı"
+    ]
+  ],
+  "anatSeljuk": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "MEB · Tarih 10 · Muharebeler"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html",
+      "MEB · Türkiye Selçukluları"
+    ]
+  ],
+  "mining": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "MEB · Coğrafya 11 · Kömür"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "MEB · Sanayi ve maden işletmeleri"
+    ],
+    [
+      "https://etimaden.gov.tr/index.php/adresler",
+      "Eti Maden · İşletme adresleri"
+    ]
+  ],
+  "industry": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "MEB · Coğrafya 11 · Sanayi"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "MEB · Sanayi kolları"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html",
+      "MEB · Kuruluş yeri faktörleri"
+    ]
+  ],
+  "logicOrder": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "MEB · Matematik 9 · Sistemli akıl yürütme"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html",
+      "MEB · Birleşik önermeler"
+    ]
+  ]
+};
+const topics040=[
+  {
+    "id": "karahan",
+    "subject": "Tarih",
+    "unit": "Türk-İslam tarihi",
+    "title": "Karahanlılar",
+    "summary": "İslamiyet, dil ve ilk eserler.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+    "sourceName": "MEB · Tarih 9 · Karahanlılar ve Gazneliler",
+    "sections": [
+      {
+        "title": "Devlet ve din",
+        "text": "Satuk Buğra Han İslamiyet’i benimseyen ilk Karahanlı hükümdarıdır. Müslüman olduktan sonra Abdülkerim adını almıştır.",
+        "rule": "Satuk Buğra Han → Abdülkerim",
+        "example": "Abdülkerim hangi hükümdardır?",
+        "steps": [
+          "Karahanlı dönemini belirle.",
+          "İslamiyet’i kabul eden hükümdarı hatırla.",
+          "Satuk Buğra Han’ı seç."
+        ],
+        "pitfall": "Tüm Türk topluluklarının aynı anda din değiştirdiğini varsayma."
+      },
+      {
+        "title": "Dil ve eser",
+        "text": "Karahanlılar döneminde Türkçe kültür ve devlet hayatında önemli bir yer tuttu. Yusuf Has Hacib’in Kutadgu Bilig’i yönetim ve insanın toplumdaki sorumluluğu üzerine bilgi verir.",
+        "rule": "Kutadgu Bilig → Yusuf Has Hacib",
+        "example": "Bir Türk-İslam yönetim eseri araştırırken hangi yazar seçilir?",
+        "steps": [
+          "Eserin adını belirle.",
+          "Yazarla eşleştir.",
+          "Yusuf Has Hacib."
+        ],
+        "pitfall": "Eseri Divânü Lügati’t-Türk ile karıştırma."
+      },
+      {
+        "title": "Sözlük ve kültür",
+        "text": "Kaşgarlı Mahmut’un Divânü Lügati’t-Türk adlı eseri Türkçeyi tanıtan bir sözlüktür. Eserler dönemin dil ve kültür hayatını anlamaya yardım eder.",
+        "rule": "Divânü Lügati’t-Türk → Kaşgarlı Mahmut",
+        "example": "Türkçe kelimeleri incelemek için hangi eser uygundur?",
+        "steps": [
+          "Araştırma alanı dildir.",
+          "Sözlük niteliğini ara.",
+          "Divânü Lügati’t-Türk’ü seç."
+        ],
+        "pitfall": "Yazarı ve eser türünü ayrı öğren."
+      }
+    ]
+  },
+  {
+    "id": "gazne",
+    "subject": "Tarih",
+    "unit": "Türk-İslam tarihi",
+    "title": "Gazneliler",
+    "summary": "Gazneli Mahmut, Hindistan ve yönetim.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+    "sourceName": "MEB · Tarih 9 · Gazneliler",
+    "sections": [
+      {
+        "title": "Hükümdar",
+        "text": "Gazneli Mahmut döneminde devlet güç kazanmıştır. Abbasi halifesi kendisine sultan unvanı vermiştir.",
+        "rule": "Gazneli Mahmut → sultan",
+        "example": "Sultan unvanıyla ilişkilendirilen Gazneli hükümdar kimdir?",
+        "steps": [
+          "Devleti belirle.",
+          "Unvanı hatırla.",
+          "Mahmut’u seç."
+        ],
+        "pitfall": "Selçuklu Tuğrul Bey ile karıştırma."
+      },
+      {
+        "title": "Hindistan siyaseti",
+        "text": "Gazneli Mahmut Hindistan yönünde çok sayıda sefer düzenlemiş, İslamiyet’in bölgede yayılmasına katkıda bulunmuştur.",
+        "rule": "Gazneliler → Hindistan seferleri",
+        "example": "Gaznelilerin doğuya yönelik faaliyetleri hangi bölgeyle ilişkilidir?",
+        "steps": [
+          "Devletin coğrafyasını düşün.",
+          "Sefer yönünü belirle.",
+          "Hindistan’ı seç."
+        ],
+        "pitfall": "Seferleri Anadolu fetihleriyle karıştırma."
+      },
+      {
+        "title": "Dandanakan",
+        "text": "1040 Dandanakan’da Gazneliler, Selçuklular karşısında yenilmiştir. Bu sonuç Selçukluların bağımsız devlet olarak güçlenmesinde önem taşır.",
+        "rule": "1040 → Gazneliler ve Selçuklular",
+        "example": "Dandanakan’ın tarafları kimdir?",
+        "steps": [
+          "Savaşı tarihine göre belirle.",
+          "Gaznelileri hatırla.",
+          "Selçukluları karşı taraf olarak seç."
+        ],
+        "pitfall": "Dandanakan’ı Bizans ile yapılan bir savaş sayma."
+      }
+    ]
+  },
+  {
+    "id": "anatSeljuk",
+    "subject": "Tarih",
+    "unit": "Türk-İslam tarihi",
+    "title": "Türkiye Selçukluları",
+    "summary": "Başkent, siyasi dönüm noktaları ve ticaret.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+    "sourceName": "MEB · Tarih 10 · Muharebeler",
+    "sections": [
+      {
+        "title": "Kuruluş ve başkent",
+        "text": "Türkiye Selçuklu Devleti’nin kurucusu Süleyman Şah’tır. I. Kılıç Arslan döneminde Haçlıların baskısı nedeniyle merkez İznik’ten Konya’ya taşınmıştır.",
+        "rule": "İznik → Konya",
+        "example": "İznik savunulamayınca hangi şehir merkez olmuştur?",
+        "steps": [
+          "Haçlılar dönemini belirle.",
+          "Başkent değişikliğini hatırla.",
+          "Konya’yı seç."
+        ],
+        "pitfall": "Büyük Selçuklu ile Türkiye Selçuklu devletlerini eşitleme."
+      },
+      {
+        "title": "Siyasi dönüm noktaları",
+        "text": "1176 Miryokefalon’da Bizans ile karşılaşıldı. 1243 Kösedağ’da Moğollarla yapılan savaş Türkiye Selçukluları için ağır bir yenilgiyle sonuçlandı.",
+        "rule": "1176 Miryokefalon; 1243 Kösedağ",
+        "example": "İki savaş arasında kaç yıl vardır?",
+        "steps": [
+          "1243 ve 1176’yı belirle.",
+          "1243−1176 işlemini yap.",
+          "67 yıl."
+        ],
+        "pitfall": "Karşı tarafları karıştırma."
+      },
+      {
+        "title": "Ticaret ve toplum",
+        "text": "Kervansaraylar ticaret yolundaki yolcuların konaklama gereksinimini karşılar. Ahilik esnafın dayanışmasına ve mesleki ahlaka katkı sağlar. Selçuklular dış ticaret anlaşmaları da yapmıştır.",
+        "rule": "Kervansaray: konaklama; Ahilik: esnaf",
+        "example": "Esnaf dayanışması hangi kurumla ilişkilidir?",
+        "steps": [
+          "Mesleki örgütlenmeyi belirle.",
+          "Ticaret yapısından ayır.",
+          "Ahiliği seç."
+        ],
+        "pitfall": "Kervansaray ile esnaf teşkilatını aynı kurum sanma."
+      }
+    ]
+  },
+  {
+    "id": "mining",
+    "subject": "Coğrafya",
+    "unit": "Türkiye ekonomisi",
+    "title": "Türkiye’de madenler",
+    "summary": "Kömür ve bor işletmelerinin dağılışı.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+    "sourceName": "MEB · Coğrafya 11 · Kömür",
+    "sections": [
+      {
+        "title": "Taş kömürü",
+        "text": "Ereğli-Zonguldak-Amasra havzası Türkiye’nin taş kömürü yataklarıyla ilişkilidir. Kömür bir fosil enerji kaynağıdır.",
+        "rule": "Zonguldak → taş kömürü",
+        "example": "Zonguldak hangi kömür türüyle tanınır?",
+        "steps": [
+          "Bölgeyi belirle.",
+          "Kömür türünü ayır.",
+          "Taş kömürünü seç."
+        ],
+        "pitfall": "Taş kömürü ile linyiti aynı yatak olarak öğrenme."
+      },
+      {
+        "title": "Linyit",
+        "text": "Elbistan ve Soma önemli linyit sahaları arasındadır. Linyit enerji üretiminde kullanılabilir. Yatak konumu ile elektrik üretim miktarı farklı bilgilerdir.",
+        "rule": "Elbistan ve Soma → linyit",
+        "example": "Soma’da hangi yakıt çıkarılır?",
+        "steps": [
+          "Yer adını belirle.",
+          "Linyit sahalarını hatırla.",
+          "Linyiti seç."
+        ],
+        "pitfall": "Yıllık üretim sırasını değişmez kabul etme."
+      },
+      {
+        "title": "Bor işletmeleri",
+        "text": "Kırka Eskişehir, Emet Kütahya ve Bigadiç Balıkesir illerindeki bor işletmeleridir. Bunlar Eti Maden’in işletme adresleriyle doğrulanabilir.",
+        "rule": "Kırka–Eskişehir; Emet–Kütahya; Bigadiç–Balıkesir",
+        "example": "Emet hangi ilde bulunur?",
+        "steps": [
+          "İşletme adını belirle.",
+          "İl ile eşleştir.",
+          "Kütahya’yı seç."
+        ],
+        "pitfall": "İşletme konumunu rezerv miktarıyla karıştırma."
+      }
+    ]
+  },
+  {
+    "id": "industry",
+    "subject": "Coğrafya",
+    "unit": "Türkiye ekonomisi",
+    "title": "Türkiye’de sanayi ve ulaşım",
+    "summary": "Sanayi kuruluş yerini belirleyen faktörler.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+    "sourceName": "MEB · Coğrafya 11 · Sanayi",
+    "sections": [
+      {
+        "title": "Üretim",
+        "text": "Sanayi, ham madde ve yarı işlenmiş ürünleri kullanılabilir ürüne dönüştüren ekonomik faaliyettir. Ham madde, enerji ve sermaye kuruluşta etkili olabilir.",
+        "rule": "Ham madde → işleme → ürün",
+        "example": "Sütü peynire dönüştüren tesis hangi sektördedir?",
+        "steps": [
+          "Ham maddeyi tanı.",
+          "İşleme yapıldığını belirle.",
+          "Sanayi sektörünü seç."
+        ],
+        "pitfall": "Tarım ile tarımsal ürün işleyen sanayiyi karıştırma."
+      },
+      {
+        "title": "Ham madde ve pazar",
+        "text": "Çabuk bozulan girdiler kullanan işletmeler için ham maddeye yakınlık önemli olabilir. Tüketiciye yakınlık da satış ve dağıtım maliyetini etkileyebilir.",
+        "rule": "Bozulabilir girdi → yakınlık avantajı",
+        "example": "Sütün uzun taşınmasının sakıncası hangi faktörü öne çıkarır?",
+        "steps": [
+          "Girdinin bozulabilir olduğunu belirle.",
+          "Mesafe etkisini düşün.",
+          "Ham madde yakınlığını seç."
+        ],
+        "pitfall": "Her tesisin mutlaka maden yatağına kurulacağını düşünme."
+      },
+      {
+        "title": "Ulaşım ve iş gücü",
+        "text": "Ulaşım ağları ham madde teminiyle ürün dağıtımını kolaylaştırabilir. İş gücü ve enerjiye erişim de sanayi yer seçiminde birlikte değerlendirilir.",
+        "rule": "Kuruluş yeri çok etkenlidir",
+        "example": "Bir liman bağlantısı fabrikaya hangi yararı sağlar?",
+        "steps": [
+          "Girdi ve ürün hareketini düşün.",
+          "Ulaşım maliyetini değerlendir.",
+          "Dağıtım kolaylığını belirle."
+        ],
+        "pitfall": "Tek bir faktörü bütün tesisler için belirleyici sayma."
+      }
+    ]
+  },
+  {
+    "id": "logicOrder",
+    "subject": "Matematik",
+    "unit": "Sayısal mantık",
+    "title": "Sıralama ve koşullu çıkarım",
+    "summary": "Özgün sıralama problemleri, tablo ve koşul kontrolü.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+    "sourceName": "MEB · Matematik 9 · Sistemli akıl yürütme",
+    "sections": [
+      {
+        "title": "Öncelik",
+        "text": "A, B’den önceyse A’nın sıra numarası B’den küçüktür. Birden fazla koşul varsa hepsini aynı anda sağlamak gerekir. Örnekler özgün alıştırmadır.",
+        "rule": "A önce B → sıra(A) < sıra(B)",
+        "example": "A, B’den; B, C’den önceyse sonuncu kim?",
+        "steps": [
+          "A önce B.",
+          "B önce C.",
+          "A–B–C, sonuncu C."
+        ],
+        "pitfall": "Önce olmayı hemen önce olmakla karıştırma."
+      },
+      {
+        "title": "Bitişiklik",
+        "text": "A hemen B’den önceyse A ve B ardışık yerlerde bulunur. Sadece önce ifadesinde araya başka ögeler girebilir.",
+        "rule": "Hemen önce → sıra farkı 1",
+        "example": "Dört yerde A hemen B’den önce, B üçüncüyse A kaçıncı?",
+        "steps": [
+          "B=3.",
+          "Bir sıra geri git.",
+          "A=2."
+        ],
+        "pitfall": "Hemen şartını atlama."
+      },
+      {
+        "title": "Olası ve kesin",
+        "text": "Koşulların tümünü sağlayan her sıra geçerli bir çözümdür. Bir ifade tüm geçerli sıralarda doğruysa kesin, yalnız bazılarında doğruysa mümkündür.",
+        "rule": "Kesin → bütün geçerli durumlar",
+        "example": "A önce B; C serbest. B’nin sonuncu olması kesin mi?",
+        "steps": [
+          "A–B–C geçerli.",
+          "A–C–B de geçerli.",
+          "B sonuncu olabilir ama zorunlu değil."
+        ],
+        "pitfall": "Tek örnekten zorunlu sonuç çıkarma."
+      }
+    ]
+  }
+];
+const questions040=[
+  {
+    "id": "kh4001",
+    "topic": "karahan",
+    "prompt": "İslamiyet’i kabul eden ilk Karahanlı hükümdarı kimdir?",
+    "options": [
+      "Satuk Buğra Han",
+      "Gazneli Mahmut",
+      "Alp Arslan",
+      "Tuğrul Bey",
+      "Süleyman Şah"
+    ],
+    "answer": 0,
+    "solution": "Karahanlı hükümdarı Satuk Buğra Han’dır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "Karahanlı hükümdarı Satuk Buğra Han’dır.",
+      "Karahanlı hükümdarı Satuk Buğra Han’dır.",
+      "Karahanlı hükümdarı Satuk Buğra Han’dır.",
+      "Karahanlı hükümdarı Satuk Buğra Han’dır."
+    ]
+  },
+  {
+    "id": "kh4002",
+    "topic": "karahan",
+    "prompt": "Kutadgu Bilig’in yazarı kimdir?",
+    "options": [
+      "Kaşgarlı Mahmut",
+      "Yusuf Has Hacib",
+      "Edip Ahmet Yükneki",
+      "Ahmet Yesevi",
+      "Nizamülmülk"
+    ],
+    "answer": 1,
+    "solution": "Kutadgu Bilig Yusuf Has Hacib’e aittir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Kutadgu Bilig Yusuf Has Hacib’e aittir.",
+      "",
+      "Kutadgu Bilig Yusuf Has Hacib’e aittir.",
+      "Kutadgu Bilig Yusuf Has Hacib’e aittir.",
+      "Kutadgu Bilig Yusuf Has Hacib’e aittir."
+    ]
+  },
+  {
+    "id": "kh4003",
+    "topic": "karahan",
+    "prompt": "Satuk Buğra Han’ın Müslüman olduktan sonra aldığı ad hangisidir?",
+    "options": [
+      "Abdullah",
+      "Abdurrahman",
+      "Abdülkerim",
+      "Ahmed",
+      "Mehmet"
+    ],
+    "answer": 2,
+    "solution": "MEB kaynağında Abdülkerim adı belirtilir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "MEB kaynağında Abdülkerim adı belirtilir.",
+      "MEB kaynağında Abdülkerim adı belirtilir.",
+      "",
+      "MEB kaynağında Abdülkerim adı belirtilir.",
+      "MEB kaynağında Abdülkerim adı belirtilir."
+    ]
+  },
+  {
+    "id": "kh4004",
+    "topic": "karahan",
+    "prompt": "Divânü Lügati’t-Türk hangi tür çalışmadır?",
+    "options": [
+      "Ferman",
+      "Vakfiye",
+      "Savaş kronolojisi",
+      "Sözlük",
+      "Mimari plan"
+    ],
+    "answer": 3,
+    "solution": "Türkçeyi tanıtan bir sözlüktür.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Türkçeyi tanıtan bir sözlüktür.",
+      "Türkçeyi tanıtan bir sözlüktür.",
+      "Türkçeyi tanıtan bir sözlüktür.",
+      "",
+      "Türkçeyi tanıtan bir sözlüktür."
+    ]
+  },
+  {
+    "id": "kh4005",
+    "topic": "karahan",
+    "prompt": "Yusuf Has Hacib ile Kaşgarlı Mahmut’un eserleri hangi sırayla verilir?",
+    "options": [
+      "Divânü Lügati’t-Türk – Kutadgu Bilig",
+      "Siyasetname – Mesnevi",
+      "Mesnevi – Siyasetname",
+      "Divân-ı Hikmet – Atabetü’l-Hakayık",
+      "Kutadgu Bilig – Divânü Lügati’t-Türk"
+    ],
+    "answer": 4,
+    "solution": "Yazar-eser eşleştirmeleri ayrı ayrı kontrol edilir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Yazar-eser eşleştirmeleri ayrı ayrı kontrol edilir.",
+      "Yazar-eser eşleştirmeleri ayrı ayrı kontrol edilir.",
+      "Yazar-eser eşleştirmeleri ayrı ayrı kontrol edilir.",
+      "Yazar-eser eşleştirmeleri ayrı ayrı kontrol edilir.",
+      ""
+    ]
+  },
+  {
+    "id": "kh4006",
+    "topic": "karahan",
+    "prompt": "Karahanlı dönemi eserlerinden hareketle hangi alan doğrudan incelenebilir?",
+    "options": [
+      "Türk-İslam dil ve kültürü",
+      "Modern seçim hukuku",
+      "Sanayi üretim endeksi",
+      "Uydu teknolojisi",
+      "Okyanus akıntıları"
+    ],
+    "answer": 0,
+    "solution": "Eserler dil ve kültür hayatına kaynaklık eder.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "Eserler dil ve kültür hayatına kaynaklık eder.",
+      "Eserler dil ve kültür hayatına kaynaklık eder.",
+      "Eserler dil ve kültür hayatına kaynaklık eder.",
+      "Eserler dil ve kültür hayatına kaynaklık eder."
+    ]
+  },
+  {
+    "id": "gz4001",
+    "topic": "gazne",
+    "prompt": "Abbasi halifesinin sultan unvanı verdiği Gazneli hükümdar kimdir?",
+    "options": [
+      "Mesut",
+      "Mahmut",
+      "Alp Arslan",
+      "II. Mehmed",
+      "Orhan"
+    ],
+    "answer": 1,
+    "solution": "Gazneli Mahmut bu unvanla ilişkilidir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Gazneli Mahmut bu unvanla ilişkilidir.",
+      "",
+      "Gazneli Mahmut bu unvanla ilişkilidir.",
+      "Gazneli Mahmut bu unvanla ilişkilidir.",
+      "Gazneli Mahmut bu unvanla ilişkilidir."
+    ]
+  },
+  {
+    "id": "gz4002",
+    "topic": "gazne",
+    "prompt": "Gazneli Mahmut’un seferleri hangi bölgeye yönelmiştir?",
+    "options": [
+      "Balkanlar",
+      "İskandinavya",
+      "Hindistan",
+      "İber Yarımadası",
+      "Anadolu’nun batısı"
+    ],
+    "answer": 2,
+    "solution": "Seferler Hindistan’a yönelmiştir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Seferler Hindistan’a yönelmiştir.",
+      "Seferler Hindistan’a yönelmiştir.",
+      "",
+      "Seferler Hindistan’a yönelmiştir.",
+      "Seferler Hindistan’a yönelmiştir."
+    ]
+  },
+  {
+    "id": "gz4003",
+    "topic": "gazne",
+    "prompt": "Gazneliler Dandanakan’da hangi devlete yenilmiştir?",
+    "options": [
+      "Bizans",
+      "Osmanlılar",
+      "Türkiye Cumhuriyeti",
+      "Selçuklular",
+      "Memlükler"
+    ],
+    "answer": 3,
+    "solution": "1040’ta Selçuklular üstün geldi.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "1040’ta Selçuklular üstün geldi.",
+      "1040’ta Selçuklular üstün geldi.",
+      "1040’ta Selçuklular üstün geldi.",
+      "",
+      "1040’ta Selçuklular üstün geldi."
+    ]
+  },
+  {
+    "id": "gz4004",
+    "topic": "gazne",
+    "prompt": "Dandanakan hangi yıl gerçekleşmiştir?",
+    "options": [
+      "1071",
+      "1176",
+      "1243",
+      "1453",
+      "1040"
+    ],
+    "answer": 4,
+    "solution": "Dandanakan 1040 yılındadır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Dandanakan 1040 yılındadır.",
+      "Dandanakan 1040 yılındadır.",
+      "Dandanakan 1040 yılındadır.",
+      "Dandanakan 1040 yılındadır.",
+      ""
+    ]
+  },
+  {
+    "id": "gz4005",
+    "topic": "gazne",
+    "prompt": "Gazneli Mahmut’a sultan unvanını veren makam hangisidir?",
+    "options": [
+      "Abbasi halifesi",
+      "Bizans imparatoru",
+      "Osmanlı padişahı",
+      "Roma senatosu",
+      "Çin imparatoru"
+    ],
+    "answer": 0,
+    "solution": "Unvan Abbasi halifesinden gelmiştir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "Unvan Abbasi halifesinden gelmiştir.",
+      "Unvan Abbasi halifesinden gelmiştir.",
+      "Unvan Abbasi halifesinden gelmiştir.",
+      "Unvan Abbasi halifesinden gelmiştir."
+    ]
+  },
+  {
+    "id": "gz4006",
+    "topic": "gazne",
+    "prompt": "Gaznelilerin Hindistan seferleri ile Dandanakan yenilgisi hangi iki alanı gösterir?",
+    "options": [
+      "Yalnız edebiyat",
+      "Dış siyaset ve devletler arası mücadele",
+      "Yalnız mimari",
+      "Yalnız tarım",
+      "Yalnız dilbilgisi"
+    ],
+    "answer": 1,
+    "solution": "İki gelişme farklı siyasi ilişkileri örnekler.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "İki gelişme farklı siyasi ilişkileri örnekler.",
+      "",
+      "İki gelişme farklı siyasi ilişkileri örnekler.",
+      "İki gelişme farklı siyasi ilişkileri örnekler.",
+      "İki gelişme farklı siyasi ilişkileri örnekler."
+    ]
+  },
+  {
+    "id": "as4001",
+    "topic": "anatSeljuk",
+    "prompt": "Türkiye Selçuklu Devleti’nin kurucusu kimdir?",
+    "options": [
+      "Nizamülmülk",
+      "Satuk Buğra Han",
+      "Süleyman Şah",
+      "Gazneli Mahmut",
+      "II. Mehmed"
+    ],
+    "answer": 2,
+    "solution": "MEB kaynağı kurucu olarak Süleyman Şah’ı belirtir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "MEB kaynağı kurucu olarak Süleyman Şah’ı belirtir.",
+      "MEB kaynağı kurucu olarak Süleyman Şah’ı belirtir.",
+      "",
+      "MEB kaynağı kurucu olarak Süleyman Şah’ı belirtir.",
+      "MEB kaynağı kurucu olarak Süleyman Şah’ı belirtir."
+    ]
+  },
+  {
+    "id": "as4002",
+    "topic": "anatSeljuk",
+    "prompt": "İznik sonrasında Türkiye Selçuklularının başkenti hangi şehirdir?",
+    "options": [
+      "Bursa",
+      "Edirne",
+      "Sivas",
+      "Konya",
+      "Erzurum"
+    ],
+    "answer": 3,
+    "solution": "I. Kılıç Arslan döneminde merkez Konya’ya taşındı.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "I. Kılıç Arslan döneminde merkez Konya’ya taşındı.",
+      "I. Kılıç Arslan döneminde merkez Konya’ya taşındı.",
+      "I. Kılıç Arslan döneminde merkez Konya’ya taşındı.",
+      "",
+      "I. Kılıç Arslan döneminde merkez Konya’ya taşındı."
+    ]
+  },
+  {
+    "id": "as4003",
+    "topic": "anatSeljuk",
+    "prompt": "Miryokefalon’da Türkiye Selçuklularının rakibi kimdir?",
+    "options": [
+      "Gazneliler",
+      "Moğollar",
+      "Karahanlılar",
+      "Osmanlılar",
+      "Bizans"
+    ],
+    "answer": 4,
+    "solution": "1176’da Bizans ile savaşıldı.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "1176’da Bizans ile savaşıldı.",
+      "1176’da Bizans ile savaşıldı.",
+      "1176’da Bizans ile savaşıldı.",
+      "1176’da Bizans ile savaşıldı.",
+      ""
+    ]
+  },
+  {
+    "id": "as4004",
+    "topic": "anatSeljuk",
+    "prompt": "Kösedağ hangi devletle yapılan savaştır?",
+    "options": [
+      "Moğollar",
+      "Bizans",
+      "Gazneliler",
+      "Karahanlılar",
+      "Osmanlılar"
+    ],
+    "answer": 0,
+    "solution": "1243 Kösedağ’ın karşı tarafı Moğollardır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "1243 Kösedağ’ın karşı tarafı Moğollardır.",
+      "1243 Kösedağ’ın karşı tarafı Moğollardır.",
+      "1243 Kösedağ’ın karşı tarafı Moğollardır.",
+      "1243 Kösedağ’ın karşı tarafı Moğollardır."
+    ]
+  },
+  {
+    "id": "as4005",
+    "topic": "anatSeljuk",
+    "prompt": "Miryokefalon ile Kösedağ arasında kaç yıl vardır?",
+    "options": [
+      "57",
+      "67",
+      "63",
+      "73",
+      "77"
+    ],
+    "answer": 1,
+    "solution": "1243−1176=67.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "1243−1176=67.",
+      "",
+      "1243−1176=67.",
+      "1243−1176=67.",
+      "1243−1176=67."
+    ]
+  },
+  {
+    "id": "as4006",
+    "topic": "anatSeljuk",
+    "prompt": "Kervansaray ile Ahiliğin işlevleri hangi sırada verilmiştir?",
+    "options": [
+      "Esnaf dayanışması – konaklama",
+      "Yargı – vergi",
+      "Konaklama – esnaf dayanışması",
+      "Medrese – kale",
+      "Ordu – tersane"
+    ],
+    "answer": 2,
+    "solution": "Kervansaray yolculara, Ahilik esnafa yönelik kurumdur.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Kervansaray yolculara, Ahilik esnafa yönelik kurumdur.",
+      "Kervansaray yolculara, Ahilik esnafa yönelik kurumdur.",
+      "",
+      "Kervansaray yolculara, Ahilik esnafa yönelik kurumdur.",
+      "Kervansaray yolculara, Ahilik esnafa yönelik kurumdur."
+    ]
+  },
+  {
+    "id": "md4001",
+    "topic": "mining",
+    "prompt": "Zonguldak havzası hangi kömürle ilişkilidir?",
+    "options": [
+      "Linyit",
+      "Torf",
+      "Odun kömürü",
+      "Taş kömürü",
+      "Petrol koku"
+    ],
+    "answer": 3,
+    "solution": "Ereğli-Zonguldak-Amasra taş kömürü havzasıdır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Ereğli-Zonguldak-Amasra taş kömürü havzasıdır.",
+      "Ereğli-Zonguldak-Amasra taş kömürü havzasıdır.",
+      "Ereğli-Zonguldak-Amasra taş kömürü havzasıdır.",
+      "",
+      "Ereğli-Zonguldak-Amasra taş kömürü havzasıdır."
+    ]
+  },
+  {
+    "id": "md4002",
+    "topic": "mining",
+    "prompt": "Soma hangi maden yakıtıyla tanınır?",
+    "options": [
+      "Bor",
+      "Bakır",
+      "Krom",
+      "Demir",
+      "Linyit"
+    ],
+    "answer": 4,
+    "solution": "Soma önemli linyit sahalarındandır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Soma önemli linyit sahalarındandır.",
+      "Soma önemli linyit sahalarındandır.",
+      "Soma önemli linyit sahalarındandır.",
+      "Soma önemli linyit sahalarındandır.",
+      ""
+    ]
+  },
+  {
+    "id": "md4003",
+    "topic": "mining",
+    "prompt": "Kırka Bor İşletmesi hangi ildedir?",
+    "options": [
+      "Eskişehir",
+      "Kütahya",
+      "Balıkesir",
+      "Manisa",
+      "Zonguldak"
+    ],
+    "answer": 0,
+    "solution": "Kırka Seyitgazi/Eskişehir’dedir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "Kırka Seyitgazi/Eskişehir’dedir.",
+      "Kırka Seyitgazi/Eskişehir’dedir.",
+      "Kırka Seyitgazi/Eskişehir’dedir.",
+      "Kırka Seyitgazi/Eskişehir’dedir."
+    ]
+  },
+  {
+    "id": "md4004",
+    "topic": "mining",
+    "prompt": "Elbistan hangi fosil yakıt sahasıyla ilişkilidir?",
+    "options": [
+      "Bor",
+      "Linyit",
+      "Bakır",
+      "Demir",
+      "Krom"
+    ],
+    "answer": 1,
+    "solution": "Elbistan linyit sahasıdır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Elbistan linyit sahasıdır.",
+      "",
+      "Elbistan linyit sahasıdır.",
+      "Elbistan linyit sahasıdır.",
+      "Elbistan linyit sahasıdır."
+    ]
+  },
+  {
+    "id": "md4005",
+    "topic": "mining",
+    "prompt": "Emet ve Bigadiç bor işletmeleri sırasıyla hangi illerdedir?",
+    "options": [
+      "Eskişehir – Kütahya",
+      "Manisa – Eskişehir",
+      "Kütahya – Balıkesir",
+      "Balıkesir – Manisa",
+      "Zonguldak – Balıkesir"
+    ],
+    "answer": 2,
+    "solution": "Emet Kütahya, Bigadiç Balıkesir’dedir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Emet Kütahya, Bigadiç Balıkesir’dedir.",
+      "Emet Kütahya, Bigadiç Balıkesir’dedir.",
+      "",
+      "Emet Kütahya, Bigadiç Balıkesir’dedir.",
+      "Emet Kütahya, Bigadiç Balıkesir’dedir."
+    ]
+  },
+  {
+    "id": "md4006",
+    "topic": "mining",
+    "prompt": "Bir maden yatağının konumu biliniyorsa hangisi doğrudan çıkarılamaz?",
+    "options": [
+      "Yatağın hangi ilde olduğu",
+      "Haritadaki yaklaşık bölgesi",
+      "Yatağın coğrafi konumu",
+      "O yıl ülke üretimindeki payı",
+      "Yer adı"
+    ],
+    "answer": 3,
+    "solution": "Yıllık üretim payı için ayrıca üretim verisi gerekir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Yıllık üretim payı için ayrıca üretim verisi gerekir.",
+      "Yıllık üretim payı için ayrıca üretim verisi gerekir.",
+      "Yıllık üretim payı için ayrıca üretim verisi gerekir.",
+      "",
+      "Yıllık üretim payı için ayrıca üretim verisi gerekir."
+    ]
+  },
+  {
+    "id": "sn4001",
+    "topic": "industry",
+    "prompt": "Ham maddeyi kullanılabilir ürüne dönüştüren faaliyet hangi sektördedir?",
+    "options": [
+      "Tarım",
+      "Balıkçılık",
+      "Madencilik",
+      "Ormancılık",
+      "Sanayi"
+    ],
+    "answer": 4,
+    "solution": "İşleme faaliyeti sanayidir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "İşleme faaliyeti sanayidir.",
+      "İşleme faaliyeti sanayidir.",
+      "İşleme faaliyeti sanayidir.",
+      "İşleme faaliyeti sanayidir.",
+      ""
+    ]
+  },
+  {
+    "id": "sn4002",
+    "topic": "industry",
+    "prompt": "Bir fabrikanın ürününü müşteriye ulaştırdığı ağ hangi faktördür?",
+    "options": [
+      "Ulaşım",
+      "Enlem",
+      "Bakı",
+      "Yerel saat",
+      "Toprak türü"
+    ],
+    "answer": 0,
+    "solution": "Dağıtım ulaşım ağlarıyla sağlanır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "Dağıtım ulaşım ağlarıyla sağlanır.",
+      "Dağıtım ulaşım ağlarıyla sağlanır.",
+      "Dağıtım ulaşım ağlarıyla sağlanır.",
+      "Dağıtım ulaşım ağlarıyla sağlanır."
+    ]
+  },
+  {
+    "id": "sn4003",
+    "topic": "industry",
+    "prompt": "Çabuk bozulan girdileri kullanan bir tesis için hangi yakınlık önemlidir?",
+    "options": [
+      "Kutup noktasına yakınlık",
+      "Ham maddeye yakınlık",
+      "Saat dilimi sınırı",
+      "İl sınırı",
+      "Ekvatora yakınlık"
+    ],
+    "answer": 1,
+    "solution": "Bozulma riski taşıma mesafesini önemli kılar.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Bozulma riski taşıma mesafesini önemli kılar.",
+      "",
+      "Bozulma riski taşıma mesafesini önemli kılar.",
+      "Bozulma riski taşıma mesafesini önemli kılar.",
+      "Bozulma riski taşıma mesafesini önemli kılar."
+    ]
+  },
+  {
+    "id": "sn4004",
+    "topic": "industry",
+    "prompt": "Fabrika makinelerini satın alabilmek hangi faktörle doğrudan ilişkilidir?",
+    "options": [
+      "Bakı",
+      "Yağış rejimi",
+      "Sermaye",
+      "Enlem",
+      "Bitki örtüsü"
+    ],
+    "answer": 2,
+    "solution": "Yatırım için sermaye gerekir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Yatırım için sermaye gerekir.",
+      "Yatırım için sermaye gerekir.",
+      "",
+      "Yatırım için sermaye gerekir.",
+      "Yatırım için sermaye gerekir."
+    ]
+  },
+  {
+    "id": "sn4005",
+    "topic": "industry",
+    "prompt": "Liman bağlantısı güçlü bir sanayi yerinin avantajı hangisidir?",
+    "options": [
+      "Üretim maliyetinin sıfırlanması",
+      "Enerji ihtiyacının yok olması",
+      "Her ham maddenin yerinde bulunması",
+      "Girdi ve ürün taşımacılığının kolaylaşması",
+      "İş gücüne ihtiyaç kalmaması"
+    ],
+    "answer": 3,
+    "solution": "Ulaşım kolaylığı lojistiği destekler.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Ulaşım kolaylığı lojistiği destekler.",
+      "Ulaşım kolaylığı lojistiği destekler.",
+      "Ulaşım kolaylığı lojistiği destekler.",
+      "",
+      "Ulaşım kolaylığı lojistiği destekler."
+    ]
+  },
+  {
+    "id": "sn4006",
+    "topic": "industry",
+    "prompt": "Bir tesisin yer seçiminde en uygun yaklaşım nedir?",
+    "options": [
+      "Her tesisi aynı bölgede kurmak",
+      "Yalnız nüfus sayısını kullanmak",
+      "Sadece yükseltiye bakmak",
+      "Yalnız il yüzölçümüne bakmak",
+      "Ham madde, enerji, pazar ve ulaşımı birlikte değerlendirmek"
+    ],
+    "answer": 4,
+    "solution": "Kuruluş yeri birden fazla faktöre bağlıdır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "Kuruluş yeri birden fazla faktöre bağlıdır.",
+      "Kuruluş yeri birden fazla faktöre bağlıdır.",
+      "Kuruluş yeri birden fazla faktöre bağlıdır.",
+      "Kuruluş yeri birden fazla faktöre bağlıdır.",
+      ""
+    ]
+  },
+  {
+    "id": "mt4001",
+    "topic": "logicOrder",
+    "prompt": "A, B’den; B, C’den önceyse ilk sırada kim vardır?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "A veya B",
+      "Belirlenemez"
+    ],
+    "answer": 0,
+    "solution": "A<B<C.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "A<B<C.",
+      "A<B<C.",
+      "A<B<C.",
+      "A<B<C."
+    ]
+  },
+  {
+    "id": "mt4002",
+    "topic": "logicOrder",
+    "prompt": "A hemen B’den önce ve B dördüncüyse A kaçıncıdır?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "solution": "4−1=3.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html"
+    ],
+    "difficulty": "Kolay",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "4−1=3.",
+      "",
+      "4−1=3.",
+      "4−1=3.",
+      "4−1=3."
+    ]
+  },
+  {
+    "id": "mt4003",
+    "topic": "logicOrder",
+    "prompt": "A önce B, C önce A koşullarında üçlü sıra nedir?",
+    "options": [
+      "A – B – C",
+      "B – A – C",
+      "C – A – B",
+      "A – C – B",
+      "C – B – A"
+    ],
+    "answer": 2,
+    "solution": "C<A<B.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "C<A<B.",
+      "C<A<B.",
+      "",
+      "C<A<B.",
+      "C<A<B."
+    ]
+  },
+  {
+    "id": "mt4004",
+    "topic": "logicOrder",
+    "prompt": "A, B’den önce; C serbestse kaç farklı üçlü sıralama vardır?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "solution": "ABC, ACB, CAB.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html"
+    ],
+    "difficulty": "Orta",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "ABC, ACB, CAB.",
+      "ABC, ACB, CAB.",
+      "ABC, ACB, CAB.",
+      "",
+      "ABC, ACB, CAB."
+    ]
+  },
+  {
+    "id": "mt4005",
+    "topic": "logicOrder",
+    "prompt": "Dört sırada A hemen B’den önce, C birinci ve D sonuncuysa doğru sıralama nedir?",
+    "options": [
+      "C – B – A – D",
+      "A – B – C – D",
+      "D – A – B – C",
+      "C – A – D – B",
+      "C – A – B – D"
+    ],
+    "answer": 4,
+    "solution": "C=1, D=4, A=2 ve B=3.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "C=1, D=4, A=2 ve B=3.",
+      "C=1, D=4, A=2 ve B=3.",
+      "C=1, D=4, A=2 ve B=3.",
+      "C=1, D=4, A=2 ve B=3.",
+      ""
+    ]
+  },
+  {
+    "id": "mt4006",
+    "topic": "logicOrder",
+    "prompt": "A önce B, C önce D şartlarıyla dört farklı kişi kaç biçimde sıralanabilir?",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": 0,
+    "solution": "A/B ve C/D iç sırası sabit. A/B için dört yerden iki seçim: 6.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite1/files/basic-html/page1.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite1/files/basic-html/page7.html"
+    ],
+    "difficulty": "Zor",
+    "hint": "İlgili kavramı ve sorunun bütün koşullarını belirle.",
+    "feedback": [
+      "",
+      "A/B ve C/D iç sırası sabit. A/B için dört yerden iki seçim: 6.",
+      "A/B ve C/D iç sırası sabit. A/B için dört yerden iki seçim: 6.",
+      "A/B ve C/D iç sırası sabit. A/B için dört yerden iki seçim: 6.",
+      "A/B ve C/D iç sırası sabit. A/B için dört yerden iki seçim: 6."
+    ]
+  }
+];
+educationContent.topics.push(...topics040);questionBank.push(...questions040);
 // MODULE: source-policy.js
 // V0.3.4 — official institutional references; full item-by-item verification remains open.
 const officialKpssScope={url:"https://www.osym.gov.tr/2026-kpss-ortaogretim-pazar-gunu-yapilacak",label:"ÖSYM · 2026 KPSS Ortaöğretim sınav kapsamı"};
@@ -2135,7 +3514,8 @@ Object.assign(officialTopicSources,{populationMigration:[[refs036.population,'ME
 Object.assign(officialTopicSources,{lawIntro:[[refs037.law,'MEB · İşletme · basılı s. 51'],[refs037.constitution,'AYM · Temel metinler 2025 · m. 11, 38']],postwarTurkey:[[refs037.bm,'MEB · Coğrafya 11 · basılı s. 200'],[refs037.mfa,'Dışişleri Bakanlığı · NATO'],[refs037.un,'Dışişleri Bakanlığı · BM ve Türkiye']]});
 Object.assign(officialTopicSources,{worldHeritage:[[refs038.heritage,'Kültür ve Turizm Bakanlığı · Dünya Miras Listesi'],[refs038.divrigi,'KTB · Divriği'],[refs038.gobekli,'KTB · Göbeklitepe']]});
 Object.assign(officialTopicSources,refs039);
-function approvedEducationalSource(url){try{const m=/^https:\/\/([a-z0-9.-]+)(?:\/|$)/i.exec(String(url));return !!m&&['ogmmateryal.eba.gov.tr','tymm.meb.gov.tr','orgm.meb.gov.tr','meb.gov.tr','tdk.gov.tr','yazim.tdk.gov.tr','www.anayasa.gov.tr','anayasa.gov.tr','www.tbmm.gov.tr','www.mgm.gov.tr','www.dsi.gov.tr','www.osym.gov.tr','dokuman.osym.gov.tr','www.ataturkansiklopedisi.gov.tr','www.mfa.gov.tr','kvmgm.ktb.gov.tr','www.enerji.gov.tr','enerji.gov.tr'].includes(m[1].toLowerCase())}catch{ return false }}
+Object.assign(officialTopicSources,refs040);
+function approvedEducationalSource(url){try{const m=/^https:\/\/([a-z0-9.-]+)(?:\/|$)/i.exec(String(url));return !!m&&['ogmmateryal.eba.gov.tr','tymm.meb.gov.tr','orgm.meb.gov.tr','meb.gov.tr','tdk.gov.tr','yazim.tdk.gov.tr','www.anayasa.gov.tr','anayasa.gov.tr','www.tbmm.gov.tr','www.mgm.gov.tr','www.dsi.gov.tr','www.osym.gov.tr','dokuman.osym.gov.tr','www.ataturkansiklopedisi.gov.tr','www.mfa.gov.tr','kvmgm.ktb.gov.tr','www.enerji.gov.tr','enerji.gov.tr','etimaden.gov.tr','www.etimaden.gov.tr','www.tarimorman.gov.tr','www.samsun.gov.tr','belleten.gov.tr','www.vgm.gov.tr'].includes(m[1].toLowerCase())}catch{ return false }}
 // No new topic can silently ship without a registered official reference.
 function validateOfficialTopicSources(){const ids=educationContent.topics.map(t=>t.id);if(new Set(ids).size!==ids.length)throw Error('Duplicate topic');for(const id of ids){const rows=officialTopicSources[id];if(!Array.isArray(rows)||!rows.length||rows.some(([u,l])=>!approvedEducationalSource(u)||!l))throw Error('Missing official reference: '+id)}if(Object.keys(officialTopicSources).some(id=>!ids.includes(id)))throw Error('Orphan source record');return ids.length}
 // VM tests have no browser URL global; strict URL validation uses a portable host parser.
@@ -2145,14 +3525,14 @@ for(const t of educationContent.topics){const [primary,...extra]=officialTopicSo
 // Official 2026 associate-degree guide, printed p. 30, Table 1. Local topic mapping is editorial.
 const scope035=[
  ['Genel Yetenek','Sözel bölüm',50,['spelling','punctuation','capitals','paragraph','paragraphStructure'],'Dil bilgisi, sözel mantık, sözcük ve cümle anlamı'],
- ['Genel Yetenek','Sayısal bölüm',50,['fractions','ratio','percent','equations','integers','exponents','divisibility','gcdlcm','absolutevalue','geometryarea','circle','motion','officialCharts'],'Sayısal mantık, kümeler, köklü sayılar, diğer problem ve geometri türleri'],
- ['Genel Kültür','Osmanlı öncesi Türk devletleri tarihi',5,['earlyTurks','seljuk'],'Hunlar, Türk-İslam devletleri, kültür ve medeniyet'],
+ ['Genel Yetenek','Sayısal bölüm',50,['fractions','ratio','percent','equations','integers','exponents','divisibility','gcdlcm','absolutevalue','geometryarea','circle','motion','officialCharts','logicOrder'],'Sayısal mantık, kümeler, köklü sayılar, diğer problem ve geometri türleri'],
+ ['Genel Kültür','Osmanlı öncesi Türk devletleri tarihi',5,['earlyTurks','seljuk','karahan','gazne','anatSeljuk'],'Hunlar, diğer Türk-İslam devletleri, kültür ve medeniyet'],
  ['Genel Kültür','Osmanlı tarihi',15,['ottomanOrhan','conquest'],'Kuruluşun devamı, yükselme, değişim, dağılma, kültür ve medeniyet'],
  ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923'],'Cepheler, inkılaplar, ilkeler, dış politika'],
  ['Genel Kültür','Çağdaş Türk ve dünya tarihi',5,['postwarTurkey'],'Soğuk Savaş, diğer 20. yüzyıl gelişmeleri'],
  ['Genel Kültür','Türkiye’nin fiziki özellikleri',12,['climate','climateTurkey','riverBasins'],'Yer şekilleri, toprak, bitki örtüsü ve diğer fiziki özellikler'],
  ['Genel Kültür','Türkiye’nin beşerî özellikleri',5,['populationMigration'],'Yerleşme türleri, nüfusun yapısı ve daha ayrıntılı göç analizi'],
- ['Genel Kültür','Türkiye’nin ekonomik özellikleri',13,['economicSectors','agri','stock','energy'],'Türkiye’de tarım, hayvancılık, enerji, sanayi, ulaşım ve ticaret ayrıntıları'],
+ ['Genel Kültür','Türkiye’nin ekonomik özellikleri',13,['economicSectors','agri','stock','energy','mining','industry'],'Tarım, hayvancılık, maden, sanayi, ulaşım ve ticaret ayrıntıları'],
  ['Genel Kültür','Hukuk başlangıcı',5,['lawIntro'],'Hukukun dalları, kaynakları ve diğer temel kavramlar'],
  ['Genel Kültür','Anayasa ve insan hakları hukuku',5,['powers','basicRights'],'Anayasal ilkeler, devlet organları ve diğer haklar'],
  ['Genel Kültür','İdare',5,['administrationBasics'],'İdari işlemler, denetim ve kamu hizmetleri'],
@@ -2262,6 +3642,299 @@ const exam033=[
 ['ex033h05','Osmanlı eğitim','Orhan Gazi dönemindeki İznik Medresesi’nin temel işlevi hangisidir?','Eğitim ve ilim','Deniz taşımacılığı|Asker toplama|Saray eğlencesi|Gümrük işlemleri','Medrese eğitim ve ilim kurumudur.'],
 ['ex033h06','Osmanlı kuruluş','Aşağıdakilerden hangisi Orhan döneminde askerî teşkilatın gelişimine örnektir?','Yaya birliklerinin oluşturulması','Orhon yazıtlarının dikilmesi|İstemi’nin batı kanadını yönetmesi|Turfan Uygur Devleti’nin oluşması|TBMM’nin açılması','Yaya birlikleri Orhan dönemindeki askerî yapılanmayla ilişkilidir.']
 ];for(const [i,[id,topic,prompt,correct,wrong,solution]] of exam033.entries()){const options=wrong.split('|'),answer=(i+1)%5;options.splice(answer,0,correct);examQuestions.push({id,subject:'Tarih',topic,prompt,options,answer,solution,sourceStatus:'reference-reviewed'})}exams.push({id:'history02',title:'Türk ve Osmanlı tarihi mini denemesi',type:'Branş',minutes:8,ids:exam033.map(q=>q[0])});
+// MODULE: exam040.js
+// V0.4.0 · Independent original mini exams.
+const exam040=[
+  {
+    "id": "ex04001",
+    "topic": "Karahanlı kültürü",
+    "prompt": "Türkçe sözlük hazırlayan Türk-İslam bilgini hangisidir?",
+    "options": [
+      "Kaşgarlı Mahmut",
+      "Yusuf Has Hacib",
+      "Nizamülmülk",
+      "Süleyman Şah",
+      "Gazneli Mahmut"
+    ],
+    "answer": 0,
+    "solution": "Divânü Lügati’t-Türk’ün yazarı Kaşgarlı Mahmut’tur.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "subject": "Tarih",
+    "topicId": "karahan"
+  },
+  {
+    "id": "ex04002",
+    "topic": "Karahanlı kültürü",
+    "prompt": "Satuk Buğra Han ve Kutadgu Bilig hangi devletin tarihiyle ilişkilidir?",
+    "options": [
+      "Gazneliler",
+      "Osmanlılar",
+      "Memlükler",
+      "Karahanlılar",
+      "Uygur Kağanlığı"
+    ],
+    "answer": 3,
+    "solution": "İki referans da Karahanlı dönemiyle ilişkilidir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+    ],
+    "subject": "Tarih",
+    "topicId": "karahan"
+  },
+  {
+    "id": "ex04003",
+    "topic": "Gazneliler",
+    "prompt": "Dandanakan yenilgisinden önce Hindistan seferleriyle öne çıkan devlet hangisidir?",
+    "options": [
+      "Bizans",
+      "Gazneliler",
+      "Osmanlılar",
+      "Memlükler",
+      "Türkiye Selçukluları"
+    ],
+    "answer": 1,
+    "solution": "Gazneli Mahmut Hindistan’a seferler düzenledi.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html"
+    ],
+    "subject": "Tarih",
+    "topicId": "gazne"
+  },
+  {
+    "id": "ex04004",
+    "topic": "Türkiye Selçukluları",
+    "prompt": "Haçlı baskısıyla Konya’nın başkent olduğu devlet hangisidir?",
+    "options": [
+      "Karahanlılar",
+      "Gazneliler",
+      "Göktürkler",
+      "Osmanlılar",
+      "Türkiye Selçukluları"
+    ],
+    "answer": 4,
+    "solution": "Türkiye Selçuklularının merkezi İznik’ten Konya’ya geçti.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "subject": "Tarih",
+    "topicId": "anatSeljuk"
+  },
+  {
+    "id": "ex04005",
+    "topic": "Türkiye Selçukluları",
+    "prompt": "1243 yılı hangi siyasi gelişmeyle ilişkilidir?",
+    "options": [
+      "Miryokefalon",
+      "Dandanakan",
+      "Kösedağ Muharebesi",
+      "Malazgirt",
+      "İstanbul’un fethi"
+    ],
+    "answer": 2,
+    "solution": "Kösedağ 1243 yılında gerçekleşti.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "subject": "Tarih",
+    "topicId": "anatSeljuk"
+  },
+  {
+    "id": "ex04006",
+    "topic": "Türkiye Selçukluları",
+    "prompt": "Ticaret yolunda konaklama hizmeti sunan yapı hangisidir?",
+    "options": [
+      "Kervansaray",
+      "Tersane",
+      "Kale burcu",
+      "Darphane",
+      "Rasathane"
+    ],
+    "answer": 0,
+    "solution": "Kervansaray konaklama işlevi taşır.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html"
+    ],
+    "subject": "Tarih",
+    "topicId": "anatSeljuk"
+  },
+  {
+    "id": "ex04007",
+    "topic": "Madenler",
+    "prompt": "Zonguldak ve Soma için doğru kömür türü sıralaması hangisidir?",
+    "options": [
+      "Linyit – taş kömürü",
+      "Bor – linyit",
+      "Taş kömürü – bor",
+      "Taş kömürü – linyit",
+      "Linyit – petrol"
+    ],
+    "answer": 3,
+    "solution": "Zonguldak taş kömürü, Soma linyit ile ilişkilidir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "subject": "Coğrafya",
+    "topicId": "mining"
+  },
+  {
+    "id": "ex04008",
+    "topic": "Madenler",
+    "prompt": "Bigadiç’teki bor işletmesi hangi il sınırları içindedir?",
+    "options": [
+      "Eskişehir",
+      "Balıkesir",
+      "Manisa",
+      "Kütahya",
+      "Samsun"
+    ],
+    "answer": 1,
+    "solution": "Bigadiç Balıkesir’dedir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "subject": "Coğrafya",
+    "topicId": "mining"
+  },
+  {
+    "id": "ex04009",
+    "topic": "Madenler",
+    "prompt": "Eskişehir’de bulunan bor işletmesi hangisidir?",
+    "options": [
+      "Emet",
+      "Bigadiç",
+      "Soma",
+      "Elbistan",
+      "Kırka"
+    ],
+    "answer": 4,
+    "solution": "Kırka Eskişehir Seyitgazi’dedir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+      "https://etimaden.gov.tr/index.php/adresler"
+    ],
+    "subject": "Coğrafya",
+    "topicId": "mining"
+  },
+  {
+    "id": "ex04010",
+    "topic": "Sanayi",
+    "prompt": "Bir meyve suyu tesisinin meyve bahçelerine yakın kurulması hangi avantajı sağlar?",
+    "options": [
+      "Saat farkının azalması",
+      "Yükseltinin artması",
+      "Ham maddeye erişim",
+      "Deniz etkisinin yok olması",
+      "Nüfusun eşitlenmesi"
+    ],
+    "answer": 2,
+    "solution": "Meyvenin temini ve taşınması kolaylaşabilir.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "subject": "Coğrafya",
+    "topicId": "industry"
+  },
+  {
+    "id": "ex04011",
+    "topic": "Sanayi",
+    "prompt": "Elektrik kesintilerinin üretimi aksatması sanayide hangi faktörü gösterir?",
+    "options": [
+      "Enerji",
+      "Enlem",
+      "Bakı",
+      "Doğal bitki örtüsü",
+      "İdari sınır"
+    ],
+    "answer": 0,
+    "solution": "Üretim enerjiye ihtiyaç duyar.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "subject": "Coğrafya",
+    "topicId": "industry"
+  },
+  {
+    "id": "ex04012",
+    "topic": "Sanayi",
+    "prompt": "Fabrikanın işçi temininde zorlanması doğrudan hangi kuruluş faktörüyle ilgilidir?",
+    "options": [
+      "Yerel saat",
+      "Bakı",
+      "Enlem",
+      "İş gücü",
+      "Toprak tipi"
+    ],
+    "answer": 3,
+    "solution": "Çalışan temini iş gücü faktörüdür.",
+    "sourceStatus": "reference-reviewed",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html"
+    ],
+    "subject": "Coğrafya",
+    "topicId": "industry"
+  }
+];
+const exams040=[
+  {
+    "id": "history040",
+    "title": "Türk-İslam tarihi mini denemesi",
+    "type": "Branş",
+    "minutes": 8,
+    "ids": [
+      "ex04001",
+      "ex04002",
+      "ex04003",
+      "ex04004",
+      "ex04005",
+      "ex04006"
+    ]
+  },
+  {
+    "id": "geography040",
+    "title": "Türkiye ekonomisi mini denemesi",
+    "type": "Branş",
+    "minutes": 8,
+    "ids": [
+      "ex04007",
+      "ex04008",
+      "ex04009",
+      "ex04010",
+      "ex04011",
+      "ex04012"
+    ]
+  }
+];
+examQuestions.push(...exam040);exams.push(...exams040);
 // MODULE: exam.js
 // Deadline-based, locally persisted exam sessions. No server score or production entitlement.
 const examNow=()=>Date.now();
