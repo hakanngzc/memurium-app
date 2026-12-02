@@ -172,3 +172,11 @@
 - Doğrudan HTTP ve dosya indirme yardımcısı başarısız; web görüntüleyicide resmî belgeler okunabilir. tools/import_osym.py yerel PDF tablo çıkarımı ve inceleme raporu üretir; otomatik yayınlamaz. Gerçek ÖSYM PDF ham dosyaları henüz alınmadı. Dört sentetik test geçti.
 - 242 Node VM, 163 Chromium (mock localStorage), 4 sentetik PDF kontrolü; toplam 409. Android, gerçek origin, kapsamlı erişilebilirlik ve gerçek PDF uyumu açık.
 - Tercih listesi, kadro karşılaştırma, tam kod rehberi ve yeni eğitim içeriği bu sürümde tamamlanmadı. 781 onaylı cevap korunur. Main değiştirilmez.
+
+## V0.2.5 — 2026-12-02
+- 29 anket ve 781 onaylı cevap korunuyor; karar arşivi değiştirilmedi.
+- Kullanıcıdan alınan 10 ÖSYM PDF'nin 98 sayfası işlendi. 2026/1 tam dönem arşivi: 141 ortaöğretim, 410 önlisans, 555 lisans, toplam 1106 program; 2083 kontenjan, 2082 yerleşen, 1 boş. Sonuç ve tercih kod kümeleri birebir eşleşti. Tüm 1106 kaydın kodları mevcut, kullanılan 207 farklı kod açıklanıyor. 1187 ayrı nitelik açıklaması ve öğrenim alanı kod eşlemeleri. 40 eski 2025/1 lisans kaydı korunuyor, o dönem için şartlar doğrulanmadı. Toplam 1146 kayıt.
+- Bağımsız ilk sütun kod sayımı, kota ve il/unvan denetimleri, tekillik, puan aralığı; boş kadro puanı null, filtre dışında. Nitelik metni ve özel koşul yönlendirmeleri dosyadan. İlçe/istihdam bilgisi, nitelik açıklaması araması. Kaynaklar ayrı ekranda.
+- 244/244 Node VM, 163/163 Chromium, 4/4 sentetik PDF kontrolü; toplam 411/411. Gerçek 10 dosya aktarımı ayrıca doğrulandı. Mock localStorage; Android, gerçek origin, performans ve sunucu testleri açık. Eğitim içeriği değişmedi.
+- Kaynak PDF'ler repoya konulmadı. Belge SHA256 ve sayfa sayımları manifestte. Tam dönem geçmiş verisi güncel ilan veya otomatik uygunluk değildir; özel koşul referansları için ek kılavuz gerekebilir.
+- Sonraki: tercih listesi, kadro karşılaştırma ve bölüm/alan bazlı filtreleme; 2025/1 tamamlama. Üretim yayını yok.

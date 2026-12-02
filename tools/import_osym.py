@@ -8,7 +8,7 @@ import pdfplumber
 def norm(x): return ' '.join((x or '').split())
 def score(x):
     x=norm(x)
-    if x in ('','-','—'): return None
+    if x in ('','-','--','—'): return None
     if not re.fullmatch(r'\d{1,3}[,.]\d{5}',x): raise ValueError('invalid score: '+x)
     n=Decimal(x.replace(',','.'))
     if not 0<n<=100: raise ValueError('score outside range')

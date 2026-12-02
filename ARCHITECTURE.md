@@ -56,3 +56,6 @@ career-data.js kaynaklı tarihî arşiv, career.js filtreler ve profil bazlı ye
 
 ## V0.2.4
 Yerel Python/pdfplumber PDF grid okuyucusu ayrı geliştirici aracı; doğrulama ve inceleme JSON'u. Otomatik yayın yok; ham PDF ile doğrulama zorunlu.
+
+## V0.2.5
+career-data.js sözlükler ve tarihî kaynaklar; career-rows, career-codes, career-areas modülleri ile çevrimdışı veri; career-archive.js birleştirir. Null puan boş kadro içindir. Alan eşleme veri olarak saklanır, uygunluk hesabı yapılmaz. 55 sıralı JS modülü.
