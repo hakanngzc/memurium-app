@@ -44,3 +44,6 @@ extension019.js eğitim verisi; lab-humanities.js çevrimdışı harita ve etkil
 
 ## V0.2.0
 map-asset.js hazır SVG'den adapte edilmiş 81 il geometrisi; map-view.js etkileşim; sources.js merkezi kaynakça ve MIT lisans metni. 22 sıralı JS modülü.
+
+## V0.2.1
+review.js ayrı tekrar durumu ve planı, lab-progress.js tekil profil görev kayıtları, extension021.js mutlak değer verisi. 25 sıralı JS modülü. İlk çözüm ve tekrar ayrı; cihaz tarihi ve yerel kayıt güvenilir sunucu mekanizması değildir.

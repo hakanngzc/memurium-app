@@ -1,5 +1,18 @@
 # Memurium — güncel durum
 
+## V0.2.1 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki açık karar korundu; karar dosyaları değiştirilmedi. Hazır Türkiye haritası, MIT lisansı ve merkezi Kaynaklar politikası korunur.
+- 25 JS modülü; 5 ders, 15 konu, 45 mikro ders ve çözümlü örnek, 90 normal özgün soru (30 kolay/30 orta/30 zor), 15 ayrı deneme sorusu, 45 hazır bilgi kartı. Yeni konu mutlak değer (OpenStax Prealgebra 2e, 3.1); 6 bağımsız cevap hesabı.
+- Yanlış soru defteri: normal test ve deneme yanlışları, ders filtresi, açıklamalı tekrar, eski yanlışların taşınması, yeni deneme yanlışlarının arşivlenmesi. Doğru tekrar aralıkları 1/3/7/14/30 gün; yanlışta bir gün ve seviye sıfır. Boşlar dahil değil. İlk çözüm kota/XP/başarı kayıtları değişmez. Tekrar aralıkları, cihaz tarihine bağlı yerel taslak; pedagojik kalibrasyon ve sunucu doğrulaması yok.
+- Yedi laboratuvarda 20 ayrı görev; doğru alıştırmalar veya iki keşif deneyinin kullanıcı onayı ile tamamlanma. Profil bazlı kayıt ve tekrar sayımını engelleme. İl keşifleri ve yarım oturum kaydedilmez. Laboratuvar sıfırlama regresyonu düzeltildi.
+- 206/206 Node VM ve 137/137 Chromium DOM/tıklama; toplam 343/343. localStorage taklit, fiziksel Android/gerçek origin/performans/erişilebilirlik/sunucu testleri açık. Tam müfredat, 120 soruluk deneme, atama/üyelik/ödeme/AI/APK açık. Üretim yayını yok.
+- Sıradaki hedef V0.2.2: ortak interaktif soru türleri ve içerik genişletme.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.2.0 — 2026-12-02
 
 - Kullanıcı talimatıyla harita ve kaynakça önceliklendirildi; 29 anket ve 781 onaylı cevap korunur.

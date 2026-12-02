@@ -1,7 +1,5 @@
-# Memurium V0.2.0
+# Memurium V0.2.1
 
-Geliştirme prototipi. `index.html` çevrimdışı tek dosya; `node build.cjs` ile 22 sıralı JS kaynak modülünden üretilir.
+Çevrimdışı geliştirme prototipi. `node build.cjs` bağımsız `index.html` üretir. 25 JS modülü, 5 ders, 15 konu, 90 normal soru + 15 deneme sorusu, 45 bilgi kartı, 7 laboratuvar. Yanlış soru defteri ve yerel aralıklı tekrar, profil bazlı laboratuvar tamamlanma kayıtları. Kaynaklar Profil altında; hazır harita MIT lisanslıdır (ASSET_LICENSES.md).
 
-Türkiye haritası: 81 il, il seçimi ve 1–3x yakınlaştırma; Ali Han Turkey-SVG-Map (MIT). Kaynaklar Profil altında. `ASSET_LICENSES.md`, `DESIGN_POLICY_V0.2.0.md`, `TEST_REPORT_V0.2.0.md`.
-
-Testler: `for f in tests/*.cjs; do node "$f" index.html; done`; Chromium ve Python Playwright ile `for f in tests/*.py; do python "$f" index.html; done`. Gerçek origin depolaması taklit edilir. Android APK, gerçek üyelik, ödeme ve tam müfredat henüz yok.
+Testler: `node tests/review.cjs index.html`, `python tests/review_browser.py index.html`; diğer betikler `tests/` içinde. Python testleri Playwright ve Chromium gerektirir; localStorage taklit edilir. Ayrıntı TEST_REPORT_V0.2.1.md. Üretim yayını ve gerçek servisler henüz yok.

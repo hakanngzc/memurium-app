@@ -1,0 +1,9 @@
+# V0.2.1 — test raporu
+
+- V0.2.0 kaynak HTML Git blob: f0c5778fe5108ef1ca7372d880c681e69e6a21c8.
+- 206/206 Node VM kontrolü (186 önceki, 20 yeni); yeni yanlış defteri, normal/deneme yanlış ayrımı, idempotent aktarım, 1/3/7/14/30 gün, tekrar kotası/XP ayrımı, profil izolasyonu, geçersiz kayıtlar, laboratuvar ilerlemesi, 6 bağımsız mutlak değer hesabı.
+- 137/137 Chromium/Playwright DOM/tıklama kontrolü (126 önceki, 11 yeni). Yeni test: eski yanlış aktarımı, filtre, cevap doğrulama, tekrar tarihi, kota, laboratuvar kaydı, koyu tema, 4 viewport, JS hatası. Laboratuvar sıfırlama regresyonu iki buton aynı satıra alınarak giderildi, ilgili testler tekrar geçti. Önceki tarayıcı betiklerinde genişleyen içerik sayıları güncellendi. Mock localStorage, gerçek origin/cihaz değil.
+- 343/343 toplam başarılı kontrol. `node build.cjs`; `node tests/review.cjs index.html`; `python tests/review_browser.py index.html`. Tüm `tests/*.cjs` ve `tests/*.py` çalıştırıldı. HTML bağımsız ve çevrimdışı.
+- 15 konu, 45 mikro ders ve örnek, 90 normal özgün soru (30/30/30), 15 ayrı deneme sorusu, 45 hazır kart, 7 laboratuvar. 6 yeni soru: mutlak değer, OpenStax Prealgebra 2e 3.1 kaynak referansı (merkezi Kaynaklar ekranı).
+- Yanlış defteri: ilk yanlış ve geçmişteki deneme yanlışları; eski deneme geçmişi son 20 sonuçla sınırlı, sonraki yanlışlar ayrı kayıtta korunur. Boşlar dahil değil. Doğru tekrarlar 1/3/7/14/30 gün, yanlış tekrar 1 gün ve seviye sıfır. Günler cihaz tarihine bağlı, yöntem geçici ve pedagojik kalibrasyon yok. Tekrarlar ilk çözüm XP/kota istatistiğini değiştirmez. Laboratuvar: doğru görevler ve kullanıcı onaylı iki keşif deneyi, 7 araçta 20 tekil görev; sayfa ziyareti tek başına tamamlanma değildir. İl keşifleri kaydedilmez; laboratuvar oturumu değil görev tamamlanması saklanır.
+- Android APK, gerçek origin depolaması, cihaz/sunucu, kapsamlı erişilebilirlik ve performans testleri yapılmadı. Yeni hazır asset eklenmedi; MIT harita korundu.
