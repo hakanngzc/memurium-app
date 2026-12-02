@@ -1,3 +1,10 @@
+## V0.4.2 — 2026-12-02
+
+- 62 konu, 186 mikro ders/kart, 372 klasik + 12 interaktif + 119 deneme = 503 soru. 9 yeni konu, 54 klasik ve 36 ayrı deneme sorusu. 15 mini/branş denemesi. Yeni denemeler 8/8/12/8 soruludur; süreler 12/12/18/12 dakika (editoryal seçim).
+- Yeni İş ve havuz atölyesi: altı puanlanabilir görev, ilk deneme geri bildirimi ve profil bazlı tekil tamamlama kaydı. Banka sayısına eklenmez; 8 laboratuvar, toplam 30 görev.
+- Önceki 11 Türkçe konu referansı açık tutuldu; 20 yeni dil bilgisi sorusu da uzman denetimi bekler. Konu kaynakları MEB; anayasa AYM m.75–89, 101, 104, 116. 13 kapsam başlığı kısmi. 2.497 gerçek kadro korunur.
+- JavaScript sahte DOM/depolama ile çalıştırıldı; soru kimliği, seçenek, kaynak, kapsam, deneme netleri ve laboratuvar tekrar/yanlış/başarı kontrolü geçti. Gerçek Chromium, Android ve APK testi yok.
+
 ## V0.4.1 — 2026-12-02
 
 - 53 konu, 159 mikro ders/kart, 318 klasik + 12 interaktif + 83 deneme = 413 soru. 7 yeni konu, 42 klasik ve 20 ayrı deneme sorusu. 11 mini deneme; yeni Türkçe 14 dakika ve matematik 16 dakika (editoryal süre seçimi).

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.4.1</title>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.4.2</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#123f48;font:16px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de8c39;outline-offset:2px}#app{max-width:640px;min-height:100dvh;margin:auto;background:#fffcf5;padding:24px 22px 32px}h1{font-size:30px;letter-spacing:-1.1px;margin:12px 0}h2{font-size:20px;margin:12px 0}p{line-height:1.55;color:#567178}small{color:#567178}button,.choice{border:1px solid #dce8e4;border-radius:16px;background:white;color:#123f48;min-height:48px;padding:12px 16px;font-weight:650}button.primary{background:#087e79;color:white;border:0;box-shadow:0 4px 0 #075e5b}.wide{width:100%;margin:8px 0}.plain{background:transparent;border:0;box-shadow:none;color:#08716d}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:10px}.card{background:white;border:1px solid #e4e9e2;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #123f4809}.hero{background:#e1f3eb;border-radius:26px;text-align:center;padding:18px}.fox{width:126px;height:144px;display:inline-block;vertical-align:middle}.hero .fox{width:186px;height:202px;animation:bow .8s ease both}.tiny .fox{width:60px;height:70px}.bubble{background:white;border-radius:18px;padding:13px;margin:12px 0;text-align:left}.track{height:6px;background:#dfebe5;border-radius:9px;overflow:hidden}.track i{display:block;background:#159b8b;height:100%;transition:width .3s}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:block;text-align:left;width:100%}.choice[aria-pressed=true]{background:#d9f2e9;border:2px solid #09867c}label{display:block;margin:12px 0 5px;font-weight:600}input:not([type=checkbox]):not([type=range]),select{width:100%;padding:13px;border:1px solid #cbded8;border-radius:13px;background:#fff;color:#123f48}input[type=checkbox]{accent-color:#087e79;width:18px;height:18px}input[type=range]{width:100%;accent-color:#087e79}.muted{color:#567178;font-size:13px}.error{color:#a62b27;min-height:20px;font-size:14px}.nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#fffcf5;padding:10px 0 max(10px,env(safe-area-inset-bottom));border-top:1px solid #e3e9e2}.nav button{padding:5px 1px;border:0;background:none;font-size:11px}.nav b{display:block;font-size:20px}.nav [aria-current=page]{color:#087e79;background:#e0f1e9}.route{border-left:3px solid #abd9cc;padding-left:16px}.route p{margin:6px 0}.week{display:flex;justify-content:space-between;text-align:center}.week i{display:block;width:23px;height:23px;background:#e1ebe5;border-radius:7px;margin:5px auto}.splash{position:fixed;inset:0;background:radial-gradient(circle at 70% 25%,#269e99,transparent 45%),linear-gradient(145deg,#103e4c,#087d80);color:white;display:grid;place-content:center;text-align:center;overflow:hidden;z-index:5}.stage{position:relative;width:min(90vw,350px);height:218px;display:flex;align-items:center;justify-content:center}.stage .fox{position:absolute;left:0;top:0;animation:walk 3s ease both}.stage strong{position:absolute;top:145px;left:0;width:100%;font-size:37px;letter-spacing:-2px;animation:word 3s ease both}.splash p{color:#fff;animation:appear 3.4s both}.dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:white;margin:4px;animation:pulse .9s infinite alternate}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}.door:before,.door:after{content:'';position:absolute;top:0;bottom:0;width:50%;background:#104e57;animation:open .5s forwards}.door:before{left:0;transform-origin:left}.door:after{right:0;transform-origin:right}@keyframes open{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes walk{0%{transform:translateX(-180px) rotate(-7deg)}25%{transform:translateX(25px) rotate(7deg)}48%{transform:translateX(47px) rotate(15deg)}70%{transform:translateX(73px) scaleX(-1) rotate(-12deg)}100%{transform:translateX(108px) rotate(0)}}@keyframes word{0%{opacity:0;transform:translateX(75px)}25%{opacity:1;transform:translateX(75px)}100%{opacity:1;transform:translateX(0)}}@keyframes appear{0%,75%{opacity:0}100%{opacity:1}}@keyframes pulse{to{opacity:.25;transform:translateY(-5px)}}@keyframes bow{from{transform:rotate(8deg)}to{transform:rotate(0)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}@media(min-width:700px){#app{border-inline:1px solid #e2e8e0}} 
 
@@ -5114,6 +5114,2010 @@ const questions041=[
 educationContent.topics.push(...topics041);questionBank.push(...questions041);
 const diagrams041={"yavuz":[["1514","Çaldıran"],["1516","Mercidabık"],["1517","Ridaniye"]],"kanuni":[["1521","Belgrad"],["1522","Rodos"],["1526","Mohaç"],["1529","I. Viyana"]],"landforms":[["Bafra","Kızılırmak"],["Çarşamba","Yeşilırmak"],["Çukurova","Seyhan + Ceyhan"]],"sentenceMeaning":[["Sebep","Olayı doğuran durum"],["Amaç","Hedeflenen durum"],["Koşul","Gerekli şart"]],"verbalLogic":[["✓","Kesin bilgi"],["×","Yasak"],["?","Olası bilgi"]],"sets":[["A ∩ B","Ortak elemanlar"],["A ∪ B","Tüm farklı elemanlar"],["A \\ B","Yalnız A’da olanlar"]],"radicals":[["√72","√(36 × 2)"],["√36","6"],["Sonuç","6√2"]]};
 function lessonVisual041(id,step){const t=topics041.find(x=>x.id===id);if(!t)return lessonVisual033(id,step);const m=t.sections[step];const d=diagrams041[id];const venn=id==='sets'?'<svg viewBox="0 0 300 140" role="img" aria-label="A ve B kümelerinin ortak elemanı 3"><rect width="300" height="140" rx="12" fill="#eaf5f4"/><circle cx="111" cy="70" r="52" fill="#a1dcd4"/><circle cx="189" cy="70" r="52" fill="#b4c9ed" fill-opacity=".8"/><g fill="#15374c" font-size="17" text-anchor="middle"><text x="90" y="54">A</text><text x="210" y="54">B</text><text x="90" y="90">1, 2</text><text x="150" y="85">3</text><text x="210" y="90">4</text></g></svg>':'';return '<figure class="card lesson-visual study041"><figcaption>Görsel özet</figcaption>'+venn+'<div class="visual-flow">'+d.map(([k,v])=>'<b>'+esc(k)+'</b><span>'+esc(v)+'</span>').join('')+'</div><details class="recall041"><summary>Kendini dene: '+esc(m.example)+'</summary><ol>'+m.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol><p>'+esc(m.rule)+'</p></details></figure>'}
+// MODULE: extension042.js
+// V0.4.2 · Original lessons and practice.
+const refs042={
+  "reforms": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "MEB · Siyasi inkılaplar"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "MEB · İnkılaplar tablosu"
+    ]
+  ],
+  "principles": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "MEB · İlkeler ve inkılaplar"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html",
+      "MEB · Atatürk ilkeleri"
+    ]
+  ],
+  "parliament": [
+    [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "AYM · Anayasa m. 75–77, 87–89"
+    ]
+  ],
+  "president": [
+    [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "AYM · Anayasa m. 101, 104, 116"
+    ]
+  ],
+  "age": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "MEB · Yaş problemleri"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html",
+      "MEB · Yaş denklemleri"
+    ]
+  ],
+  "work": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "MEB · İşçi problemleri"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html",
+      "MEB · Birlikte iş"
+    ]
+  ],
+  "mixture": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html",
+      "MEB · Karışım problemleri"
+    ]
+  ],
+  "verbals": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "MEB · Fiilimsiler"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html",
+      "MEB · Fiil ve fiilimsi ayrımı"
+    ]
+  ],
+  "verbTense": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "MEB · Çekimli fiil örnekleri"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101",
+      "MEB · Fiilde kip"
+    ]
+  ]
+};
+const topics042=[
+  {
+    "id": "reforms",
+    "subject": "Tarih",
+    "unit": "İnkılap tarihi",
+    "title": "Siyasi ve eğitim inkılapları",
+    "summary": "Saltanat, Cumhuriyet, halifelik ve eğitim.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+    "sourceName": "MEB · Siyasi inkılaplar",
+    "sections": [
+      {
+        "title": "Saltanatın kaldırılması",
+        "text": "Lozan görüşmelerine iki ayrı yönetimin davet edilmesi temsil sorununu belirginleştirdi. TBMM 1 Kasım 1922’de saltanatı kaldırdı. Bu adım, yönetimdeki ikiliğin giderilmesini sağladı.",
+        "rule": "1 Kasım 1922: saltanat",
+        "example": "Saltanatın kaldırılması hangi sorunu çözdü?",
+        "steps": [
+          "İki yönetimi belirle.",
+          "Temsil sorununu düşün.",
+          "Siyasi ikiliğin giderilmesi."
+        ],
+        "pitfall": "Saltanat ve halifeliğin aynı tarihte kaldırıldığını sanma."
+      },
+      {
+        "title": "Cumhuriyet ve halifelik",
+        "text": "Cumhuriyet 29 Ekim 1923’te ilan edildi. 3 Mart 1924’te halifelik kaldırıldı ve Tevhid-i Tedrisat Kanunu kabul edildi. Siyasi düzen ile eğitim düzenindeki değişiklikler farklı amaçlar taşır.",
+        "rule": "1922 → 1923 → 1924",
+        "example": "Cumhuriyet ile halifeliğin kaldırılmasını sırala.",
+        "steps": [
+          "1923’ü yaz.",
+          "1924’ü yaz.",
+          "Önce Cumhuriyet."
+        ],
+        "pitfall": "Yönetim biçimini eğitim birliğiyle karıştırma."
+      },
+      {
+        "title": "Eğitim ve kültür",
+        "text": "Tevhid-i Tedrisat eğitimin birleştirilmesine yöneliktir. 1928’de yeni Türk harfleri kabul edildi. Türk Dil Kurumu ve Türk Tarih Kurumu dil ve tarih araştırmalarına katkı amacı taşır.",
+        "rule": "Eğitim birliği: Tevhid-i Tedrisat",
+        "example": "Eğitim birliğini sağlayan kanunu belirle.",
+        "steps": [
+          "Sorunun alanını bul.",
+          "Eğitimin birleştirilmesini düşün.",
+          "Tevhid-i Tedrisat."
+        ],
+        "pitfall": "Harf inkılabı ile eğitim birliğini aynı kanun sanma."
+      }
+    ]
+  },
+  {
+    "id": "principles",
+    "subject": "Tarih",
+    "unit": "İnkılap tarihi",
+    "title": "Atatürk ilkeleri",
+    "summary": "Altı ilkenin anlamı ve uygulama ilişkileri.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+    "sourceName": "MEB · İlkeler ve inkılaplar",
+    "sections": [
+      {
+        "title": "Cumhuriyetçilik ve milliyetçilik",
+        "text": "Cumhuriyetçilik millet egemenliğini esas alır. Milliyetçilik bağımsızlık, millî birlik ve ortak aidiyetle ilişkilidir. Bir inkılap birden fazla ilkeyle bağlantılı olabilir.",
+        "rule": "Yönetimde millet → Cumhuriyetçilik",
+        "example": "Halkın yönetimde söz sahibi olması hangi ilkeyi öne çıkarır?",
+        "steps": [
+          "Yönetim alanını belirle.",
+          "Egemenliğin kaynağını düşün.",
+          "Cumhuriyetçilik."
+        ],
+        "pitfall": "İlkeleri birbirini dışlayan etiketler sanma."
+      },
+      {
+        "title": "Halkçılık ve devletçilik",
+        "text": "Halkçılık, toplumsal ayrıcalıkların reddi ve eşitlik düşüncesiyle ilişkilidir. Devletçilik ekonomik gelişmede kamu girişimlerinin rolünü vurgular; özel girişimin tümden kaldırılması anlamına gelmez.",
+        "rule": "Halkçılık: eşitlik; devletçilik: ekonomik rol",
+        "example": "Kamu öncülüğünde sanayi yatırımı hangi ilkeyle ilişkilidir?",
+        "steps": [
+          "Ekonomi alanını belirle.",
+          "Kamu girişimini fark et.",
+          "Devletçilik."
+        ],
+        "pitfall": "Devletçiliği özel girişim yasağı olarak yorumlama."
+      },
+      {
+        "title": "Laiklik ve inkılapçılık",
+        "text": "Laiklik devlet ve hukuk düzeninin dinî kurallardan bağımsızlığı ile din ve vicdan özgürlüğünü gözetir. İnkılapçılık çağdaşlaşma doğrultusunda yenilikleri sürdürmeyi ifade eder.",
+        "rule": "Laiklik: hukuk düzeni; inkılapçılık: yenilenme",
+        "example": "Yeniliklerin sürdürülmesi hangi ilkeyle ilişkilidir?",
+        "steps": [
+          "Süreklilik ifadesine bak.",
+          "Çağdaşlaşma hedefini belirle.",
+          "İnkılapçılık."
+        ],
+        "pitfall": "Laikliği inanç özgürlüğünün reddi olarak düşünme."
+      }
+    ]
+  },
+  {
+    "id": "parliament",
+    "subject": "Vatandaşlık",
+    "unit": "Anayasa",
+    "title": "TBMM ve yasama",
+    "summary": "Üye sayısı, seçilme yeterliliği ve kanunlar.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "sourceName": "AYM · Anayasa m. 75–77, 87–89",
+    "sections": [
+      {
+        "title": "Meclisin kuruluşu",
+        "text": "Anayasanın 75. maddesine göre TBMM 600 milletvekilinden oluşur. Milletvekilleri genel oyla seçilir. 77. madde uyarınca TBMM ve Cumhurbaşkanlığı seçimleri olağan durumda aynı gün, beş yılda bir yapılır.",
+        "rule": "m.75: 600; m.77: 5 yıl",
+        "example": "Meclisin üye tam sayısı nedir?",
+        "steps": [
+          "Madde 75’i belirle.",
+          "Kuruluş hükmünü hatırla.",
+          "600."
+        ],
+        "pitfall": "Geçmişteki üye sayılarını güncel hükümle karıştırma."
+      },
+      {
+        "title": "Seçilme yeterliliği",
+        "text": "76. maddede milletvekilliği için 18 yaşın doldurulması öngörülür. Türk vatandaşlığı ve maddede sayılan diğer koşullar da aranır. Yaş tek başına yeterli değildir.",
+        "rule": "m.76: 18 yaş ve diğer koşullar",
+        "example": "18 yaşını doldurmak tek başına yeterli mi?",
+        "steps": [
+          "Yaş koşulunu belirle.",
+          "Diğer engelleri hatırla.",
+          "Hayır."
+        ],
+        "pitfall": "Yaş şartını tüm yeterlilik koşulları yerine koyma."
+      },
+      {
+        "title": "Yasama görevleri",
+        "text": "87. madde TBMM’ye kanun kabul etme, değiştirme ve kaldırma, bütçe ve kesin hesap kanun tekliflerini görüşüp kabul etme gibi görevler verir. Kanun teklif etmeye milletvekilleri yetkilidir (m.88); yayımlama süreci m.89’da düzenlenir.",
+        "rule": "m.87–89: kanun süreci",
+        "example": "Kanun teklif etmeye kim yetkilidir?",
+        "steps": [
+          "Teklifi kabulden ayır.",
+          "88. maddeye bak.",
+          "Milletvekilleri."
+        ],
+        "pitfall": "Cumhurbaşkanının yayımlama yetkisini kanun teklif yetkisiyle karıştırma."
+      }
+    ]
+  },
+  {
+    "id": "president",
+    "subject": "Vatandaşlık",
+    "unit": "Anayasa",
+    "title": "Cumhurbaşkanlığı ve yürütme",
+    "summary": "Adaylık, görevler ve kararname sınırları.",
+    "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+    "sourceName": "AYM · Anayasa m. 101, 104, 116",
+    "sections": [
+      {
+        "title": "Adaylık ve seçim",
+        "text": "101. madde Cumhurbaşkanlığı için 40 yaşın doldurulmasını, yükseköğrenim görmeyi, milletvekili seçilme yeterliliğini ve Türk vatandaşlığını arar. Cumhurbaşkanı halk tarafından seçilir.",
+        "rule": "m.101: 40 yaş, yükseköğrenim",
+        "example": "Cumhurbaşkanı adayının asgari yaş koşulu?",
+        "steps": [
+          "İlgili maddeyi belirle.",
+          "Milletvekilliği yaşından ayır.",
+          "40."
+        ],
+        "pitfall": "18 yaş şartını Cumhurbaşkanlığına aktarma."
+      },
+      {
+        "title": "Görev süresi ve görevler",
+        "text": "Olağan görev süresi beş yıldır. 101. maddenin genel kuralı en fazla iki seçimdir; 116. maddede ikinci dönemde Meclisin seçimleri yenilemesi halinde istisna vardır. 104. madde yürütme görevlerini düzenler.",
+        "rule": "5 yıl; genel kural iki defa",
+        "example": "Genel görev süresi kaç yıldır?",
+        "steps": [
+          "101. maddeyi belirle.",
+          "Süreyi dönem sayısından ayır.",
+          "5 yıl."
+        ],
+        "pitfall": "İki dönem kuralını istisnasız diye ezberleme."
+      },
+      {
+        "title": "Kararnameler",
+        "text": "104. madde Cumhurbaşkanlığı kararnamelerini yürütme alanıyla sınırlar. Anayasada yalnız kanunla düzenleneceği belirtilen veya kanunda açıkça düzenlenmiş konularda kararname çıkarılamaz. Çatışmada kanun uygulanır.",
+        "rule": "Kanunla çatışma → kanun",
+        "example": "Kanun ile kararname farklı hükümler taşıyorsa hangisi uygulanır?",
+        "steps": [
+          "İki normu belirle.",
+          "104. maddedeki kuralı uygula.",
+          "Kanun."
+        ],
+        "pitfall": "Kararnameyi kanundan üstün sayma."
+      }
+    ]
+  },
+  {
+    "id": "age",
+    "subject": "Matematik",
+    "unit": "Problemler",
+    "title": "Yaş problemleri",
+    "summary": "Yaş farkı, toplam ve denklem.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+    "sourceName": "MEB · Yaş problemleri",
+    "sections": [
+      {
+        "title": "Yaş farkı",
+        "text": "İki kişinin yaşı aynı süre kadar artar veya azalır. Bu nedenle aralarındaki yaş farkı sabittir. Yaş oranı ise zamanla değişebilir.",
+        "rule": "(x+t)−(y+t)=x−y",
+        "example": "26 ve 14 yaşındaki kişilerin 7 yıl sonraki farkı?",
+        "steps": [
+          "26−14=12.",
+          "İkisine de 7 ekle.",
+          "Fark 12 kalır."
+        ],
+        "pitfall": "Yaş oranını da sabit kabul etme."
+      },
+      {
+        "title": "Yaş toplamı",
+        "text": "n kişinin yaşları t yıl sonra toplam n×t kadar artar. Geçmiş zaman sorularında her kişinin yaşından aynı süre çıkarılır.",
+        "rule": "Toplam yeni = toplam eski + n×t",
+        "example": "Üç kişinin yaş toplamı 50. 4 yıl sonra?",
+        "steps": [
+          "3×4=12.",
+          "50+12.",
+          "62."
+        ],
+        "pitfall": "Toplama yalnız bir kişinin artışını ekleme."
+      },
+      {
+        "title": "Oran ve denklem",
+        "text": "Yaş ilişkilerini değişkenle göster. Bir kişinin bugünkü yaşı x ise t yıl sonra x+t olur. Gelecekteki oranı kurarken her iki yaşı da güncelle.",
+        "rule": "x+t = k(y+t)",
+        "example": "Baba 40, çocuk 10. Kaç yıl sonra baba yaşın iki katıdır?",
+        "steps": [
+          "40+t=2(10+t).",
+          "40+t=20+2t.",
+          "t=20."
+        ],
+        "pitfall": "Sadece bir yaşa t ekleme."
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "subject": "Matematik",
+    "unit": "Problemler",
+    "title": "İşçi ve havuz problemleri",
+    "summary": "Birim zamanda iş ve birlikte çalışma.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+    "sourceName": "MEB · İşçi problemleri",
+    "sections": [
+      {
+        "title": "Birim iş",
+        "text": "Bir işin tamamını a saatte bitiren sabit hızlı çalışanın bir saatte yaptığı iş 1/a kadardır. t saatte t/a iş yapar.",
+        "rule": "Hız = 1/a",
+        "example": "12 saatte biten işin 3 saatteki kısmı?",
+        "steps": [
+          "Saatlik pay 1/12.",
+          "3×1/12.",
+          "1/4."
+        ],
+        "pitfall": "Süre ile iş hızını doğrudan toplama."
+      },
+      {
+        "title": "Birlikte çalışma",
+        "text": "İki çalışan aynı işi birlikte ve sabit hızla yapıyorsa hızları toplanır. Toplam iş 1 alınarak süre bulunur.",
+        "rule": "1/T = 1/a+1/b",
+        "example": "6 ve 3 saatte bitirenler birlikte kaç saatte bitirir?",
+        "steps": [
+          "1/6+1/3=1/2.",
+          "T=1/(1/2).",
+          "2 saat."
+        ],
+        "pitfall": "6 ve 3’ün ortalamasını alma."
+      },
+      {
+        "title": "Doldurma ve boşaltma",
+        "text": "Havuzu dolduran musluğun hızı pozitif, boşaltanın hızı negatiftir. Net hız farkla hesaplanır; net hız pozitifse boş havuz dolabilir.",
+        "rule": "Net hız = giriş−çıkış",
+        "example": "Giriş 4, çıkış 12 saatte iş yapıyor. Boş havuz kaç saatte dolar?",
+        "steps": [
+          "1/4−1/12=1/6.",
+          "1 birimlik iş.",
+          "6 saat."
+        ],
+        "pitfall": "Boşaltma hızını ekleme."
+      }
+    ]
+  },
+  {
+    "id": "mixture",
+    "subject": "Matematik",
+    "unit": "Problemler",
+    "title": "Karışım problemleri",
+    "summary": "Saf madde, yüzde ve denge.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html",
+    "sourceName": "MEB · Karışım problemleri",
+    "sections": [
+      {
+        "title": "Saf madde",
+        "text": "Karışım miktarı ile derişim yüzdesinin çarpımı saf madde miktarını verir. Kütle üzerinden hesap yaparken tüm miktarları aynı birimde tut.",
+        "rule": "Saf madde = miktar×yüzde/100",
+        "example": "80 g %25 tuzlu karışımda kaç gram tuz vardır?",
+        "steps": [
+          "%25=0,25.",
+          "80×0,25.",
+          "20 g."
+        ],
+        "pitfall": "Yüzdeyi gramla karıştırma."
+      },
+      {
+        "title": "İki karışım",
+        "text": "İki karışım birleştirildiğinde saf madde kütleleri ve toplam kütle ayrı ayrı toplanır. Yeni derişim, toplam saf madde/toplam kütledir.",
+        "rule": "Yeni % = 100×saf/toplam",
+        "example": "100 g %10 ve 100 g %30 karışım birleşirse?",
+        "steps": [
+          "10+30=40 g.",
+          "Toplam 200 g.",
+          "%20."
+        ],
+        "pitfall": "Miktarlar farklıysa basit yüzde ortalaması alma."
+      },
+      {
+        "title": "Su ekleme ve buharlaşma",
+        "text": "Saf su eklemek çözünen madde miktarını değiştirmez; toplam kütleyi artırır. Yalnız su buharlaşırsa çözünen miktar sabit kalır, oran artar.",
+        "rule": "Saf madde sabitse oran değişir.",
+        "example": "100 g %20 karışıma 100 g su eklenirse?",
+        "steps": [
+          "Tuz 20 g.",
+          "Toplam 200 g.",
+          "%10."
+        ],
+        "pitfall": "Su eklenince tuz miktarını da artırma."
+      }
+    ]
+  },
+  {
+    "id": "verbals",
+    "subject": "Türkçe",
+    "unit": "Dil bilgisi",
+    "title": "Fiilimsiler",
+    "summary": "İsim-fiil, sıfat-fiil ve zarf-fiil.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+    "sourceName": "MEB · Fiilimsiler",
+    "sections": [
+      {
+        "title": "İsim-fiil",
+        "text": "Fiilden türeyip cümlede isim görevi yapan fiilimsiler -ma, -mak, -ış gibi eklerle kurulabilir. Ek benzerliği tek başına yeterli değildir; sözcüğün işlevi önemlidir.",
+        "rule": "İsim-fiil: eylem adı",
+        "example": "'Yürümek sağlıklıdır.' fiilimsi hangisi?",
+        "steps": [
+          "Fiil kökünü bul.",
+          "-mek ekine bak.",
+          "Yürümek."
+        ],
+        "pitfall": "Olumsuzluk ekini isim-fiil eki sanma."
+      },
+      {
+        "title": "Sıfat-fiil",
+        "text": "Fiilden türeyen ve bir ismi niteleyebilen sözcükler sıfat-fiil olabilir. -an, -ası, -maz, -ar, -dik, -ecek, -miş gibi ekler görevlerine göre değerlendirilir.",
+        "rule": "Sıfat-fiil: ismi niteler",
+        "example": "'Gelen misafir oturdu.' sıfat-fiil?",
+        "steps": [
+          "Misafiri niteleyen sözcüğü bul.",
+          "Gel- kökünü belirle.",
+          "Gelen."
+        ],
+        "pitfall": "Her -ecek ekini sıfat-fiil sayma."
+      },
+      {
+        "title": "Zarf-fiil",
+        "text": "Fiilden türeyip eylemin zamanını veya yapılış biçimini belirten sözcükler zarf-fiildir. -erek, -ince, -ip gibi ekler sık kullanılır.",
+        "rule": "Zarf-fiil: eylemi belirtir",
+        "example": "'Gülerek anlattı.' fiilimsi?",
+        "steps": [
+          "Anlatmanın nasıl olduğunu sor.",
+          "Gülerek cevabını bul.",
+          "Zarf-fiil."
+        ],
+        "pitfall": "Çekimli fiil ile zarf-fiili karıştırma."
+      }
+    ]
+  },
+  {
+    "id": "verbTense",
+    "subject": "Türkçe",
+    "unit": "Dil bilgisi",
+    "title": "Fiilde kip ve kişi",
+    "summary": "Haber kipleri, dilek kipleri ve çekim.",
+    "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+    "sourceName": "MEB · Çekimli fiil örnekleri",
+    "sections": [
+      {
+        "title": "Haber kipleri",
+        "text": "Haber kipleri eylemi zaman bakımından bildirir. Örnekler: geldi, gelmiş, geliyor, gelecek, gelir. Kip belirlenirken çekimli fiilin yapısı dikkate alınır.",
+        "rule": "-di, -miş, -yor, -ecek, -r",
+        "example": "'Yazıyorum.' hangi haber kipidir?",
+        "steps": [
+          "Yaz- kökünü bul.",
+          "-yor ekini ayır.",
+          "Şimdiki zaman."
+        ],
+        "pitfall": "Gelecek zaman ekini şimdiki zamanla karıştırma."
+      },
+      {
+        "title": "Dilek kipleri",
+        "text": "Dilek kipleri gereklilik, şart, istek ve emir anlamı taşır. Örneğin gitmeli gereklilik, gitse şart, gideyim istek, git emir kipidir.",
+        "rule": "-meli, -se, -e, emir",
+        "example": "'Dinlenmeliyiz.' kip nedir?",
+        "steps": [
+          "Dinlen- kökünü bul.",
+          "-meli ekini belirle.",
+          "Gereklilik."
+        ],
+        "pitfall": "Her dilek kipine zaman adı verme."
+      },
+      {
+        "title": "Kişi ekleri",
+        "text": "Çekimli fiilde kişi, eylemin kime ait olduğunu gösterir. Kip ve kişi ayrı değerlendirilir. 'Okuduk' sözcüğünde -du geçmiş zaman, -k birinci çoğul kişidir.",
+        "rule": "Kip + kişi ayrı incelenir.",
+        "example": "'Geleceksiniz.' kişi nedir?",
+        "steps": [
+          "Gel- kökünü ayır.",
+          "-ecek kipi, -siniz kişiyi gösterir.",
+          "İkinci çoğul kişi."
+        ],
+        "pitfall": "Kişi ekini kip eki sanma."
+      }
+    ]
+  }
+];
+const questions042=[
+  {
+    "id": "q042001",
+    "topic": "reforms",
+    "prompt": "Saltanat hangi tarihte kaldırıldı?",
+    "options": [
+      "1 Kasım 1922",
+      "29 Ekim 1923",
+      "3 Mart 1924",
+      "23 Nisan 1920",
+      "24 Temmuz 1923"
+    ],
+    "answer": 0,
+    "solution": "Saltanat 1 Kasım 1922’de kaldırıldı.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "Saltanat 1 Kasım 1922’de kaldırıldı.",
+      "Saltanat 1 Kasım 1922’de kaldırıldı.",
+      "Saltanat 1 Kasım 1922’de kaldırıldı.",
+      "Saltanat 1 Kasım 1922’de kaldırıldı."
+    ]
+  },
+  {
+    "id": "q042002",
+    "topic": "reforms",
+    "prompt": "Lozan öncesinde yönetimdeki ikiliğe son veren düzenleme hangisidir?",
+    "options": [
+      "Harf inkılabı",
+      "Saltanatın kaldırılması",
+      "Soyadı Kanunu",
+      "Aşarın kaldırılması",
+      "Kabotaj Kanunu"
+    ],
+    "answer": 1,
+    "solution": "İstanbul ve Ankara yönetimlerinin temsil ikiliği giderildi.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "İstanbul ve Ankara yönetimlerinin temsil ikiliği giderildi.",
+      "",
+      "İstanbul ve Ankara yönetimlerinin temsil ikiliği giderildi.",
+      "İstanbul ve Ankara yönetimlerinin temsil ikiliği giderildi.",
+      "İstanbul ve Ankara yönetimlerinin temsil ikiliği giderildi."
+    ]
+  },
+  {
+    "id": "q042003",
+    "topic": "reforms",
+    "prompt": "Cumhuriyet hangi tarihte ilan edildi?",
+    "options": [
+      "1 Kasım 1922",
+      "3 Mart 1924",
+      "29 Ekim 1923",
+      "23 Nisan 1920",
+      "19 Mayıs 1919"
+    ],
+    "answer": 2,
+    "solution": "Cumhuriyetin ilan tarihi 29 Ekim 1923’tür.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Cumhuriyetin ilan tarihi 29 Ekim 1923’tür.",
+      "Cumhuriyetin ilan tarihi 29 Ekim 1923’tür.",
+      "",
+      "Cumhuriyetin ilan tarihi 29 Ekim 1923’tür.",
+      "Cumhuriyetin ilan tarihi 29 Ekim 1923’tür."
+    ]
+  },
+  {
+    "id": "q042004",
+    "topic": "reforms",
+    "prompt": "Eğitim birliği hangi düzenlemeyle sağlandı?",
+    "options": [
+      "Kabotaj Kanunu",
+      "Soyadı Kanunu",
+      "Türk Medeni Kanunu",
+      "Tevhid-i Tedrisat Kanunu",
+      "Takrir-i Sükûn Kanunu"
+    ],
+    "answer": 3,
+    "solution": "Tevhid-i Tedrisat eğitim kurumlarının birleştirilmesine yöneliktir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Tevhid-i Tedrisat eğitim kurumlarının birleştirilmesine yöneliktir.",
+      "Tevhid-i Tedrisat eğitim kurumlarının birleştirilmesine yöneliktir.",
+      "Tevhid-i Tedrisat eğitim kurumlarının birleştirilmesine yöneliktir.",
+      "",
+      "Tevhid-i Tedrisat eğitim kurumlarının birleştirilmesine yöneliktir."
+    ]
+  },
+  {
+    "id": "q042005",
+    "topic": "reforms",
+    "prompt": "Hangisi doğru tarih sırasıdır?",
+    "options": [
+      "Cumhuriyet – saltanat – halifelik",
+      "Halifelik – saltanat – Cumhuriyet",
+      "Halifelik – Cumhuriyet – saltanat",
+      "Saltanat – halifelik – Cumhuriyet",
+      "Saltanatın kaldırılması – Cumhuriyetin ilanı – halifeliğin kaldırılması"
+    ],
+    "answer": 4,
+    "solution": "1922, 1923, 1924 sırası.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "1922, 1923, 1924 sırası.",
+      "1922, 1923, 1924 sırası.",
+      "1922, 1923, 1924 sırası.",
+      "1922, 1923, 1924 sırası.",
+      ""
+    ]
+  },
+  {
+    "id": "q042006",
+    "topic": "reforms",
+    "prompt": "Harf inkılabı ve Türk Dil Kurumunun çalışmaları ağırlıklı olarak hangi alanla ilgilidir?",
+    "options": [
+      "Eğitim ve kültür",
+      "Askerî teşkilat",
+      "Maden işletmeciliği",
+      "Ulaşım",
+      "Sağlık"
+    ],
+    "answer": 0,
+    "solution": "İki gelişme dil ve kültür alanını ilgilendirir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "İki gelişme dil ve kültür alanını ilgilendirir.",
+      "İki gelişme dil ve kültür alanını ilgilendirir.",
+      "İki gelişme dil ve kültür alanını ilgilendirir.",
+      "İki gelişme dil ve kültür alanını ilgilendirir."
+    ]
+  },
+  {
+    "id": "q042007",
+    "topic": "principles",
+    "prompt": "Millet egemenliğini yönetimin temeli sayan ilke hangisidir?",
+    "options": [
+      "Devletçilik",
+      "Cumhuriyetçilik",
+      "Laiklik",
+      "İnkılapçılık",
+      "Halkçılık"
+    ],
+    "answer": 1,
+    "solution": "Cumhuriyetçilik yönetimde millet egemenliğini esas alır.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Cumhuriyetçilik yönetimde millet egemenliğini esas alır.",
+      "",
+      "Cumhuriyetçilik yönetimde millet egemenliğini esas alır.",
+      "Cumhuriyetçilik yönetimde millet egemenliğini esas alır.",
+      "Cumhuriyetçilik yönetimde millet egemenliğini esas alır."
+    ]
+  },
+  {
+    "id": "q042008",
+    "topic": "principles",
+    "prompt": "Ekonomik gelişmede kamu yatırımlarına yer veren ilke hangisidir?",
+    "options": [
+      "Laiklik",
+      "Cumhuriyetçilik",
+      "Devletçilik",
+      "Milliyetçilik",
+      "İnkılapçılık"
+    ],
+    "answer": 2,
+    "solution": "Devletçilik ekonomide kamu girişiminin rolünü vurgular.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Devletçilik ekonomide kamu girişiminin rolünü vurgular.",
+      "Devletçilik ekonomide kamu girişiminin rolünü vurgular.",
+      "",
+      "Devletçilik ekonomide kamu girişiminin rolünü vurgular.",
+      "Devletçilik ekonomide kamu girişiminin rolünü vurgular."
+    ]
+  },
+  {
+    "id": "q042009",
+    "topic": "principles",
+    "prompt": "Toplumsal ayrıcalıkların reddi özellikle hangi ilkeyle ilişkilidir?",
+    "options": [
+      "Devletçilik",
+      "Milliyetçilik",
+      "Laiklik",
+      "Halkçılık",
+      "İnkılapçılık"
+    ],
+    "answer": 3,
+    "solution": "Halkçılık eşitlik ve ayrıcalıksız toplum düşüncesini öne çıkarır.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Halkçılık eşitlik ve ayrıcalıksız toplum düşüncesini öne çıkarır.",
+      "Halkçılık eşitlik ve ayrıcalıksız toplum düşüncesini öne çıkarır.",
+      "Halkçılık eşitlik ve ayrıcalıksız toplum düşüncesini öne çıkarır.",
+      "",
+      "Halkçılık eşitlik ve ayrıcalıksız toplum düşüncesini öne çıkarır."
+    ]
+  },
+  {
+    "id": "q042010",
+    "topic": "principles",
+    "prompt": "Çağdaşlaşma yönünde yenilikleri sürdürme hangi ilkedir?",
+    "options": [
+      "Devletçilik",
+      "Halkçılık",
+      "Laiklik",
+      "Cumhuriyetçilik",
+      "İnkılapçılık"
+    ],
+    "answer": 4,
+    "solution": "İnkılapçılık yenilenmeyi ifade eder.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "İnkılapçılık yenilenmeyi ifade eder.",
+      "İnkılapçılık yenilenmeyi ifade eder.",
+      "İnkılapçılık yenilenmeyi ifade eder.",
+      "İnkılapçılık yenilenmeyi ifade eder.",
+      ""
+    ]
+  },
+  {
+    "id": "q042011",
+    "topic": "principles",
+    "prompt": "Devletçiliği doğru açıklayan ifade hangisidir?",
+    "options": [
+      "Kamu girişimleri yanında özel girişime de yer verilebilir.",
+      "Bütün özel mülkiyet kaldırılır.",
+      "Kamu yatırımı yasaktır.",
+      "Yalnız dış ticaret yapılır.",
+      "Ekonomik planlama yapılamaz."
+    ],
+    "answer": 0,
+    "solution": "Devletçilik özel girişimi tümden reddetmez.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "Devletçilik özel girişimi tümden reddetmez.",
+      "Devletçilik özel girişimi tümden reddetmez.",
+      "Devletçilik özel girişimi tümden reddetmez.",
+      "Devletçilik özel girişimi tümden reddetmez."
+    ]
+  },
+  {
+    "id": "q042012",
+    "topic": "principles",
+    "prompt": "Millî bağımsızlık ve ortak aidiyet en doğrudan hangi ilkeyle ilişkilidir?",
+    "options": [
+      "Devletçilik",
+      "Milliyetçilik",
+      "Laiklik",
+      "Halkçılık",
+      "İnkılapçılık"
+    ],
+    "answer": 1,
+    "solution": "Milliyetçilik bağımsızlık ve millî birliği vurgular.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Milliyetçilik bağımsızlık ve millî birliği vurgular.",
+      "",
+      "Milliyetçilik bağımsızlık ve millî birliği vurgular.",
+      "Milliyetçilik bağımsızlık ve millî birliği vurgular.",
+      "Milliyetçilik bağımsızlık ve millî birliği vurgular."
+    ]
+  },
+  {
+    "id": "q042013",
+    "topic": "parliament",
+    "prompt": "Anayasa m.75 uyarınca TBMM kaç milletvekilinden oluşur?",
+    "options": [
+      "450",
+      "500",
+      "600",
+      "550",
+      "650"
+    ],
+    "answer": 2,
+    "solution": "75. madde üye sayısını 600 olarak düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "75. madde üye sayısını 600 olarak düzenler.",
+      "75. madde üye sayısını 600 olarak düzenler.",
+      "",
+      "75. madde üye sayısını 600 olarak düzenler.",
+      "75. madde üye sayısını 600 olarak düzenler."
+    ]
+  },
+  {
+    "id": "q042014",
+    "topic": "parliament",
+    "prompt": "Milletvekilliği için yaş şartı kaçtır?",
+    "options": [
+      "21",
+      "25",
+      "30",
+      "18",
+      "40"
+    ],
+    "answer": 3,
+    "solution": "76. maddede 18 yaşını doldurmak aranır.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "76. maddede 18 yaşını doldurmak aranır.",
+      "76. maddede 18 yaşını doldurmak aranır.",
+      "76. maddede 18 yaşını doldurmak aranır.",
+      "",
+      "76. maddede 18 yaşını doldurmak aranır."
+    ]
+  },
+  {
+    "id": "q042015",
+    "topic": "parliament",
+    "prompt": "TBMM genel seçimleri olağan durumda kaç yılda bir yapılır?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "7",
+      "5"
+    ],
+    "answer": 4,
+    "solution": "77. madde beş yıllık olağan seçim aralığını düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "77. madde beş yıllık olağan seçim aralığını düzenler.",
+      "77. madde beş yıllık olağan seçim aralığını düzenler.",
+      "77. madde beş yıllık olağan seçim aralığını düzenler.",
+      "77. madde beş yıllık olağan seçim aralığını düzenler.",
+      ""
+    ]
+  },
+  {
+    "id": "q042016",
+    "topic": "parliament",
+    "prompt": "Anayasa m.88’e göre kanun teklif etmeye kim yetkilidir?",
+    "options": [
+      "Milletvekilleri",
+      "Valiler",
+      "Belediye başkanları",
+      "Yargıtay üyeleri",
+      "Cumhurbaşkanı yardımcıları"
+    ],
+    "answer": 0,
+    "solution": "88. madde teklif yetkisini milletvekillerine verir.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "88. madde teklif yetkisini milletvekillerine verir.",
+      "88. madde teklif yetkisini milletvekillerine verir.",
+      "88. madde teklif yetkisini milletvekillerine verir.",
+      "88. madde teklif yetkisini milletvekillerine verir."
+    ]
+  },
+  {
+    "id": "q042017",
+    "topic": "parliament",
+    "prompt": "Yaş koşulunu sağlamak milletvekili seçilmek için tek başına yeterli midir?",
+    "options": [
+      "Evet, başka şart yoktur.",
+      "Hayır, diğer anayasal koşullar da aranır.",
+      "Yalnız ikamet yeterlidir.",
+      "Sadece üniversite mezuniyeti aranır.",
+      "Yalnız meslek şartı aranır."
+    ],
+    "answer": 1,
+    "solution": "76. madde başka yeterlilik koşulları ve engeller içerir.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "76. madde başka yeterlilik koşulları ve engeller içerir.",
+      "",
+      "76. madde başka yeterlilik koşulları ve engeller içerir.",
+      "76. madde başka yeterlilik koşulları ve engeller içerir.",
+      "76. madde başka yeterlilik koşulları ve engeller içerir."
+    ]
+  },
+  {
+    "id": "q042018",
+    "topic": "parliament",
+    "prompt": "Bütçe kanun teklifini görüşüp kabul etme görevi hangi organdadır?",
+    "options": [
+      "Danıştay",
+      "Yargıtay",
+      "TBMM",
+      "Sayıştay",
+      "Anayasa Mahkemesi"
+    ],
+    "answer": 2,
+    "solution": "87. madde TBMM’nin bütçe görevini düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "87. madde TBMM’nin bütçe görevini düzenler.",
+      "87. madde TBMM’nin bütçe görevini düzenler.",
+      "",
+      "87. madde TBMM’nin bütçe görevini düzenler.",
+      "87. madde TBMM’nin bütçe görevini düzenler."
+    ]
+  },
+  {
+    "id": "q042019",
+    "topic": "president",
+    "prompt": "Cumhurbaşkanı adayında aranan asgari yaş kaçtır?",
+    "options": [
+      "18",
+      "25",
+      "30",
+      "40",
+      "35"
+    ],
+    "answer": 3,
+    "solution": "101. madde 40 yaşın doldurulmasını öngörür.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "101. madde 40 yaşın doldurulmasını öngörür.",
+      "101. madde 40 yaşın doldurulmasını öngörür.",
+      "101. madde 40 yaşın doldurulmasını öngörür.",
+      "",
+      "101. madde 40 yaşın doldurulmasını öngörür."
+    ]
+  },
+  {
+    "id": "q042020",
+    "topic": "president",
+    "prompt": "Cumhurbaşkanının olağan görev süresi kaç yıldır?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": 4,
+    "solution": "101. maddede görev süresi beş yıldır.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "101. maddede görev süresi beş yıldır.",
+      "101. maddede görev süresi beş yıldır.",
+      "101. maddede görev süresi beş yıldır.",
+      "101. maddede görev süresi beş yıldır.",
+      ""
+    ]
+  },
+  {
+    "id": "q042021",
+    "topic": "president",
+    "prompt": "Cumhurbaşkanı doğrudan kim tarafından seçilir?",
+    "options": [
+      "Halk",
+      "Valiler",
+      "Yargıtay",
+      "Danıştay",
+      "Bakanlar"
+    ],
+    "answer": 0,
+    "solution": "101. madde doğrudan halk seçimini düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "101. madde doğrudan halk seçimini düzenler.",
+      "101. madde doğrudan halk seçimini düzenler.",
+      "101. madde doğrudan halk seçimini düzenler.",
+      "101. madde doğrudan halk seçimini düzenler."
+    ]
+  },
+  {
+    "id": "q042022",
+    "topic": "president",
+    "prompt": "Cumhurbaşkanlığı adaylığında hangi öğrenim koşulu aranır?",
+    "options": [
+      "Yalnız ilkokul",
+      "Yükseköğrenim",
+      "Yalnız ortaokul",
+      "Yalnız lise",
+      "Doktora zorunluluğu"
+    ],
+    "answer": 1,
+    "solution": "101. madde yükseköğrenim yapmış olmayı arar.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "101. madde yükseköğrenim yapmış olmayı arar.",
+      "",
+      "101. madde yükseköğrenim yapmış olmayı arar.",
+      "101. madde yükseköğrenim yapmış olmayı arar.",
+      "101. madde yükseköğrenim yapmış olmayı arar."
+    ]
+  },
+  {
+    "id": "q042023",
+    "topic": "president",
+    "prompt": "Kanun ile Cumhurbaşkanlığı kararnamesinde farklı hükümler varsa hangisi uygulanır?",
+    "options": [
+      "Kararname",
+      "Valilik genelgesi",
+      "Kanun",
+      "Belediye kararı",
+      "Her zaman ikisi de uygulanmaz"
+    ],
+    "answer": 2,
+    "solution": "104. madde kanunun uygulanmasını öngörür.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "104. madde kanunun uygulanmasını öngörür.",
+      "104. madde kanunun uygulanmasını öngörür.",
+      "",
+      "104. madde kanunun uygulanmasını öngörür.",
+      "104. madde kanunun uygulanmasını öngörür."
+    ]
+  },
+  {
+    "id": "q042024",
+    "topic": "president",
+    "prompt": "Genel iki defa seçilme kuralının istisnasına ilişkin madde hangisidir?",
+    "options": [
+      "75",
+      "76",
+      "87",
+      "116",
+      "127"
+    ],
+    "answer": 3,
+    "solution": "116. madde ikinci dönemde Meclisin seçimleri yenilemesi durumunda yeniden adaylığı düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "116. madde ikinci dönemde Meclisin seçimleri yenilemesi durumunda yeniden adaylığı düzenler.",
+      "116. madde ikinci dönemde Meclisin seçimleri yenilemesi durumunda yeniden adaylığı düzenler.",
+      "116. madde ikinci dönemde Meclisin seçimleri yenilemesi durumunda yeniden adaylığı düzenler.",
+      "",
+      "116. madde ikinci dönemde Meclisin seçimleri yenilemesi durumunda yeniden adaylığı düzenler."
+    ]
+  },
+  {
+    "id": "q042025",
+    "topic": "age",
+    "prompt": "24 ve 15 yaşındaki iki kişinin 8 yıl sonraki yaş farkı kaçtır?",
+    "options": [
+      "7",
+      "8",
+      "15",
+      "17",
+      "9"
+    ],
+    "answer": 4,
+    "solution": "Yaş farkı 24−15=9 olarak kalır.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Yaş farkı 24−15=9 olarak kalır.",
+      "Yaş farkı 24−15=9 olarak kalır.",
+      "Yaş farkı 24−15=9 olarak kalır.",
+      "Yaş farkı 24−15=9 olarak kalır.",
+      ""
+    ]
+  },
+  {
+    "id": "q042026",
+    "topic": "age",
+    "prompt": "Dört kişinin yaşları toplamı 68 ise 3 yıl sonraki toplam kaçtır?",
+    "options": [
+      "80",
+      "71",
+      "74",
+      "77",
+      "84"
+    ],
+    "answer": 0,
+    "solution": "68+4×3=80.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "68+4×3=80.",
+      "68+4×3=80.",
+      "68+4×3=80.",
+      "68+4×3=80."
+    ]
+  },
+  {
+    "id": "q042027",
+    "topic": "age",
+    "prompt": "Bir kişi 5 yıl önce 18 yaşındaydı. 7 yıl sonra kaç yaşında olur?",
+    "options": [
+      "23",
+      "30",
+      "25",
+      "27",
+      "32"
+    ],
+    "answer": 1,
+    "solution": "18+5+7=30.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "18+5+7=30.",
+      "",
+      "18+5+7=30.",
+      "18+5+7=30.",
+      "18+5+7=30."
+    ]
+  },
+  {
+    "id": "q042028",
+    "topic": "age",
+    "prompt": "Anne 36, çocuk 12 yaşında. Kaç yıl sonra anne çocuğun iki katı yaşında olur?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "10",
+      "18"
+    ],
+    "answer": 2,
+    "solution": "36+t=2(12+t), t=12.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "36+t=2(12+t), t=12.",
+      "36+t=2(12+t), t=12.",
+      "",
+      "36+t=2(12+t), t=12.",
+      "36+t=2(12+t), t=12."
+    ]
+  },
+  {
+    "id": "q042029",
+    "topic": "age",
+    "prompt": "İki kardeşin yaş toplamı 42, farkı 6 ise büyük kaç yaşındadır?",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "24",
+      "28"
+    ],
+    "answer": 3,
+    "solution": "(42+6)/2=24.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "(42+6)/2=24.",
+      "(42+6)/2=24.",
+      "(42+6)/2=24.",
+      "",
+      "(42+6)/2=24."
+    ]
+  },
+  {
+    "id": "q042030",
+    "topic": "age",
+    "prompt": "Baba 45, çocuk 15 yaşında. Kaç yıl önce baba çocuğun yaşının 4 katıydı?",
+    "options": [
+      "3",
+      "6",
+      "8",
+      "10",
+      "5"
+    ],
+    "answer": 4,
+    "solution": "45−t=4(15−t), 3t=15.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "45−t=4(15−t), 3t=15.",
+      "45−t=4(15−t), 3t=15.",
+      "45−t=4(15−t), 3t=15.",
+      "45−t=4(15−t), 3t=15.",
+      ""
+    ]
+  },
+  {
+    "id": "q042031",
+    "topic": "work",
+    "prompt": "Bir iş 10 saatte bitiyorsa 4 saatte ne kadarı yapılır?",
+    "options": [
+      "2/5",
+      "1/5",
+      "1/4",
+      "3/5",
+      "4/5"
+    ],
+    "answer": 0,
+    "solution": "4/10=2/5.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "4/10=2/5.",
+      "4/10=2/5.",
+      "4/10=2/5.",
+      "4/10=2/5."
+    ]
+  },
+  {
+    "id": "q042032",
+    "topic": "work",
+    "prompt": "Bir işi 8 ve 8 saatte bitiren iki kişi birlikte kaç saatte bitirir?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "solution": "1/8+1/8=1/4.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "1/8+1/8=1/4.",
+      "",
+      "1/8+1/8=1/4.",
+      "1/8+1/8=1/4.",
+      "1/8+1/8=1/4."
+    ]
+  },
+  {
+    "id": "q042033",
+    "topic": "work",
+    "prompt": "Bir işi 12 ve 6 saatte bitiren iki kişi birlikte kaç saatte bitirir?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "solution": "1/12+1/6=1/4.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "1/12+1/6=1/4.",
+      "1/12+1/6=1/4.",
+      "",
+      "1/12+1/6=1/4.",
+      "1/12+1/6=1/4."
+    ]
+  },
+  {
+    "id": "q042034",
+    "topic": "work",
+    "prompt": "Doldurma 6, boşaltma 12 saat sürüyor. Boş havuz birlikte açıkken kaç saatte dolar?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12",
+      "18"
+    ],
+    "answer": 3,
+    "solution": "1/6−1/12=1/12.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "1/6−1/12=1/12.",
+      "1/6−1/12=1/12.",
+      "1/6−1/12=1/12.",
+      "",
+      "1/6−1/12=1/12."
+    ]
+  },
+  {
+    "id": "q042035",
+    "topic": "work",
+    "prompt": "Bir çalışan 15 saatte bitirdiği işin 5 saatini tamamlıyor. Kalan işin oranı nedir?",
+    "options": [
+      "1/3",
+      "1/5",
+      "1/2",
+      "3/5",
+      "2/3"
+    ],
+    "answer": 4,
+    "solution": "1−5/15=2/3.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "1−5/15=2/3.",
+      "1−5/15=2/3.",
+      "1−5/15=2/3.",
+      "1−5/15=2/3.",
+      ""
+    ]
+  },
+  {
+    "id": "q042036",
+    "topic": "work",
+    "prompt": "İki işçi birlikte 3 saatte, ilki tek başına 6 saatte bitiriyor. İkinci tek başına kaç saatte bitirir?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "9",
+      "12"
+    ],
+    "answer": 0,
+    "solution": "1/b=1/3−1/6=1/6.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "1/b=1/3−1/6=1/6.",
+      "1/b=1/3−1/6=1/6.",
+      "1/b=1/3−1/6=1/6.",
+      "1/b=1/3−1/6=1/6."
+    ]
+  },
+  {
+    "id": "q042037",
+    "topic": "mixture",
+    "prompt": "120 g %15 tuzlu karışımda kaç gram tuz vardır?",
+    "options": [
+      "12",
+      "18",
+      "15",
+      "20",
+      "24"
+    ],
+    "answer": 1,
+    "solution": "120×0,15=18.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "120×0,15=18.",
+      "",
+      "120×0,15=18.",
+      "120×0,15=18.",
+      "120×0,15=18."
+    ]
+  },
+  {
+    "id": "q042038",
+    "topic": "mixture",
+    "prompt": "200 g karışım 50 g şeker içeriyor. Yüzde kaç şekerdir?",
+    "options": [
+      "20",
+      "30",
+      "25",
+      "40",
+      "50"
+    ],
+    "answer": 2,
+    "solution": "50/200×100=25.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "50/200×100=25.",
+      "50/200×100=25.",
+      "",
+      "50/200×100=25.",
+      "50/200×100=25."
+    ]
+  },
+  {
+    "id": "q042039",
+    "topic": "mixture",
+    "prompt": "100 g %10 ile 300 g %30 tuzlu karışım birleşirse yüzde kaç olur?",
+    "options": [
+      "15",
+      "20",
+      "30",
+      "25",
+      "40"
+    ],
+    "answer": 3,
+    "solution": "(10+90)/400×100=25.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "(10+90)/400×100=25.",
+      "(10+90)/400×100=25.",
+      "(10+90)/400×100=25.",
+      "",
+      "(10+90)/400×100=25."
+    ]
+  },
+  {
+    "id": "q042040",
+    "topic": "mixture",
+    "prompt": "200 g %30 karışıma 100 g saf su eklenirse yüzde kaç olur?",
+    "options": [
+      "10",
+      "15",
+      "25",
+      "30",
+      "20"
+    ],
+    "answer": 4,
+    "solution": "60/300×100=20.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "60/300×100=20.",
+      "60/300×100=20.",
+      "60/300×100=20.",
+      "60/300×100=20.",
+      ""
+    ]
+  },
+  {
+    "id": "q042041",
+    "topic": "mixture",
+    "prompt": "400 g %10 tuzlu karışımdan yalnız 200 g su buharlaşırsa yeni yüzde nedir?",
+    "options": [
+      "20",
+      "5",
+      "10",
+      "25",
+      "40"
+    ],
+    "answer": 0,
+    "solution": "Tuz 40 g kalır; 40/200×100=20.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "Tuz 40 g kalır; 40/200×100=20.",
+      "Tuz 40 g kalır; 40/200×100=20.",
+      "Tuz 40 g kalır; 40/200×100=20.",
+      "Tuz 40 g kalır; 40/200×100=20."
+    ]
+  },
+  {
+    "id": "q042042",
+    "topic": "mixture",
+    "prompt": "150 g %20 karışıma kaç gram su eklenirse %10 olur?",
+    "options": [
+      "50",
+      "150",
+      "75",
+      "100",
+      "300"
+    ],
+    "answer": 1,
+    "solution": "30 g saf madde; hedef toplam 300 g, eklenecek 150 g.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "30 g saf madde; hedef toplam 300 g, eklenecek 150 g.",
+      "",
+      "30 g saf madde; hedef toplam 300 g, eklenecek 150 g.",
+      "30 g saf madde; hedef toplam 300 g, eklenecek 150 g.",
+      "30 g saf madde; hedef toplam 300 g, eklenecek 150 g."
+    ]
+  },
+  {
+    "id": "q042043",
+    "topic": "verbals",
+    "prompt": "'Koşmak beni dinlendiriyor.' cümlesindeki fiilimsi türü nedir?",
+    "options": [
+      "Sıfat-fiil",
+      "Zarf-fiil",
+      "İsim-fiil",
+      "Çekimli fiil",
+      "Bağlaç"
+    ],
+    "answer": 2,
+    "solution": "Koşmak eylem adı olarak kullanılır.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Koşmak eylem adı olarak kullanılır.",
+      "Koşmak eylem adı olarak kullanılır.",
+      "",
+      "Koşmak eylem adı olarak kullanılır.",
+      "Koşmak eylem adı olarak kullanılır."
+    ]
+  },
+  {
+    "id": "q042044",
+    "topic": "verbals",
+    "prompt": "'Açılan kapı gıcırdadı.' cümlesinde hangi sözcük sıfat-fiildir?",
+    "options": [
+      "Kapı",
+      "Gıcırdadı",
+      "Aç",
+      "Açılan",
+      "Cümlede yoktur"
+    ],
+    "answer": 3,
+    "solution": "Açılan, kapıyı niteler.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Açılan, kapıyı niteler.",
+      "Açılan, kapıyı niteler.",
+      "Açılan, kapıyı niteler.",
+      "",
+      "Açılan, kapıyı niteler."
+    ]
+  },
+  {
+    "id": "q042045",
+    "topic": "verbals",
+    "prompt": "'Gülümseyerek içeri girdi.' cümlesinde fiilimsi hangisidir?",
+    "options": [
+      "İçeri",
+      "Girdi",
+      "Gülümse",
+      "Yoktur",
+      "Gülümseyerek"
+    ],
+    "answer": 4,
+    "solution": "Gülümseyerek, girmenin biçimini belirtir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Gülümseyerek, girmenin biçimini belirtir.",
+      "Gülümseyerek, girmenin biçimini belirtir.",
+      "Gülümseyerek, girmenin biçimini belirtir.",
+      "Gülümseyerek, girmenin biçimini belirtir.",
+      ""
+    ]
+  },
+  {
+    "id": "q042046",
+    "topic": "verbals",
+    "prompt": "'Yazmayı seviyor.' cümlesindeki yazmayı hangi türdür?",
+    "options": [
+      "İsim-fiil",
+      "Sıfat-fiil",
+      "Zarf-fiil",
+      "Çekimli fiil",
+      "Edat"
+    ],
+    "answer": 0,
+    "solution": "Yaz-ma-yı eylem adının belirtme hâlidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "Yaz-ma-yı eylem adının belirtme hâlidir.",
+      "Yaz-ma-yı eylem adının belirtme hâlidir.",
+      "Yaz-ma-yı eylem adının belirtme hâlidir.",
+      "Yaz-ma-yı eylem adının belirtme hâlidir."
+    ]
+  },
+  {
+    "id": "q042047",
+    "topic": "verbals",
+    "prompt": "'Okuyup bitirdiği kitabı verdi.' cümlesinde fiilimsiler sırasıyla hangileridir?",
+    "options": [
+      "İsim-fiil – sıfat-fiil",
+      "Zarf-fiil – sıfat-fiil",
+      "Sıfat-fiil – zarf-fiil",
+      "İsim-fiil – zarf-fiil",
+      "İki isim-fiil"
+    ],
+    "answer": 1,
+    "solution": "Okuyup zarf-fiil, bitirdiği kitabı niteleyen sıfat-fiildir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Okuyup zarf-fiil, bitirdiği kitabı niteleyen sıfat-fiildir.",
+      "",
+      "Okuyup zarf-fiil, bitirdiği kitabı niteleyen sıfat-fiildir.",
+      "Okuyup zarf-fiil, bitirdiği kitabı niteleyen sıfat-fiildir.",
+      "Okuyup zarf-fiil, bitirdiği kitabı niteleyen sıfat-fiildir."
+    ]
+  },
+  {
+    "id": "q042048",
+    "topic": "verbals",
+    "prompt": "'Yarın gelecek.' cümlesinde gelecek hangi görevde?",
+    "options": [
+      "Sıfat-fiil",
+      "İsim-fiil",
+      "Çekimli fiil",
+      "Zarf-fiil",
+      "Edat"
+    ],
+    "answer": 2,
+    "solution": "Gelecek, yüklem olarak gelecek zaman kipindedir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "Gelecek, yüklem olarak gelecek zaman kipindedir.",
+      "Gelecek, yüklem olarak gelecek zaman kipindedir.",
+      "",
+      "Gelecek, yüklem olarak gelecek zaman kipindedir.",
+      "Gelecek, yüklem olarak gelecek zaman kipindedir."
+    ]
+  },
+  {
+    "id": "q042049",
+    "topic": "verbTense",
+    "prompt": "'Bakıyorum.' fiilinin kipi hangisidir?",
+    "options": [
+      "Geniş zaman",
+      "Gelecek zaman",
+      "Gereklilik",
+      "Şimdiki zaman",
+      "Emir"
+    ],
+    "answer": 3,
+    "solution": "-yor şimdiki zaman ekidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "-yor şimdiki zaman ekidir.",
+      "-yor şimdiki zaman ekidir.",
+      "-yor şimdiki zaman ekidir.",
+      "",
+      "-yor şimdiki zaman ekidir."
+    ]
+  },
+  {
+    "id": "q042050",
+    "topic": "verbTense",
+    "prompt": "'Gideceğiz.' fiilinin kişisi hangisidir?",
+    "options": [
+      "Birinci tekil",
+      "İkinci tekil",
+      "İkinci çoğul",
+      "Üçüncü tekil",
+      "Birinci çoğul"
+    ],
+    "answer": 4,
+    "solution": "-iz birinci çoğul kişi bildirir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Kolay",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "-iz birinci çoğul kişi bildirir.",
+      "-iz birinci çoğul kişi bildirir.",
+      "-iz birinci çoğul kişi bildirir.",
+      "-iz birinci çoğul kişi bildirir.",
+      ""
+    ]
+  },
+  {
+    "id": "q042051",
+    "topic": "verbTense",
+    "prompt": "'Okumalısın.' hangi kiple çekimlenmiştir?",
+    "options": [
+      "Gereklilik",
+      "İstek",
+      "Şart",
+      "Gelecek zaman",
+      "Emir"
+    ],
+    "answer": 0,
+    "solution": "-malı gereklilik kipidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "",
+      "-malı gereklilik kipidir.",
+      "-malı gereklilik kipidir.",
+      "-malı gereklilik kipidir.",
+      "-malı gereklilik kipidir."
+    ]
+  },
+  {
+    "id": "q042052",
+    "topic": "verbTense",
+    "prompt": "'Geldiniz.' fiilinin kipi hangisidir?",
+    "options": [
+      "Öğrenilen geçmiş zaman",
+      "Görülen geçmiş zaman",
+      "Şimdiki zaman",
+      "Geniş zaman",
+      "Gelecek zaman"
+    ],
+    "answer": 1,
+    "solution": "-di görülen geçmiş zaman kipidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Orta",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "-di görülen geçmiş zaman kipidir.",
+      "",
+      "-di görülen geçmiş zaman kipidir.",
+      "-di görülen geçmiş zaman kipidir.",
+      "-di görülen geçmiş zaman kipidir."
+    ]
+  },
+  {
+    "id": "q042053",
+    "topic": "verbTense",
+    "prompt": "'Yazsam.' fiilinin kip ve kişisi nedir?",
+    "options": [
+      "İstek – birinci çoğul",
+      "Gereklilik – ikinci tekil",
+      "Şart – birinci tekil",
+      "Emir – üçüncü tekil",
+      "Geniş zaman – birinci tekil"
+    ],
+    "answer": 2,
+    "solution": "-sa şart, -m birinci tekil kişidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "-sa şart, -m birinci tekil kişidir.",
+      "-sa şart, -m birinci tekil kişidir.",
+      "",
+      "-sa şart, -m birinci tekil kişidir.",
+      "-sa şart, -m birinci tekil kişidir."
+    ]
+  },
+  {
+    "id": "q042054",
+    "topic": "verbTense",
+    "prompt": "'Gelmişler.' fiilinin kip ve kişisi hangisidir?",
+    "options": [
+      "Görülen geçmiş zaman – üçüncü çoğul",
+      "Şimdiki zaman – birinci çoğul",
+      "Gelecek zaman – üçüncü tekil",
+      "Öğrenilen geçmiş zaman – üçüncü çoğul",
+      "Geniş zaman – ikinci çoğul"
+    ],
+    "answer": 3,
+    "solution": "-miş öğrenilen geçmiş, -ler üçüncü çoğul.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "difficulty": "Zor",
+    "hint": "Sorunun istediği bilgiyi ve koşulları belirle.",
+    "feedback": [
+      "-miş öğrenilen geçmiş, -ler üçüncü çoğul.",
+      "-miş öğrenilen geçmiş, -ler üçüncü çoğul.",
+      "-miş öğrenilen geçmiş, -ler üçüncü çoğul.",
+      "",
+      "-miş öğrenilen geçmiş, -ler üçüncü çoğul."
+    ]
+  }
+];
+educationContent.topics.push(...topics042);questionBank.push(...questions042);
 // MODULE: source-policy.js
 // V0.3.4 — official institutional references; full item-by-item verification remains open.
 const officialKpssScope={url:"https://www.osym.gov.tr/2026-kpss-ortaogretim-pazar-gunu-yapilacak",label:"ÖSYM · 2026 KPSS Ortaöğretim sınav kapsamı"};
@@ -5124,6 +7128,7 @@ Object.assign(officialTopicSources,{worldHeritage:[[refs038.heritage,'Kültür v
 Object.assign(officialTopicSources,refs039);
 Object.assign(officialTopicSources,refs040);
 Object.assign(officialTopicSources,refs041);
+Object.assign(officialTopicSources,refs042);
 function approvedEducationalSource(url){try{const m=/^https:\/\/([a-z0-9.-]+)(?:\/|$)/i.exec(String(url));return !!m&&['ogmmateryal.eba.gov.tr','tymm.meb.gov.tr','orgm.meb.gov.tr','meb.gov.tr','tdk.gov.tr','yazim.tdk.gov.tr','www.anayasa.gov.tr','anayasa.gov.tr','www.tbmm.gov.tr','www.mgm.gov.tr','www.dsi.gov.tr','www.osym.gov.tr','dokuman.osym.gov.tr','www.ataturkansiklopedisi.gov.tr','www.mfa.gov.tr','kvmgm.ktb.gov.tr','www.enerji.gov.tr','enerji.gov.tr','etimaden.gov.tr','www.etimaden.gov.tr','www.tarimorman.gov.tr','www.samsun.gov.tr','belleten.gov.tr','www.vgm.gov.tr'].includes(m[1].toLowerCase())}catch{ return false }}
 // No new topic can silently ship without a registered official reference.
 function validateOfficialTopicSources(){const ids=educationContent.topics.map(t=>t.id);if(new Set(ids).size!==ids.length)throw Error('Duplicate topic');for(const id of ids){const rows=officialTopicSources[id];if(!Array.isArray(rows)||!rows.length||rows.some(([u,l])=>!approvedEducationalSource(u)||!l))throw Error('Missing official reference: '+id)}if(Object.keys(officialTopicSources).some(id=>!ids.includes(id)))throw Error('Orphan source record');return ids.length}
@@ -5133,17 +7138,17 @@ for(const t of educationContent.topics){const [primary,...extra]=officialTopicSo
 // MODULE: scope035.js
 // Official 2026 associate-degree guide, printed p. 30, Table 1. Local topic mapping is editorial.
 const scope035=[
- ['Genel Yetenek','Sözel bölüm',50,['spelling','punctuation','capitals','paragraph','paragraphStructure','sentenceMeaning','verbalLogic'],'Dil bilgisi, sözcük anlamı, sözel mantık ve cümle anlamının diğer türleri'],
- ['Genel Yetenek','Sayısal bölüm',50,['fractions','ratio','percent','equations','integers','exponents','divisibility','gcdlcm','absolutevalue','geometryarea','circle','motion','officialCharts','logicOrder','sets','radicals'],'Sayısal mantık ve diğer problem/geometri türleri; kümeler ve köklü sayılarda ek alıştırmalar'],
+ ['Genel Yetenek','Sözel bölüm',50,['spelling','punctuation','capitals','paragraph','paragraphStructure','sentenceMeaning','verbalLogic','verbals','verbTense'],'Dil bilgisi, sözcük anlamı, sözel mantık ve cümle anlamının diğer türleri'],
+ ['Genel Yetenek','Sayısal bölüm',50,['fractions','ratio','percent','equations','integers','exponents','divisibility','gcdlcm','absolutevalue','geometryarea','circle','motion','officialCharts','logicOrder','sets','radicals','age','work','mixture'],'Sayısal mantık ve diğer problem/geometri türleri; kümeler ve köklü sayılarda ek alıştırmalar'],
  ['Genel Kültür','Osmanlı öncesi Türk devletleri tarihi',5,['earlyTurks','seljuk','karahan','gazne','anatSeljuk'],'Hunlar, diğer Türk-İslam devletleri, kültür ve medeniyet'],
  ['Genel Kültür','Osmanlı tarihi',15,['ottomanOrhan','conquest','yavuz','kanuni'],'Kuruluşun devamı, yükselme, değişim, dağılma, kültür ve medeniyet'],
- ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923'],'Cepheler, inkılaplar, ilkeler, dış politika'],
+ ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923','reforms','principles'],'Cepheler, diğer inkılaplar ve dış politika'],
  ['Genel Kültür','Çağdaş Türk ve dünya tarihi',5,['postwarTurkey'],'Soğuk Savaş, diğer 20. yüzyıl gelişmeleri'],
  ['Genel Kültür','Türkiye’nin fiziki özellikleri',12,['climate','climateTurkey','riverBasins','landforms'],'Yer şekilleri, toprak, bitki örtüsü ve diğer fiziki özellikler'],
  ['Genel Kültür','Türkiye’nin beşerî özellikleri',5,['populationMigration'],'Yerleşme türleri, nüfusun yapısı ve daha ayrıntılı göç analizi'],
  ['Genel Kültür','Türkiye’nin ekonomik özellikleri',13,['economicSectors','agri','stock','energy','mining','industry'],'Tarım, hayvancılık, maden, sanayi, ulaşım ve ticaret ayrıntıları'],
  ['Genel Kültür','Hukuk başlangıcı',5,['lawIntro'],'Hukukun dalları, kaynakları ve diğer temel kavramlar'],
- ['Genel Kültür','Anayasa ve insan hakları hukuku',5,['powers','basicRights'],'Anayasal ilkeler, devlet organları ve diğer haklar'],
+ ['Genel Kültür','Anayasa ve insan hakları hukuku',5,['powers','basicRights','parliament','president'],'Anayasal ilkeler, devlet organları ve diğer haklar'],
  ['Genel Kültür','İdare',5,['administrationBasics'],'İdari işlemler, denetim ve kamu hizmetleri'],
  ['Genel Kültür','Genel, kültürel ve sosyoekonomik konular',10,['worldHeritage','powerStats'],'Güncel kültürel ve sosyoekonomik gelişmeler, resmî istatistikler ve diğer başlıklar']
 ];
@@ -6007,6 +8012,825 @@ const exams041=[
   }
 ];
 examQuestions.push(...exam041);exams.push(...exams041);
+// MODULE: exam042.js
+// V0.4.2 · Independent branch questions.
+const exam042=[
+  {
+    "id": "ex04201",
+    "topic": "Siyasi ve eğitim inkılapları",
+    "prompt": "3 Mart 1924’te kaldırılan kurum hangisidir?",
+    "options": [
+      "Halifelik",
+      "Saltanat",
+      "TBMM",
+      "Cumhurbaşkanlığı",
+      "Türk Dil Kurumu"
+    ],
+    "answer": 0,
+    "solution": "Halifelik 3 Mart 1924’te kaldırıldı.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "reforms",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04202",
+    "topic": "Siyasi ve eğitim inkılapları",
+    "prompt": "Yeni Türk harflerinin kabul yılı hangisidir?",
+    "options": [
+      "1922",
+      "1928",
+      "1923",
+      "1924",
+      "1938"
+    ],
+    "answer": 1,
+    "solution": "Harf inkılabı 1928’de gerçekleştirildi.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "reforms",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04203",
+    "topic": "Siyasi ve eğitim inkılapları",
+    "prompt": "Saltanatın kaldırılması ile eğitim birliğinin alanları sırasıyla nedir?",
+    "options": [
+      "Eğitim – ekonomi",
+      "Hukuk – sağlık",
+      "Siyasi – eğitim",
+      "Askerî – ulaşım",
+      "Kültür – tarım"
+    ],
+    "answer": 2,
+    "solution": "İlk düzenleme yönetim, ikinci eğitim alanındadır.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "reforms",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04204",
+    "topic": "Siyasi ve eğitim inkılapları",
+    "prompt": "1923’te ilan edilen yönetim biçimi hangisidir?",
+    "options": [
+      "Mutlak monarşi",
+      "Meşruti monarşi",
+      "Feodalite",
+      "Cumhuriyet",
+      "Teokrasi"
+    ],
+    "answer": 3,
+    "solution": "Cumhuriyet 29 Ekim’de ilan edildi.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "reforms",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04205",
+    "topic": "Atatürk ilkeleri",
+    "prompt": "Dinî kurallardan bağımsız bir devlet ve hukuk düzeni hangi ilkeyle ilişkilidir?",
+    "options": [
+      "Devletçilik",
+      "Milliyetçilik",
+      "Halkçılık",
+      "İnkılapçılık",
+      "Laiklik"
+    ],
+    "answer": 4,
+    "solution": "Laiklik devlet düzeninin dinî kurallardan bağımsızlığını içerir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "principles",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04206",
+    "topic": "Atatürk ilkeleri",
+    "prompt": "Kamu eliyle sanayi kuruluşlarının açılması hangi ilkeye örnektir?",
+    "options": [
+      "Devletçilik",
+      "Cumhuriyetçilik",
+      "Laiklik",
+      "Halkçılık",
+      "Milliyetçilik"
+    ],
+    "answer": 0,
+    "solution": "Kamu ekonomik girişimi devletçilikle ilişkilidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "principles",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04207",
+    "topic": "Atatürk ilkeleri",
+    "prompt": "Halkçılık ile inkılapçılığın ana vurguları sırasıyla hangisidir?",
+    "options": [
+      "Yenilenme – eşitlik",
+      "Eşitlik – yenilenme",
+      "Ekonomi – egemenlik",
+      "Egemenlik – ekonomi",
+      "Hukuk – dış politika"
+    ],
+    "answer": 1,
+    "solution": "Halkçılık eşitlik, inkılapçılık yenilenmeyle ilişkilidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "principles",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04208",
+    "topic": "Atatürk ilkeleri",
+    "prompt": "Bir inkılabın birden fazla Atatürk ilkesiyle bağlantısı olabilir mi?",
+    "options": [
+      "Hayır, yalnız bir ilke mümkündür.",
+      "Yalnız ekonomik olanlarda olabilir.",
+      "Evet, amaç ve sonuçlarına göre olabilir.",
+      "Yalnız 1923 öncesinde olabilir.",
+      "Hiçbir ilkeyle ilişkilendirilemez."
+    ],
+    "answer": 2,
+    "solution": "MEB’in ilke-inkılap tablosunda bazı düzenlemeler birden fazla başlıkta bulunur.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "principles",
+    "subject": "Tarih"
+  },
+  {
+    "id": "ex04209",
+    "topic": "TBMM ve yasama",
+    "prompt": "TBMM'nin kuruluşuna ilişkin madde hangisidir?",
+    "options": [
+      "7",
+      "9",
+      "101",
+      "75",
+      "127"
+    ],
+    "answer": 3,
+    "solution": "75. madde kuruluşu düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "parliament",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04210",
+    "topic": "TBMM ve yasama",
+    "prompt": "Milletvekili seçilme yeterliliğini hangi madde düzenler?",
+    "options": [
+      "75",
+      "77",
+      "104",
+      "123",
+      "76"
+    ],
+    "answer": 4,
+    "solution": "76. madde seçilme yeterliliğini düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "parliament",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04211",
+    "topic": "TBMM ve yasama",
+    "prompt": "Olağan TBMM ve Cumhurbaşkanlığı seçimlerinin günleri nasıl belirlenir?",
+    "options": [
+      "Aynı gün yapılır.",
+      "Mutlaka bir yıl arayla yapılır.",
+      "Meclis seçimi iki yıl önce yapılır.",
+      "Aynı gün yapılması yasaktır.",
+      "Her ay yapılır."
+    ],
+    "answer": 0,
+    "solution": "77. madde iki seçimin aynı gün yapılmasını öngörür.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "parliament",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04212",
+    "topic": "TBMM ve yasama",
+    "prompt": "Kanunları değiştirmek ve kaldırmak Anayasa m.87’de kime verilmiştir?",
+    "options": [
+      "Valilikler",
+      "TBMM",
+      "Anayasa Mahkemesi",
+      "Bakanlıklar",
+      "Belediyeler"
+    ],
+    "answer": 1,
+    "solution": "87. madde yasama görevleri arasında bu yetkiyi sayar.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "parliament",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04213",
+    "topic": "Cumhurbaşkanlığı ve yürütme",
+    "prompt": "Cumhurbaşkanlığı seçilme koşullarını düzenleyen madde hangisidir?",
+    "options": [
+      "75",
+      "77",
+      "101",
+      "87",
+      "123"
+    ],
+    "answer": 2,
+    "solution": "101. madde adaylık ve seçimi düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "president",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04214",
+    "topic": "Cumhurbaşkanlığı ve yürütme",
+    "prompt": "Cumhurbaşkanının görev ve yetkileri hangi maddede düzenlenir?",
+    "options": [
+      "76",
+      "89",
+      "101",
+      "104",
+      "127"
+    ],
+    "answer": 3,
+    "solution": "104. madde görev ve yetkileri düzenler.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "president",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04215",
+    "topic": "Cumhurbaşkanlığı ve yürütme",
+    "prompt": "Anayasada münhasıran kanunla düzenlenmesi öngörülen konuda Cumhurbaşkanlığı kararnamesi çıkarılabilir mi?",
+    "options": [
+      "Her zaman evet",
+      "Yalnız valinin izniyle",
+      "Yalnız belediye kararıyla",
+      "Yalnız seçim yılında",
+      "Hayır"
+    ],
+    "answer": 4,
+    "solution": "104. madde bu konuda kararname çıkarılmasını yasaklar.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "president",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04216",
+    "topic": "Cumhurbaşkanlığı ve yürütme",
+    "prompt": "101. maddenin genel kuralına göre bir kimse en fazla kaç defa Cumhurbaşkanı seçilebilir?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "solution": "Genel kural iki defadır; 116. maddede özel istisna bulunur.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "president",
+    "subject": "Vatandaşlık"
+  },
+  {
+    "id": "ex04217",
+    "topic": "Yaş problemleri",
+    "prompt": "Üç kişinin 6 yıl önceki yaş toplamı 45. Bugünkü toplam kaçtır?",
+    "options": [
+      "51",
+      "63",
+      "57",
+      "60",
+      "66"
+    ],
+    "answer": 1,
+    "solution": "45+3×6=63.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "age",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04218",
+    "topic": "Yaş problemleri",
+    "prompt": "Yaşları 32 ve 8 olan iki kişinin yaş oranı kaç yıl sonra 2 olur?",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "20",
+      "24"
+    ],
+    "answer": 2,
+    "solution": "32+t=2(8+t), t=16.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "age",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04219",
+    "topic": "Yaş problemleri",
+    "prompt": "İki kişinin yaşları toplamı 58, farkı 14. Küçük kaç yaşındadır?",
+    "options": [
+      "18",
+      "24",
+      "29",
+      "22",
+      "36"
+    ],
+    "answer": 3,
+    "solution": "(58−14)/2=22.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "age",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04220",
+    "topic": "Yaş problemleri",
+    "prompt": "Birinin 4 yıl sonraki yaşı 27 ise 3 yıl önceki yaşı kaçtı?",
+    "options": [
+      "19",
+      "21",
+      "23",
+      "24",
+      "20"
+    ],
+    "answer": 4,
+    "solution": "27−4−3=20.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "age",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04221",
+    "topic": "İşçi ve havuz problemleri",
+    "prompt": "9 saatte bitiren bir işçi 2 saatte işin ne kadarını yapar?",
+    "options": [
+      "2/9",
+      "1/9",
+      "1/3",
+      "7/9",
+      "2/3"
+    ],
+    "answer": 0,
+    "solution": "Saatlik hız 1/9, iki saat 2/9.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "work",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04222",
+    "topic": "İşçi ve havuz problemleri",
+    "prompt": "4 ve 12 saatte bitiren işçiler birlikte kaç saatte bitirir?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "solution": "1/4+1/12=1/3.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "work",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04223",
+    "topic": "İşçi ve havuz problemleri",
+    "prompt": "Giriş 3, çıkış 6 saatte bir havuzluk iş yapar. Boş havuz kaç saatte dolar?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4",
+      "9"
+    ],
+    "answer": 2,
+    "solution": "1/3−1/6=1/6.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "work",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04224",
+    "topic": "İşçi ve havuz problemleri",
+    "prompt": "Bir işi tek başına 18 saatte yapan kişi 6 saat çalışır. Kalan oran nedir?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/2",
+      "2/3",
+      "5/6"
+    ],
+    "answer": 3,
+    "solution": "1−6/18=2/3.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "work",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04225",
+    "topic": "Karışım problemleri",
+    "prompt": "250 g %12 şekerli karışımda kaç gram şeker vardır?",
+    "options": [
+      "12",
+      "20",
+      "25",
+      "40",
+      "30"
+    ],
+    "answer": 4,
+    "solution": "250×0,12=30.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "mixture",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04226",
+    "topic": "Karışım problemleri",
+    "prompt": "80 g %25 ve 120 g %50 karışım birleşirse yüzde kaç olur?",
+    "options": [
+      "40",
+      "30",
+      "35",
+      "45",
+      "50"
+    ],
+    "answer": 0,
+    "solution": "(20+60)/200×100=40.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "mixture",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04227",
+    "topic": "Karışım problemleri",
+    "prompt": "300 g %20 tuzlu karışıma 300 g su eklenirse yüzde kaç olur?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "30"
+    ],
+    "answer": 1,
+    "solution": "60/600×100=10.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "mixture",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04228",
+    "topic": "Karışım problemleri",
+    "prompt": "500 g %8 karışımdan sadece 100 g su buharlaşırsa yüzde kaç olur?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "16"
+    ],
+    "answer": 2,
+    "solution": "40/400×100=10.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "mixture",
+    "subject": "Matematik"
+  },
+  {
+    "id": "ex04229",
+    "topic": "Fiilimsiler",
+    "prompt": "'Sormadan içeri girmedi.' cümlesinde sormadan hangi türdür?",
+    "options": [
+      "İsim-fiil",
+      "Sıfat-fiil",
+      "Çekimli fiil",
+      "Zarf-fiil",
+      "Zamir"
+    ],
+    "answer": 3,
+    "solution": "Sormadan eylemin biçimini belirtir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbals",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04230",
+    "topic": "Fiilimsiler",
+    "prompt": "'Bekleyen yolcular oturdu.' sıfat-fiil hangisidir?",
+    "options": [
+      "Yolcular",
+      "Oturdu",
+      "Bekle",
+      "Yoktur",
+      "Bekleyen"
+    ],
+    "answer": 4,
+    "solution": "Bekleyen, yolcuları niteler.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbals",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04231",
+    "topic": "Fiilimsiler",
+    "prompt": "'Yüzmek için havuza gitti.' yüzmek hangi türdür?",
+    "options": [
+      "İsim-fiil",
+      "Sıfat-fiil",
+      "Zarf-fiil",
+      "Çekimli fiil",
+      "Bağlaç"
+    ],
+    "answer": 0,
+    "solution": "Yüzmek eylem adı olarak kullanılır.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbals",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04232",
+    "topic": "Fiilimsiler",
+    "prompt": "'Dönünce haber ver.' dönünce hangi türdür?",
+    "options": [
+      "İsim-fiil",
+      "Zarf-fiil",
+      "Sıfat-fiil",
+      "Çekimli fiil",
+      "İsim"
+    ],
+    "answer": 1,
+    "solution": "Dönünce haber verme eyleminin zamanını belirtir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbals",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04233",
+    "topic": "Fiilde kip ve kişi",
+    "prompt": "'Yazacağız.' fiilinde hangi haber kipi vardır?",
+    "options": [
+      "Şimdiki zaman",
+      "Geniş zaman",
+      "Gelecek zaman",
+      "Görülen geçmiş",
+      "Öğrenilen geçmiş"
+    ],
+    "answer": 2,
+    "solution": "-acak gelecek zaman ekidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbTense",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04234",
+    "topic": "Fiilde kip ve kişi",
+    "prompt": "'Dinleyelim.' hangi dilek kipidir?",
+    "options": [
+      "Emir",
+      "Şart",
+      "Gereklilik",
+      "İstek",
+      "Geniş zaman"
+    ],
+    "answer": 3,
+    "solution": "-e istek kipidir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbTense",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04235",
+    "topic": "Fiilde kip ve kişi",
+    "prompt": "'Okursunuz.' fiilindeki kişi nedir?",
+    "options": [
+      "Birinci tekil",
+      "Birinci çoğul",
+      "İkinci tekil",
+      "Üçüncü çoğul",
+      "İkinci çoğul"
+    ],
+    "answer": 4,
+    "solution": "-sunuz ikinci çoğul kişiyi gösterir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbTense",
+    "subject": "Türkçe"
+  },
+  {
+    "id": "ex04236",
+    "topic": "Fiilde kip ve kişi",
+    "prompt": "'Bekledi.' fiilinde hangi kişi vardır?",
+    "options": [
+      "Üçüncü tekil",
+      "Birinci tekil",
+      "İkinci tekil",
+      "Birinci çoğul",
+      "İkinci çoğul"
+    ],
+    "answer": 0,
+    "solution": "Kişi eki olmayan bu çekim üçüncü tekildir.",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101"
+    ],
+    "sourceStatus": "reference-reviewed",
+    "topicId": "verbTense",
+    "subject": "Türkçe"
+  }
+];
+const exams042=[
+  {
+    "id": "history042",
+    "title": "İnkılap tarihi denemesi",
+    "type": "Branş",
+    "minutes": 12,
+    "ids": [
+      "ex04201",
+      "ex04202",
+      "ex04203",
+      "ex04204",
+      "ex04205",
+      "ex04206",
+      "ex04207",
+      "ex04208"
+    ]
+  },
+  {
+    "id": "civics042",
+    "title": "Anayasa ve devlet organları denemesi",
+    "type": "Branş",
+    "minutes": 12,
+    "ids": [
+      "ex04209",
+      "ex04210",
+      "ex04211",
+      "ex04212",
+      "ex04213",
+      "ex04214",
+      "ex04215",
+      "ex04216"
+    ]
+  },
+  {
+    "id": "math042",
+    "title": "Problemler branş denemesi",
+    "type": "Branş",
+    "minutes": 18,
+    "ids": [
+      "ex04217",
+      "ex04218",
+      "ex04219",
+      "ex04220",
+      "ex04221",
+      "ex04222",
+      "ex04223",
+      "ex04224",
+      "ex04225",
+      "ex04226",
+      "ex04227",
+      "ex04228"
+    ]
+  },
+  {
+    "id": "turkish042",
+    "title": "Dil bilgisi branş denemesi",
+    "type": "Branş",
+    "minutes": 12,
+    "ids": [
+      "ex04229",
+      "ex04230",
+      "ex04231",
+      "ex04232",
+      "ex04233",
+      "ex04234",
+      "ex04235",
+      "ex04236"
+    ]
+  }
+];
+examQuestions.push(...exam042);exams.push(...exams042);
 // MODULE: exam.js
 // Deadline-based, locally persisted exam sessions. No server score or production entitlement.
 const examNow=()=>Date.now();
@@ -6075,7 +8899,7 @@ function reviewCheck(){const z=reviewSession;if(!z||z.level!==s.level||z.result)
 function reviewNext(){const z=reviewSession;if(!z?.result)return;if(++z.index>=z.ids.length){reviewSession=null;set('<div class="hero"><h1>Tekrar tamamlandı!</h1><p>Bir sonraki çalışma günlerin planlandı.</p>'+eduBtn('Yanlış defterine dön','reviewView','','wide primary')+'</div>'+nav())}else{z.selected=null;z.result=null;renderReview()}}
 // MODULE: lab-progress.js
 // Completed activities, not page visits. Unique task IDs keep repeated attempts from inflating progress.
-const labTaskCounts={line:1,fraction:1,order:3,map:4,timeline:4,civics:3,spellingLab:4};
+const labTaskCounts={line:1,fraction:1,order:3,map:4,timeline:4,civics:3,spellingLab:4,workLab:6};
 function validLabTask(tool,task){return Object.prototype.hasOwnProperty.call(labTaskCounts,tool)&&Number.isInteger(task)&&task>=0&&task<labTaskCounts[tool]}
 function cleanLabProgress(input){const out=[],seen=new Set();for(const x of Array.isArray(input)?input:[]){if(!x||!levels.includes(x.level)||!validLabTask(x.tool,x.task)||!/^\d{4}-\d{2}-\d{2}$/.test(x.day))continue;const key=x.level+'|'+x.tool+'|'+x.task;if(seen.has(key))continue;seen.add(key);out.push({level:x.level,tool:x.tool,task:x.task,day:x.day})}return out}
 function labRecord(tool,task){if(!s.done||!validLabTask(tool,task)||s.labProgress.some(x=>x.level===s.level&&x.tool===tool&&x.task===task))return false;s.labProgress.push({level:s.level,tool,task,day:dayKey()});save();return true}
@@ -6305,15 +9129,17 @@ const sourceLink=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noope
 function sourcesView(){leaveEducation();const lessons=subjects.map(subject=>{const rows=educationContent.topics.filter(t=>t.subject===subject);return '<section class="card sources-group"><h2>'+esc(subject)+'</h2>'+rows.map(t=>'<div class="source-entry"><strong>'+esc(t.title)+'</strong><p>'+sourceLink(t.source,t.sourceName)+(t.extraSource?' · '+sourceLink(t.extraSource,'Ek konu özeti'):'')+(t.additionalSources||[]).map(([u,l])=>' · '+sourceLink(u,l)).join('')+'</p></div>').join('')+'</section>'}).join('');set(eduBtn('‹ Profil','profileGo','','plain')+'<div class="edu-head"><h1>Kaynaklar</h1><p>Resmî ders kaynakları ve açık lisanslı materyaller. Konu kaynakları eşleştirildi; her sorunun ayrı kaynak incelemesi sürüyor. Sorular özgün alıştırmadır; gerçek ÖSYM sınav sorusu değildir. Okuma metinleri örnek senaryolardır. Tarihî ve sayısal bilgiler ilgili kaynaklara dayanır.</p><p>'+sourceLink(officialKpssScope.url,officialKpssScope.label)+' · '+sourceLink(scopeGuide035,'ÖSYM 2026 Ön Lisans · Tablo 1, s. 30')+' · '+sourceLink(scopeLisans035,'ÖSYM 2026 Lisans GY-GK · Tablo 1, s. 34')+'</p></div>'+lessons+'<section class="card sources-group"><h2>Atanma arşivi</h2>'+Object.values(careerSources).map(x=>'<div class="source-entry">'+sourceLink(x.url,'ÖSYM '+x.period+' · '+x.level)+'</div>').join('')+'<p>'+sourceLink(careerGuide,'2026/1 Tercih kılavuzu ve nitelik kodları')+'</p><p>2025/1: yüklenen ÖSYM TABLO-1/2/3, ortaöğretim, önlisans ve lisans nitelik listeleri ve özel koşullar kod listesi (Temmuz 2025).</p><p>2025/1 ve 2026/1 üç öğrenim düzeyinde tam sonuç arşivi. Her iki dönemin tercih tabloları ve nitelik kodu belgeleri işlendi.</p></section><section class="card sources-group"><h2>Laboratuvar</h2><div class="source-entry"><strong>Tarih</strong><p>'+sourceLink('https://www.ataturkansiklopedisi.gov.tr/detay/330/Mill%C3%AE-M%C3%BCcadele-D%C3%B6neminde-Kongreler','Atatürk Ansiklopedisi')+' · '+sourceLink('https://www.tbmm.gov.tr/Haber/Detay?Id=d2752d22-108e-4185-a79b-a0ce75c656e5','TBMM')+'</p></div><div class="source-entry"><strong>Vatandaşlık</strong><p>'+sourceLink('https://anayasa.gov.tr/tr/mevzuat/anayasa/','Anayasa m. 7–9')+'</p></div><div class="source-entry"><strong>Türkçe</strong><p>'+sourceLink('https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html','TDK Yazım Kuralları')+'</p></div></section><section class="card sources-group"><h2>Görseller ve lisanslar</h2><strong>Türkiye il haritası</strong><p>'+sourceLink('https://github.com/ali-han/Turkey-SVG-Map','Ali Han · Turkey-SVG-Map')+' · MIT</p><p>Orijinal SVG haritasından hafifletilmiş vektör şekilleri. Eğitim amaçlı, resmî sınır ölçümü değildir; deniz noktaları yaklaşık konumdadır.</p><details><summary>MIT lisans metni</summary><pre class="license-text">'+esc(mapLicense)+'</pre></details></section>'+nav())}
 // MODULE: lab-humanities.js
 const humanitiesTools=[{id:'map',title:'Türkiye harita atölyesi',desc:'Denizleri ve 81 ili keşfet',topic:'climate',symbol:'◈',subject:'Coğrafya'},{id:'timeline',title:'Tarih kronolojisi',desc:'Millî Mücadele olaylarını sırala',topic:'congresses',symbol:'↗',subject:'Tarih'},{id:'civics',title:'Devletin yetkileri',desc:'Görevleri doğru organla eşleştir',topic:'powers',symbol:'§',subject:'Vatandaşlık'},{id:'spellingLab',title:'Yazım atölyesi',desc:'Doğru-yanlış ve boşluk doldurma',topic:'spelling',symbol:'Aa',subject:'Türkçe'}];
+humanitiesTools.push({id:'workLab',title:'İş ve havuz atölyesi',desc:'Altı hız ve iş alıştırması',topic:'work',symbol:'1/t',subject:'Matematik'});
+const workPrompts042=[{"text":"Bir iş 14 saatte bitiyor. 7 saatte hangi kısmı yapılır?","choices":["1/4","1/2","3/4"],"answer":"1/2","note":"7/14=1/2."},{"text":"Birlikte çalışanların hızları 1/5 ve 1/20 iş/saat. Toplam hız?","choices":["1/4","1/10","1/25"],"answer":"1/4","note":"1/5+1/20=5/20=1/4."},{"text":"Bir işçi 20 saatte, diğeri 5 saatte bitirir. Birlikte süre?","choices":["4 saat","5 saat","10 saat"],"answer":"4 saat","note":"1/20+1/5=1/4; süre 4 saat."},{"text":"Doldurma 8, boşaltma 24 saat. Net hız?","choices":["1/12","1/6","1/32"],"answer":"1/12","note":"1/8−1/24=2/24=1/12."},{"text":"Bir işin 3/5’i bitti. Kalan oran?","choices":["1/5","2/5","3/5"],"answer":"2/5","note":"1−3/5=2/5."},{"text":"Birlikte süre 2 saat, ilk işçinin süresi 6 saat. İkinci süre?","choices":["3 saat","4 saat","8 saat"],"answer":"3 saat","note":"1/b=1/2−1/6=1/3."}];
 const seaPins=[{id:'black',name:'Karadeniz',x:169,y:30,desc:'Türkiye’nin kuzeyindeki deniz.'},{id:'marmara',name:'Marmara Denizi',x:59,y:78,desc:'Boğazlar aracılığıyla Karadeniz ile Ege arasında bağlantı kurar.'},{id:'aegean',name:'Ege Denizi',x:29,y:121,desc:'Batı kıyıları boyunca uzanır.'},{id:'med',name:'Akdeniz',x:163,y:183,desc:'Türkiye’nin güney kıyılarında yer alır.'}];
 const historyEvents=[{id:'amasya',label:'Amasya Genelgesi',date:'22 Haziran 1919',order:0,note:'Millî direnişin gerekçesi ve yöntemi açıklandı.'},{id:'erzurum',label:'Erzurum Kongresi',date:'23 Temmuz 1919',order:1,note:'Millî sınırlar ve bağımsızlık vurgulandı.'},{id:'sivas',label:'Sivas Kongresi',date:'4 Eylül 1919',order:2,note:'Müdafaa-i Hukuk örgütleri birleştirildi.'},{id:'tbmm',label:'TBMM’nin açılması',date:'23 Nisan 1920',order:3,note:'Ankara’da Meclis açıldı.'}];
 const civicsPrompts=[{text:'Kanun yapma yetkisi',answer:'TBMM',note:'Anayasa m.7: yasama yetkisi Meclise aittir.'},{text:'Yürütme yetkisi ve görevi',answer:'Cumhurbaşkanı',note:'Anayasa m.8: Cumhurbaşkanı tarafından kullanılır.'},{text:'Yargı yetkisi',answer:'Mahkemeler',note:'Anayasa m.9: bağımsız ve tarafsız mahkemelerce kullanılır.'}];
 const spellingPrompts=[{text:'“Ben de geliyorum.” cümlesinde de doğru yazılmıştır.',choices:['Doğru','Yanlış'],answer:'Doğru',note:'Bağlaç olan de ayrı yazılır.'},{text:'“Ev de kaldım.” cümlesinde bulunma eki doğru yazılmıştır.',choices:['Doğru','Yanlış'],answer:'Yanlış',note:'Bulunma eki bitişik: Evde kaldım.'},{text:'“Geldin ___?” cümlesindeki soru ekini tamamla.',choices:[],answer:'mi',note:'Soru eki ayrı yazılır ve ünlü uyumuna uyar.'},{text:'“Biliyorum ___ başaracaksın.” boşluğuna bağlaç yaz.',choices:[],answer:'ki',note:'Bağlaç olan ki ayrı yazılır.'}];
 let humanities={index:0,ordered:[],message:'',answered:false,correct:0};
 function humanReset(){humanities={index:0,ordered:[],message:'',answered:false,correct:0}}
-function humanPick(value){const h=humanities;if(labMode==='timeline'){const e=historyEvents.find(x=>x.id===value);if(!e||h.ordered.includes(value))return false;if(e.order!==h.ordered.length){h.message='Bu olay sırada değil. Daha erken gerçekleşeni seç.';return false}h.ordered.push(value);labRecord('timeline',e.order);h.message=e.date+' · '+e.note;return true}if(h.answered)return false;let p,answer;if(labMode==='map'){p=seaPins[h.index];answer=p?.id;if(!p||!seaPins.some(x=>x.id===value))return false}else if(labMode==='civics'){p=civicsPrompts[h.index];answer=p?.answer;if(!p||!['TBMM','Cumhurbaşkanı','Mahkemeler'].includes(value))return false}else if(labMode==='spellingLab'){p=spellingPrompts[h.index];answer=p?.answer;if(!p||typeof value!=='string'||!value.trim())return false;value=p.choices.length?value:value.trim().toLocaleLowerCase('tr-TR');if(p.choices.length&&!p.choices.includes(value))return false}else return false;h.answered=true;const ok=value===answer;if(ok){h.correct++;labRecord(labMode,h.index)}h.message=(ok?'Doğru! ':'Yanlış. ')+(p.desc||p.note)+' Doğru cevap: '+(p.name||answer)+'.';return ok}
+function humanPick(value){const h=humanities;if(labMode==='timeline'){const e=historyEvents.find(x=>x.id===value);if(!e||h.ordered.includes(value))return false;if(e.order!==h.ordered.length){h.message='Bu olay sırada değil. Daha erken gerçekleşeni seç.';return false}h.ordered.push(value);labRecord('timeline',e.order);h.message=e.date+' · '+e.note;return true}if(h.answered)return false;let p,answer;if(labMode==='map'){p=seaPins[h.index];answer=p?.id;if(!p||!seaPins.some(x=>x.id===value))return false}else if(labMode==='civics'){p=civicsPrompts[h.index];answer=p?.answer;if(!p||!['TBMM','Cumhurbaşkanı','Mahkemeler'].includes(value))return false}else if(labMode==='spellingLab'||labMode==='workLab'){p=(labMode==='workLab'?workPrompts042:spellingPrompts)[h.index];answer=p?.answer;if(!p||typeof value!=='string'||!value.trim())return false;value=p.choices.length?value:value.trim().toLocaleLowerCase('tr-TR');if(p.choices.length&&!p.choices.includes(value))return false}else return false;h.answered=true;const ok=value===answer;if(ok){h.correct++;labRecord(labMode,h.index)}h.message=(ok?'Doğru! ':'Yanlış. ')+(p.desc||p.note)+' Doğru cevap: '+(p.name||answer)+'.';return ok}
 function humanNext(){if(!humanities.answered)return false;humanities.index++;humanities.answered=false;humanities.message='';return true}
-function humanBody(){if(labMode==='map')return mapBody();const h=humanities;let body='';if(labMode==='timeline'){body='<div class="card human-board"><h2>Eskiden yeniye sırala</h2><div class="human-steps">'+Array.from({length:4},(_,i)=>'<div class="human-step"><b>'+(i+1)+'</b><span>'+ (h.ordered[i]?esc(historyEvents.find(x=>x.id===h.ordered[i]).label)+' · '+esc(historyEvents.find(x=>x.id===h.ordered[i]).date):'Olay seç')+'</span></div>').join('')+'</div><p role="status">'+esc(h.message||'İlk gerçekleşen olayı seç.')+'</p>'+([2,0,3,1].filter(i=>!h.ordered.includes(historyEvents[i].id)).map(i=>eduBtn(historyEvents[i].label,'humanPick',historyEvents[i].id,'wide choice')).join('')||'<h2>4/4 olay sıralandı!</h2>')+'</div>';return body}const list=labMode==='map'?seaPins:labMode==='civics'?civicsPrompts:spellingPrompts,p=list[h.index];if(!p)return '<div class="card human-board"><h2>Alıştırma tamamlandı</h2><div class="lab-equation">'+h.correct+' / '+list.length+'</div><p>Yeniden denemek için sıfırla.</p></div>';body='<div class="card human-board"><small>ALIŞTIRMA '+(h.index+1)+' / '+list.length+'</small><h2>'+esc(labMode==='map'?p.name+' nerede?':p.text)+'</h2>';{const choices=labMode==='civics'?['TBMM','Cumhurbaşkanı','Mahkemeler']:p.choices;body+=choices.length?choices.map(x=>'<button class="wide choice" data-a="humanPick" data-v="'+esc(x)+'" '+(h.answered?'disabled':'')+'>'+esc(x)+'</button>').join(''):'<label for="humanText">Cevabın</label><input id="humanText" maxlength="30" autocomplete="off" '+(h.answered?'disabled':'')+'>'+(!h.answered?eduBtn('Kontrol et','humanText','','wide primary'):'')}body+='<p role="status" class="human-feedback">'+esc(h.message||'Cevabını seç.')+'</p>'+(h.answered?eduBtn(h.index===list.length-1?'Sonucu gör':'Sonraki alıştırma','humanNext','','wide primary'):'')+'</div>';return body}
+function humanBody(){if(labMode==='map')return mapBody();const h=humanities;let body='';if(labMode==='timeline'){body='<div class="card human-board"><h2>Eskiden yeniye sırala</h2><div class="human-steps">'+Array.from({length:4},(_,i)=>'<div class="human-step"><b>'+(i+1)+'</b><span>'+ (h.ordered[i]?esc(historyEvents.find(x=>x.id===h.ordered[i]).label)+' · '+esc(historyEvents.find(x=>x.id===h.ordered[i]).date):'Olay seç')+'</span></div>').join('')+'</div><p role="status">'+esc(h.message||'İlk gerçekleşen olayı seç.')+'</p>'+([2,0,3,1].filter(i=>!h.ordered.includes(historyEvents[i].id)).map(i=>eduBtn(historyEvents[i].label,'humanPick',historyEvents[i].id,'wide choice')).join('')||'<h2>4/4 olay sıralandı!</h2>')+'</div>';return body}const list=labMode==='map'?seaPins:labMode==='civics'?civicsPrompts:labMode==='workLab'?workPrompts042:spellingPrompts,p=list[h.index];if(!p)return '<div class="card human-board"><h2>Alıştırma tamamlandı</h2><div class="lab-equation">'+h.correct+' / '+list.length+'</div><p>Yeniden denemek için sıfırla.</p></div>';body='<div class="card human-board"><small>ALIŞTIRMA '+(h.index+1)+' / '+list.length+'</small><h2>'+esc(labMode==='map'?p.name+' nerede?':p.text)+'</h2>';{const choices=labMode==='civics'?['TBMM','Cumhurbaşkanı','Mahkemeler']:p.choices;body+=choices.length?choices.map(x=>'<button class="wide choice" data-a="humanPick" data-v="'+esc(x)+'" '+(h.answered?'disabled':'')+'>'+esc(x)+'</button>').join(''):'<label for="humanText">Cevabın</label><input id="humanText" maxlength="30" autocomplete="off" '+(h.answered?'disabled':'')+'>'+(!h.answered?eduBtn('Kontrol et','humanText','','wide primary'):'')}body+='<p role="status" class="human-feedback">'+esc(h.message||'Cevabını seç.')+'</p>'+(h.answered?eduBtn(h.index===list.length-1?'Sonucu gör':'Sonraki alıştırma','humanNext','','wide primary'):'')+'</div>';return body}
 // MODULE: lab.js
 // Local exploratory tools, no quota, XP or lesson completion side effects.
 const labTools=[{id:'line',title:'Sayı doğrusu',desc:'Tam sayılarda toplama ve çıkarma',topic:'integers',symbol:'− 0 +'},{id:'fraction',title:'Kesir atölyesi',desc:'Bütünleri böl, kesirleri karşılaştır',topic:'fractions',symbol:'¾'},{id:'order',title:'İşlem sırası',desc:'İşlemleri doğru sırada çöz',topic:'exponents',symbol:'× ÷'}];
