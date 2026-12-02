@@ -1,5 +1,17 @@
 # Memurium — güncel durum
 
+## V0.3.5 — 2026-12-02
+
+- 28 konu, 84 mikro ders, 231 soru (168 klasik + 12 interaktif + 51 deneme), 84 hazır kart, 7 deneme, 7 laboratuvar, 2.497 gerçek kadro. İçerik sayıları değişmedi.
+- ÖSYM 2026 Ön Lisans kılavuzu s.30 ve Lisans kılavuzu s.34 Tablo 1 görsel olarak doğrulandı; GY-GK kapsamı aynı. 13 alt başlık, 7 kısmi ve 6 boş alan. Mevcut 28 konu yerel kapsam ekranına bağlandı. Ünite önerileri resmî ayrıntılı müfredat değildir. Ortaöğretim ayrıntılı PDF erişim hatası; genel kapsam duyurusu mevcut.
+- 231 soru kimliği yapısal denetim; 93 hesap/formül/tablo, 22 TDK kuralı, 17 özgün paragraf metni, 99 yalnız konu referansı. Bir tarih farkı sorusunda hesap kontrolü tarihler için ayrıca teyit gerektirir. ca04 ve ps03 kök, cl03 ve cl04 çeldirici düzeltmesi. Madde durumları tools/question-audit-035.json. Öğretmen/uzman onayı yok. Güncel anayasa metnini bu oturumda yeniden açma başarısız; eski metinle değiştirilmedi.
+- 531 Node VM, 245 Chromium DOM ve 4 sentetik PDF kontrolü: 780 başarılı. Tam önceki Chromium paketi ilk derlemede geçti; son kapsam etiket ve bağlantı değişikliğinden sonra 11 yeni Chromium ve 129 yeni Node kontrolü tekrar geçti. localStorage mock, fiziksel Android/gerçek origin ve uzman incelemesi açık.
+- 781 onaylı karar korunur, kaynaklar ayrı ekranda. Üretim yayını yok.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.3.4 — 2026-12-02
 
 - 28 konu, 84 mikro ders/kart, 231 özgün soru ve 2.497 gerçek kadro korunur.

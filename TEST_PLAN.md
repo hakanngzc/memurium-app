@@ -82,3 +82,5 @@ V0.3.1: 323/323 Node, 211/211 Chromium, 4/4 sentetik PDF. TEST_REPORT_V0.3.1.md;
 394/394 VM, 234/234 Chromium, 4/4 sentetik PDF. 20 kaynak dosyası SHA256 karşılaştırması ayrı veri kontrolüdür. Uzman denetimi ve üretim kabul kapısı açık. TEST_REPORT_V0.3.3.md.
 
 V0.3.4: 402 VM + 234 Chromium + 4 PDF = 640/640. Resmî kaynak kayıt testi: node tests/source_policy.cjs index.html. Madde bazında doğrulama ve Android açık.
+
+V0.3.5: tests/audit035.cjs, tests/editorial035.cjs ve tests/scope035_browser.py; 780 başarılı kontrol, uzman kabul kapısı açık. TEST_REPORT_V0.3.5.md.

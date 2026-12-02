@@ -1,4 +1,4 @@
-# Memurium V0.3.4
+# Memurium V0.3.5
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
 Eğitim içeriği: 28 konu, 84 mikro ders, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu, 84 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
@@ -27,3 +27,10 @@ V0.3.2: Paragrafın yapısı, akarsular ve havzalar, temel haklar. 18 klasik (6 
 V0.3.3: 28 konu, 84 mikro ders/kart, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu (231), 7 mini deneme. Yeni tarih konuları ve gerçek 2025/1 ÖSYM arşivinden türetilen grafik/tablo soruları. 20/20 yüklenen PDF dosya özeti yeniden eşleşti. 394 VM + 234 Chromium + 4 sentetik PDF = 632/632. Kaynak denetimi ve sınırlar: TEST_REPORT_V0.3.3.md.
 
 V0.3.4: 28 konu resmî kaynak kaydı, 84 mikro ders metni gözden geçirme, 11 ifade iyileştirmesi. 640 kontrol. Yeni kaynak kuralı: OFFICIAL_SOURCE_POLICY.md. Denetim: TEST_REPORT_V0.3.4.md ve tools/source-audit-034.json.
+
+# V0.3.5 — 2026-12-02
+
+- ÖSYM 2026 Ön Lisans kılavuzu basılı s.30 ve Lisans kılavuzu basılı s.34 Tablo 1 görsel olarak karşılaştırıldı. GY-GK alt başlık ve yaklaşık ağırlıkları aynı. Ortaöğretim kılavuzu PDF erişim hatası; genel başlıklar ÖSYM duyurusundan, ayrıntı teyidi açık. 13 başlık, 28 mevcut konu ile yerel eşleştirme; 7 kısmi, 6 boş. Ayrıntılı ünite önerileri Memurium planı, ÖSYM listesi değil. Kaynak bağlantıları merkezi Kaynaklar ekranında.
+- 231 soru kimliği yapısal olarak kontrol edildi. 93 soru hesap/formül/tablo yöntemiyle (birinde tarih farkı hesabı, tarihler ayrı teyit bekliyor), 22 TDK kuralı, 17 özgün paragraf metni üzerinden karşılaştırıldı; 99 soru yalnız konu referansı düzeyinde. Bu editoryal kontroller öğretmen veya uzman onayı değil. `tools/question-audit-035.json` madde durumları. ca04 ve ps03 soru kökü düzeltildi, cl03 ve cl04 çeldiricileri yenilendi. Yeni soru yok. 2.497 kadro ve 28 konu korundu.
+- 531 Node VM, 245 Chromium DOM/tıklama ve 4 sentetik PDF kontrolü: 780 başarılı kontrol. Tam eski Chromium paketi ilk V0.3.5 derlemesinde geçti; ikinci kılavuz bağlantısı ve etiket değişikliği sonrası yeni kapsam tarayıcı testi ve 129 yeni Node kontrolü tekrar geçti. Fiziksel Android, gerçek origin depolama ve uzman denetimi yok. Chromium localStorage mock. Yeni asset yok.
+- Üretim yayını yok; kaynak kalite kuralı önceki sürümler için de geçerli. Yeni genel kültür dersleri ve eksiksiz müfredat henüz hazır değil.

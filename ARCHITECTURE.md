@@ -81,3 +81,5 @@ extension032.js: konu verileri, özgün paragraf ve ders görselleri; exam032.js
 extension033.js gerçek arşivden grafik/tablo hesaplaması ve iki tarih konusu; exam033.js yeni bağımsız mini deneme. questionPassage ortak renderer grafik ile özgün alıştırma metnini ayrıştırır. Merkezi Kaynaklar ek referansları gösterir. 108 sıralı JS modülü; eski kadro veri modülleri değişmedi.
 
 V0.3.4: source-policy.js konu kimliği bazlı resmî kaynak kayıtları ve doğrulama; sources.js merkezi kaynakça. Resmî kaynak alan adı kontrolü içerik doğruluğu garantisi değildir.
+
+V0.3.5: scope035.js, resmi 2026 önlisans/lisans GY-GK kapsam tablosu ve yerel konu bağlantıları. 110 sıralı JS modülü. Madde bazlı denetim kaydı tools/question-audit-035.json.

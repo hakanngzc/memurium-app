@@ -1,0 +1,19 @@
+// Official 2026 associate-degree guide, printed p. 30, Table 1. Local topic mapping is editorial.
+const scope035=[
+ ['Genel Yetenek','Sözel bölüm',50,['spelling','punctuation','capitals','paragraph','paragraphStructure'],'Dil bilgisi, sözel mantık, sözcük ve cümle anlamı'],
+ ['Genel Yetenek','Sayısal bölüm',50,['fractions','ratio','percent','equations','integers','exponents','divisibility','gcdlcm','absolutevalue','geometryarea','circle','motion','officialCharts'],'Sayısal mantık, kümeler, köklü sayılar, diğer problem ve geometri türleri'],
+ ['Genel Kültür','Osmanlı öncesi Türk devletleri tarihi',5,['earlyTurks'],'Hunlar, Türk-İslam devletleri, kültür ve medeniyet'],
+ ['Genel Kültür','Osmanlı tarihi',15,['ottomanOrhan'],'Kuruluşun devamı, yükselme, değişim, dağılma, kültür ve medeniyet'],
+ ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923'],'Cepheler, inkılaplar, ilkeler, dış politika'],
+ ['Genel Kültür','Çağdaş Türk ve dünya tarihi',5,[],'20. yüzyıl ve sonrası'],
+ ['Genel Kültür','Türkiye’nin fiziki özellikleri',12,['climate','climateTurkey','riverBasins'],'Yer şekilleri, toprak, bitki örtüsü ve diğer fiziki özellikler'],
+ ['Genel Kültür','Türkiye’nin beşerî özellikleri',5,[],'Nüfus, göç ve yerleşme'],
+ ['Genel Kültür','Türkiye’nin ekonomik özellikleri',13,[],'Tarım, hayvancılık, enerji, sanayi, ulaşım ve ticaret'],
+ ['Genel Kültür','Hukuk başlangıcı',5,[],'Hukukun temel kavramları'],
+ ['Genel Kültür','Anayasa ve insan hakları hukuku',5,['powers','basicRights'],'Anayasal ilkeler, devlet organları ve diğer haklar'],
+ ['Genel Kültür','İdare',5,[],'İdarenin kuruluşu ve işleyişi'],
+ ['Genel Kültür','Genel, kültürel ve sosyoekonomik konular',10,[],'Tarihli ve resmî kaynaklı içerik gerekli']
+];
+const scopeLisans035='https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/LISANS/kilavuz_Ld01072026.pdf';
+const scopeGuide035='https://dokuman.osym.gov.tr/web/2026/8/basvuru-kilavuzu-fqs59p-13083438.pdf';
+function scopeView035(){leaveEducation();set(eduBtn('‹ Dersler','lessons','','plain')+'<div class="edu-head"><h1>Sınav kapsamı</h1><p>2026 Ön Lisans ve Lisans GY-GK · yaklaşık ağırlıklar, ilgili test içinde.</p></div>'+['Genel Yetenek','Genel Kültür'].map(group=>'<div class="section-head"><h2>'+group+'</h2></div>'+scope035.filter(r=>r[0]===group).map(r=>'<section class="card scope-card"><div class="scope-title"><strong>'+esc(r[1])+'</strong><span>%'+r[2]+'</span></div><p>'+ (r[3].length?r[3].length+' konu mevcut · Kısmi içerik':'Henüz içerik yok')+'</p><details><summary>İçerikler ve eksikler</summary>'+r[3].map(id=>eduBtn(topicBy(id).title,'lesson',id,'wide plain')).join('')+'<p>'+esc(r[4])+'</p></details></section>').join('')).join('')+'<p class="muted">Konu eşlemesi Memurium çalışma planıdır; ÖSYM ayrıntılı ünite listesi değildir. Ortaöğretimin ayrıntılı kapsam tablosu ayrıca doğrulanacak.</p>'+nav())}
