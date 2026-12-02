@@ -29,3 +29,9 @@
   ]
 }
 ```
+
+## Ek JavaScript regresyonu
+
+- Seçilmiş 9 test dosyası uyumluluk katmanında yürütüldü: 207 PASS satırı. Node VM yerine JavaScript yürütme ve sahte DOM/depolama kullanıldı; gerçek Chromium veya Android testi değildir.
+- Sıralama soruları için bağımsız permütasyon sayımları 3 ve 6; iki yeni denemenin tam doğru cevapla neti 6 ve 6.
+- Eski katalog ve mini deneme sayısı beklentileri güncellendi. Tüm regresyon paketi çalıştırılmadı.
