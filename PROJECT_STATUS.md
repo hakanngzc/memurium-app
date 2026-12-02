@@ -1,5 +1,18 @@
 # Memurium — güncel durum
 
+## V0.1.8 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki kararsız alan korunur. Karar arşivi değişmedi.
+- 17 JavaScript modülü. Laboratuvar: sayı doğrusu, kesir atölyesi ve işlem sırası; üçü de ilgili dersle bağlantılı, anlık hesap ve görsel geri bildirim. Sayı doğrusu başlangıç/değişim -5..5, kesirler 0..1 ve payda 1..12, işlem sırası 3 sabit örnek. Deneyler geçici, XP/kota/konu tamamlanmasına etki etmez. Bunlar geçici geliştirme tercihleri.
+- Bölünebilme ve asal sayılar konusu eklendi. 5 ders, 13 konu, 39 mikro ders ve örnek, 39 hazır kart, 78 soru bankası ve 15 bağımsız deneme sorusu. Kaynak OpenStax Prealgebra 2e 2.4. Öğretmen incelemesi ve zorluk kalibrasyonu yok.
+- 166/166 Node VM (151 eski + 15 yeni) ve 102/102 Chromium DOM (88 eski + 14 yeni), toplam 268/268. Gerçek Chromium tıklaması/render; localStorage mock. 4 viewport laboratuvar yatay taşma yok. Fiziksel Android, gerçek depolama, sunucu, FPS/yük ve tam erişilebilirlik testi yapılmadı.
+- Açık: diğer derslerin laboratuvarları, tam müfredat ve deneme, atama, gerçek üyelik/ödeme/AI, APK, nihai Foksi. Üretim yayını yok.
+- V0.1.9: laboratuvarı diğer derslere genişletmek, eğitim içeriği ve soru çeşitlerini artırmak, sonraki aşamada doğrulanmış atama verisi altyapısı.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.1.7 — 2026-12-02
 
 - 29 anket, 781 onaylı cevap ve iki kararsız alan korunur. Karar arşivi değiştirilmedi.

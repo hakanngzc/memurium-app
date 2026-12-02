@@ -35,3 +35,6 @@ exam-content.js bağımsız sınav veri kümesi, exam.js mutlak zamanlı oturum 
 
 ## V0.1.7
 extension017.js yeni eğitim içeriği, coach.js yerel süre ve standart görev/rapor motoru, state.js coach kaydı ve migrasyon. Cihaz saatine bağlı tek aktif sayaç ve profil bazlı geçmiş. Üretim sunucu yetkisi veya AI bağlantısı yok.
+
+## V0.1.8
+lab.js geçici etkileşim durumu ve saf hesap fonksiyonları, extension018.js eğitim veri modülü. Controller range input ve laboratuvar navigasyonu. Yerel deneyler kalıcı eğitim olayları oluşturmaz. 17 modül.
