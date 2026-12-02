@@ -1,3 +1,9 @@
+# Memurium V0.7.7 — 2026-12-02
+
+- 30 independently authored five-option mathematics practice questions, including data interpretation, fractional reasoning, multi-step rates, geometry, and counting. Numerical answers checked separately. Ten new worked lesson steps/cards. Existing official topic references retained; difficulty estimates editorial, not empirical calibration.
+- Ten prior factual exam answers checked against seven retrieved official MEB HTML textbook pages (military reforms, Tanzimat, constitutional monarchy, Küçük Kaynarca, alluvial soil, steppe and drainage basins). 80 → 70 pending answer-level source checks; existing question IDs and answers unchanged. 343 provisional difficulty labels unchanged.
+- 2,034 questions (829 practice, 1,133 exam, 72 interactive), 103 topics, 459 cards, 28 exams (7 full), 21 labs, 2,497 appointment records. 8313 V8 mock-DOM assertions; 2067561 lexical comparisons, zero threshold flags and exact duplicates; legacy audit ledger passed. Lexical screening is not semantic originality proof. V0.7.6 HTML and Android CI succeeded; no downloadable artifact verified. V0.7.7 real browser/device, filesystem build and new CI/APK not yet verified. Main unchanged.
+
 # Memurium V0.7.6 — 2026-12-02
 
 - Exam result review: maximum 10 question cards per page; combined answer-status and subject filters, bounded page navigation, original question numbers, reset on different result, empty state. Existing topic route and blank-question recovery preserved.
