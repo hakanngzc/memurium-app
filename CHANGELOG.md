@@ -1,3 +1,8 @@
+# Memurium V0.7.8 — 2026-12-02
+
+- Eighth independent GY–GK full mock: 120 original items, 130 min, Turkish 30, mathematics 30, history 27, geography 18, citizenship 9, general culture 6. Separate mathematics and logic checks. 21 new factual answers linked to retrieved official MEB/KTB pages or AYM indexed evidence; 39 new items still topic-reference-only, 70 prior pending items unchanged. AYM full page unavailable. 24 old difficulty tags individually reviewed (343 → 319); editorial, not empirical calibration. No existing answers changed.
+- 2,154 questions (829 practice, 1,253 exam, 72 interactive), 103 topics, 459 cards, 29 exams (8 full), 21 labs, 2,497 appointment records. 8720 V8 mock-DOM assertions, 2318781 lexical comparisons, zero threshold flags/exact duplicates; legacy ledger passed. Lexical screening is not semantic originality proof. V0.7.7 HTML CI passed, Android build in progress at initial check. V0.7.8 physical device, real browser, filesystem build and fresh CI/APK unverified. Main unchanged.
+
 # Memurium V0.7.7 — 2026-12-02
 
 - 30 independently authored five-option mathematics practice questions, including data interpretation, fractional reasoning, multi-step rates, geometry, and counting. Numerical answers checked separately. Ten new worked lesson steps/cards. Existing official topic references retained; difficulty estimates editorial, not empirical calibration.
