@@ -571,3 +571,11 @@ V0.4.5 ikinci paket tamamlandı: 801 soru, 70 konu, 210 kart, 17 deneme (2 tam).
 - 18 önceki deneme sorusu TDK/MEB metinleri ve erişilebilen AYM resmî arama metinlerine dayandırıldı; 51 soru açık. AYM tam sayfası açılmadı. Bir sıfat sorusunun kökü netleştirildi.
 - V8 benzetimli DOM üzerinde 15 yapısal ve işlevsel kontrol çalıştırıldı: soru kimliği, seçenek, kaynak, kart, kapsam, mevcut veri, iki tam denemede 120 net, laboratuvar doğru/yanlış akışı. Başarılı. Node regresyon paketi, gerçek tarayıcı, cihaz, APK ve uzman testi çalıştırılmadı.
 - 1000 soru ve üçüncü tam deneme henüz tamamlanmadı.
+
+## V0.4.7 — 2026-12-02
+
+- 873 soru, 78 konu, 234 kart, 17 deneme, 9 laboratuvar, 2497 atama kaydı.
+- 42 yeni özgün soru (32 tarih, 10 matematik), 5 konu, 15 anlatım bölümü. MEB HTML kitapları ve AYM/MFA/KTB resmî kaynakları kullanıldı.
+- 15 eski deneme sorusu ayrıntılı cevap dayanağına bağlandı; 36 eski soru açık. Uzman incelemesi yapılmadı.
+- V8 benzetimli DOM ortamında 10 kontrol başarılı: sayı, kimlik, seçenek, kaynak, kart, kayıt korunması, tam deneme neti, cevap anahtarı, kapsam, denetim sayısı. Node regresyon paketi çalıştırılmadı.
+- Üçüncü tam deneme, 1000 soru, gerçek tarayıcı, Android ve APK açık.
