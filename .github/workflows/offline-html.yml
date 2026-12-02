@@ -1,0 +1,33 @@
+name: Offline HTML integrity
+on:
+  push:
+    branches: [development]
+    paths:
+      - 'src/**'
+      - 'build.cjs'
+      - 'index.html'
+      - 'tools/offline-verify.cjs'
+      - 'tools/question-audit-051.json'
+      - '.github/workflows/offline-html.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test without npm dependencies
+        run: node tools/offline-verify.cjs
+      - name: Prepare offline artifacts and checksums
+        run: |
+          mkdir -p dist
+          cp index.html dist/Memurium.html
+          git archive --format=zip --output=dist/Memurium-source.zip HEAD
+          (cd dist && sha256sum Memurium.html Memurium-source.zip > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: memurium-offline-html
+          path: dist/
+          if-no-files-found: error
