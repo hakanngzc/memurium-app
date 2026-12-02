@@ -1,0 +1,30 @@
+name: npm network diagnostic
+on:
+  push:
+    branches: [diagnostics/npm-network]
+    paths: ['.github/workflows/npm-network-diagnostic.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  network:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Check DNS and npm registry
+        run: |
+          node --version
+          npm --version
+          getent ahostsv4 registry.npmjs.org
+          curl --fail --silent --show-error --max-time 20 https://registry.npmjs.org/-/ping
+          npm ping --registry=https://registry.npmjs.org --fetch-retries=0 --fetch-timeout=20000
+          npm view @capacitor/core@7 version --registry=https://registry.npmjs.org --fetch-retries=0 --fetch-timeout=20000
+      - name: Test actual dependency installation
+        run: |
+          mkdir -p "$RUNNER_TEMP/npm-test"
+          cd "$RUNNER_TEMP/npm-test"
+          npm init -y
+          npm install --ignore-scripts --no-audit --no-fund --fetch-retries=0 --fetch-timeout=20000 @capacitor/core@7
