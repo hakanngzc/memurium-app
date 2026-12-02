@@ -1,0 +1,79 @@
+{
+  "period": "2025/1",
+  "qualification_data": "not supplied",
+  "validation": "per-page Poppler vs MuPDF code equality; arithmetic and score bounds",
+  "files": [
+    {
+      "source": "middle2025",
+      "file": "minmaxort23072025.pdf",
+      "sha256": "0496e1c3222cddd8e97ed0ab90795e21ca8f983cb312bffff0e4f91754956dbc",
+      "pages": 5,
+      "page_counts": [
+        35,
+        37,
+        37,
+        37,
+        29
+      ],
+      "rows": 175,
+      "quota": 391,
+      "placed": 391,
+      "vacant": 0
+    },
+    {
+      "source": "associate2025",
+      "file": "minmaxonl23072025.pdf",
+      "sha256": "96daaf8508b4ddbcf028f0a58f53d24c801a35893c516083668bbc48fa203d10",
+      "pages": 11,
+      "page_counts": [
+        37,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        30
+      ],
+      "rows": 418,
+      "quota": 689,
+      "placed": 689,
+      "vacant": 0
+    },
+    {
+      "source": "degree",
+      "file": "minmaxlisans23072025.pdf",
+      "sha256": "61f5312e925f22676fb22f970d1a8275d713c7602c3c515703a8d34e28720515",
+      "pages": 20,
+      "page_counts": [
+        40,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        42,
+        2
+      ],
+      "rows": 798,
+      "quota": 1593,
+      "placed": 1575,
+      "vacant": 18
+    }
+  ]
+}

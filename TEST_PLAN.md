@@ -67,3 +67,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 V0.2.7: 451/451; TEST_REPORT_V0.2.7.md.
 
 V0.2.8: 479 kontrol; TEST_REPORT_V0.2.8.md. Fiziksel Android, gerçek origin, performans ve kapsamlı erişilebilirlik açık.
+
+## V0.2.9
+288/288 Node VM, 200/200 Chromium DOM, 4/4 sentetik PDF. Gerçek PDF sayfa doğrulaması ayrı. TEST_REPORT_V0.2.9.md.

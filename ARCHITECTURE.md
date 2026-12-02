@@ -66,3 +66,6 @@ studio.js alan/dal kodu eşleşmesi, gerçek puan farkı, tercih ve karşılaşt
 V0.2.7: career-analysis.js, 81 il ortak vektör haritası ve seçili arşiv grubu istatistiği.
 
 V0.2.8: extension028.js mevcut eğitim ve kart motoruna 3 konu / 18 soru ekler, 58 sıralı JS modülü. Merkezi kaynakça korunur.
+
+## V0.2.9
+Sözlük kodlu 2025/1 tarihî sonuç parçaları, dönem+kod benzersiz anahtarı, Poppler ve PyMuPDF ile bağımsız doğrulama. 69 JS modülü; 2025/1 nitelik kodları bilinmiyor.

@@ -202,3 +202,11 @@
 - 280/280 VM + 195/195 Chromium (186 önceki ve 9 yeni; son tek soru metni değişikliğinden sonra yeni tarayıcı testi tekrar geçti) + 4/4 sentetik PDF = 479 kontrol. Gerçek origin mock; cihaz ve öğretmen testleri açık.
 - 1.146 arşiv kaydı, 1.187 nitelik açıklaması, 81 il haritası, 781 onaylı cevap korunur. 2025/1 kısmi; yeni tarihî PDF ve hazır asset yok.
 - Sonraki hedef: Türkçe paragraf, tarih ve coğrafya konu genişletmesi; branş denemeleri ve görsel materyaller; tarihî PDF paketi erişirse toplu doğrulama.
+
+## V0.2.9 — 2026-12-02
+
+- Kullanıcının 3 ÖSYM KPSS 2025/1 sonuç PDF'si, 36 sayfa, 1.391 kayıt: 175 ortaöğretim, 418 önlisans, 798 lisans. 2.673 kontenjan, 2.655 yerleşen, 18 boş. İki ayrı PDF okuyucu ile sayfa kodları karşılaştırıldı. Önceki 40 kayıt yerine tam sonuç; toplam 2.497 benzersiz dönem+kod, 4.756 kontenjan, 4.737 yerleşen. 2026/1 arşivi ve 1.187 nitelik açıklaması korunur.
+- 69 JS modülü; yeni dönem il analizi ve geçmiş taban puan karşılaştırması. 2025/1 nitelikleri bilinmiyor, 2026/1 verisinden kopyalanmadı; tercih/karşılaştırma provası yalnız 2026/1. Dönem grafiği aynı kadronun birebir trendi değil.
+- 288/288 Node VM, 200/200 Chromium ve 4/4 sentetik PDF, toplam 492/492. 36 gerçek PDF sayfasının bağımsız kod denetimi ayrıca tamamlandı. Android ve gerçek origin depolama testleri yok.
+- Eğitim içerikleri değişmedi: 19 konu, 57 mikro ders/kart, 141 soru. Yeni asset yok. 781 onaylı cevap korunur.
+- Sıradaki hedef: 2025/1 tercih tabloları/nitelik kılavuzları, paragraf ve tarih/coğrafya eğitim içeriği. Üretim yayını yok.
