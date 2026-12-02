@@ -87,3 +87,5 @@ V0.3.5: scope035.js, resmi 2026 önlisans/lisans GY-GK kapsam tablosu ve yerel k
 V0.3.6: extension036.js üç konu ve 18 soru, resmî kaynak kayıtları source-policy.js, scope035.js kapsam bağlantıları. Madde bazlı denetim araçları altında saklanır.
 
 V0.3.7: extension037.js, MEB/AYM/MFA kaynakları ve kapsam eşleştirmesi; kaynak politikası korunur.
+
+V0.3.8: extension038.js, altıncı çalışma kategorisi, KTB resmî kaynak kaydı. Önceki deneme dağılımı değişmedi.

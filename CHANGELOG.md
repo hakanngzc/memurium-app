@@ -272,3 +272,11 @@
 - Hukuk başlangıcı ve çağdaş tarih alanlarına resmî MEB, AYM, Dışişleri kaynaklı içerik. 12/13 kapsam başlığında kısmi içerik. 49 soru ayrıntılı kaynak teyidi bekliyor; uzman onayı yok.
 - 593 Node VM + 269 Chromium + 4 sentetik PDF = 866 başarılı kontrol. Fiziksel Android ve gerçek origin depolama açık. Kaynakça ayrı ekranda. Yeni harici asset yok.
 - Sırada genel kültür ve kalan soru teyidi.
+
+## V0.3.8 — 2026-12-02
+
+- 34 konu, 102 mikro ders/kart, 204 klasik + 12 interaktif + 51 deneme sorusu = 267. 7 mini deneme, 7 laboratuvar, 2.497 gerçek kadro korunur.
+- Genel kültür kategorisi; KTB resmî Dünya Miras Listesi kaynaklı altı soru. 13/13 ÖSYM kapsam başlığı kısmen içerikli, tam müfredat değil. TÜİK bülten sayfası tam açılamadı, nüfus rakamı eklenmedi.
+- 30 eski soru MEB/MGM kaynaklarıyla karşılaştırıldı. 19 soru ayrıntılı teyit bekliyor. Uzman onayı yok. tools/question-audit-038.json.
+- 602 Node VM + 278 Chromium + 4 sentetik PDF = 884 başarılı kontrol. Android ve gerçek origin depolama açık; yeni asset yok. 781 karar ve atama arşivi korunur.
+- Sırada kalan 19 soru teyidi ve kapsam derinleştirme.

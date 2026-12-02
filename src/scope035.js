@@ -12,7 +12,7 @@ const scope035=[
  ['Genel Kültür','Hukuk başlangıcı',5,['lawIntro'],'Hukukun dalları, kaynakları ve diğer temel kavramlar'],
  ['Genel Kültür','Anayasa ve insan hakları hukuku',5,['powers','basicRights'],'Anayasal ilkeler, devlet organları ve diğer haklar'],
  ['Genel Kültür','İdare',5,['administrationBasics'],'İdari işlemler, denetim ve kamu hizmetleri'],
- ['Genel Kültür','Genel, kültürel ve sosyoekonomik konular',10,[],'Tarihli ve resmî kaynaklı içerik gerekli']
+ ['Genel Kültür','Genel, kültürel ve sosyoekonomik konular',10,['worldHeritage'],'Güncel kültürel ve sosyoekonomik gelişmeler, resmî istatistikler ve diğer başlıklar']
 ];
 const scopeLisans035='https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/LISANS/kilavuz_Ld01072026.pdf';
 const scopeGuide035='https://dokuman.osym.gov.tr/web/2026/8/basvuru-kilavuzu-fqs59p-13083438.pdf';

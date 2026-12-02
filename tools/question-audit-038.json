@@ -1,0 +1,2650 @@
+{
+  "version": "0.3.8",
+  "date": "2026-12-02",
+  "scope_sources": [
+    {
+      "url": "https://dokuman.osym.gov.tr/web/2026/8/basvuru-kilavuzu-fqs59p-13083438.pdf",
+      "printed_page": 30,
+      "table": 1
+    },
+    {
+      "url": "https://dokuman.osym.gov.tr/pdfdokuman/2026/KPSS/LISANS/kilavuz_Ld01072026.pdf",
+      "printed_page": 34,
+      "table": 1
+    }
+  ],
+  "ort_scope": "Ayrıntılı PDF erişilemedi. ÖSYM duyurusunda genel başlıklar var.",
+  "tdk_sources": [
+    "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/",
+    "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+    "https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html"
+  ],
+  "counts": {
+    "calculation": 93,
+    "tdk_rule": 22,
+    "official_answer_reference": 116,
+    "topic_reference_only": 19,
+    "passage_evidence": 17
+  },
+  "items": [
+    {
+      "id": "f01",
+      "bank": "normal",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "f02",
+      "bank": "normal",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "f03",
+      "bank": "normal",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "f04",
+      "bank": "normal",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "f05",
+      "bank": "normal",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "f06",
+      "bank": "normal",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "r01",
+      "bank": "normal",
+      "topic": "ratio",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "r02",
+      "bank": "normal",
+      "topic": "ratio",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "r03",
+      "bank": "normal",
+      "topic": "ratio",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "r04",
+      "bank": "normal",
+      "topic": "ratio",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "r05",
+      "bank": "normal",
+      "topic": "ratio",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "r06",
+      "bank": "normal",
+      "topic": "ratio",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "p01",
+      "bank": "normal",
+      "topic": "percent",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "p02",
+      "bank": "normal",
+      "topic": "percent",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "p03",
+      "bank": "normal",
+      "topic": "percent",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "p04",
+      "bank": "normal",
+      "topic": "percent",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "p05",
+      "bank": "normal",
+      "topic": "percent",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "p06",
+      "bank": "normal",
+      "topic": "percent",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "e01",
+      "bank": "normal",
+      "topic": "equations",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "e02",
+      "bank": "normal",
+      "topic": "equations",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "e03",
+      "bank": "normal",
+      "topic": "equations",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "e04",
+      "bank": "normal",
+      "topic": "equations",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "e05",
+      "bank": "normal",
+      "topic": "equations",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "e06",
+      "bank": "normal",
+      "topic": "equations",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "t01",
+      "bank": "normal",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "t02",
+      "bank": "normal",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "t03",
+      "bank": "normal",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "t04",
+      "bank": "normal",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "t05",
+      "bank": "normal",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "t06",
+      "bank": "normal",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "h01",
+      "bank": "normal",
+      "topic": "congresses",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page12.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "h02",
+      "bank": "normal",
+      "topic": "congresses",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page13.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "h03",
+      "bank": "normal",
+      "topic": "congresses",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page12.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page13.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "h04",
+      "bank": "normal",
+      "topic": "congresses",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "h05",
+      "bank": "normal",
+      "topic": "congresses",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "h06",
+      "bank": "normal",
+      "topic": "congresses",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "i01",
+      "bank": "normal",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "i02",
+      "bank": "normal",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "i03",
+      "bank": "normal",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "i04",
+      "bank": "normal",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "i05",
+      "bank": "normal",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "i06",
+      "bank": "normal",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "n01",
+      "bank": "normal",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "n02",
+      "bank": "normal",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "n03",
+      "bank": "normal",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "n04",
+      "bank": "normal",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "n05",
+      "bank": "normal",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "n06",
+      "bank": "normal",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "b01",
+      "bank": "normal",
+      "topic": "assembly1920",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page48.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "b02",
+      "bank": "normal",
+      "topic": "assembly1920",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page18.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "b03",
+      "bank": "normal",
+      "topic": "assembly1920",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://www.tbmm.gov.tr/anayasa/yirmi-bir-teskilati-esasiye-kanunu-metin-degisiklik",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page48.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "b04",
+      "bank": "normal",
+      "topic": "assembly1920",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/onceki-anayasalar/1921-anayasasi"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "b05",
+      "bank": "normal",
+      "topic": "assembly1920",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page48.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "b06",
+      "bank": "normal",
+      "topic": "assembly1920",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "g01",
+      "bank": "normal",
+      "topic": "climate",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MGM Türkiye iklim tipleri ve deniz etkisi; MEB Coğrafya 9, HTML s.29: geçiş iklimleri ve yer şekilleri."
+    },
+    {
+      "id": "g02",
+      "bank": "normal",
+      "topic": "climate",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MGM Türkiye iklim tipleri ve deniz etkisi; MEB Coğrafya 9, HTML s.29: geçiş iklimleri ve yer şekilleri."
+    },
+    {
+      "id": "g03",
+      "bank": "normal",
+      "topic": "climate",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MGM Türkiye iklim tipleri ve deniz etkisi; MEB Coğrafya 9, HTML s.29: geçiş iklimleri ve yer şekilleri."
+    },
+    {
+      "id": "g04",
+      "bank": "normal",
+      "topic": "climate",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "g05",
+      "bank": "normal",
+      "topic": "climate",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "g06",
+      "bank": "normal",
+      "topic": "climate",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "v01",
+      "bank": "normal",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "v02",
+      "bank": "normal",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 8 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "v03",
+      "bank": "normal",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 9 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "v04",
+      "bank": "normal",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "v05",
+      "bank": "normal",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7–9 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "v06",
+      "bank": "normal",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7–9 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "pow01",
+      "bank": "normal",
+      "topic": "exponents",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pow02",
+      "bank": "normal",
+      "topic": "exponents",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pow03",
+      "bank": "normal",
+      "topic": "exponents",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pow04",
+      "bank": "normal",
+      "topic": "exponents",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pow05",
+      "bank": "normal",
+      "topic": "exponents",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pow06",
+      "bank": "normal",
+      "topic": "exponents",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "dv01",
+      "bank": "normal",
+      "topic": "divisibility",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "dv02",
+      "bank": "normal",
+      "topic": "divisibility",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "dv03",
+      "bank": "normal",
+      "topic": "divisibility",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "dv04",
+      "bank": "normal",
+      "topic": "divisibility",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "dv05",
+      "bank": "normal",
+      "topic": "divisibility",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "dv06",
+      "bank": "normal",
+      "topic": "divisibility",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "gc01",
+      "bank": "normal",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "gc02",
+      "bank": "normal",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "gc03",
+      "bank": "normal",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "gc04",
+      "bank": "normal",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "gc05",
+      "bank": "normal",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "gc06",
+      "bank": "normal",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "av01",
+      "bank": "normal",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "av02",
+      "bank": "normal",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "av03",
+      "bank": "normal",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "av04",
+      "bank": "normal",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "av05",
+      "bank": "normal",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "av06",
+      "bank": "normal",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ga01",
+      "bank": "normal",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ga02",
+      "bank": "normal",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ga03",
+      "bank": "normal",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ga04",
+      "bank": "normal",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ga05",
+      "bank": "normal",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ga06",
+      "bank": "normal",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ci01",
+      "bank": "normal",
+      "topic": "circle",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ci02",
+      "bank": "normal",
+      "topic": "circle",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ci03",
+      "bank": "normal",
+      "topic": "circle",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ci04",
+      "bank": "normal",
+      "topic": "circle",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ci05",
+      "bank": "normal",
+      "topic": "circle",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ci06",
+      "bank": "normal",
+      "topic": "circle",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "mo01",
+      "bank": "normal",
+      "topic": "motion",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "mo02",
+      "bank": "normal",
+      "topic": "motion",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "mo03",
+      "bank": "normal",
+      "topic": "motion",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "mo04",
+      "bank": "normal",
+      "topic": "motion",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "mo05",
+      "bank": "normal",
+      "topic": "motion",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "mo06",
+      "bank": "normal",
+      "topic": "motion",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ca01",
+      "bank": "normal",
+      "topic": "capitals",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ca02",
+      "bank": "normal",
+      "topic": "capitals",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ca03",
+      "bank": "normal",
+      "topic": "capitals",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ca04",
+      "bank": "normal",
+      "topic": "capitals",
+      "review": "tdk_rule",
+      "edited": true,
+      "expert_review": false
+    },
+    {
+      "id": "ca05",
+      "bank": "normal",
+      "topic": "capitals",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ca06",
+      "bank": "normal",
+      "topic": "capitals",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pa01",
+      "bank": "normal",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pa02",
+      "bank": "normal",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pa03",
+      "bank": "normal",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pa04",
+      "bank": "normal",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pa05",
+      "bank": "normal",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pa06",
+      "bank": "normal",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "pe01",
+      "bank": "normal",
+      "topic": "peace1923",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "pe02",
+      "bank": "normal",
+      "topic": "peace1923",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "pe03",
+      "bank": "normal",
+      "topic": "peace1923",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "pe04",
+      "bank": "normal",
+      "topic": "peace1923",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "pe05",
+      "bank": "normal",
+      "topic": "peace1923",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "pe06",
+      "bank": "normal",
+      "topic": "peace1923",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "cl01",
+      "bank": "normal",
+      "topic": "climateTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MEB Coğrafya 9, HTML s.29: Akdeniz yaz kuraklığı, Karadeniz yıl boyu yağış."
+    },
+    {
+      "id": "cl02",
+      "bank": "normal",
+      "topic": "climateTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MEB Coğrafya 9, HTML s.29: Akdeniz yaz kuraklığı, Karadeniz yıl boyu yağış."
+    },
+    {
+      "id": "cl03",
+      "bank": "normal",
+      "topic": "climateTurkey",
+      "review": "topic_reference_only",
+      "edited": true,
+      "expert_review": false
+    },
+    {
+      "id": "cl04",
+      "bank": "normal",
+      "topic": "climateTurkey",
+      "review": "official_answer_reference",
+      "edited": true,
+      "expert_review": false,
+      "sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MGM Türkiye iklim tipleri ve deniz etkisi; MEB Coğrafya 9, HTML s.29: geçiş iklimleri ve yer şekilleri."
+    },
+    {
+      "id": "cl05",
+      "bank": "normal",
+      "topic": "climateTurkey",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "cl06",
+      "bank": "normal",
+      "topic": "climateTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MGM Türkiye iklim tipleri ve deniz etkisi; MEB Coğrafya 9, HTML s.29: geçiş iklimleri ve yer şekilleri."
+    },
+    {
+      "id": "ps01",
+      "bank": "normal",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ps02",
+      "bank": "normal",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ps03",
+      "bank": "normal",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "edited": true,
+      "expert_review": false
+    },
+    {
+      "id": "ps04",
+      "bank": "normal",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ps05",
+      "bank": "normal",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ps06",
+      "bank": "normal",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "rb01",
+      "bank": "normal",
+      "topic": "riverBasins",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "rb02",
+      "bank": "normal",
+      "topic": "riverBasins",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "rb03",
+      "bank": "normal",
+      "topic": "riverBasins",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "rb04",
+      "bank": "normal",
+      "topic": "riverBasins",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/10/cografya/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Coğrafya 10, Çalışma Defteri 3 s.18: Türkiye dışına akan Fırat, Dicle, Çoruh. Sınır aşımı tanımından çıkarım."
+    },
+    {
+      "id": "rb05",
+      "bank": "normal",
+      "topic": "riverBasins",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page81.html"
+      ],
+      "evidence": "MEB Coğrafya 10, HTML s.81: açık/kapalı havza ve su bölümü çizgisi; idari sınırdan bağımsız hidrolojik tanım."
+    },
+    {
+      "id": "rb06",
+      "bank": "normal",
+      "topic": "riverBasins",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/10/cografya/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Coğrafya 10, Çalışma Defteri 3 s.18: Türkiye dışına akan Fırat, Dicle, Çoruh. Sınır aşımı tanımından çıkarım."
+    },
+    {
+      "id": "br01",
+      "bank": "normal",
+      "topic": "basicRights",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 20 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "br02",
+      "bank": "normal",
+      "topic": "basicRights",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 42 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "br03",
+      "bank": "normal",
+      "topic": "basicRights",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 49 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "br04",
+      "bank": "normal",
+      "topic": "basicRights",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 70 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "br05",
+      "bank": "normal",
+      "topic": "basicRights",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 17,20,21,23,74 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "br06",
+      "bank": "normal",
+      "topic": "basicRights",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 56 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "gt01",
+      "bank": "normal",
+      "topic": "earlyTurks",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "gt02",
+      "bank": "normal",
+      "topic": "earlyTurks",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "gt03",
+      "bank": "normal",
+      "topic": "earlyTurks",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "gt04",
+      "bank": "normal",
+      "topic": "earlyTurks",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "gt05",
+      "bank": "normal",
+      "topic": "earlyTurks",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "gt06",
+      "bank": "normal",
+      "topic": "earlyTurks",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "or01",
+      "bank": "normal",
+      "topic": "ottomanOrhan",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/10/tarih/files/basic-html/page11.html"
+      ],
+      "evidence": "MEB Tarih 10 Çalışma Defteri 2 s.11: Bursa 1326, İznik 1331."
+    },
+    {
+      "id": "or02",
+      "bank": "normal",
+      "topic": "ottomanOrhan",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Türk Kültür ve Medeniyet Tarihi 11 basılı s.182: İznik ilk medrese, Dâvûd-i Kayserî ve eğitim."
+    },
+    {
+      "id": "or03",
+      "bank": "normal",
+      "topic": "ottomanOrhan",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Türk Kültür ve Medeniyet Tarihi 11 basılı s.182: İznik ilk medrese, Dâvûd-i Kayserî ve eğitim."
+    },
+    {
+      "id": "or04",
+      "bank": "normal",
+      "topic": "ottomanOrhan",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/10/tarih/files/basic-html/page11.html"
+      ],
+      "evidence": "MEB Tarih 10 Çalışma Defteri 2 s.11: Bursa 1326, İznik 1331."
+    },
+    {
+      "id": "or05",
+      "bank": "normal",
+      "topic": "ottomanOrhan",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "or06",
+      "bank": "normal",
+      "topic": "ottomanOrhan",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite3/icerik/TAR10S79.2/index.html"
+      ],
+      "evidence": "MEB medrese eğitimi ve Orhan döneminde yaya-müsellemler."
+    },
+    {
+      "id": "ch01",
+      "bank": "normal",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ch02",
+      "bank": "normal",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ch03",
+      "bank": "normal",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ch04",
+      "bank": "normal",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ch05",
+      "bank": "normal",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ch06",
+      "bank": "normal",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex01",
+      "bank": "exam",
+      "topic": "Kesirler",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex02",
+      "bank": "exam",
+      "topic": "Yazım",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex03",
+      "bank": "exam",
+      "topic": "Millî Mücadele",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page48.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex04",
+      "bank": "exam",
+      "topic": "İklim",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex05",
+      "bank": "exam",
+      "topic": "Anayasal yetkiler",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 8 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex06",
+      "bank": "exam",
+      "topic": "Yüzde",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex07",
+      "bank": "exam",
+      "topic": "Noktalama",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex08",
+      "bank": "exam",
+      "topic": "1921 Anayasası",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/onceki-anayasalar/1921-anayasasi"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex09",
+      "bank": "exam",
+      "topic": "İklim",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex10",
+      "bank": "exam",
+      "topic": "Anayasal yetkiler",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 9 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex11",
+      "bank": "exam",
+      "topic": "Denklemler",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex12",
+      "bank": "exam",
+      "topic": "Oran",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex13",
+      "bank": "exam",
+      "topic": "Tam sayılar",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex14",
+      "bank": "exam",
+      "topic": "Yüzde",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex15",
+      "bank": "exam",
+      "topic": "Kesirler",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex031a",
+      "bank": "exam",
+      "topic": "Paragraf",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex031b",
+      "bank": "exam",
+      "topic": "Paragraf",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex031c",
+      "bank": "exam",
+      "topic": "Paragraf",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex031d",
+      "bank": "exam",
+      "topic": "Paragraf",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex031e",
+      "bank": "exam",
+      "topic": "Paragraf",
+      "review": "passage_evidence",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex031f",
+      "bank": "exam",
+      "topic": "Millî Mücadele",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex031g",
+      "bank": "exam",
+      "topic": "Millî Mücadele",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex031h",
+      "bank": "exam",
+      "topic": "Millî Mücadele",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex031i",
+      "bank": "exam",
+      "topic": "Millî Mücadele",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex031j",
+      "bank": "exam",
+      "topic": "Millî Mücadele",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "Answer and central factual claim checked; not full distractor or expert review"
+    },
+    {
+      "id": "ex032g01",
+      "bank": "exam",
+      "topic": "Akarsular",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex032g02",
+      "bank": "exam",
+      "topic": "Havzalar",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex032g03",
+      "bank": "exam",
+      "topic": "Akarsular",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex032g04",
+      "bank": "exam",
+      "topic": "Akarsular",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/10/cografya/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Coğrafya 10, Çalışma Defteri 3 s.18: Türkiye dışına akan Fırat, Dicle, Çoruh. Sınır aşımı tanımından çıkarım."
+    },
+    {
+      "id": "ex032g05",
+      "bank": "exam",
+      "topic": "İklim",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MEB Coğrafya 9, HTML s.29: Akdeniz yaz kuraklığı, Karadeniz yıl boyu yağış."
+    },
+    {
+      "id": "ex032g06",
+      "bank": "exam",
+      "topic": "İklim",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MGM Türkiye iklim tipleri ve deniz etkisi; MEB Coğrafya 9, HTML s.29: geçiş iklimleri ve yer şekilleri."
+    },
+    {
+      "id": "ex032g07",
+      "bank": "exam",
+      "topic": "İklim",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex032g08",
+      "bank": "exam",
+      "topic": "Akarsular",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/10/cografya/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Coğrafya 10, Çalışma Defteri 3 s.18: Türkiye dışına akan Fırat, Dicle, Çoruh. Sınır aşımı tanımından çıkarım."
+    },
+    {
+      "id": "ex032g09",
+      "bank": "exam",
+      "topic": "Havzalar",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page81.html"
+      ],
+      "evidence": "MEB Coğrafya 10, HTML s.81: açık/kapalı havza ve su bölümü çizgisi; idari sınırdan bağımsız hidrolojik tanım."
+    },
+    {
+      "id": "ex032g10",
+      "bank": "exam",
+      "topic": "İklim",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html"
+      ],
+      "evidence": "MEB Coğrafya 9, HTML s.29: Akdeniz yaz kuraklığı, Karadeniz yıl boyu yağış."
+    },
+    {
+      "id": "ex032v01",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 17 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v02",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 21 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v03",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 56 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v04",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 74 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v05",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 42 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v06",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v07",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 9 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v08",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 8 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v09",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 20,21 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex032v10",
+      "bank": "exam",
+      "topic": "Anayasa",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 70 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ex033h01",
+      "bank": "exam",
+      "topic": "Göktürkler",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "ex033h02",
+      "bank": "exam",
+      "topic": "Orhon yazıtları",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html"
+      ],
+      "evidence": "MEB Defterim Tarih 9 basılı s.116: 552, Bumin ve İstemi, II. Kök Türk yazıtları, Uygurlar ve 840 Kırgız saldırısı."
+    },
+    {
+      "id": "ex033h03",
+      "bank": "exam",
+      "topic": "Uygurlar",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ex033h04",
+      "bank": "exam",
+      "topic": "Osmanlı kuruluş",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false,
+      "note": "Tarihlerin resmî kaynakla teyidi açık; yalnız fark hesabı kontrol edildi."
+    },
+    {
+      "id": "ex033h05",
+      "bank": "exam",
+      "topic": "Osmanlı eğitim",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html"
+      ],
+      "evidence": "MEB Türk Kültür ve Medeniyet Tarihi 11 basılı s.182: İznik ilk medrese, Dâvûd-i Kayserî ve eğitim."
+    },
+    {
+      "id": "ex033h06",
+      "bank": "exam",
+      "topic": "Osmanlı kuruluş",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite3/icerik/TAR10S79.2/index.html"
+      ],
+      "evidence": "MEB medrese eğitimi ve Orhan döneminde yaya-müsellemler."
+    },
+    {
+      "id": "ix01",
+      "bank": "interactive",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix02",
+      "bank": "interactive",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ix03",
+      "bank": "interactive",
+      "topic": "integers",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix04",
+      "bank": "interactive",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix05",
+      "bank": "interactive",
+      "topic": "spelling",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix06",
+      "bank": "interactive",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix07",
+      "bank": "interactive",
+      "topic": "powers",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Temel Metinler 2025; madde 7–9 ve ilgili bölüm başlığı; metin karşılaştırması, PDF görsel erişimi başarısız."
+    },
+    {
+      "id": "ix08",
+      "bank": "interactive",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix09",
+      "bank": "interactive",
+      "topic": "punctuation",
+      "review": "tdk_rule",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix10",
+      "bank": "interactive",
+      "topic": "congresses",
+      "review": "topic_reference_only",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix11",
+      "bank": "interactive",
+      "topic": "fractions",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ix12",
+      "bank": "interactive",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "np01",
+      "bank": "normal",
+      "topic": "populationMigration",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "np02",
+      "bank": "normal",
+      "topic": "populationMigration",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "np03",
+      "bank": "normal",
+      "topic": "populationMigration",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "np04",
+      "bank": "normal",
+      "topic": "populationMigration",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "np05",
+      "bank": "normal",
+      "topic": "populationMigration",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "np06",
+      "bank": "normal",
+      "topic": "populationMigration",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "es01",
+      "bank": "normal",
+      "topic": "economicSectors",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "es02",
+      "bank": "normal",
+      "topic": "economicSectors",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "es03",
+      "bank": "normal",
+      "topic": "economicSectors",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "es04",
+      "bank": "normal",
+      "topic": "economicSectors",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "es05",
+      "bank": "normal",
+      "topic": "economicSectors",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "es06",
+      "bank": "normal",
+      "topic": "economicSectors",
+      "review": "official_answer_reference",
+      "references": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ad01",
+      "bank": "normal",
+      "topic": "administrationBasics",
+      "review": "official_answer_reference",
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ad02",
+      "bank": "normal",
+      "topic": "administrationBasics",
+      "review": "official_answer_reference",
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ad03",
+      "bank": "normal",
+      "topic": "administrationBasics",
+      "review": "official_answer_reference",
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ad04",
+      "bank": "normal",
+      "topic": "administrationBasics",
+      "review": "official_answer_reference",
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ad05",
+      "bank": "normal",
+      "topic": "administrationBasics",
+      "review": "official_answer_reference",
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "ad06",
+      "bank": "normal",
+      "topic": "administrationBasics",
+      "review": "official_answer_reference",
+      "references": [
+        "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+      ],
+      "review_date": "2026-12-02",
+      "review_scope": "New original practice, editorial answer check; constitution article excerpts via official search results; no independent expert review",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "lw01",
+      "bank": "normal",
+      "topic": "lawIntro",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/isletme/sec/unite1/files/basic-html/page53.html",
+      "evidence": "MEB İşletme basılı s.51; hukuk kurallarında devlet yaptırımı"
+    },
+    {
+      "id": "lw02",
+      "bank": "normal",
+      "topic": "lawIntro",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Anayasa m. 11"
+    },
+    {
+      "id": "lw03",
+      "bank": "normal",
+      "topic": "lawIntro",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Anayasa m. 11"
+    },
+    {
+      "id": "lw04",
+      "bank": "normal",
+      "topic": "lawIntro",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Anayasa m. 38"
+    },
+    {
+      "id": "lw05",
+      "bank": "normal",
+      "topic": "lawIntro",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Anayasa m. 38"
+    },
+    {
+      "id": "lw06",
+      "bank": "normal",
+      "topic": "lawIntro",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf",
+      "evidence": "AYM Anayasa m. 38"
+    },
+    {
+      "id": "pw01",
+      "bank": "normal",
+      "topic": "postwarTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite3/files/basic-html/page42.html",
+      "evidence": "MEB Coğrafya 11 basılı s.200; 1945"
+    },
+    {
+      "id": "pw02",
+      "bank": "normal",
+      "topic": "postwarTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite3/files/basic-html/page42.html",
+      "evidence": "MEB Coğrafya 11 basılı s.200; kurucu üyelik"
+    },
+    {
+      "id": "pw03",
+      "bank": "normal",
+      "topic": "postwarTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.mfa.gov.tr/nato.tr.mfa",
+      "evidence": "Türkiye 18.02.1952"
+    },
+    {
+      "id": "pw04",
+      "bank": "normal",
+      "topic": "postwarTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://www.mfa.gov.tr/nato.tr.mfa",
+      "evidence": "1952-1949 = 3"
+    },
+    {
+      "id": "pw05",
+      "bank": "normal",
+      "topic": "postwarTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite3/files/basic-html/page42.html",
+      "evidence": "MEB BM 1945; Dışişleri NATO 1949 ve Türkiye 1952",
+      "additional_sources": [
+        "https://www.mfa.gov.tr/nato.tr.mfa",
+        "https://www.mfa.gov.tr/birlesmis-milletler-teskilati-ve-turkiye.tr.mfa"
+      ]
+    },
+    {
+      "id": "pw06",
+      "bank": "normal",
+      "topic": "postwarTurkey",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite3/files/basic-html/page42.html",
+      "evidence": "MEB BM amacı; Dışişleri NATO amacı",
+      "additional_sources": [
+        "https://www.mfa.gov.tr/nato.tr.mfa",
+        "https://www.mfa.gov.tr/birlesmis-milletler-teskilati-ve-turkiye.tr.mfa"
+      ]
+    },
+    {
+      "id": "wh01",
+      "bank": "normal",
+      "topic": "worldHeritage",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html"
+      ],
+      "evidence": "KTB Dünya Miras Listesi, seçili varlık adı, il, kayıt yılı ve türü; 02.12.2026 erişimi. wh04 yıl farkı 2025−2023."
+    },
+    {
+      "id": "wh02",
+      "bank": "normal",
+      "topic": "worldHeritage",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html"
+      ],
+      "evidence": "KTB Dünya Miras Listesi, seçili varlık adı, il, kayıt yılı ve türü; 02.12.2026 erişimi. wh04 yıl farkı 2025−2023."
+    },
+    {
+      "id": "wh03",
+      "bank": "normal",
+      "topic": "worldHeritage",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html"
+      ],
+      "evidence": "KTB Dünya Miras Listesi, seçili varlık adı, il, kayıt yılı ve türü; 02.12.2026 erişimi. wh04 yıl farkı 2025−2023."
+    },
+    {
+      "id": "wh04",
+      "bank": "normal",
+      "topic": "worldHeritage",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html"
+      ],
+      "evidence": "KTB Dünya Miras Listesi, seçili varlık adı, il, kayıt yılı ve türü; 02.12.2026 erişimi. wh04 yıl farkı 2025−2023."
+    },
+    {
+      "id": "wh05",
+      "bank": "normal",
+      "topic": "worldHeritage",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html"
+      ],
+      "evidence": "KTB Dünya Miras Listesi, seçili varlık adı, il, kayıt yılı ve türü; 02.12.2026 erişimi. wh04 yıl farkı 2025−2023."
+    },
+    {
+      "id": "wh06",
+      "bank": "normal",
+      "topic": "worldHeritage",
+      "review": "official_answer_reference",
+      "edited": false,
+      "expert_review": false,
+      "sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html"
+      ],
+      "evidence": "KTB Dünya Miras Listesi, seçili varlık adı, il, kayıt yılı ve türü; 02.12.2026 erişimi. wh04 yıl farkı 2025−2023."
+    }
+  ],
+  "limitations": "Soru bazlı cevap dayanağı denetimi uzman onayı değildir. 49 önceki soru ayrıntılı teyit bekliyor. AYM PDF metni erişildi, sayfa görüntüsü alınamadı. Mevzuat için sonraki güncellemeler kontrol edilmelidir.",
+  "prior_report": "tools/question-audit-037.json",
+  "source_discrepancies": [
+    {
+      "url": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page37.html",
+      "issue": "Mudanya görüşmeleri için 1921 yazımı; 1922 tarihi aynı kitabın ünite 3 sayfa 8 ve MEB çalışma defteri sayfa 5 ile teyit edildi. Hatalı tarih kullanılmadı."
+    },
+    {
+      "url": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page18.html",
+      "issue": "19 Mart genelgesinde 1919 yazımı bağlamla çelişiyor; bu tarih soruya eklenmedi. Meclis açılışı 23 Nisan 1920 olarak aynı sayfa ve MEB 11. sınıf kitabından teyit edildi."
+    }
+  ]
+}

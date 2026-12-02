@@ -1,7 +1,7 @@
-# Memurium V0.3.7
+# Memurium V0.3.8
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Eğitim içeriği: 33 konu, 99 mikro ders, 198 klasik + 12 interaktif + 51 ayrı deneme sorusu, 99 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
+Eğitim içeriği: 34 konu, 102 mikro ders, 204 klasik + 12 interaktif + 51 ayrı deneme sorusu, 102 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
 Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları ve nitelik kodları tam; otomatik uygunluk kararı veya güncel ilan yok.
 
@@ -39,3 +39,5 @@ V0.3.4: 28 konu resmî kaynak kaydı, 84 mikro ders metni gözden geçirme, 11 i
 V0.3.6: 31 konu, 93 mikro ders/kart, 186 klasik + 12 interaktif + 51 deneme = 249 soru. Nüfus/göç, ekonomik sektörler ve idarenin kuruluşu. Ayrıntılı soru denetimi `tools/question-audit-036.json`; 75 eski soru ayrıntılı kaynak denetimi bekliyor. `node tests/extension036.cjs index.html` ve `python tests/extension036_browser.py index.html`.
 
 V0.3.7: Hukuk başlangıcı ve savaş sonrası Türkiye (BM/NATO). 12 yeni özgün soru, 6 mikro ders/kart. 26 eski anayasa sorusunun cevap dayanağı AYM Temel Metinler 2025 metniyle karşılaştırıldı. 49 eski soru ayrıntılı teyit bekliyor. `tools/question-audit-037.json`; 593 Node VM + 269 Chromium + 4 sentetik PDF = 866 kontrol.
+
+V0.3.8: Genel kültür çalışma kategorisi, KTB Dünya Miras Listesi kaynaklı 1 konu ve 6 özgün soru. 13/13 kapsam başlığı kısmen içerikli; tam müfredat değil. 30 eski soru resmî kaynakla karşılaştırıldı; 19 teyit bekliyor. 884 kontrol, TEST_REPORT_V0.3.8.md.

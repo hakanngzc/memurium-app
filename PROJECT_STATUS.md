@@ -1,5 +1,17 @@
 # Memurium — güncel durum
 
+## V0.3.8 — 2026-12-02
+
+- 34 konu, 102 mikro ders/kart, 204 klasik + 12 interaktif + 51 deneme sorusu = 267. 7 mini deneme, 7 laboratuvar, 2.497 gerçek kadro korunur.
+- Genel kültür kategorisi; KTB resmî Dünya Miras Listesi kaynaklı altı soru. 13/13 ÖSYM kapsam başlığı kısmen içerikli, tam müfredat değil. TÜİK bülten sayfası tam açılamadı, nüfus rakamı eklenmedi.
+- 30 eski soru MEB/MGM kaynaklarıyla karşılaştırıldı. 19 soru ayrıntılı teyit bekliyor. Uzman onayı yok. tools/question-audit-038.json.
+- 602 Node VM + 278 Chromium + 4 sentetik PDF = 884 başarılı kontrol. Android ve gerçek origin depolama açık; yeni asset yok. 781 karar ve atama arşivi korunur.
+- Sırada kalan 19 soru teyidi ve kapsam derinleştirme.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.3.7 — 2026-12-02
 
 - 33 konu, 99 mikro ders/kart; 198 klasik + 12 interaktif + 51 deneme sorusu = 261. 7 deneme ve 7 laboratuvar, 2.497 gerçek kadro ve 781 onaylı karar korunur.
