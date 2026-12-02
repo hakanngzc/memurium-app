@@ -1,5 +1,6 @@
-# Memurium V0.2.1
+# Memurium V0.2.2
+Geliştirme prototipi, üretim yayını değil. `index.html` çevrimdışı tek dosya; `node build.cjs` ile `src` kaynaklarından yeniden oluşturulur.
 
-Çevrimdışı geliştirme prototipi. `node build.cjs` bağımsız `index.html` üretir. 25 JS modülü, 5 ders, 15 konu, 90 normal soru + 15 deneme sorusu, 45 bilgi kartı, 7 laboratuvar. Yanlış soru defteri ve yerel aralıklı tekrar, profil bazlı laboratuvar tamamlanma kayıtları. Kaynaklar Profil altında; hazır harita MIT lisanslıdır (ASSET_LICENSES.md).
+16 konu, 48 mikro ders ve çözümlü örnek, 96 klasik banka sorusu, 12 interaktif soru, 15 ayrı deneme sorusu; 48 bilgi kartı, 7 laboratuvar. Dört interaktif soru türü ayrı öğrenme ve tekrar akışında, ortak günlük kota ve ilk çalışma istatistikleriyle çalışır. Klasik ve deneme formatı korunur. Merkezi Kaynaklar ekranı ve MIT il haritası korunur.
 
-Testler: `node tests/review.cjs index.html`, `python tests/review_browser.py index.html`; diğer betikler `tests/` içinde. Python testleri Playwright ve Chromium gerektirir; localStorage taklit edilir. Ayrıntı TEST_REPORT_V0.2.1.md. Üretim yayını ve gerçek servisler henüz yok.
+Testler: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; `for f in tests/*.py; do python "$f" index.html || exit; done`. Chromium/Playwright gerekir. Mock localStorage; fiziksel Android ve gerçek origin henüz test edilmedi. Ayrıntı TEST_REPORT_V0.2.2.md. GitHub karar arşivi ve MASTER_PROMPT bağlayıcıdır.

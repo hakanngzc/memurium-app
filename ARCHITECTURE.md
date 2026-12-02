@@ -47,3 +47,6 @@ map-asset.js hazır SVG'den adapte edilmiş 81 il geometrisi; map-view.js etkile
 
 ## V0.2.1
 review.js ayrı tekrar durumu ve planı, lab-progress.js tekil profil görev kayıtları, extension021.js mutlak değer verisi. 25 sıralı JS modülü. İlk çözüm ve tekrar ayrı; cihaz tarihi ve yerel kayıt güvenilir sunucu mekanizması değildir.
+
+## V0.2.2
+extension022.js alan/çevre; interactive.js dört ortak soru türü ve profil bazlı tekrar. İlk çözüm eğitim/koç istatistiklerine birleşir; klasik/deneme şemaları korunur.

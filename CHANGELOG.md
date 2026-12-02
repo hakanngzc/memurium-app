@@ -143,3 +143,14 @@
 - Yedi laboratuvarda 20 ayrı görev; doğru alıştırmalar veya iki keşif deneyinin kullanıcı onayı ile tamamlanma. Profil bazlı kayıt ve tekrar sayımını engelleme. İl keşifleri ve yarım oturum kaydedilmez. Laboratuvar sıfırlama regresyonu düzeltildi.
 - 206/206 Node VM ve 137/137 Chromium DOM/tıklama; toplam 343/343. localStorage taklit, fiziksel Android/gerçek origin/performans/erişilebilirlik/sunucu testleri açık. Tam müfredat, 120 soruluk deneme, atama/üyelik/ödeme/AI/APK açık. Üretim yayını yok.
 - Sıradaki hedef V0.2.2: ortak interaktif soru türleri ve içerik genişletme.
+
+## V0.2.2 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki açık karar korunur.
+- 27 JS modülü, 5 ders, 7 ünite, 16 konu, 48 mikro ders ve örnek, 96 klasik banka sorusu, 12 interaktif soru, 15 deneme sorusu (123 toplam), 48 hazır kart, 7 laboratuvar.
+- Alan ve çevre konusu; 6 klasik soru ve 3 kart. Kaynak OpenStax 9.4 merkezi kaynakçada.
+- İnteraktif doğru-yanlış, boşluk, eşleştirme ve sıralama; ders ve tür filtresi; profil bazlı kayıt ve tekrar. İlk çözümler ortak 50 soru kotası, XP ve hedef istatistiğine dahil. Tekrar XP/kota üretmez. Klasik ve deneme biçimi korunur.
+- Geçici tercihler: tam doğru veya yanlış puanlama, seçim kutulu eşleştirme, dokunarak sıralama, boşluklarda tam eşleşme. İnteraktif tekrarlar ayrı kayıt, yanlış defterinden bağlantılı. Yarım oturum saklanmaz. Süre ve aralıklar cihaz saatine bağlı.
+- 232/232 Node VM, 150/150 Chromium DOM/tıklama; toplam 382/382. Mock localStorage. Android, gerçek origin, sunucu, kapsamlı erişilebilirlik ve performans testleri açık.
+- Merkezi kaynakça, 81 illi MIT haritası, sade tasarım korunur. Yeni harici asset eklenmedi. Üretim yayını yok.
+- V0.2.3 önerisi: atanma rehberi, resmi veri aktarım temeli ve eğitim genişletme.
