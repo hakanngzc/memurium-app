@@ -1,5 +1,6 @@
-# Memurium V0.1.6
+# Memurium V0.1.7
 
-Development prototype. Offline single file `index.html`. Rebuild: `node build.cjs`. 5 lessons, 11 topics, 33 micro lessons, 66 ordinary questions, 33 cards, 15 separate exam questions in 2 short exams. Full curriculum, full-length exams, actual account and server services not included.
+Geliştirme prototipi. Çevrimdışı tek dosya: `index.html`. Derleme: `node build.cjs`.
+5 ders, 12 konu, 36 mikro ders, 72 bağımsız soru, 36 hazır kart ve 15 ayrı deneme sorusu (2 kısa deneme). Koç: Pomodoro/mola/serbest odak, günlük elle işaretlenebilir standart plan ve son 7 gün raporu. Tam müfredat, gerçek AI, üyelik, sunucu hizmetleri ve tam deneme henüz yok.
 
-Tests: run all `tests/*.cjs` using Node with `index.html` argument and all `tests/*.py` using Python with Playwright and Chromium (`CHROMIUM_PATH` optional). See TEST_REPORT_V0.1.6.md. Mock localStorage in browser tests; not production release.
+Testler: `node tests/coach.cjs index.html`, `python tests/coach_browser.py index.html` ve diğer tüm tests/*.cjs, tests/*.py. Python testleri Playwright + Chromium (CHROMIUM_PATH isteğe bağlı) gerektirir. Tarayıcı depolaması mock. Ayrıntı TEST_REPORT_V0.1.7.md.

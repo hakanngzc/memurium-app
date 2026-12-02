@@ -94,3 +94,14 @@
 - Geçici uygulama kararları: kısa denemeler tüm misafir profillerinde erişilebilir, deneme tekrarları mümkün, deneme soruları normal bankadan ayrıdır ve geçici olarak normal kota/XP tüketmez. Üretim Premium/ücretsiz yetkilendirmesi, tam deneme ve gerçek sınav puanı yok. Saat manipülasyonu ve eşzamanlı cihaz güvenliği çözülmedi.
 - Önceki 165 ve yeni 39 kontrol: 131/131 Node VM ve 73/73 Chromium DOM/tıklama, toplam 204/204. Gerçek origin localStorage, fiziksel Android, performans, erişilebilirlik ve sunucu testleri açık. 15 yeni deneme sorusu cevap anahtarı kontrol edildi; öğretmen incelemesi ve zorluk kalibrasyonu yok. Ayrıntılar TEST_REPORT_V0.1.6.md.
 - Bu sürümde normal eğitim içerikleri artırılmadı, öncelik deneme motoru. V0.1.7: çalışma koçu ve Pomodoro temeli, gerçek yerel çalışma kayıtları, müfredat ve soru genişletme. Üretim yayını yok.
+
+## V0.1.7 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki kararsız alan korunur. Karar arşivi değiştirilmedi.
+- 15 JS modülü; 5 ders, 6 ünite, 12 konu, 36 mikro ders/örnek, 72 normal soru, 36 hazır kart ve 15 ayrı deneme sorusu (2 kısa deneme).
+- Üslü sayılar ve işlem önceliği konusu; 6 yeni özgün soru (2 kolay, 2 orta, 2 zor), 3 mikro ders/örnek, 3 kart. OpenStax Prealgebra 2e, 2.1 kaynak doğrulaması.
+- Yerel Koç: ayarlı Pomodoro, mola, serbest odak sayacı, duraklat/devam, otomatik bitiş ve manuel kayıt/silme. Tek aktif sayaç; profil ayrımı, günlük standart manuel görev listesi ve son 7 gün çalışma raporu. Eğitim süresi ile odak süresi toplanmaz; mola XP veya süre kazanımı oluşturmaz. AI sohbeti ve Premium kişisel rota bağlı değildir.
+- Geçici kararlar: 5–60 dk odak, 1–15 dk mola, 120 dk serbest sayaç üst sınırı, profil başına 500 odak kaydı; kayıt bitiş gününe yazılır, cihaz saati kullanılır. Günlük manuel görevler XP veya eğitim ilerlemesi üretmez.
+- 151/151 Node VM ve 88/88 Chromium DOM/tıklama, toplam 239/239. Eski testlerde yeni içerik adetleri güncellendi. 6 yeni aritmetik cevap bağımsız kontrol edildi. localStorage mock; hızlandırılmış saat. Fiziksel Android, gerçek origin kalıcılığı, kapsamlı erişilebilirlik, FPS/RAM, gerçek bildirim ve sunucu testleri yapılmadı.
+- Açık: tam müfredat, tam deneme, laboratuvar, atanma, gerçek üyelik, AI, ödeme ve APK. Üretim yayını yok.
+- V0.1.8 hedefi: eğitim laboratuvarı altyapısı, ilk etkileşimli matematik aracı ve içerik genişletme.

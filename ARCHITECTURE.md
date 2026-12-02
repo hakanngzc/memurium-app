@@ -32,3 +32,6 @@ extension015.js yeni eğitim içeriği; library.js profil bazlı not ve kart yö
 
 ## V0.1.6
 exam-content.js bağımsız sınav veri kümesi, exam.js mutlak zamanlı oturum ve analiz. examState yerel profil bazlı aktif oturum/geçmiş; normal soru bankası ve kota ayrıdır. Sunucu yetkisi veya güvenilir saat yok.
+
+## V0.1.7
+extension017.js yeni eğitim içeriği, coach.js yerel süre ve standart görev/rapor motoru, state.js coach kaydı ve migrasyon. Cihaz saatine bağlı tek aktif sayaç ve profil bazlı geçmiş. Üretim sunucu yetkisi veya AI bağlantısı yok.
