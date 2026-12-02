@@ -64,6 +64,99 @@ const practice059=[
 ];
 for(const [i,[topic,prompt,correct,wrong,solution,difficulty]] of practice059.entries()){const answer=(i*3+2)%5,options=wrong.split('|');options.splice(answer,0,correct);const id='q059'+String(i+1).padStart(3,'0');if(new Set(options).size!==5||questionBank.some(q=>q.id===id))throw Error(id);questionBank.push({id,topic,prompt,options,answer,solution,difficulty,difficultyBasis:'editorial-estimate',hint:'Sorudaki temel kavramı veya olayın amacını belirle.',feedback:options.map((_,j)=>j===answer?'':solution),sourceRefs:[sources059[topic]],sourceStatus:'official-answer-reference',sourceEvidence:solution});}
 validateOfficialTopicSources();
+// Explicit curriculum mapping for the 51 legacy exam items, reviewed by prompt.
+const legacyExamTopics059={
+  "fractions": [
+    "ex01",
+    "ex15"
+  ],
+  "spelling": [
+    "ex02"
+  ],
+  "assembly1920": [
+    "ex03",
+    "ex08"
+  ],
+  "climate": [
+    "ex04",
+    "ex09",
+    "ex032g06",
+    "ex032g07"
+  ],
+  "president": [
+    "ex05",
+    "ex032v08"
+  ],
+  "percent": [
+    "ex06",
+    "ex14"
+  ],
+  "punctuation": [
+    "ex07"
+  ],
+  "powers": [
+    "ex10",
+    "ex032v07"
+  ],
+  "equations": [
+    "ex11"
+  ],
+  "ratio": [
+    "ex12"
+  ],
+  "integers": [
+    "ex13"
+  ],
+  "paragraph": [
+    "ex031a",
+    "ex031b",
+    "ex031c",
+    "ex031d",
+    "ex031e"
+  ],
+  "peace1923": [
+    "ex031f",
+    "ex031g",
+    "ex031h",
+    "ex031i",
+    "ex031j"
+  ],
+  "riverBasins": [
+    "ex032g01",
+    "ex032g02",
+    "ex032g03",
+    "ex032g04",
+    "ex032g08",
+    "ex032g09"
+  ],
+  "climateTurkey": [
+    "ex032g05",
+    "ex032g10"
+  ],
+  "basicRights": [
+    "ex032v01",
+    "ex032v02",
+    "ex032v03",
+    "ex032v04",
+    "ex032v05",
+    "ex032v09",
+    "ex032v10"
+  ],
+  "parliament": [
+    "ex032v06"
+  ],
+  "earlyTurks": [
+    "ex033h01",
+    "ex033h02",
+    "ex033h03"
+  ],
+  "ottomanOrhan": [
+    "ex033h04",
+    "ex033h05",
+    "ex033h06"
+  ]
+};
+for(const [topic,ids] of Object.entries(legacyExamTopics059)){const t=topicBy(topic);if(!t)throw Error('Unknown legacy topic '+topic);for(const id of ids){const q=examQ(id);if(!q||q.subject!==t.subject||q.topicId&&q.topicId!==topic)throw Error('Invalid legacy exam topic '+id);q.topicId=topic;}}
 // The report uses persisted responses; no new statistics or score are fabricated.
 function examTopicStats059(r){const rows=new Map(),e=examBy(r.exam);for(const [i,id] of e.ids.entries()){const q=examQ(id),t=topicBy(q.topicId),key=t?.id||q.subject+'|'+q.topic;const a=rows.get(key)||{id:t?.id||'',title:t?.title||q.topic,subject:q.subject,total:0,correct:0,wrong:0,blank:0};a.total++;if(r.answers[i]===null)a.blank++;else if(r.answers[i]===q.answer)a.correct++;else a.wrong++;rows.set(key,a)}return [...rows.values()].map(x=>({...x,net:x.correct-x.wrong/4})).sort((a,b)=>(b.wrong+b.blank)/(b.total||1)-(a.wrong+a.blank)/(a.total||1)||b.total-a.total||a.title.localeCompare(b.title,'tr'));}
 function examReview059(r,filter='needs'){const e=examBy(r.exam);return e.ids.map((id,i)=>({q:examQ(id),a:r.answers[i],i})).filter(({q,a})=>filter==='all'||filter==='needs'&&a!==q.answer||filter==='wrong'&&a!==null&&a!==q.answer||filter==='blank'&&a===null||filter==='correct'&&a===q.answer);}

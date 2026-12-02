@@ -5,7 +5,7 @@ function adaptiveRows058(level=s.level,day=dayKey()){
  const attempts=new Map(s.activity.filter(x=>x.level===level&&x.kind==='answer').map(x=>[x.id,x.selected]));
  for(const x of s.activity)if(x.level===level&&x.kind==='lesson'&&rows.has(x.id))rows.get(x.id).lesson=true;
  for(const q of questionBank){const r=rows.get(q.topic);if(!r)continue;r.total++;if(attempts.has(q.id)){r.answered++;if(attempts.get(q.id)===q.answer)r.right++}else r.remaining.push(q.id)}
- for(const x of s.reviews){if(x.level!==level||x.due>day)continue;const q=bank.get(x.id)||examQ(x.id);const r=rows.get(q?.topic);if(r)r.due++}
+ for(const x of s.reviews){if(x.level!==level||x.due>day)continue;const q=bank.get(x.id)||examQ(x.id);const r=rows.get(q?.topicId||q?.topic);if(r)r.due++}
  return [...rows.values()].map(r=>({...r,accuracy:r.answered?Math.round(100*r.right/r.answered):null,priority:r.answered>=3?(1-r.right/r.answered)*100:r.answered?45:40})).sort((a,b)=>b.priority-a.priority||b.due-a.due||Number(a.lesson)-Number(b.lesson)||a.topic.title.localeCompare(b.topic.title,'tr'));
 }
 function adaptiveIds058(rows,limit){const queues=rows.filter(r=>r.remaining.length).slice(0,3).map(r=>[...r.remaining]);const result=[];while(result.length<limit&&queues.some(q=>q.length)){for(const q of queues){if(q.length&&result.length<limit)result.push(q.shift())}}return result}

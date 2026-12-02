@@ -7,7 +7,7 @@ on:
       - 'build.cjs'
       - 'index.html'
       - 'tools/offline-verify.cjs'
-      - 'tools/question-audit-051.json'
+      - 'tools/question-audit-053.json'
       - '.github/workflows/offline-html.yml'
   workflow_dispatch:
 permissions:
@@ -33,8 +33,7 @@ jobs:
           name: memurium-offline-html
           path: dist/
           if-no-files-found: error
-      - name: Deliver archives via prerelease if artifact storage is unavailable
-        if: steps.archive.outcome == 'failure'
+      - name: Deliver verified archives via private prerelease
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -42,4 +41,4 @@ jobs:
           gh release create "$tag" dist/Memurium.html dist/Memurium-source.zip dist/SHA256SUMS \
             --target "$GITHUB_SHA" --prerelease --latest=false \
             --title "Memurium offline test ($GITHUB_RUN_NUMBER)" \
-            --notes "Verified offline HTML and source for $GITHUB_SHA"
+            --notes "Verified offline HTML and source for $GITHUB_SHA. Use this exact commit for testing."
