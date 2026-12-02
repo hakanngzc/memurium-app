@@ -1,9 +1,7 @@
-# Memurium V0.1.4
+# Memurium V0.1.5
 
-Geliştirme prototipi. `index.html` çevrimdışı tek dosya önizleme. `node build.cjs` ile 9 JS modülü ve CSS/HTML şablonundan üretilir.
+Geliştirme prototipi. `index.html` çevrimdışı tek dosya; `node build.cjs` ile kaynaklardan oluşturulur.
 
-6 konu, 18 mikro ders, 18 çözümlü örnek, 36 özgün soru; 3 ders, 4 ünite. Öğrenme ve klasik test modu; ders/konu/zorluk/soru sayısı filtreleri.
+5 ders, 6 ünite, 11 konu, 33 mikro ders, 33 çözümlü örnek, 66 soru ve 33 hazır bilgi kartı. Kişisel notlar, özel bilgi kartları, biliyorum/bilmiyorum kayıtları profil bazında yereldir. Tam müfredat ve üretim sürümü değildir.
 
-Testler: `node tests/prototype.cjs index.html`, `node tests/education.cjs index.html`, `node tests/expansion.cjs index.html`, `python tests/browser.py index.html`, `python tests/profiles.py index.html`, `python tests/education_browser.py index.html`, `python tests/classic_browser.py index.html`. Python testleri Playwright ve Chromium gerektirir; yerel depolama taklidi kullanılır.
-
-Üretim yayını değil. Gerçek hesap, tam müfredat, sunucu yetkileri, APK henüz yok. Test raporu TEST_REPORT_V0.1.4.md.
+Testler: `for t in tests/*.cjs; do node "$t" index.html || exit 1; done` ve `for t in tests/*.py; do python "$t" index.html || exit 1; done`. Chromium/Playwright gerekli. Gerçek tarayıcı DOM kullanılır; localStorage mock.

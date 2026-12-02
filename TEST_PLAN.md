@@ -27,3 +27,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.1.4
 69/69 Node VM ve 46/46 Chromium DOM/tıklama. TEST_REPORT_V0.1.4.md; üretim kabul kapısı açık.
+
+## V0.1.5
+106/106 Node VM, 59/59 Chromium; toplam 165/165. Ayrıntı TEST_REPORT_V0.1.5.md. Üretim kabul kapısı açık.

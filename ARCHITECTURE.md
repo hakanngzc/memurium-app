@@ -26,3 +26,6 @@ content.js statik sürümlü içerik, education.js öğrenme ve soru akışları
 
 ## V0.1.4
 expansion.js çok dersli içerik; classic.js filtreler ve klasik test oturum yönetimi; education.js öğrenme modu ve faaliyet kaydı. Klasik oturum bellekte, yerel istemci kota/XP sunucu yetkilendirmesi değildir.
+
+## V0.1.5
+extension015.js yeni eğitim içeriği; library.js profil bazlı not ve kart yönetimi, state.js temizleme ve migrasyon. Yerel veri üretim DB/sunucu yetkilendirmesi değildir.

@@ -76,3 +76,13 @@
 - 69/69 Node VM ve 46/46 Chromium DOM/tıklama kontrolü; 115/115 toplam. Önceki testler genişleyen konu ve soru sayılarına göre güncellendi. 24 matematik cevabı bağımsız aritmetikle, 12 yeni Türkçe/tarih cevap anahtarı kaynak incelemesi ve beklenen cevap testiyle kontrol edildi. localStorage mock; gerçek origin, fiziksel Android, performans, yük, tam erişilebilirlik ve servis testleri yok.
 - Açık: Coğrafya/Vatandaşlık, tam müfredat ve soru bankası, interaktif türler, deneme motoru, gerçek hesap/ödeme/AI/atama, not ve kartlar, APK. Üretim yayını yok.
 - V0.1.5: Coğrafya ve Vatandaşlık başlangıcı, içerik genişletme, bilgi kartı/not temeli ve kalite kontrolleri.
+
+## V0.1.5 — 2026-12-02
+
+- 29 anket, 781 cevap ve iki kararsız alan korunur. Karar arşivi değişmedi.
+- 11 JS modülü; 5 ders, 6 ünite, 11 konu, 33 mikro ders ve çözümlü örnek, 66 özgün soru (22 kolay/22 orta/22 zor), 33 hazır kart. Tam müfredat değildir.
+- Beş yeni konu: tam sayılar, noktalama, TBMM ve 1921 Anayasası, Türkiye'de iklim, yasama/yürütme/yargı. Kaynaklar OpenStax, TDK, TÜBİTAK, MGM ve AYM.
+- Profil bazlı yerel not defteri, konu ekranından not, özel kart oluşturma/düzenleme/silme, hazır kartlar, cevap açma, biliyorum/bilmiyorum, ders ve durum filtresi. Not başına 4000 karakter; profil başına 300 özel kart. Kartlarda aralıklı tekrar, XP ve kota etkisi yok. Bunlar geçici prototip tercihleri.
+- 106/106 Node VM ve 59/59 gerçek Chromium DOM/tıklama (mock localStorage), toplam 165/165. 30 yeni cevap anahtarı kontrol edildi; matematik bağımsız hesap, bilgi soruları kaynak/anahtar kontrolü. Gerçek cihaz, origin kalıcılığı, kapsamlı erişilebilirlik, performans ve sunucu testleri yapılmadı.
+- Açık: tam müfredat ve soru bankası, öğretmen incelemesi, zorluk kalibrasyonu, denemeler, koç, laboratuvar, atama, gerçek üyelik/ödeme/AI, APK, nihai Foksi. Üretim yayını yok.
+- V0.1.6 hedefi: deneme motoru temeli, sonuç geçmişi, kayıt devamlılığı ve eğitim içeriği genişletme.
