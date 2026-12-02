@@ -73,3 +73,6 @@ Sözlük kodlu 2025/1 tarihî sonuç parçaları, dönem+kod benzersiz anahtarı
 V0.3.0: 102 sıralı JS modülü; career-guide25 serisi dönem bazlı nitelik ve alan/dal verisi, career-archive birleştirme, dönem bazlı seçim. 2026/1 tercih provası ayrı tutulur.
 
 V0.3.1: extension031.js konu ve paragraf verisi, questionPassage ortak güvenli metin gösterimi; exam031.js ayrı deneme içerikleri. Eğitim, klasik test, deneme ve tekrar renderer ortak okuma kartını kullanır.
+
+## V0.3.2
+extension032.js: konu verileri, özgün paragraf ve ders görselleri; exam032.js: iki bağımsız branş mini denemesi. Mevcut ortak 81 il geometrisi salt görsel ders amacıyla kullanılır. Sıralı modül birleştirme ve merkezi kaynakça korunur.

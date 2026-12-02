@@ -225,3 +225,11 @@
 - 104 sıralı JavaScript kaynak modülü. 323/323 Node VM, 211/211 Chromium DOM, 4/4 sentetik PDF = 538/538 kontrol. Son konu adı değişikliği sonrası not defteri ve yeni mantık testi tekrar geçti. Depolama taklit; gerçek Android, performans ve sunucu testleri yok.
 - 2.497 kadro, 81 il haritası, dönem sözlükleri ve merkezi Kaynaklar korunur. 781 onaylı cevap ve açık kararlar değişmedi. MEB, Atatürk Ansiklopedisi ve MGM kavram referansları; yeni üçüncü taraf görsel asset yok. Zorluklar editoryal tahmin; öğretmen incelemesi yok.
 - Sıradaki öneri V0.3.2: coğrafya/vatandaşlık branş denemeleri, uzun paragraf setleri ve lisanslı eğitim görselleri.
+
+## V0.3.2 — 2026-12-02
+
+- 25 konu, 75 mikro ders/örnek/kart, 150 klasik + 12 interaktif + 45 ayrı deneme sorusu = 207. 18 yeni klasik soru (6 uzun özgün paragraf) ve 20 ayrı deneme sorusu; 6 mini deneme (genel + 5 branş).
+- Yeni konular: paragrafın yapısı ve anlatım, akarsular ve havzalar, temel hakların sınıflandırılması. Mevcut lisanslı 81 il geometrisi ders görselinde tekrar kullanıldı; örnek iller vurgulanır, gerçek havza/nehir çizgileri değildir. Özgün açık/kapalı havza ve hak sınıflandırması görselleri. Kaynaklar ayrı ekranda. Yeni harici asset indirilmedi.
+- 365 Node VM + 222 Chromium DOM/tıklama + 4 sentetik PDF = 591 başarılı kontrol. Eski kontroller içerik genişlemesine göre güncellendi; yeni 42 mantık ve 11 tarayıcı kontrolü. Fiziksel Android, gerçek origin depolama, performans/yük ve uzman incelemesi açık.
+- 2.497 gerçek kadro, 2025/1 ve 2026/1 dönem sözlükleri ve 781 karar arşivi değişmedi. Yeni deneme süresi 12 dakika geçici tercihtir; tam KPSS denemesi değildir. HTML blob e4f478d386b68a7db9a385489a8e017edd2e0ff2.
+- V0.3.3: müfredat genişletme, tarih içerikleri ve grafik/tablolu soru tipleri, deneme kapsamının büyütülmesi.
