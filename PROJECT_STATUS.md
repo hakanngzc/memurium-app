@@ -587,3 +587,7 @@ V0.4.5 ikinci paket tamamlandı: 801 soru, 70 konu, 210 kart, 17 deneme (2 tam).
 ## Paket 2
 
 1005 soru, 81 konu, 243 kart, 18 deneme (3 tam), 10 laboratuvar, 2497 atama kaydı. 120 yeni deneme sorusu. 12 V8 mock DOM kontrolü başarılı: 120/-30/0 net, 30/30/27/18/9/6 dağılımı, benzersiz kimlikler ve soru kökleri, seçenekler, önceki denemeler. 107 soru ayrıntılı kaynak denetimi bekliyor (36 eski, 71 yeni). Tam regresyon, uzman, gerçek tarayıcı ve cihaz/APK testi yapılmadı.
+
+# V0.4.9 — paket 1
+
+1023 soru, 83 konu, 249 kart, 18 deneme (3 tam), 10 laboratuvar, 2497 atama kaydı. 18 yeni soru, 2 yeni konu, 9 eski sorunun cevap dayanağı denetlendi. 98 soru açık. 8 V8 mock DOM kontrolü başarılı. Semantik benzerlik, uzman, tam regresyon, tarayıcı ve Android/APK testi tamamlanmadı.
