@@ -1,3 +1,13 @@
+## V0.4.3 — 2026-12-02
+
+- 68 konu, 204 kart, 408 klasik + 20 interaktif + 239 deneme = 667 soru. 36 klasik, 8 interaktif ve 120 bağımsız tam deneme sorusu eklendi. 16 deneme, 8 laboratuvar. 2.497 gerçek atama kaydı korundu.
+- İlk tam KPSS GY-GK denemesi: 120 soru, 130 dakika; 30 Türkçe, 30 matematik, 27 tarih, 18 coğrafya, 9 vatandaşlık, 6 genel kültür. Dağılım editoryal; ÖSYM sorusu ya da resmi puan değildir. 11 özgün okuma metni. Resmî süre kaynağı: https://www.osym.gov.tr/2026-kpss-ortaogretim-pazar-gunu-yapilacak
+- Sınav oturumu, 120. soruya geçiş, işaretleme, kaydetme şeması, süre sonu ve net kontrolü (100 doğru, 12 yanlış, 8 boş = 97 net) JS uyumluluk katmanında doğrulandı. Tam doğru 120 net.
+- MEB konu kaynakları ve AYM anayasa metni kullanıldı. Yeni deneme sorularında konu referansı, metin, hesap ve madde dayanağı ayrıştırıldı. Uzman incelemesi yapılmadı. Tam müfredat değil.
+- Gerçek Chromium, Android ve APK testi yok. Tam regresyon henüz açık.
+
+---
+
 ## V0.4.2 — 2026-12-02
 
 - 62 konu, 186 mikro ders/kart, 372 klasik + 12 interaktif + 119 deneme = 503 soru. 9 yeni konu, 54 klasik ve 36 ayrı deneme sorusu. 15 mini/branş denemesi. Yeni denemeler 8/8/12/8 soruludur; süreler 12/12/18/12 dakika (editoryal seçim).

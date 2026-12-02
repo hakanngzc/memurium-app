@@ -1301,23 +1301,23 @@ const questions043=[
   {
     "id": "q043035",
     "topic": "sentenceParts",
-    "prompt": "'Sabah çocuklar top oynadı.' yüklem hangisidir?",
+    "prompt": "'Sabah çocuklar parkta koştu.' yüklem hangisidir?",
     "options": [
       "Sabah",
       "Çocuklar",
       "Top",
       "Sabah çocuklar",
-      "Oynadı"
+      "Koştu"
     ],
     "answer": 4,
-    "solution": "Temel yargı oynadı sözcüğündedir.",
+    "solution": "Temel yargı koştu sözcüğündedir.",
     "difficulty": "Zor",
     "hint": "Kavramın cümledeki veya konudaki görevini belirle.",
     "feedback": [
-      "Temel yargı oynadı sözcüğündedir.",
-      "Temel yargı oynadı sözcüğündedir.",
-      "Temel yargı oynadı sözcüğündedir.",
-      "Temel yargı oynadı sözcüğündedir.",
+      "Temel yargı koştu sözcüğündedir.",
+      "Temel yargı koştu sözcüğündedir.",
+      "Temel yargı koştu sözcüğündedir.",
+      "Temel yargı koştu sözcüğündedir.",
       ""
     ],
     "sourceRefs": [
