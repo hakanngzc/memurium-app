@@ -1,3 +1,149 @@
+# Memurium V0.7.11 — 2026-12-03
+
+- 24 original five-option mathematics practice questions with independently recalculated numerical answers; 8 worked micro-lessons/cards; 18 existing exam difficulty labels individually reviewed (295 → 277 provisional). Difficulty estimates editorial, not empirically calibrated. Existing official curriculum links reused; no new external answer audit or teacher review claimed.
+- 2,178 questions (853 practice, 1,253 exam, 72 interactive), 103 topics, 475 cards, 29 exams (8 full), 21 labs, 2,497 appointments. 84 pending source checks unchanged. All old identities and answer positions preserved.
+- 8922 V8 mock-DOM assertions, 2370753 lexical comparisons, 0 threshold warnings/exact duplicates; legacy audit ledger passed. V0.7.10 GitHub HTML and Android test APK workflows succeeded. This turn's full filesystem build, fresh CI/APK and physical Android/real browser not verified. Main unchanged.
+
+# Memurium V0.7.10 — 2026-12-03
+
+- Full-mock subject analysis uses the oldest retained attempt for each distinct full exam in the current profile, excludes repeated attempts and mini/branch exams, aggregates correct/wrong/blank and net. Ranks by normalized gap from full net (1 per blank, 1.25 per wrong); explicitly discloses the 20-record history cap and that difficulty is not equated. Read-only, no new persisted fields.
+- Preserved 2,154 questions, 103 topics, 467 cards, 29 exams (8 full), 21 labs, 2,497 appointment records; 84 pending answer audits, 295 provisional difficulty labels unchanged.
+- 8798 V8 mock-DOM assertions, 2318781 lexical comparisons, 0 threshold flags. The filesystem build, legacy external ledger, real browser, Android and CI/APK were not run in this turn. Main unchanged.
+
+# Memurium V0.7.9 — 2026-12-03
+
+- 25 previous exam answers audited using retrieved MEB HTML textbook pages and official AYM indexed excerpts (full constitutional page unavailable); pending 109 → 84. MEB pages cover agriculture, industry, sectors, migration and Küçük Kaynarca. Some answers are inferences from the cited principles, not verbatim statements. Ambiguous software-support sector item full051096 remains pending. 24 difficulty tags reviewed with individual notes (319 → 295 provisional). No old answer or identity changed. Eight worked micro-lessons/cards with official sources added. Editorial estimates, not calibrated difficulty or teacher review.
+- 2,154 questions (829 practice, 1,253 exam, 72 interactive), 103 topics, 467 cards, 29 exams (8 full), 21 labs, 2,497 appointments. 8787 V8 mock-DOM assertions, 2318781 lexical comparisons, zero threshold flags/exact duplicates; legacy ledger passed. No new lab or UI change in this release. Real browser/device, full filesystem build and new CI/APK not yet verified. Main unchanged.
+
+# Memurium V0.7.8 — 2026-12-02
+
+- Eighth independent GY–GK full mock: 120 original items, 130 min, Turkish 30, mathematics 30, history 27, geography 18, citizenship 9, general culture 6. Separate mathematics and logic checks. 21 new factual answers linked to retrieved official MEB/KTB pages or AYM indexed evidence; 39 new items still topic-reference-only, 70 prior pending items unchanged. AYM full page unavailable. 24 old difficulty tags individually reviewed (343 → 319); editorial, not empirical calibration. No existing answers changed.
+- 2,154 questions (829 practice, 1,253 exam, 72 interactive), 103 topics, 459 cards, 29 exams (8 full), 21 labs, 2,497 appointment records. 8720 V8 mock-DOM assertions, 2318781 lexical comparisons, zero threshold flags/exact duplicates; legacy ledger passed. Lexical screening is not semantic originality proof. V0.7.7 HTML CI passed, Android build in progress at initial check. V0.7.8 physical device, real browser, filesystem build and fresh CI/APK unverified. Main unchanged.
+
+# Memurium V0.7.7 — 2026-12-02
+
+- 30 independently authored five-option mathematics practice questions, including data interpretation, fractional reasoning, multi-step rates, geometry, and counting. Numerical answers checked separately. Ten new worked lesson steps/cards. Existing official topic references retained; difficulty estimates editorial, not empirical calibration.
+- Ten prior factual exam answers checked against seven retrieved official MEB HTML textbook pages (military reforms, Tanzimat, constitutional monarchy, Küçük Kaynarca, alluvial soil, steppe and drainage basins). 80 → 70 pending answer-level source checks; existing question IDs and answers unchanged. 343 provisional difficulty labels unchanged.
+- 2,034 questions (829 practice, 1,133 exam, 72 interactive), 103 topics, 459 cards, 28 exams (7 full), 21 labs, 2,497 appointment records. 8313 V8 mock-DOM assertions; 2067561 lexical comparisons, zero threshold flags and exact duplicates; legacy audit ledger passed. Lexical screening is not semantic originality proof. V0.7.6 HTML and Android CI succeeded; no downloadable artifact verified. V0.7.7 real browser/device, filesystem build and new CI/APK not yet verified. Main unchanged.
+
+# Memurium V0.7.6 — 2026-12-02
+
+- Exam result review: maximum 10 question cards per page; combined answer-status and subject filters, bounded page navigation, original question numbers, reset on different result, empty state. Existing topic route and blank-question recovery preserved.
+- Same-exam comparison against the previous strictly earlier current-profile attempt: total and subject net deltas; repeat-exposure caveat. Read-only, no storage schema changes. Existing 2,004 questions, 103 topics, 449 cards, 28 exams (7 full), 21 labs, 2,497 appointment records preserved. 80 source checks and 343 provisional difficulty labels unchanged.
+- 8171 V8 mock-DOM assertions; 2007006 lexical pairs, zero threshold flags/exact duplicates. Full filesystem build, legacy ledger file comparison, physical browser/device and fresh APK unverified in this run. Main unchanged.
+
+# Memurium V0.7.5 — 2026-12-02
+
+- Seventh independent 120-item GY–GK full mock, 130 minutes, 30 Turkish, 30 mathematics, 27 history, 18 geography, 9 citizenship and 6 general culture. All 30 math answers independently recalculated. 24 new factual items linked to supporting retrieved official MEB/KTB pages or AYM indexed excerpts; 36 new factual items have official topic references but await answer-level audit. AYM full page inaccessible. 44 older pending items unchanged; 80 total pending. Editorial difficulty, not expert calibration.
+- 2,004 questions (799 practice, 1,133 exam, 72 interactive), 103 topics, 449 cards, 28 exams (7 full), 21 labs, 2,497 appointment records. 8154 V8 mock-DOM assertions, 2007006 lexical comparisons, zero threshold warnings and exact normalized duplicates; legacy audit ledger passed. Lexical similarity test is not semantic originality clearance. V0.7.4 CI HTML and Android build succeeded; no artifact returned. V0.7.5 physical device/real browser and filesystem CI/APK pending. Main unchanged.
+
+# Memurium V0.7.4 — 2026-12-02
+
+- 42 original Turkish questions: 12 practice and 30-item, 40-minute independent branch mock. 12 worked lessons/cards. Existing MEB curriculum links retained; original passages and language reasoning, no claim of independent teacher review.
+- Eight legacy answers checked against retrieved MEB HTML pages (Millî Mücadele, TBMM, vakıf), pending 52 → 44. 21 mathematics difficulty tags individually reviewed (364 → 343 provisional). Editorial estimates, not empirical calibration. IDs and correct options preserved.
+- 1884 questions (799 practice, 1013 exam, 72 interactive), 103 topics, 449 cards, 27 exams (6 full), 21 labs, 2,497 appointment records. 7771 V8 mock-DOM assertions; 1773786 lexical comparisons, zero threshold warnings and exact normalized duplicates; legacy audit ledger passed. Lexical test does not establish semantic uniqueness. V0.7.3 offline HTML CI success; APK packaging still running when checked, no downloadable artifact. V0.7.4 real browser/device, filesystem build and CI/APK unverified. Main unchanged.
+
+# Memurium V0.7.3 — 2026-12-02
+
+- 54 original mathematics questions: 24 practice and a 30-question, 40-minute mixed branch exam. All 54 numeric answers checked by separate calculations. 12 worked micro-lessons and cards. New items use existing official topic links; original questions, not copied MEB questions. Editorial difficulty labels are not calibrated.
+- 19 older answers checked against retrieved MEB HTML pages; 52 pending (was 71). 36 legacy mathematics difficulty estimates reviewed with individual notes; 364 provisional labels remain. Existing IDs and answer positions preserved.
+- 1842 questions (787 practice, 983 exam, 72 interactive), 103 topics, 437 cards, 26 exams (6 full), 21 labs, 2,497 appointment records. 7585 V8 mock-DOM assertions, 1695561 lexical pairs, zero threshold warnings or exact normalized duplicates; legacy audit ledger passed. Lexical screening is not semantic uniqueness proof. V0.7.2 GitHub HTML integrity and Android test APK workflows succeeded; no downloadable APK artifact returned. V0.7.3 real browser/device, full filesystem build and CI/APK pending. Main unchanged.
+
+# Memurium V0.7.2 — 2026-12-02
+
+- Topic report with 7/30-day/all-time periods, subject filter, attention/unmeasured/completed/all filters and 12-item pagination. Separate first bank and interactive records, repeated exam encounters, net, ready reviews and lifetime new-question availability. Current profile only. Direct lesson and quota-limited fresh test actions. No mastery or score prediction; no storage schema changes.
+- Existing 1,788 questions, 103 topics, 425 cards, 25 exams (6 full), 21 labs and 2,497 appointment records preserved. 71 pending source checks and 400 provisional difficulty labels unchanged.
+- 7283 V8 mock-DOM assertions passed, 1597578 lexical pairs,  lexical flags. Real browser/Android, Node filesystem build, external audit ledger and new CI/APK not verified in this run. Main unchanged.
+
+# Memurium V0.7.1 — 2026-12-02
+
+- 26 previous exam questions audited against retrieved MEB HTML pages; explicit answer evidence and direct official links added. 97 → 71 open source checks. 24 legacy math question difficulty estimates reviewed by required operation count/concepts with individual notes, 424 → 400 provisional tags; editorial estimates, not calibrated difficulty or teacher review. No question IDs or correct answers changed. Six worked lessons/cards expanded.
+- Personal progress center: 7/30-day/all-time filters, first bank attempts and first interactive attempts tracked separately, exam encounters and net (repeats included), all-time lessons, current due reviews. Current profile only. Dashboard access. No score prediction. 1,788 questions, 103 topics, 425 cards, 25 exams (6 full), 21 labs, 2,497 appointment records.
+- 7268 V8 mock-DOM assertions; 1597578 lexical pairs, zero threshold warnings or exact duplicates; legacy ledger checks passed. Real browser, Android, full Node filesystem build, new CI/APK not verified. Main unchanged.
+
+# Memurium V0.7.0 — 2026-12-02
+
+- Local daily study route integrated into coach and dashboard. Uses current profile, remaining daily study/question/topic targets, shared daily 50-new-question quota, first-attempt and exam records, due reviews, declared weak subjects, and partial lessons. Review-first, then unfinished lesson, then fresh quiz; estimated 1 min/review, 5–10 min/lesson, 2 min/question, caps five review and ten new questions per tour. No AI service or score prediction, no additional storage schema. Estimates are editorial; review time does not add to tracked study minutes. Existing timer, manual checklist, weekly report preserved.
+- 12 original Turkish practice questions and six worked micro-lessons/cards. Existing topic references retained; no fresh external fact audit. 1,788 questions (763 practice, 953 exam, 72 interactive), 103 topics, 419 cards, 25 exams (6 full), 21 labs, 2,497 appointment records. 97 legacy source checks and 424 provisional difficulty tags remain.
+- 7200 V8 mock-DOM assertions, 1597578 lexical comparisons, zero threshold flags and exact duplicates; legacy audit ledger checks passed. Actual mobile rendering, full Node filesystem build, CI and APK not verified. Main unchanged.
+
+# Memurium V0.6.9 — 2026-12-02
+
+- Four new humanities labs: sentence analysis, political reform chronology, climate factors and constitutional rights. Sixteen tasks; single/multiple/ordered card selection, explanatory feedback and direct official source links. Correct-only profile-isolated progress, failed-save rollback and duplicate prevention; existing 17 labs retained (21 total).
+- 12 original interactive exercises and eight worked micro-lessons/cards. MEB HTML pages and MGM climate page retrieved; AYM constitutional provisions checked using indexed official excerpts (full page access failed). No new legacy audit closures. 1,776 questions (751 practice, 953 exam, 72 interactive), 103 topics, 413 cards, 25 exams (6 full), 2,497 appointment records. 97 pending legacy source checks and 424 provisional difficulty labels remain.
+- 7142 V8 mock-DOM assertions, 1576200 lexical comparisons, zero threshold warnings and exact duplicates, legacy ledger checks passed. Real mobile rendering, Node filesystem build and APK/CI not verified. Main unchanged.
+
+# Memurium V0.6.8 — 2026-12-02
+
+- Three new math laboratories: target discount price, target probability using colored balls, and equation balance (symbolic for signed values). Nine validated tasks, independent per-profile completion, no quiz quota/XP side effects, duplicate prevention, live slider results, lab subject filters. Existing 14 labs retained (17 total).
+- Twelve original interactive exercises (three of each format) and six worked micro-lessons/cards. Existing official topic references retained; no new external factual audit. 1,764 questions (751 practice, 953 exam, 60 interactive), 103 topics, 405 cards, 25 exams (6 full), 2,497 appointment records. 97 pending source checks and 424 provisional difficulty labels remain.
+- 6979 V8 mock-DOM assertions, 1554966 lexical comparisons, zero threshold warnings and exact duplicates, legacy ledger checks passed. Real mobile rendering, Node filesystem build and APK/CI not verified. Main unchanged.
+
+# Memurium V0.6.7 — 2026-12-02
+
+- Opt-in blank-exam recovery from saved current-profile results; deduplicated, existing repeat plans and exam scores unchanged. Uses existing backup schema, null blank marker and failed-write rollback. Review notebook with ready/future/all filters, subject filter, 12-row pagination; ready queue cap 20. No automatic enrollment of old blanks.
+- 16 original mathematics questions and six worked micro-lessons/cards; existing official topic links, independent arithmetic checks. 1,752 questions (751 practice, 953 exam, 48 interactive), 103 topics, 399 cards, 25 exams (6 full), 14 labs, 2,497 appointment records. 97 pending source checks, 424 provisional difficulty tags unchanged.
+- 6416 V8 mock-DOM assertions, 1533876 lexical comparisons, no threshold warnings or exact duplicates; legacy ledger checks passed. Real browser/Android, Node filesystem build and new CI/APK unverified. Main unchanged.
+
+# Memurium V0.6.6 — 2026-12-02
+
+- Preserves concurrent V0.6.5 (12 practice questions, 6 cards, full exam trend, optical continuity). Sixth independent GY–GK full mock: 120 original questions, 130 min; Turkish 30, mathematics 30, history 27, geography 18, citizenship 9, general culture 6. All 30 math answers recomputed; GK answers linked to official MEB, AYM and KTB sources (AYM full page inaccessible; indexed provisions and official decisions used). 14 legacy factual items given explicit answer evidence, 111 → 97 pending; eight new worked micro-lessons/cards.
+- Search by title/type/subject with combined type/status filters, without replacing input; retained scroll/focus on choice actions; V0.6.5 trend and optical continuity preserved. Explicit exam deadline continues while away. Backup metadata updated; existing IDs and progress retained.
+- 1,736 questions (735 practice, 953 exam, 48 interactive), 103 topics, 393 cards, 25 exams (6 full), 14 labs, 2,497 appointment records. 6341 JavaScript V8 mock-DOM assertions, 1505980 lexical comparisons, no threshold warnings or exact duplicates. 424 provisional difficulty tags remain; lexical screen does not establish semantic uniqueness. Expert review, real browser/device testing, new CI/APK pending. Main unchanged.
+
+# Memurium V0.6.5 — 2026-12-02
+
+- Full exam trend: latest five 120-item attempts per profile; net change, GY/GK deltas, negative net bars, empty and single-result states. Branch and mini exams excluded. Reattempts included; difficulty not equated. Optical sheet stays open during navigation of the same exam. No persistence schema change.
+- 12 original math practice questions, six worked micro-lessons/cards. 1,616 questions (735 practice, 833 exam, 48 interactive), 103 topics, 385 cards, 24 exams (5 full), 14 labs, 2,497 appointments. Existing official topic links used; arithmetic independently checked. 111 pending source items, 424 provisional difficulty tags remain.
+- 5945 V8 mock-DOM assertions, 1304920 lexical comparisons, 0 threshold flags and zero exact duplicates; separate legacy audit ledger checks passed. Real browser/Android, deterministic Node file-system build and new CI/APK pending. Main unchanged.
+
+# Memurium V0.6.4 — 2026-12-02
+
+- Mobile UI redesign: compact daily goals, one prominent study action, Foksi retained, unverified countdown removed; six course cards, collapsible units, condensed topic cards; step index, notes, expandable solved example and mistake, sticky reading navigation; exam type/status filters and collapsible optical/history panels. Backup metadata updated. Responsive CSS; mock markup/state tests only, not physical rendering.
+- 50 original questions (30 independent math branch items, 40 minutes; 20 Turkish practice); 8 micro-lessons/cards. 1,604 questions (723 practice, 833 exam, 48 interactive), 103 topics, 379 cards, 24 exams (5 full), 14 labs, 2,497 appointment records. Sixth full mock deferred. Existing official topic links retained. No new external fact audits; 111 pending legacy items and 424 provisional difficulty tags remain.
+- 5892 V8 mock-DOM assertions, 1,285,606 lexical comparisons, zero threshold flags or exact duplicates. Device/browser rendering, APK and CI not verified. Main unchanged.
+
+# Memurium V0.6.3 — 2026-12-02
+
+- Five new curriculum modules (3 civics, 1 geography, 1 mathematics), 20 new worked micro-lessons, 6 deeper existing lessons/cards, 40 new practice items, 24 independent civics branch questions (25 minutes), 12 interactive questions. 1,554 questions (703 practice, 803 exam, 48 interactive), 103 active topics, 371 cards, 23 exams (5 full), 14 labs, 2,497 appointment records. 103 is the internal topic-count milestone, not complete official curriculum coverage. The sixth full mock is not delivered.
+- 11 prior factual exam questions audited against MEB, Eti Maden and AYM official evidence; pending legacy factual exam items 122 → 111. AYM full page access failed; indexed excerpts from AYM and existing constitutional references were used. New difficulty labels editorial; 424 provisional labels remain. New source status is not independent expert review.
+- 5717 V8 mock-DOM assertions, 1206681 lexical comparisons, 0 threshold warnings and zero exact normalized duplicates. One near-duplicate decimal question was rewritten as a capacity-ratio scenario. Physical Android, fresh APK and CI not yet verified. Main unchanged.
+
+# Memurium V0.6.2 — 2026-12-02
+
+- Eight new curriculum topics, 24 original micro-lessons/cards, 48 new five-choice practice items, 16 interactive items (four each type), three exploratory labs. 1,478 questions (663 practice, 779 exam, 36 interactive), 98 topics, 345 cards, 22 exams (5 full), 14 labs and 2,497 appointment records.
+- Five previous exam answers checked using official AYM indexed text and decision; full constitutional page retrieval failed. Legacy pending items 127 → 122. New constitutional items reference m.1,4,11; maths/linguistic questions use original examples with MEB topic references. 424 provisional difficulty tags remain. No empirical calibration or expert review.
+- 5508 V8 assertions including 1091503 lexical comparisons, 0 threshold warnings, zero exact duplicates. Lab mathematical invariants and mock markup/persistence tested; no real mobile browser/CI/APK verification. Main unchanged.
+
+# Memurium V0.6.1 — 2026-12-02
+
+- Fifth independently authored full 120-item GY–GK mock (30 Turkish, 30 math, 27 history, 18 geography, 9 citizenship, 6 general culture), 130 minutes, original IDs; 1,414 questions, 90 topics, 321 cards, 22 exams (5 full), 2,497 appointment records.
+- 12 worked micro-lessons and flashcards. 8 new factual answers associated with retrieved official source pages; 51 new fact questions remain topic-reference-only. Existing 76 pending items preserved (total 127); AYM full page fetch unsuccessful, no new citizenship item marked verified. Original language items editorial, not external fact audits. 424 provisional difficulty tags unchanged; new difficulty estimates editorial.
+- 3289 V8 mock-DOM assertions, 998991 lexical comparisons, 0 threshold warnings, 0 exact normalized duplicate prompts; 31 arithmetic checks. Lexical warnings are not semantic similarity clearance. No physical-device or CI/APK confirmation. Main unchanged.
+
+# Memurium V0.6.0 — 2026-12-02
+
+- 80 original new questions, 2 new independent branch exams, 16 worked lesson/card additions; 1,294 questions, 90 topics, 309 cards, 21 exams (4 full), 2,497 real appointment records.
+- Adaptive first exam analytics, profile isolation, due review priority and fallback when first topic group exhausts. Existing identifiers and source ledger preserved.
+- 2984 V8 mock-DOM assertions and 836571 lexical comparisons; 50 independently recalculated mathematics answers. 76 old source evidence items and 424 provisional difficulty estimates remain. Full HTML source updated; CI/device verification pending.
+
+# Memurium V0.5.6 — 2026-12-02
+
+- Tam çevrimdışı uygulama. 90 konu, 284 mikro ders ve hazır kart, 1.200 soru, 19 deneme, 2.497 atama kaydı.
+- Sekiz matematik konusunda yeni çözümlü uygulama adımı. Genel aramadan ders, ünite ve adım başlığıyla konuya geçiş. Ders adımı cihazda profil ve konu bazında saklanır. Konu tamamlanınca işaret temizlenir.
+- V0.5.3 denetim defteri üzerine 22 yeni MEB madde dayanağı eklendi. Daha önce denetlenmiş beş kaydın uygulama etiketi düzeltildi. Kalan 99 kimlik birebir eşleşiyor. Ayrıntılı dayanak kaydı 1.101/1.200. Bu sürümün kayıtları src/update056.js içindedir.
+- İşlem ve model kurma gereksinimi tek tek incelenen 38 matematik sorusuna editoryal zorluk verildi. 441 geçici etiket kaldı. Gerçek aday verisiyle kalibrasyon açık.
+- Test: node build.cjs ve node tests/release056.cjs index.html. Veri bütünlüğü, deneme bağlantıları, kaynak defteri, arama, kartlar, kayıt yenileme ve profil ayrımı geçti. Fiziksel Android, APK ve tam tarayıcı etkileşimi doğrulanmadı.
+
+# Memurium V0.5.5 — 2026-12-02
+- Ders ekranında Türkçe harf duyarsız konu/ünite/özet araması, tamamlanan/tamamlanmayan filtreleri, ders ilerleme çubuğu ve konu başına çözülmüş soru sayısı. Arama ve filtreler oturum içi; ders değişince sıfırlanır.
+- Soru bankası 90 düğme yerine 6 açılır ders grubu. Hızlı karma öğrenmede dengeli ders/konu seçimi; geçersiz, tekrar eden ve çözülmüş kimliklerin yeniden seçimi engellendi. Anlık cevap sonrası fazladan kontrol düğmesi kaldırıldı.
+- Kaynak ekranındaki eski 42 sayısı düzeltildi; V0.5.3 kayıt defterindeki 1079/1200 ayrıntılı dayanak ve 121 açık kayıt açıkça belirtilir. Bu sürüm yeni kaynak teyidi yapmadı; çalışma zamanı etiketleriyle defter tam eşleşmiyor.
+- 22 yeni V8 mantık/render kontrolü, 1877 önceki veri kontrolü başarılı. 719400 çift karşılaştırması, 0 eşik üstü sözcük benzerliği uyarısı. Tam HTML yeniden okunup dört değiştirilen modül içerik eşleşmesi doğrulandı. Gerçek mobil tarayıcı, Android APK ve bu sürümün tam CI derlemesi doğrulanmadı.
+- 1200 soru, 90 konu, 276 mikro ders/kart, 19 deneme (4 tam), 2497 atama kaydı korunur. 479 geçici zorluk etiketi açık.
+- Tam HTML blob 6f95b2f5267c23c8e8ba7edd7529c98a7e190a1a, commit 77bc2b6ada3cee96c491f8cef8cd74d625df4fd8. Yerel raw.githubusercontent.com DNS tekrar başarısız; tam dosya sohbet eki yok. Tam sürüm sabit GitHub linki verilir. Repo özel, main değişmedi. Demo oluşturulmadı.
+
+---
 # Memurium V0.5.4 — 2026-12-02
 - Tam HTML teslimatı kullanıcı tarafından kalıcı şart olarak belirtildi ve MASTER_PROMPT.md güncellendi. Demo dosyası tam sürüm yerine geçmez.
 - 6 matematik konusu (sayma, permütasyon, kombinasyon, olasılık, istatistik, çokgen) için 18 mevcut anlatım ve örnek çözümü geliştirildi, 6 yeni anlatım/örnek eklendi. 276 mikro ders ve 276 bilgi kartı. MEB OGM konu referansları kaydedildi; permütasyon ve kombinasyon ek referansı içindekiler sayfasıdır, ayrıntılı editoryal kaynak teyidi devam eder.
@@ -645,3 +791,20 @@ V0.4.5 ikinci paket tamamlandı: 801 soru, 70 konu, 210 kart, 17 deneme (2 tam).
 ## Paket 2 — tekrar denetimi
 
 Önceki 2 normalize kök grubundan biri farklı pasajları olan bağımsız sorulardı; diğerinde Anayasa sorusu tekrarlanıyordu. Anayasa sorusu ve bir benzer TDK sorusu yeniden yazıldı. Cevap konumları korunarak önceki deneme kayıtlarının puanlaması korundu. Pasaj dahil yeni tarama: 535095 çift, 7 uyarı, 0 birebir grup. 4 ek V8 kontrolü başarılı. 93 kaynak kontrolü açık. Zorluk etiketi olmayan 479 soru henüz derecelendirilmedi. Tarama aracı tools/similarity-audit.cjs tekrar çalıştırılabilir. Node ortamında çalıştırılmadı.
+
+# Memurium V0.5.8 — 2026-12-02
+
+V0.5.6 development tabanına V0.5.7 yedekleme/geri yükleme, profil istatistikleri ve yarım ders kısayolu ile V0.5.8 konu analizi entegre edildi.
+
+- Akıllı çalışma: ilk cevap doğruluğu, konu ilerlemesi, hazır tekrarlar, ders filtresi; en fazla üç öncelikli konudan on yeni soru. Günlük kota ve profil ayrımı korunuyor.
+- Kayıt yükleme, modüller hazır olduktan sonra başlatılıyor.
+- 581 bağımsız + 599 deneme + 20 interaktif = 1200 soru; 90 konu, 284 mikro ders, 19 deneme, 2497 atama kaydı. İçerik miktarı değişmedi.
+- Yerel Node sözdizimi ve 20 davranış/veri testi geçti. Chromium başlatma denemesi zaman aşımına uğradı; fiziksel Android/APK testi yok.
+- Kaynak denetimi bekleyen 99 ve zorluk değerlendirmesi bekleyen 441 soru açık. Akıllı çalışma kural tabanlı, aday verileriyle kalibre edilmiş değil.
+- Sonraki öncelik: tarih/coğrafya resmi kaynak denetimi, ders derinliği, deneme analizi ve Android doğrulaması.
+
+# Memurium V0.5.9 (2026-12-02)
+
+23 mevcut deneme sorusuna ayrıntılı resmî kaynak dayanağı, 14 özgün soru ve 9 çözümlü mikro ders eklendi. Deneme analizi konu bazında net, cevap filtreleri ve konu bağlantıları içeriyor.
+
+1214 soru (595 bağımsız, 599 deneme, 20 interaktif), 90 konu, 293 mikro ders/kart, 19 deneme, 2497 atama kaydı. 76 ayrıntılı dayanak ve 424 editoryal zorluk incelemesi bekliyor. Önceki yerel Node VM test sonucu 32/32; fiziksel Android ve APK testi yok. Tam HTML blobu yerel teslimat ile eşleşti. Kararlı main dalı korunuyor.

@@ -1,0 +1,5 @@
+# Memurium V0.7.1 — 2026-12-02
+
+- 26 previous exam questions audited against retrieved MEB HTML pages; explicit answer evidence and direct official links added. 97 → 71 open source checks. 24 legacy math question difficulty estimates reviewed by required operation count/concepts with individual notes, 424 → 400 provisional tags; editorial estimates, not calibrated difficulty or teacher review. No question IDs or correct answers changed. Six worked lessons/cards expanded.
+- Personal progress center: 7/30-day/all-time filters, first bank attempts and first interactive attempts tracked separately, exam encounters and net (repeats included), all-time lessons, current due reviews. Current profile only. Dashboard access. No score prediction. 1,788 questions, 103 topics, 425 cards, 25 exams (6 full), 21 labs, 2,497 appointment records.
+- 7268 V8 mock-DOM assertions; 1597578 lexical pairs, zero threshold warnings or exact duplicates; legacy ledger checks passed. Real browser, Android, full Node filesystem build, new CI/APK not verified. Main unchanged.
