@@ -1,4 +1,4 @@
-# Memurium V0.3.5
+# Memurium V0.3.6
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
 Eğitim içeriği: 28 konu, 84 mikro ders, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu, 84 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
@@ -34,3 +34,6 @@ V0.3.4: 28 konu resmî kaynak kaydı, 84 mikro ders metni gözden geçirme, 11 i
 - 231 soru kimliği yapısal olarak kontrol edildi. 93 soru hesap/formül/tablo yöntemiyle (birinde tarih farkı hesabı, tarihler ayrı teyit bekliyor), 22 TDK kuralı, 17 özgün paragraf metni üzerinden karşılaştırıldı; 99 soru yalnız konu referansı düzeyinde. Bu editoryal kontroller öğretmen veya uzman onayı değil. `tools/question-audit-035.json` madde durumları. ca04 ve ps03 soru kökü düzeltildi, cl03 ve cl04 çeldiricileri yenilendi. Yeni soru yok. 2.497 kadro ve 28 konu korundu.
 - 531 Node VM, 245 Chromium DOM/tıklama ve 4 sentetik PDF kontrolü: 780 başarılı kontrol. Tam eski Chromium paketi ilk V0.3.5 derlemesinde geçti; ikinci kılavuz bağlantısı ve etiket değişikliği sonrası yeni kapsam tarayıcı testi ve 129 yeni Node kontrolü tekrar geçti. Fiziksel Android, gerçek origin depolama ve uzman denetimi yok. Chromium localStorage mock. Yeni asset yok.
 - Üretim yayını yok; kaynak kalite kuralı önceki sürümler için de geçerli. Yeni genel kültür dersleri ve eksiksiz müfredat henüz hazır değil.
+
+
+V0.3.6: 31 konu, 93 mikro ders/kart, 186 klasik + 12 interaktif + 51 deneme = 249 soru. Nüfus/göç, ekonomik sektörler ve idarenin kuruluşu. Ayrıntılı soru denetimi `tools/question-audit-036.json`; 75 eski soru ayrıntılı kaynak denetimi bekliyor. `node tests/extension036.cjs index.html` ve `python tests/extension036_browser.py index.html`.

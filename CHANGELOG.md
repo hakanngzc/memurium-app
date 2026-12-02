@@ -257,3 +257,11 @@
 - 231 soru kimliği yapısal denetim; 93 hesap/formül/tablo, 22 TDK kuralı, 17 özgün paragraf metni, 99 yalnız konu referansı. Bir tarih farkı sorusunda hesap kontrolü tarihler için ayrıca teyit gerektirir. ca04 ve ps03 kök, cl03 ve cl04 çeldirici düzeltmesi. Madde durumları tools/question-audit-035.json. Öğretmen/uzman onayı yok. Güncel anayasa metnini bu oturumda yeniden açma başarısız; eski metinle değiştirilmedi.
 - 531 Node VM, 245 Chromium DOM ve 4 sentetik PDF kontrolü: 780 başarılı. Tam önceki Chromium paketi ilk derlemede geçti; son kapsam etiket ve bağlantı değişikliğinden sonra 11 yeni Chromium ve 129 yeni Node kontrolü tekrar geçti. localStorage mock, fiziksel Android/gerçek origin ve uzman incelemesi açık.
 - 781 onaylı karar korunur, kaynaklar ayrı ekranda. Üretim yayını yok.
+
+## V0.3.6 — 2026-12-02
+
+- 31 konu, 93 mikro ders/kart; 186 klasik, 12 interaktif, 51 deneme sorusu = 249. Nüfus/göç, ekonomik sektörler ve idarenin kuruluşu eklendi; MEB ve Anayasa kaynakları.
+- 13 resmî kapsam başlığının 10'u kısmen içerikli; çağdaş tarih, hukuk başlangıcı ve genel kültür henüz boş. Tam müfredat iddiası yok.
+- 24 önceki tarih sorusunun cevap dayanağı MEB, TBMM ve AYM ile tekrar incelendi. AYM tam sayfası açılamadı; ilgili resmî arama metinleri kullanıldı. Yeni 18 soru ile 42 resmî cevap referansı; 93 hesap, 22 TDK, 17 okuma metni, 75 ayrıntılı teyit bekliyor. Uzman denetimi yok. Kaynaklardaki tarih yazım hataları raporlandı. tools/question-audit-036.json.
+- 553 Node VM + 258 Chromium DOM/tıklama + 4 sentetik PDF = 815 başarılı kontrol. Android ve gerçek depolama testleri açık. Yeni harici asset yok. 2.497 atama kaydı, 781 onaylı karar ve önceki veri kaynakları korundu.
+- Sırada V0.3.7: eksik hukuk başlangıcı ve çağdaş tarih alanlarına resmî kaynaklı içerik; kalan soruların doğrulaması ve genel kültür altyapısı.
