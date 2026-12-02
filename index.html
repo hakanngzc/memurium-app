@@ -18079,6 +18079,43 @@ for(const [id,r] of Object.entries(reviewed050)){const q=examQuestions.find(q=>q
 const triangle050={"id":"triangleInequality","subject":"Matematik","unit":"Geometri","title":"Üçgen eşitsizliği ve açı-kenar ilişkisi","summary":"Üçgenin kurulabilmesi, üçüncü kenarın sınırları ve açıların karşısındaki kenarlar.","source":"https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite4/files/basic-html/page25.html","sourceName":"MEB · Fen Lisesi Matematik 9","additionalSources":[["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/mat/files/basic-html/page12.html","MEB · Üçgende açı-kenar bağıntıları"]],"sourceReview":"topic-reference","sections":[{"title":"Üçgen kurulabilir mi?","text":"Pozitif uzunluklar küçükten büyüğe a, b, c olarak sıralandığında yalnızca a+b>c olması yeterlidir. Eşitlik olursa üç nokta aynı doğru üzerinde kalır.","rule":"a+b>c (a≤b≤c)","example":"4, 9 ve 12 uzunlukları üçgen oluşturur mu?","steps":["4+9=13","13>12; üçgen oluşur."],"pitfall":"Toplam en büyük kenara eşitse üçgen oluşmaz."},{"title":"Üçüncü kenarın aralığı","text":"İki kenar a ve b verildiğinde üçüncü kenar x, farkın mutlak değeri ile toplam arasında kesin olarak yer alır. Tam sayı istenirse iki uç değer dışarıda bırakılır.","rule":"|a−b| < x < a+b","example":"5 ve 9 verilirse x kaç farklı pozitif tam sayı olabilir?","steps":["4<x<14.","5, 6, …, 13; 9 değer."],"pitfall":"Sınır değerleri dahil etme."},{"title":"Açı ve kenar sıralaması","text":"Üçgende daha büyük açının karşısında daha uzun kenar bulunur. Eşit açıların karşısındaki kenarlar eşittir. İç açılar toplamı 180 derecedir.","rule":"A>B ⇔ a>b","example":"A=82°, B=46° ise en uzun kenar hangisi?","steps":["C=180−82−46=52°.","En büyük açı A; en uzun kenar BC."],"pitfall":"A açısının karşısındaki kenar AB değil BC'dir."}]};educationContent.topics.push(triangle050);scope035[1][3].push(triangle050.id);officialTopicSources[triangle050.id]=[[triangle050.source,triangle050.sourceName],...triangle050.additionalSources];
 const rows050=[["6, 11 ve 17 cm uzunluklarıyla bir üçgen kurulabilir mi?","Hayır; toplam üçüncü kenara eşit.","Evet; tüm uzunluklar pozitif.","Evet; üçü de farklı.","Hayır; 6 tek sayı değil.","Evet; en büyük kenar 17.","6+11=17; eşitlik üçgen oluşturmaz."],["7 ve 12 cm kenarları verilen üçgende üçüncü kenar x için hangi aralık geçerlidir?","5<x<19","5≤x≤19","7<x<12","0<x<19","12<x<19","|12−7|<x<12+7."],["İki kenarı 4 ve 10 cm olan üçgende üçüncü kenar kaç farklı tam sayı değer alır?","7","6","8","9","13","6<x<14; 7 ile 13 arasında 7 tam sayı."],["Kenarlarından ikisi 13 ve 8 olan üçgende üçüncü kenar tam sayı ise en küçük değeri kaçtır?","6","5","7","8","13","|13−8|=5; x>5, en küçük 6."],["Kenarlarından ikisi 6 ve 14 olan üçgende üçüncü kenarın alabileceği en büyük tam sayı nedir?","19","20","18","14","8","8<x<20; en büyük tam sayı 19."],["Aşağıdaki uzunluk üçlülerinden hangisi üçgen oluşturur?","5, 7, 11","2, 3, 6","3, 8, 11","1, 4, 6","4, 4, 8","5+7>11; diğerlerinde eşitlik veya daha küçük toplam var."],["ABC üçgeninde A=72°, B=63° ise en kısa kenar hangisidir?","AB","BC","AC","Hepsi eşit","Belirlenemez","C=45°; en küçük açının karşısı AB."],["ABC üçgeninde AB=9, BC=12, AC=15 ise en büyük açı hangisidir?","B","A","C","A ve C eşit","Belirlenemez","En uzun AC; karşısındaki açı B."],["Bir ikizkenar üçgende eş iki kenar 9 cm, taban tam sayı. Taban en fazla kaç cm olabilir?","17","18","19","9","16","0<x<18; en büyük tam sayı 17."],["Çevresi 26 cm olan bir üçgende en uzun kenarın alabileceği en büyük tam sayı nedir?","12","13","14","15","11","En büyük kenar c<26−c; c<13."],["Bir üçgende A=40°, B=40° ise hangi kenarlar eşittir?","BC ve AC","AB ve BC","AB ve AC","Üçü eşit","Hiçbiri","A ve B eşit; karşıları BC ve AC."],["İki kenarı 9 ve 16 olan üçgende üçüncü kenar 7 olabilir mi?","Hayır; farkın mutlak değerine eşit.","Evet; pozitif sayı.","Evet; 16'dan küçük.","Hayır; çift sayı değil.","Evet; 9'dan küçük.","|16−9|=7; x>7 olmalı."]];
 const questions050=rows050.map((r,i)=>{const [prompt,correct,...rest]=r,solution=rest.pop(),answer=(i*3+2)%5,options=[...rest];options.splice(answer,0,correct);return{id:'q050'+String(i+1).padStart(3,'0'),topic:triangle050.id,prompt,options,answer,solution,difficulty:i>=8?'Zor':'Orta',hint:'En büyük kenarı, karşı açıyı veya açık aralığı kontrol et.',feedback:options.map((_,j)=>j===answer?'':solution),sourceRefs:[triangle050.source,...triangle050.additionalSources.map(x=>x[0])],sourceStatus:'calculation-reviewed'}});questionBank.push(...questions050);validateOfficialTopicSources();
+// MODULE: revisions050.js
+// V0.5.0 — editorial corrections; keep IDs and correct-option positions stable for prior attempts.
+const revisions050={
+  "full043111": {
+    "prompt": "Anayasa'nın 42. maddesine göre ilköğretim hakkında hangi ifade doğrudur?",
+    "options": [
+      "Yalnızca erkek vatandaşlar için zorunludur.",
+      "Devlet okullarında ücret alınması anayasal zorunluluktur.",
+      "İlköğretim bütün vatandaşlar için isteğe bağlıdır.",
+      "Bütün vatandaşlar için zorunlu, devlet okullarında parasızdır.",
+      "İlköğretimin zorunluluğu yalnızca özel okulları kapsar."
+    ],
+    "answer": 3,
+    "solution": "Anayasa m.42, kız ve erkek vatandaşların ilköğretime katılmasını zorunlu tutar; devlet okullarında ilköğretim ücretsizdir.",
+    "sourceRefs": [
+      "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+    ],
+    "sourceStatus": "official-answer-reference"
+  },
+  "full045016": {
+    "prompt": "Bir öğrenci “Toplantıya katılacak mı sın?” yazıyor. TDK kuralına uygun düzeltme hangisidir?",
+    "options": [
+      "Toplantıya katılacakmısın?",
+      "Toplantıya katılacak mı-sın?",
+      "Toplantıya katılacak mısın?",
+      "Toplantıya katılacak mı sın?",
+      "Toplantıya katılacak'mısın?"
+    ],
+    "answer": 2,
+    "solution": "Soru eki önceki sözcükten ayrı, soru ekine gelen kişi eki ise bitişik yazılır: mısın.",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+    ],
+    "sourceStatus": "tdk-rule-reviewed"
+  }
+};
+for(const [id,patch] of Object.entries(revisions050)){const q=examQuestions.find(q=>q.id===id);if(!q||q.answer!==patch.answer||!patch.sourceRefs.every(approvedEducationalSource))throw Error('Revision '+id);Object.assign(q,patch)}
 // MODULE: exam.js
 // Deadline-based, locally persisted exam sessions. No server score or production entitlement.
 const examNow=()=>Date.now();

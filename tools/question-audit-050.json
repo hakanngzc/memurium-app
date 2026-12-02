@@ -7739,8 +7739,8 @@
       "review": "official_answer_reference",
       "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
       "additional_sources": [],
-      "evidence": "Eğitim ve öğrenim hakkı m.42.",
-      "edited": false,
+      "evidence": "Anayasa m.42, kız ve erkek vatandaşların ilköğretime katılmasını zorunlu tutar; devlet okullarında ilköğretim ücretsizdir.",
+      "edited": true,
       "expert_review": false
     },
     {
@@ -8255,8 +8255,8 @@
       "review": "tdk_rule",
       "source": "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/",
       "additional_sources": [],
-      "evidence": "Soru eki ayrı, ardından gelen kişi eki bitişik yazılır.",
-      "edited": false,
+      "evidence": "Soru eki önceki sözcükten ayrı, soru ekine gelen kişi eki ise bitişik yazılır: mısın.",
+      "edited": true,
       "expert_review": false
     },
     {

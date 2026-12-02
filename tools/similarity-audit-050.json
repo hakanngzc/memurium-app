@@ -1,36 +1,12 @@
 {
   "version": "0.5.0",
-  "algorithm": "Türkçe küçük harf + noktalama normalizasyonu, benzersiz kelime kümeleri Jaccard ≥ 0.75, en az beş kelime; tüm çiftler kontrol edildi. Anlam veya pedagojik kalite ölçümü değildir.",
+  "algorithm": "Türkçe küçük harf ve noktalama normalizasyonu; pasaj ve soru kökü birlikte. Jaccard ≥0.75, en az 5 benzersiz kelime. Anlamsal benzerlik ölçümü değildir.",
   "total": 1035,
   "textPrompts": 1035,
   "pairs": 535095,
-  "exactNormalizedGroups": [
-    [
-      "pa06",
-      "full043025"
-    ],
-    [
-      "br02",
-      "full043111"
-    ]
-  ],
-  "flagCount": 10,
+  "exactNormalizedGroups": [],
+  "flagCount": 7,
   "flagged": [
-    {
-      "a": "pa06",
-      "b": "full043025",
-      "similarity": 1
-    },
-    {
-      "a": "br02",
-      "b": "full043111",
-      "similarity": 1
-    },
-    {
-      "a": "full043015",
-      "b": "full045016",
-      "similarity": 1
-    },
     {
       "a": "ex13",
       "b": "full045031",
