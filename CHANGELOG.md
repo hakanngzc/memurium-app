@@ -332,3 +332,7 @@
 - 30 eski soru MEB/MGM kaynaklarıyla karşılaştırıldı. 19 soru ayrıntılı teyit bekliyor. Uzman onayı yok. tools/question-audit-038.json.
 - 602 Node VM + 278 Chromium + 4 sentetik PDF = 884 başarılı kontrol. Android ve gerçek origin depolama açık; yeni asset yok. 781 karar ve atama arşivi korunur.
 - Sırada kalan 19 soru teyidi ve kapsam derinleştirme.
+
+## V0.4.5 — 2026-12-02
+
+42 cevap dayanağı, 14 yeni soru, eşitsizlikler ve tımar sistemi. 681 soru; gerçek tarayıcı/APK testi yapılmadı.

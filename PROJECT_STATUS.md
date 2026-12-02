@@ -557,3 +557,7 @@ Kullanıcı 29. anket sonunda uzun anketlerden sıkıldığını ve artık soru 
 
 ## Arşiv kapsamı
 1–25 bölüm bazlı karar özeti; ilk anketlerde ayrıntı kaybı ihtimali var. 26. anket tam soru-cevap seçimiyle kaydedildi. Eski bağımsız proje dahil edilmedi. Henüz uygulama kodu, görsel varlık veya APK yok; test yapılmadı.
+
+## V0.4.5 — 2026-12-02
+
+681 soru, 70 konu, 210 kart, 16 deneme. Kalan 42 eski konu referansı cevap dayanağına dönüştürüldü. Sırada ikinci tam deneme, 800+ soru, laboratuvar ve gerçek cihaz testleri.
