@@ -1,5 +1,16 @@
 # Memurium — güncel durum
 
+## V0.2.7 — 2026-12-02
+
+- 81 il analizi, üç harita ölçütü, dönem ve unvan filtresi, ek nitelik kodu filtresi, şehir özeti ve kadrolara geçiş.
+- 1.146 gerçek kadro: 2026/1 tam 1.106, 2025/1 lisans kısmi 40. Yeni tarihî kayıt yok; ham 2025/1 PDF indirme başarısız. Dönem grafiği grup minimumu, aynı kadronun trendi değil.
+- 261 Node VM + 186 Chromium DOM + 4 sentetik PDF = 451/451. Gerçek depolama ve Android testleri açık.
+- Önceden yarım kalan GitHub aktarımı V0.2.8 çalışması sırasında hash eşleşmesi doğrulanarak tamamlandı. 781 onaylı cevap korunur.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.2.6 — 2026-12-02
 - 29 anket ve 781 onaylı cevap korunuyor. Arşiv 1146, nitelik açıklaması 1187; eğitim içeriği değişmedi.
 - Tercih Stüdyosu: 2026/1 mezuniyet alan/dal kodu eşleşmesi, kod araması, öğrenim filtresi; kişisel gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması; profile özel yerel kayıt.

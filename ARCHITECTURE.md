@@ -62,3 +62,5 @@ career-data.js sözlükler ve tarihî kaynaklar; career-rows, career-codes, care
 
 ## V0.2.6
 studio.js alan/dal kodu eşleşmesi, gerçek puan farkı, tercih ve karşılaştırma listeleri; state.js profil bazlı yerel studio kayıtları. ÖSYM'ye gönderim yok.
+
+V0.2.7: career-analysis.js, 81 il ortak vektör haritası ve seçili arşiv grubu istatistiği.

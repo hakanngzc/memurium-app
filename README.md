@@ -1,5 +1,14 @@
-# Memurium V0.2.6
+# Memurium V0.2.7
+Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Çevrimdışı prototip: `node build.cjs` ile index.html oluşturulur. 2026/1 1106 tam dönem kaydı ve 40 kısmi 2025/1 lisans kaydı; 1187 nitelik açıklaması. Güncel ilan değil. Eğitim içeriği V0.2.4 ile aynı. PDF doğrulama: `python tools/extract_osym_2026.py PDF_KLASORU extracted.json`, `python tools/merge_osym.py extracted.json merged.json`; manifest ile karşılaştır. PDF'ler repoda değildir. Testler ve sınırlar TEST_REPORT_V0.2.5.md; 411 kontrol.
+Eğitim içeriği ve önceki sistemler V0.2.4 ile aynı: 16 konu, 48 mikro ders, 96 klasik + 12 interaktif + 15 ayrı deneme sorusu, 48 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
-Tercih Stüdyosu: 2026/1 için öğrenim alan/dal kodu eşleşmesi, ayrı gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması, profil bazlı yerel kayıt. Ek koşulların tamamı denetlenmez; 2025/1 uygunluğu belirsizdir.
+Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 lisans 40 tarihî kayıtla birlikte 1.146. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 kısmi ve kodları doğrulanmamış; otomatik uygunluk kararı veya güncel ilan yok.
+
+PDF aktarımını yeniden doğrulama: 10 orijinal PDF'yi ayrı bir klasöre koy. `python tools/extract_osym_2026.py PDF_KLASORU extracted.json` ardından `python tools/merge_osym.py extracted.json merged.json`. `tools/osym-2026-1-manifest.json` dosyasındaki SHA256, sayfa ve satır sayılarını karşılaştır. Kaynak modüllerini `node build.cjs` ile derle. Aktarım araçları JSON üretir, otomatik yayımlamaz. PDF tablolarındaki özel koşulların yönlendirdiği ek kılavuz metinleri bu pakette yok.
+
+Test: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; tarayıcı testleri Python Playwright/Chromium ile, PDF sentetik testleri `python tests/import_osym_test.py`. Ayrıntı TEST_REPORT_V0.2.6.md. Fiziksel Android ve gerçek origin depolama henüz doğrulanmadı.
+
+Tercih Stüdyosu: 2026/1 için öğrenim alan/dal kodu eşleşmesi, ayrı gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması, profil bazlı yerel kayıt. Ek koşulların tamamı denetlenmez; 2025/1 uygunluğu belirsizdir. `node tests/studio.cjs index.html` ve `python tests/studio_browser.py index.html`.
+
+Atama analizi: 81 ilde kadro, kontenjan ve taban puan haritası; dönem/unvan seçimi, şehir özeti, filtreli listeye geçiş ve ek şart kodu filtresi. 2025/1 kısmi arşiv; dönem karşılaştırması aynı kadronun trendi değildir. `node tests/analysis.cjs index.html` ve `python tests/analysis_browser.py index.html`.

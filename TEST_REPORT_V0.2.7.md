@@ -1,0 +1,6 @@
+# V0.2.7 — 2026-12-02
+- 1.146 tarihî kadro (2026/1 1.106 tam, 2025/1 lisans 40 kısmi) ve 1.187 nitelik açıklaması korundu. Ham 2025/1 sonuç PDF indirme DNS hatası nedeniyle başarısız; yeni dönem verisi eklenmedi.
+- 81 il vektör haritası ortak assetten yeniden kullanılır. Kontenjan/kadro sayısı/en düşük taban puan renkleri, il ve unvan seçimi, dönem, şehir özeti, yerleşen/boş ve ortanca taban, listeye filtre aktarımı. Ortanca her kadro satırının taban puanının ağırlıksız ortancasıdır. Boş kontenjan puanı null; kısmi arşivde eksik satırlar bilinmiyor. Renk aralıkları görsel prototip tercihi.
+- Ek şart kodu filtreleri yalnız 2026/1 kayıtları; yalnız öğrenim kodları veya ek şartı olanlar, belirli ek kod. Bu filtre uygunluk kararı değildir. Dönem grafiği seçili kapsamın minimum puanını gösterir, aynı kadronun trendi değildir.
+- 261/261 Node VM (6 yeni), 186/186 Chromium DOM/tıklama (11 yeni), 4/4 sentetik PDF: 451/451. 81 il toplamları ulusal arşivle eşleşir; 4 viewport ve klavye harita seçimi. Gerçek origin depolama mock; fiziksel Android, gerçek dokunmatik, performans/erişilebilirlik kapsamlı testleri yapılmadı. Eğitim içeriği genişletilmedi.
+- HTML blob: ea2dcb4af32526842b27cc002e13b180868be27a.

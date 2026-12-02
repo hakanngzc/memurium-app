@@ -187,3 +187,10 @@
 - Alternatif öğrenim kodları OR; özel koşullar otomatik doğrulanmaz. Kodun kullanıcı tarafından doğrulanması gerekir. 2025/1 uygunluğu belirsiz, puansız kadro farkı gösterilmez. Geçmiş dönem simülasyonu; başvuru yapılmaz. 30/3 liste sınırı prototip tercihidir.
 - 255 Node VM, 175 Chromium DOM/tıklama, 4 sentetik PDF; 434/434 yerel kontrol. Mock localStorage; gerçek Android ve origin kalıcılığı, kapsamlı performans/erişilebilirlik testleri açık.
 - Açık: geçmiş dönem arşivleri, ek özel koşul metinleri, gerçek cihaz, üyelik/AI/ödeme, tam müfredat ve denemeler. Üretim yayını yok.
+
+## V0.2.7 — 2026-12-02
+
+- 81 il analizi, üç harita ölçütü, dönem ve unvan filtresi, ek nitelik kodu filtresi, şehir özeti ve kadrolara geçiş.
+- 1.146 gerçek kadro: 2026/1 tam 1.106, 2025/1 lisans kısmi 40. Yeni tarihî kayıt yok; ham 2025/1 PDF indirme başarısız. Dönem grafiği grup minimumu, aynı kadronun trendi değil.
+- 261 Node VM + 186 Chromium DOM + 4 sentetik PDF = 451/451. Gerçek depolama ve Android testleri açık.
+- Önceden yarım kalan GitHub aktarımı V0.2.8 çalışması sırasında hash eşleşmesi doğrulanarak tamamlandı. 781 onaylı cevap korunur.

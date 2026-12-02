@@ -63,3 +63,5 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.2.6
 255 VM + 175 Chromium + 4 sentetik PDF. Yerel testler; gerçek origin/Android açık.
+
+V0.2.7: 451/451; TEST_REPORT_V0.2.7.md.
