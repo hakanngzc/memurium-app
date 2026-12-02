@@ -16851,6 +16851,1219 @@ const topics048=[{"id":"ottomanTulip","subject":"Tarih","unit":"Osmanlı tarihi"
 for(const t of topics048){t.sourceReview='topic-reference';officialTopicSources[t.id]=[[t.source,t.sourceName],...t.additionalSources];educationContent.topics.push(t);scope035[t.subject==='Matematik'?1:t.id==='mondros'?4:3][3].push(t.id)}
 const rows048=[["ottomanTulip","Lale Devri'nin başlangıç antlaşması hangisidir?","Pasarofça","Karlofça","Prut","Uşi","Lozan","1718 Pasarofça sonrasında başladı."],["ottomanTulip","1727'de verilen matbaa izni hangi alanda yeniliktir?","Kitap basımı","Toprak dağıtımı","Yargı","Askerî terhis","Sınır antlaşması","Matbaa kitapların çoğaltılmasına katkı sağlar."],["ottomanTulip","Nizam-ı Cedid girişimi hangi padişahla ilişkilidir?","III. Selim","II. Mahmud","III. Ahmed","Orhan Gazi","I. Murad","III. Selim yeni askerî düzen kurdu."],["ottomanTulip","1727 matbaa izninden 1730 Lale Devri bitişine kaç yıl geçmiştir?","3","2","5","7","13","1730−1727=3."],["mondros","Mondros hangi yıl imzalanmıştır?","1918","1914","1919","1920","1923","30 Ekim 1918."],["mondros","Mondros'un genel stratejik işgal hükmü hangi maddededir?","7","1","5","24","25","7. madde güvenlik tehdidi gerekçesine dayanır."],["mondros","Mondros'un 24. maddesinde hangi koşul yer alır?","Doğudaki altı vilayette karışıklık","Meclisin açılması","Anayasa ilanı","Vergi kaldırılması","Barış görüşmesi","24. madde altı vilayeti kapsar."],["mondros","Terhis hükümleri en doğrudan hangi kapasiteyi azaltır?","Askerî savunma","Matbaa üretimi","Tarım verimi","Nüfus kaydı","Eğitim süresi","Terhis askerî personel sayısını azaltır."],["triangleSimilarity","Benzer üçgenlerin çevreleri 36 ve 48 ise küçükten büyüğe kenar oranı nedir?","3:4","4:3","9:16","2:3","1:2","36/48=3/4."],["triangleSimilarity","Benzerlik katsayısı 5 ise alan kaç katına çıkar?","25","5","10","15","125","5²=25."],["triangleSimilarity","Kenarları 8,15,17 olan üçgenin benzerinde 8'e karşılık 16 ise en uzun kenar kaçtır?","34","30","24","25","17","Katsayı 2; 17×2=34."],["triangleSimilarity","Benzer iki üçgenin alan oranı 49 ise büyükten küçüğe kenar oranı kaçtır?","7","49","14","24,5","1/7","√49=7."]];
 const questions048=rows048.map((r,i)=>{const [topic,prompt,correct,...rest]=r,solution=rest.pop(),answer=(i*3+2)%5,options=[...rest];options.splice(answer,0,correct);return{id:'q048'+String(i+1).padStart(3,'0'),topic,prompt,options,answer,solution,difficulty:'Orta',hint:'İlgili kuralı veya kronolojiyi belirle.',feedback:options.map((_,j)=>j===answer?'':solution),sourceRefs:officialTopicSources[topic].map(x=>x[0]),sourceStatus:topic==='triangleSimilarity'?'calculation-reviewed':'official-answer-reference'}});questionBank.push(...questions048);validateOfficialTopicSources();
+// MODULE: exam048-gy.js
+// V0.4.8 GY original question drafts.
+const gy048=[
+  [
+    "paragraph",
+    "Bir kütüphane, az okunan kitapları kaldırmadan önce okuyucuların raflarda bu kitapları bulup bulamadığını araştırdı. Bu yaklaşımın temel özelliği nedir?",
+    "Karar vermeden önce sorunun nedenini araştırma",
+    "Her eski kaynağı kaldırma",
+    "Sonuçları ölçmeden karar verme",
+    "Kitap sayısını rastgele artırma",
+    "Okuyucu görüşlerini reddetme",
+    "Düşük kullanımın nedeni araştırılmıştır."
+  ],
+  [
+    "paragraph",
+    "Bir usta saati onarırken yalnız aşınmış parçaları değiştirdi. Böylece saat çalışır hâle gelirken özgün yapısını büyük ölçüde korudu. Vurgulanan tutum nedir?",
+    "İşlevi sağlarken özgünlüğü koruma",
+    "Her parçayı yenileme",
+    "Onarımı gereksiz görme",
+    "Yeniliği bütünüyle reddetme",
+    "Sonucu önemsememe",
+    "Gerekli müdahalelerle özgünlük korunmuştur."
+  ],
+  [
+    "paragraph",
+    "Bir araştırmada yalnızca tek mahalleden veri toplanması bütün şehir hakkında yanıltıcı sonuçlar doğurabilir. Parça neyi eleştirir?",
+    "Sınırlı veriden aşırı genelleme yapmayı",
+    "Farklı mahalleleri incelemeyi",
+    "Veri kapsamını belirtmeyi",
+    "Araştırmayı planlamayı",
+    "Sonuçları koşullarıyla açıklamayı",
+    "Örneklemin temsil gücü sınırlı olabilir."
+  ],
+  [
+    "paragraph",
+    "Bir yazar, düşüncesinin eksiklerini ancak yazıya döktüğünde fark ettiğini söylüyor. Bu görüş neyi destekler?",
+    "Yazmanın düşünceyi geliştirebildiğini",
+    "Her yazının yayımlanması gerektiğini",
+    "Düşüncenin değişmez olduğunu",
+    "Yazının yalnız iletişim aracı olduğunu",
+    "Yazmanın öğrenmeyi engellediğini",
+    "Yazı düşünceyi sınamaya yardımcı olur."
+  ],
+  [
+    "paragraph",
+    "Bir park planında yaşlıların gölge, çocukların güvenli oyun alanı isteği değerlendirilerek ilk tasarım değiştirildi. Bu durum neyi gösterir?",
+    "Katılımın tasarımı ihtiyaçlara yaklaştırabildiğini",
+    "Her talebin mutlaka karşılandığını",
+    "Bütçenin önemsiz olduğunu",
+    "Planın değiştirilemez olduğunu",
+    "Parkların sadece çocuklara ait olduğunu",
+    "Görüşler ihtiyaçlara uygun düzenlemeler sağlamıştır."
+  ],
+  [
+    "paragraph",
+    "Bir ürün ilk kullanımında başarılı olabilir; fakat dayanıklılığı uzun süreli gözlemle daha iyi anlaşılır. Önerilen yaklaşım nedir?",
+    "Değerlendirmeyi zamana yaymak",
+    "İlk ölçümü tamamen atlamak",
+    "Ürünü görünüşünden değerlendirmek",
+    "Her ürünü aynı kabul etmek",
+    "Yalnız fiyatına bakmak",
+    "Uzun süreli performansın ölçülmesi önerilmektedir."
+  ],
+  [
+    "paragraph",
+    "Bir kent arşivinde fotoğraflar, mektuplar ve resmî belgeler birlikte incelendiğinde geçmişin farklı yönleri görülebilir. Ana düşünce nedir?",
+    "Farklı kaynaklar birbirini tamamlayabilir.",
+    "Resmî belgeler değersizdir.",
+    "Mektuplar her zaman güvenilirdir.",
+    "Fotoğraflar kullanılmamalıdır.",
+    "Arşiv yalnız fotoğraf içermelidir.",
+    "Çeşitli kaynaklar geçmişi daha kapsamlı anlamaya yarar."
+  ],
+  [
+    "paragraph",
+    "Bir yazar topladığı bilgilerin okuru konudan uzaklaştıran kısmını metninden çıkardı. Önceliği nedir?",
+    "Anlatımın anlaşılabilirliği",
+    "Metnin uzunluğu",
+    "Bilgi sayısının artması",
+    "Her ayrıntının korunması",
+    "Okuru konudan uzaklaştırmak",
+    "Gereksiz ayrıntıların elenmesi açıklığı artırır."
+  ],
+  [
+    "paragraphStructure",
+    "İki çözümün maliyet ve süre bakımından ayrıldığı noktaları belirten metinde hangi anlatım yolu baskındır?",
+    "Karşılaştırma",
+    "Tanık gösterme",
+    "Öyküleme",
+    "Tanımlama",
+    "Benzetme",
+    "İki yöntemin özellikleri karşılaştırılıyor."
+  ],
+  [
+    "paragraphStructure",
+    "Bir düşüncenin ardından günlük hayattan bir örnek verilmesinin amacı nedir?",
+    "Düşünceyi somutlaştırmak",
+    "Konuyu değiştirmek",
+    "Sonucu reddetmek",
+    "Zamanı bildirmek",
+    "Seslenmek",
+    "Örnek soyut düşünceyi somutlaştırır."
+  ],
+  [
+    "sentenceMeaning",
+    "“Yağmur dinse bile geziyi erteleyeceğiz.” cümlesinin anlamı nedir?",
+    "Yağmurun dinmesi kararı değiştirmeyecek.",
+    "Gezi bugün kesin yapılacak.",
+    "Yağmur hiç dinmeyecek.",
+    "Gezi tamamlandı.",
+    "Ertelemenin tek nedeni yağmur.",
+    "Bile, koşula rağmen kararın süreceğini gösterir."
+  ],
+  [
+    "sentenceMeaning",
+    "“Önceki çizim bu çizimden daha ayrıntılıydı.” hangi ilişki vardır?",
+    "Karşılaştırma",
+    "Koşul",
+    "Amaç",
+    "Varsayım",
+    "Tanım",
+    "İki çizim ayrıntı bakımından karşılaştırılmıştır."
+  ],
+  [
+    "sentenceMeaning",
+    "“Karanlık basmadan köye varmalıyız.” zaman sınırı nedir?",
+    "Karanlık başlamadan önce",
+    "Gece yarısından sonra",
+    "Güneş doğduktan sonra",
+    "Ertesi gün",
+    "Bir yıl sonra",
+    "Basmadan sözü olaydan önceyi belirtir."
+  ],
+  [
+    "sentenceMeaning",
+    "“Yol çalışması nedeniyle otobüs gecikti.” gecikmenin sebebi nedir?",
+    "Yol çalışması",
+    "Otobüsün gelmesi",
+    "Yolcunun beklemesi",
+    "Havanın açılması",
+    "Seferin bitmesi",
+    "Nedeniyle ifadesi gecikmenin sebebini açıklar."
+  ],
+  [
+    "spelling",
+    "Hangisinde bağlaç doğru yazılmıştır?",
+    "Selin de fikrini açıkladı.",
+    "Selinde fikrini açıkladı.",
+    "Selin'de fikrini açıkladı.",
+    "Selin te fikrini açıkladı.",
+    "Selin-de fikrini açıkladı.",
+    "Bağlaç olan de ayrı yazılır."
+  ],
+  [
+    "spelling",
+    "Soru ekinin ayrı yazıldığı doğru cümle hangisidir?",
+    "Beni duydunuz mu?",
+    "Beni duydunuzmu?",
+    "Beni duydunuz'mu?",
+    "Beni duydunuzmuş?",
+    "Beni duydunuz-mu?",
+    "Soru eki ayrı yazılır."
+  ],
+  [
+    "spelling",
+    "Bulunma eki hangi cümlede doğru yazılmıştır?",
+    "Anahtar dolapta kaldı.",
+    "Anahtar dolap ta kaldı.",
+    "Anahtar dolap'da kaldı.",
+    "Anahtar dolap-da kaldı.",
+    "Anahtar dolap da kaldı.",
+    "Bulunma eki bitişiktir."
+  ],
+  [
+    "punctuation",
+    "“Pazardan elma, armut, üzüm aldım.” virgüllerin görevi nedir?",
+    "Eş görevli sözcükleri ayırmak",
+    "Soru bildirmek",
+    "Özel adı göstermek",
+    "Alıntıyı başlatmak",
+    "Kısaltma yapmak",
+    "Sıralanan nesneler ayrılmıştır."
+  ],
+  [
+    "capitals",
+    "Hangisinde coğrafi özel ad doğru yazılmıştır?",
+    "İzmir Körfezi'ni gördük.",
+    "izmir körfezi'ni gördük.",
+    "İzmir körfezi'ni gördük.",
+    "izmir Körfezi'ni gördük.",
+    "İzmir Körfezi ni gördük.",
+    "Özel ad büyük harfle başlar ve çekim eki ayrılır."
+  ],
+  [
+    "verbals",
+    "“Anlatılan öyküyü beğendi.” fiilimsi hangisidir?",
+    "Anlatılan",
+    "Öyküyü",
+    "Beğendi",
+    "Öykü",
+    "Yoktur",
+    "Anlatılan sıfat-fiildir."
+  ],
+  [
+    "verbals",
+    "“Gülümseyip yerine oturdu.” gülümseyip hangi türdür?",
+    "Zarf-fiil",
+    "İsim-fiil",
+    "Sıfat-fiil",
+    "Çekimli fiil",
+    "Bağlaç",
+    "-ip eki zarf-fiil oluşturur."
+  ],
+  [
+    "verbals",
+    "“Dinlenmek için durduk.” dinlenmek hangi türdür?",
+    "İsim-fiil",
+    "Zarf-fiil",
+    "Sıfat-fiil",
+    "Edat",
+    "Zamir",
+    "-mek eylem adı oluşturur."
+  ],
+  [
+    "verbTense",
+    "“Birazdan başlayacaklar.” yüklemi hangi kiptedir?",
+    "Gelecek zaman",
+    "Şimdiki zaman",
+    "Geniş zaman",
+    "Görülen geçmiş",
+    "Duyulan geçmiş",
+    "-acak gelecek zaman ekidir."
+  ],
+  [
+    "verbTense",
+    "“Her gün kitap okuruz.” yükleminin kişisi nedir?",
+    "Birinci çoğul",
+    "Birinci tekil",
+    "İkinci tekil",
+    "Üçüncü tekil",
+    "İkinci çoğul",
+    "-uz birinci çoğuldur."
+  ],
+  [
+    "wordTypes",
+    "“Üç kutu getirdiler.” üç sözcüğünün türü nedir?",
+    "Sayı sıfatı",
+    "Kişi zamiri",
+    "Zaman zarfı",
+    "Bağlaç",
+    "Edat",
+    "Kutuların sayısını belirtir."
+  ],
+  [
+    "wordTypes",
+    "“Onlar dışarıda bekledi.” onlar hangi türdür?",
+    "Kişi zamiri",
+    "İşaret sıfatı",
+    "Sayı sıfatı",
+    "Bağlaç",
+    "Zarf",
+    "Kişilerin adı yerine geçer."
+  ],
+  [
+    "sentenceParts",
+    "“Öğrenciler dün salonda toplandı.” yer tamlayıcısı hangisidir?",
+    "Salonda",
+    "Öğrenciler",
+    "Dün",
+    "Toplandı",
+    "Yoktur",
+    "Nerede sorusunu yanıtlar."
+  ],
+  [
+    "sentenceParts",
+    "“Aslı çiçekleri suladı.” belirtili nesne nedir?",
+    "Çiçekleri",
+    "Aslı",
+    "Suladı",
+    "Aslı çiçekleri",
+    "Yoktur",
+    "Neyi suladı sorusunun yanıtıdır."
+  ],
+  [
+    "verbalLogic",
+    "Dört dosyadan M en altta, N K'nın hemen üstünde, L en üsttedir. Üstten üçüncü dosya hangisidir?",
+    "K",
+    "L",
+    "M",
+    "N",
+    "Belirlenemez",
+    "Sıra L,N,K,M."
+  ],
+  [
+    "verbalLogic",
+    "Aylin, Bora, Cenk farklı birer içecek seçiyor: çay, su, ayran. Bora ayran seçmiyor, Cenk çay seçmiyor; Aylin su seçtiyse Cenk ne seçmiştir?",
+    "Ayran",
+    "Çay",
+    "Su",
+    "Çay veya ayran",
+    "Belirlenemez",
+    "Su Aylin'de, çay Bora'da, ayran Cenk'te."
+  ],
+  [
+    "integers",
+    "−15+6×2 işleminin sonucu nedir?",
+    "−3",
+    "−18",
+    "−9",
+    "3",
+    "27",
+    "6×2=12; −15+12=−3."
+  ],
+  [
+    "fractions",
+    "5/6−3/8 işleminin sonucu nedir?",
+    "11/24",
+    "1",
+    "1/4",
+    "13/24",
+    "1/12",
+    "20/24−9/24=11/24."
+  ],
+  [
+    "fractions",
+    "0,375 sayısının en sade kesri nedir?",
+    "3/8",
+    "3/5",
+    "5/8",
+    "3/4",
+    "1/8",
+    "375/1000=3/8."
+  ],
+  [
+    "ratio",
+    "Elma ve armut ağaçları 7:3 oranında, toplam 80 ağaç. Armut sayısı kaçtır?",
+    "24",
+    "21",
+    "30",
+    "56",
+    "35",
+    "10 birim 80; 3 birim 24."
+  ],
+  [
+    "percent",
+    "900 TL'lik ürün %12 indirimle kaç TL olur?",
+    "792",
+    "780",
+    "808",
+    "810",
+    "888",
+    "900×0,88=792."
+  ],
+  [
+    "percent",
+    "Bir sayının %35'i 84 ise sayı kaçtır?",
+    "240",
+    "210",
+    "294",
+    "200",
+    "250",
+    "84/0,35=240."
+  ],
+  [
+    "equations",
+    "7x−4=3x+32 denkleminde x kaçtır?",
+    "9",
+    "7",
+    "8",
+    "12",
+    "−9",
+    "4x=36."
+  ],
+  [
+    "inequalities",
+    "4−3x>19 eşitsizliğinin çözümü nedir?",
+    "x<−5",
+    "x>−5",
+    "x<5",
+    "x≤−5",
+    "x>5",
+    "−3x>15; yön değişir."
+  ],
+  [
+    "exponents",
+    "5⁴÷5²−2³ kaçtır?",
+    "17",
+    "12",
+    "23",
+    "33",
+    "9",
+    "25−8=17."
+  ],
+  [
+    "divisibility",
+    "Hangisi hem 6 hem 5 ile tam bölünür?",
+    "210",
+    "215",
+    "222",
+    "205",
+    "225",
+    "210, 30'un katıdır."
+  ],
+  [
+    "gcdlcm",
+    "24 ve 36 cm'lik iki ip en uzun eş parçalara ayrılacak. Parça uzunluğu kaç cm'dir?",
+    "12",
+    "6",
+    "18",
+    "24",
+    "72",
+    "EBOB(24,36)=12."
+  ],
+  [
+    "absolutevalue",
+    "x−4 ifadesinin mutlak değeri 9 ise büyük kök kaçtır?",
+    "13",
+    "5",
+    "−5",
+    "9",
+    "−13",
+    "x=4±9."
+  ],
+  [
+    "radicals",
+    "√108−√12 ifadesi nedir?",
+    "4√3",
+    "6√3",
+    "2√3",
+    "√96",
+    "8√3",
+    "6√3−2√3=4√3."
+  ],
+  [
+    "sets",
+    "A'da 19, B'de 16, kesişimde 7 eleman var. Birleşim kaç elemanlıdır?",
+    "28",
+    "35",
+    "42",
+    "12",
+    "26",
+    "19+16−7=28."
+  ],
+  [
+    "factorization",
+    "x²−36 ifadesi x=10 iken kaçtır?",
+    "64",
+    "100",
+    "136",
+    "40",
+    "16",
+    "100−36=64."
+  ],
+  [
+    "factorization",
+    "a+b=15 ve a−b=4 ise a²−b² kaçtır?",
+    "60",
+    "11",
+    "19",
+    "225",
+    "16",
+    "15×4=60."
+  ],
+  [
+    "age",
+    "İki kişinin yaşları toplamı 52, farkı 14. Küçük olan kaç yaşındadır?",
+    "19",
+    "33",
+    "26",
+    "14",
+    "38",
+    "(52−14)/2=19."
+  ],
+  [
+    "work",
+    "Bir işi tek başına 12 ve 18 saatte yapan iki kişi birlikte kaç saatte bitirir?",
+    "7,2",
+    "6",
+    "9",
+    "15",
+    "8",
+    "1/12+1/18=5/36; süre 36/5."
+  ],
+  [
+    "mixture",
+    "400 g %15 tuzlu çözeltiye 200 g saf su eklenirse tuz oranı yüzde kaçtır?",
+    "10",
+    "5",
+    "15",
+    "20",
+    "12",
+    "60/600×100=10."
+  ],
+  [
+    "motion",
+    "72 km/sa hızla 2 saat 15 dakika giden araç kaç km yol alır?",
+    "162",
+    "144",
+    "180",
+    "152",
+    "156",
+    "2,25×72=162."
+  ],
+  [
+    "motion",
+    "180 km yolun 60 km'si 30 km/sa, kalanı 60 km/sa hızla gidiliyor. Toplam süre kaç saattir?",
+    "4",
+    "3",
+    "5",
+    "6",
+    "2",
+    "60/30+120/60=4."
+  ],
+  [
+    "officialCharts",
+    "Beş günlük satışlar 13,18,21,16,22. Ortalama satış kaçtır?",
+    "18",
+    "17",
+    "19",
+    "20",
+    "90",
+    "90/5=18."
+  ],
+  [
+    "logicOrder",
+    "N, M'den önce; L, K'dan sonra; K, M'den sonra ise dört kişinin sıralamasında üçüncü kimdir?",
+    "K",
+    "L",
+    "M",
+    "N",
+    "Belirlenemez",
+    "N,M,K,L."
+  ],
+  [
+    "geometryarea",
+    "Alanı 126 cm² olan dikdörtgenin bir kenarı 9 cm ise çevresi kaç cm'dir?",
+    "46",
+    "28",
+    "23",
+    "36",
+    "42",
+    "Diğer kenar 14; çevre 2×23."
+  ],
+  [
+    "geometryarea",
+    "Alanı 72 cm² ve yüksekliği 12 cm olan üçgenin tabanı kaç cm'dir?",
+    "12",
+    "6",
+    "24",
+    "18",
+    "9",
+    "2×72/12=12."
+  ],
+  [
+    "circle",
+    "Çapı 18 cm olan dairenin alanı kaç π cm²'dir?",
+    "81",
+    "18",
+    "36",
+    "324",
+    "9",
+    "Yarıçap 9."
+  ],
+  [
+    "triangleSimilarity",
+    "Küçük ve büyük benzer üçgenlerin kenar oranı 3:7, küçük çevre 27 cm. Büyük çevre kaçtır?",
+    "63",
+    "49",
+    "54",
+    "81",
+    "42",
+    "27×7/3=63."
+  ],
+  [
+    "triangleSimilarity",
+    "Benzer üçgenlerin alanları 25 ve 144 ise küçükten büyüğe kenar oranı nedir?",
+    "5:12",
+    "25:144",
+    "5:6",
+    "12:5",
+    "1:4",
+    "√(25/144)=5/12."
+  ],
+  [
+    "triangleSimilarity",
+    "4,6,7 kenarlı üçgenin benzerinde 6'ya karşılık gelen kenar 18 ise en uzun kenar kaçtır?",
+    "21",
+    "14",
+    "18",
+    "24",
+    "28",
+    "Katsayı 3; 7×3=21."
+  ],
+  [
+    "triangleSimilarity",
+    "Bir üçgenin iki açısı 35° ve 55° ise benzer üçgeninin en büyük açısı kaç derecedir?",
+    "90",
+    "55",
+    "35",
+    "100",
+    "125",
+    "180−35−55=90."
+  ]
+];
+// MODULE: exam048-gk.js
+// V0.4.8 GK original question drafts.
+const gk048=[
+  [
+    "earlyTurks",
+    "Orhun Yazıtlarının tarihsel dil evresi hangisidir?",
+    "Eski Türkçe",
+    "Osmanlı Türkçesi",
+    "Latince",
+    "Arapça",
+    "Modern Türkçe",
+    "Orhun metinleri Eski Türkçe dönemindendir."
+  ],
+  [
+    "karahan",
+    "Kutadgu Bilig'in siyasetname niteliği hangi alana ışık tutar?",
+    "Devlet yönetimi",
+    "Deniz ulaşımı",
+    "İklim",
+    "Madencilik",
+    "Astronomi",
+    "Eser yönetim ve toplum düşüncesini ele alır."
+  ],
+  [
+    "gazne",
+    "Dandanakan sonrasında Selçukluların güçlenmesi hangi devletle mücadele sonucudur?",
+    "Gazneliler",
+    "Bizans",
+    "Memlükler",
+    "Safeviler",
+    "Osmanlılar",
+    "1040 Dandanakan Selçuklu-Gazneli mücadelesidir."
+  ],
+  [
+    "anatSeljuk",
+    "1243 Kösedağ Savaşı Anadolu'da hangi gücün etkisini artırmıştır?",
+    "Moğollar",
+    "Gazneliler",
+    "Venedikliler",
+    "Memlükler",
+    "Safeviler",
+    "Kösedağ sonrasında Moğol etkisi güçlendi."
+  ],
+  [
+    "ottomanOrhan",
+    "Bursa'nın Osmanlı başkenti olması hangi padişah dönemindedir?",
+    "Orhan Gazi",
+    "I. Murad",
+    "II. Mehmed",
+    "I. Süleyman",
+    "II. Mahmud",
+    "Bursa Orhan döneminde yönetim merkezi oldu."
+  ],
+  [
+    "ottomanTimar",
+    "Tımarlı sipahinin gelir karşılığında asker yetiştirmesi hangi ilişkiyi gösterir?",
+    "Mali kaynak ile askerî hizmet",
+    "Yargı ile medrese",
+    "Denizcilik ile diplomasi",
+    "Ticaret ile fetva",
+    "Saray ile mimari",
+    "Tahsis edilen gelir askerî hizmeti destekler."
+  ],
+  [
+    "ottomanDivan",
+    "Mali hesaplar ve ferman tuğraları sırasıyla kimlerin görev alanındadır?",
+    "Defterdar ve nişancı",
+    "Kazasker ve nişancı",
+    "Nişancı ve kazasker",
+    "Vezir ve kadı",
+    "Müderris ve mütevelli",
+    "Defterdar maliye, nişancı belge ve tuğra işleriyle ilgilenir."
+  ],
+  [
+    "ottomanClasses",
+    "Kadı, müderris ve müftü hangi yönetici gruptadır?",
+    "İlmiye",
+    "Seyfiye",
+    "Kalemiye",
+    "Reaya",
+    "Lonca",
+    "Yargı, eğitim ve dinî görevler ilmiye kapsamındadır."
+  ],
+  [
+    "ottomanVakif",
+    "Bir hanın geliriyle darüşşifa masraflarının karşılanması hangi kurumun işleyişini gösterir?",
+    "Vakıf",
+    "Tımar",
+    "Divan",
+    "Mebusan Meclisi",
+    "Sancak",
+    "Gelir belirli sosyal hizmete tahsis edilmiştir."
+  ],
+  [
+    "conquest",
+    "1453 fethinin Anadolu ve Rumeli arasındaki bağlantıya etkisi nedir?",
+    "Toprak bütünlüğünü güçlendirmesi",
+    "Bölgeleri ayırması",
+    "Mısır'ı bağımsız yapması",
+    "Kırım'ı fethetmesi",
+    "Saltanatı kaldırması",
+    "İki yakadaki Osmanlı topraklarının bağlantısı güçlendi."
+  ],
+  [
+    "yavuz",
+    "Çaldıran Savaşı'nın Osmanlı dışındaki tarafı hangisidir?",
+    "Safeviler",
+    "Bizans",
+    "Gazneliler",
+    "Venedik",
+    "Avusturya",
+    "1514 Çaldıran Safevilerle yapıldı."
+  ],
+  [
+    "kanuni",
+    "Mohaç ve Rodos fethi hangi hükümdarın dönemindedir?",
+    "Kanuni Sultan Süleyman",
+    "Yavuz Sultan Selim",
+    "III. Ahmed",
+    "II. Mahmud",
+    "I. Murad",
+    "1526 Mohaç ve 1522 Rodos Kanuni dönemindedir."
+  ],
+  [
+    "ottomanTreaties",
+    "Prut ile Küçük Kaynarca arasında kaç yıl vardır?",
+    "63",
+    "53",
+    "60",
+    "73",
+    "43",
+    "1774−1711=63."
+  ],
+  [
+    "ottomanTulip",
+    "Lale Devri'nin sona ermesine neden olan isyan hangisidir?",
+    "Patrona Halil",
+    "31 Mart",
+    "Kabakçı Mustafa",
+    "Celali",
+    "Şeyh Bedrettin",
+    "1730 Patrona Halil İsyanı dönemi bitirdi."
+  ],
+  [
+    "ottomanTulip",
+    "Nizam-ı Cedid ve Yeniçeri Ocağı'nın kaldırılması sırasıyla hangi padişahlarla ilgilidir?",
+    "III. Selim ve II. Mahmud",
+    "III. Ahmed ve I. Mahmud",
+    "I. Murad ve II. Mehmed",
+    "Orhan ve Osman",
+    "II. Abdülhamid ve V. Mehmed",
+    "Nizam-ı Cedid III. Selim, 1826 II. Mahmud dönemidir."
+  ],
+  [
+    "ottomanTulip",
+    "1727'deki matbaa izninin en doğrudan kültürel etkisi hangi alandadır?",
+    "Kitap üretimi",
+    "Sınır antlaşmaları",
+    "Toprak dağıtımı",
+    "Meclis seçimleri",
+    "Askerî terhis",
+    "Matbaa kitap çoğaltmaya katkı sağlar."
+  ],
+  [
+    "ottomanTanzimat",
+    "1839 ve 1856 fermanlarının ortak niteliği nedir?",
+    "Hukuki düzenleme olmaları",
+    "Savaş antlaşması olmaları",
+    "Anayasa olmaları",
+    "Cumhuriyet ilanı olmaları",
+    "Seçim sonucu olmaları",
+    "İkisi hukuk düzeniyle ilgili fermanlardır."
+  ],
+  [
+    "ottomanConstitution",
+    "1876 ve 1908'in ortak tarihsel kavramı nedir?",
+    "Meşrutiyet",
+    "Cumhuriyet",
+    "Saltanatın kaldırılması",
+    "Tımar",
+    "NATO",
+    "I. ve II. Meşrutiyet ilanlarıdır."
+  ],
+  [
+    "ottomanBalkans",
+    "Londra Antlaşması Uşi'den önce mi sonra mı yapılmıştır?",
+    "Sonra",
+    "Önce",
+    "Aynı yıl",
+    "Aynı gün",
+    "Belirlenemez",
+    "Uşi 1912, Londra 1913."
+  ],
+  [
+    "mondros",
+    "Mondros'un imzalandığı ay ve yıl hangisidir?",
+    "Ekim 1918",
+    "Mayıs 1919",
+    "Nisan 1920",
+    "Temmuz 1923",
+    "Kasım 1922",
+    "30 Ekim 1918."
+  ],
+  [
+    "mondros",
+    "Mondros'un stratejik işgal hükmü en doğrudan hangi alanı tehdit eder?",
+    "Ülke egemenliğini",
+    "Dil öğretimini",
+    "Tarım ürünlerini",
+    "Sanat eğitimini",
+    "Yerel müzeciliği",
+    "7. madde stratejik noktaların işgaline olanak tanıdı."
+  ],
+  [
+    "congresses",
+    "Sivas'ta müdafaa örgütlerinin birleşmesi hangi amaca hizmet eder?",
+    "Millî örgütlenmede birlik",
+    "Yerel hareketlerin parçalanması",
+    "Yabancı mandanın zorunlu kılınması",
+    "Saltanatın kaldırılması",
+    "Dış ticaret düzeni",
+    "Ortak çatı direniş birliğini güçlendirir."
+  ],
+  [
+    "assembly1920",
+    "1921 Anayasasında egemenliğin millete ait olması hangi ilkeyi yansıtır?",
+    "Millî egemenlik",
+    "Kalıtsal egemenlik",
+    "Mutlak monarşi",
+    "Sömürgecilik",
+    "Askerî yönetim",
+    "Egemenliğin kaynağı millet olarak kabul edilir."
+  ],
+  [
+    "fronts",
+    "Gümrü Antlaşması hangi cephenin siyasi sonuçlarındandır?",
+    "Doğu",
+    "Batı",
+    "Güney",
+    "Kanal",
+    "Galiçya",
+    "Doğu Cephesi mücadelesini Gümrü izledi."
+  ],
+  [
+    "peace1923",
+    "Mudanya ve Lozan kronolojik olarak hangi sıradadır?",
+    "Mudanya ardından Lozan",
+    "Lozan ardından Mudanya",
+    "Aynı tarih",
+    "İkisi de 1918",
+    "İkisi de 1920",
+    "1922 ateşkesi 1923 barışından öncedir."
+  ],
+  [
+    "reforms",
+    "1924'te öğretim birliğini düzenleyen kanun hangisidir?",
+    "Tevhid-i Tedrisat",
+    "Kanun-i Esasi",
+    "Islahat Fermanı",
+    "Tanzimat Fermanı",
+    "Uşi Antlaşması",
+    "Öğretim birliği kanunudur."
+  ],
+  [
+    "principles",
+    "Ekonomik kalkınmada kamu öncülüğü hangi Atatürk ilkesiyle ilişkilidir?",
+    "Devletçilik",
+    "Laiklik",
+    "Cumhuriyetçilik",
+    "Halkçılık",
+    "İnkılapçılık",
+    "Devletçilik ekonomide devletin rolüne ilişkindir."
+  ],
+  [
+    "mountains",
+    "Karadeniz'de dağların kıyıya paralel uzanması neyi sınırlandırabilir?",
+    "Denizel iklimin içeriye yayılmasını",
+    "Dünya'nın dönüşünü",
+    "Enlemi",
+    "Yıl uzunluğunu",
+    "Güneş'in doğuş yönünü",
+    "Dağlar nemli deniz havasının içeriye geçişini zorlaştırabilir."
+  ],
+  [
+    "landforms",
+    "Bafra ile Çarşamba ovalarının ortak oluşum türü nedir?",
+    "Delta ovası",
+    "Buzul vadisi",
+    "Volkan konisi",
+    "Karstik mağara",
+    "Falez",
+    "Akarsu biriktirmesiyle oluşmuş deltalardır."
+  ],
+  [
+    "riverBasins",
+    "Suların denize doğal yüzey akışıyla ulaşamadığı havza hangisidir?",
+    "Kapalı havza",
+    "Açık havza",
+    "Kıyı düzlüğü",
+    "Delta",
+    "Vadi tabanı",
+    "Kapalı havzada denize doğal yüzey akışı bulunmaz."
+  ],
+  [
+    "climateTurkey",
+    "Akdeniz kıyılarında yaz kuraklığı tarımda hangi ihtiyacı artırır?",
+    "Sulama",
+    "Kar temizliği",
+    "Deniz ulaşımı",
+    "Kömür çıkarma",
+    "Buzul kazısı",
+    "Yağış eksikliği sulama ihtiyacını artırabilir."
+  ],
+  [
+    "soils",
+    "Delta üzerinde akarsu tortularının birikmesi hangi toprağı oluşturur?",
+    "Alüvyal",
+    "Laterit",
+    "Podzol",
+    "Tundra",
+    "Çernezyom",
+    "Taşınmış tortular alüvyal toprak oluşturur."
+  ],
+  [
+    "soils",
+    "Kireçli arazilerde gelişebilen kırmızı Akdeniz toprağı nedir?",
+    "Terra rossa",
+    "Podzol",
+    "Lös",
+    "Tundra",
+    "Laterit",
+    "Terra rossa kırmızı Akdeniz toprağıdır."
+  ],
+  [
+    "vegetation",
+    "Akdeniz'de yaz kuraklığına dayanıklı çalı topluluğu nedir?",
+    "Maki",
+    "Tayga",
+    "Tundra",
+    "Muson ormanı",
+    "Mangrov",
+    "Maki Akdeniz çalı topluluğudur."
+  ],
+  [
+    "vegetation",
+    "Yarı kurak İç Anadolu'da yaygın doğal ot topluluğu nedir?",
+    "Bozkır",
+    "Tropikal orman",
+    "Mangrov",
+    "Tundra",
+    "Maki",
+    "Yarı kurak iklim bozkırı destekler."
+  ],
+  [
+    "populationMigration",
+    "İş olanaklarının azlığı yüzünden bir ilçeden ayrılma hangi etkene örnektir?",
+    "İtici ekonomik",
+    "Çekici ekonomik",
+    "İklimsel çekici",
+    "Turistik",
+    "Jeolojik",
+    "İşsizlik çıkış yerinde itici etkendir."
+  ],
+  [
+    "populationMigration",
+    "Başka bir ilde eğitim için yerleşme hangi göç türündedir?",
+    "İç göç",
+    "Dış göç",
+    "Transit ticaret",
+    "Doğal artış",
+    "Günübirlik seyahat",
+    "Ülke içinde yer değişikliği yapılır."
+  ],
+  [
+    "agri",
+    "Suyun bitki köklerine kontrollü verilmesini amaçlayan yöntem hangisidir?",
+    "Damla sulama",
+    "Nadas",
+    "Hasat",
+    "Erozyon",
+    "Anız yakma",
+    "Damla sulama suyu kök bölgesine verir."
+  ],
+  [
+    "stock",
+    "Mera verimliliğinin azalması hayvancılıkta hangi girdiyi etkiler?",
+    "Doğal yem",
+    "Metal cevheri",
+    "Petrol",
+    "Elektrik şebekesi",
+    "Demiryolu",
+    "Mera hayvanların otla beslenmesini sağlar."
+  ],
+  [
+    "mining",
+    "Bor cevherinin çıkarılması ve işlenmesi hangi faaliyetleri birleştirir?",
+    "Madencilik ve imalat",
+    "Turizm ve eğitim",
+    "Balıkçılık ve finans",
+    "Tarım ve sağlık",
+    "Ormancılık ve bankacılık",
+    "Çıkarma ve işleme üretim aşamalarıdır."
+  ],
+  [
+    "industry",
+    "Limanlardan iç bölgelere demiryoluyla yük taşınması hangi altyapıya örnektir?",
+    "Ulaşım",
+    "Yargı",
+    "Eğitim",
+    "Nüfus",
+    "Sağlık",
+    "Demiryolu yük taşımacılığı sağlar."
+  ],
+  [
+    "economicSectors",
+    "Bir arıcının bal üretmesi hangi ekonomik sektördedir?",
+    "Birincil",
+    "İkincil",
+    "Üçüncül",
+    "Dördüncül",
+    "Finans",
+    "Hayvansal üretim birincil sektördür."
+  ],
+  [
+    "economicSectors",
+    "Sütün peynire dönüştürülmesi hangi sektördedir?",
+    "İkincil",
+    "Birincil",
+    "Üçüncül",
+    "Yalnız kamu",
+    "Finans",
+    "Hammaddenin işlenmesi imalattır."
+  ],
+  [
+    "energy",
+    "Yer altı ısısını kullanan santral hangi kaynaktan yararlanır?",
+    "Jeotermal",
+    "Rüzgâr",
+    "Güneş",
+    "Kömür",
+    "Petrol",
+    "Jeotermal enerji yer içi ısısına dayanır."
+  ],
+  [
+    "energy",
+    "Hangisi fosil yakıt değildir?",
+    "Güneş enerjisi",
+    "Linyit",
+    "Petrol",
+    "Doğal gaz",
+    "Taş kömürü",
+    "Güneş yenilenebilir enerji kaynağıdır."
+  ],
+  [
+    "powers",
+    "Anayasa m.8 hangi devlet fonksiyonunu düzenler?",
+    "Yürütme",
+    "Yasama",
+    "Yargı",
+    "Vergi",
+    "Seçim denetimi",
+    "8. madde yürütme yetkisi ve görevini düzenler."
+  ],
+  [
+    "basicRights",
+    "Anayasa m.17'nin temel konusu nedir?",
+    "Kişinin yaşamı ve varlığının korunması",
+    "Vergi ödevi",
+    "Bütçe hakkı",
+    "Kanun teklifi",
+    "Mahallî idare",
+    "17. madde kişi dokunulmazlığına ilişkindir."
+  ],
+  [
+    "basicRights",
+    "Anayasa m.35 hangi hakları düzenler?",
+    "Mülkiyet ve miras",
+    "Eğitim ve öğrenim",
+    "Dilekçe ve bilgi edinme",
+    "Seçme ve seçilme",
+    "Dernek ve toplantı",
+    "35. madde mülkiyet ve miras hakkıdır."
+  ],
+  [
+    "parliament",
+    "Anayasa m.88 uyarınca kanun teklifini kim verir?",
+    "Milletvekilleri",
+    "Valiler",
+    "Muhtarlar",
+    "Hâkimler",
+    "Belediye başkanları",
+    "88. madde teklif yetkisini milletvekillerine verir."
+  ],
+  [
+    "parliament",
+    "Anayasa m.76'da milletvekilliği için asgari yaş kaçtır?",
+    "18",
+    "21",
+    "25",
+    "30",
+    "40",
+    "Diğer şartlar saklı olmak üzere 18 yaşını doldurmak gerekir."
+  ],
+  [
+    "president",
+    "Anayasa m.101'e göre Cumhurbaşkanının bir görev dönemi kaç yıldır?",
+    "5",
+    "4",
+    "6",
+    "7",
+    "8",
+    "101. madde beş yıllık görev süresini düzenler."
+  ],
+  [
+    "administrationBasics",
+    "Anayasa m.127 kapsamında belediyeler hangi gruptadır?",
+    "Mahallî idareler",
+    "Merkezî yargı",
+    "Bakanlıklar",
+    "Yasama organı",
+    "Siyasi partiler",
+    "Belediyeler mahallî idareler arasındadır."
+  ],
+  [
+    "lawIntro",
+    "Kanunların Anayasa'ya aykırı olamaması hangi ilkeyi ifade eder?",
+    "Anayasanın üstünlüğü",
+    "Kanunların sınırsızlığı",
+    "Yetkinin devri",
+    "Özel sözleşmenin üstünlüğü",
+    "Yargının kaldırılması",
+    "11. madde Anayasanın bağlayıcılığını düzenler."
+  ],
+  [
+    "powers",
+    "Meclisin yasama, mahkemelerin yargı yetkisi kullanması hangi yapıya örnektir?",
+    "Kuvvetler ayrılığı",
+    "Tek organda yetki birliği",
+    "Mülkiyet devri",
+    "Yerel vergi",
+    "İdari vesayet",
+    "Farklı yetkiler farklı organlara verilmiştir."
+  ],
+  [
+    "worldHeritage",
+    "Divriği Ulu Camii ve Darüşşifası hangi iki hizmeti bir araya getirir?",
+    "İbadet ve tedavi",
+    "Tarım ve ticaret",
+    "Madencilik ve ulaşım",
+    "Spor ve üretim",
+    "Savunma ve enerji",
+    "Cami ibadet, darüşşifa sağlık işlevidir."
+  ],
+  [
+    "worldHeritage",
+    "Miras alanındaki özgün yapıların bozulmasını engelleme çabası hangi hedefe yöneliktir?",
+    "Kültürel mirası korumak",
+    "Alanı yıkmak",
+    "Tarihi verileri silmek",
+    "Araştırmayı yasaklamak",
+    "Varlığı başka ülkeye taşımak",
+    "Koruma kültürel değerin sürmesini amaçlar."
+  ],
+  [
+    "worldHeritage",
+    "Göbeklitepe ile Divriği Ulu Camii'nin bulunduğu iller sırasıyla hangileridir?",
+    "Şanlıurfa ve Sivas",
+    "Sivas ve Şanlıurfa",
+    "Konya ve Kayseri",
+    "Bursa ve İzmir",
+    "Ankara ve Van",
+    "Göbeklitepe Şanlıurfa, Divriği Sivas'tadır."
+  ],
+  [
+    "powerStats",
+    "9 MW sabit güçte çalışan tesis 5 saatte kaç MWh üretir?",
+    "45",
+    "14",
+    "4",
+    "9",
+    "1,8",
+    "Enerji güç×süre=45."
+  ],
+  [
+    "powerStats",
+    "32 MWh enerji 8 saatte üretilirse ortalama güç kaç MW olur?",
+    "4",
+    "8",
+    "24",
+    "256",
+    "0,25",
+    "32/8=4 MW."
+  ],
+  [
+    "powerStats",
+    "Eşit güçte iki tesis 3 ve 9 saat çalışıyor. İlk tesisin üretiminin ikinciye oranı nedir?",
+    "1:3",
+    "3:1",
+    "1:2",
+    "2:1",
+    "1:1",
+    "Eşit güçte enerji süreyle orantılıdır."
+  ]
+];
+// MODULE: exam048.js
+// V0.4.8 independent full mock exam (not official ÖSYM questions).
+const full048Rows=[...gy048,...gk048];
+const full048Questions=full048Rows.map((r,i)=>{const [topicId,prompt,correct,...rest]=r,solution=rest.pop(),t=educationContent.topics.find(t=>t.id===topicId);if(!t)throw Error(topicId);const answer=(i*3+Math.floor(i/5))%5,options=[...rest];options.splice(answer,0,correct);const calc=t.subject==='Matematik'||topicId==='powerStats',passage=['paragraph','paragraphStructure','sentenceMeaning','verbalLogic'].includes(topicId);return{id:'full048'+String(i+1).padStart(3,'0'),subject:t.subject,topic:t.title,topicId,prompt,options,answer,solution,sourceRefs:officialTopicSources[topicId].map(x=>x[0]),sourceStatus:calc?'calculation-reviewed':passage?'passage-evidence':'topic-reference'}});
+const full048Exam={...full043Exam,id:'full048',title:'KPSS GY–GK tam deneme 03',ids:full048Questions.map(q=>q.id)};examQuestions.push(...full048Questions);exams.push(full048Exam);
 // MODULE: exam.js
 // Deadline-based, locally persisted exam sessions. No server score or production entitlement.
 const examNow=()=>Date.now();

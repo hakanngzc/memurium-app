@@ -152,7 +152,7 @@ const gy048=[
   ],
   [
     "spelling",
-    "Soru eki hangi cümlede doğru yazılmıştır?",
+    "Soru ekinin ayrı yazıldığı doğru cümle hangisidir?",
     "Beni duydunuz mu?",
     "Beni duydunuzmu?",
     "Beni duydunuz'mu?",
@@ -292,7 +292,7 @@ const gy048=[
   ],
   [
     "verbalLogic",
-    "Aylin, Bora, Cenk farklı birer içecek seçiyor: çay, su, ayran. Bora ayran, Cenk çay seçmiyor; Aylin su seçtiyse Cenk ne seçmiştir?",
+    "Aylin, Bora, Cenk farklı birer içecek seçiyor: çay, su, ayran. Bora ayran seçmiyor, Cenk çay seçmiyor; Aylin su seçtiyse Cenk ne seçmiştir?",
     "Ayran",
     "Çay",
     "Su",
