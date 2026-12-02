@@ -1,4 +1,4 @@
-# Memurium V0.3.8
+# Memurium V0.5.1
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
 Eğitim içeriği: 53 konu, 159 mikro ders, 318 klasik + 12 interaktif + 83 ayrı deneme sorusu, 159 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
@@ -91,3 +91,16 @@ V0.3.8: Genel kültür çalışma kategorisi, KTB Dünya Miras Listesi kaynaklı
 - MEB kaynaklarının PDF sayfaları ve HTML ders materyalleri kullanıldı. Kaynak eşlemesi özgün soru cevabının uzman onayı değildir.
 - JS uyumluluk ortamında 667 benzersiz soru, 66 yeni kaynak kaydı, 68 konu kaydı, 204 kart, 16 deneme ve tam denemede 120 net doğrulandı. Gerçek tarayıcı, fiziksel Android ve APK testi yok.
 
+
+
+## V0.5.1
+
+- 1.200 soru (+165), 90 konu (+6), 270 kart (+18), 19 deneme (4 tam, 15 mini/branş), 11 mevcut laboratuvar, 2.497 atama kaydı.
+- 45 yeni klasik çalışma sorusu, 120 bağımsız deneme sorusu. Altı konu: sayma, permütasyon, kombinasyon, olasılık, ortalama/ortanca/açıklık, çokgenler. Konu kapsamı editoryal; tam KPSS müfredatı iddiası yok.
+- Dördüncü tam deneme 120 soru, 130 dk, 30 Türkçe/30 matematik/27 tarih/18 coğrafya/9 vatandaşlık/6 genel kültür. Özgün editoryal sınav; ÖSYM sınavı veya gerçek puanı değildir.
+- 12 soru yeniden düzenlendi; eski soru kimlikleri ve doğru seçenek konumları korunmuştur. Soru metinleri değiştiği için eski oturumlarda metin birebir aynı kalmaz; tarihsel soru arşivleme henüz yok.
+- 719.400 soru çifti: Türkçe normalizasyonu, pasaj+kök, Jaccard >=0.75, en az 5 benzersiz sözcük. Son taramada 0 uyarı, 0 birebir normalize tekrar. Anlamsal özgünlük, çeldirici kalitesi ve pedagojik geçerlik ölçülmedi.
+- 479 eksik zorluk etiketi geçici heuristikle dolduruldu; gerçek kullanıcı verisi/uzman kalibrasyonu yok. Son dağılım 653 kolay, 396 orta, 151 zor. Yeni konular ve deneme seviyeleri editoryal tahmindir. Denge ve ayrıntılı zorluk değerlendirmesi açık.
+- 27 maddeye yeni resmî dayanak; önceki 93 açık maddeden 14 kapandı, 79 kaldı. Yeni sorulardan 60 konu referansı düzeyinde; toplam 139 açık. 1061/1200 defterde madde düzeyinde işaretlenmiş, uzman onayı değil. Uygulama sourceStatus alanında 144 topic-reference kaydı; eski rapor ile çalışma zamanı etiketi arasında 5 fark açık. AYM ana sayfanın tam metni açılamadı; erişilebilen resmi indeks metinleri ve karar alıntıları kullanıldı.
+
+Derleme: `node build.cjs`; bağımlılıksız denetim: `node tools/offline-verify.cjs`. Ayrıntı TEST_REPORT_V0.5.1.md ve DNS_OFFLINE_POLICY.md.
