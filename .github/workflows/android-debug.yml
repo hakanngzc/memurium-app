@@ -1,0 +1,57 @@
+name: Android test APK
+on:
+  workflow_dispatch:
+  push:
+    branches: [development]
+    paths:
+      - 'src/**'
+      - 'index.html'
+      - 'build.cjs'
+      - 'tools/offline-verify.cjs'
+      - '.github/workflows/android-debug.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Verify offline application
+        run: node tools/offline-verify.cjs
+      - name: Package the verified web app with Capacitor
+        run: |
+          mkdir -p mobile/www
+          cp index.html mobile/www/index.html
+          cd mobile
+          npm init -y
+          npm install --save-exact --no-audit --no-fund @capacitor/core@7.4.3 @capacitor/android@7.4.3 @capacitor/cli@7.4.3
+          npx --no-install cap init Memurium com.gozcustudios.memurium.debug --web-dir www
+          npx --no-install cap add android
+          sed -i -E 's/minSdkVersion = [0-9]+/minSdkVersion = 31/' android/variables.gradle
+          grep -F 'minSdkVersion = 31' android/variables.gradle
+      - name: Assemble and verify APK
+        run: |
+          cd mobile/android
+          bash gradlew --no-daemon :app:assembleDebug
+          cd ../..
+          mkdir -p dist
+          cp mobile/android/app/build/outputs/apk/debug/app-debug.apk dist/Memurium-test.apk
+          unzip -p dist/Memurium-test.apk assets/public/index.html | cmp index.html -
+          sdk_tools="$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)"
+          "$sdk_tools/apksigner" verify --verbose dist/Memurium-test.apk
+          "$sdk_tools/aapt" dump badging dist/Memurium-test.apk | grep -Fx "sdkVersion:'31'"
+          cd dist
+          sha256sum Memurium-test.apk > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Memurium-Android-Test
+          path: dist/
+          if-no-files-found: error
