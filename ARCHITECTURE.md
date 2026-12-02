@@ -85,3 +85,5 @@ V0.3.4: source-policy.js konu kimliği bazlı resmî kaynak kayıtları ve doğr
 V0.3.5: scope035.js, resmi 2026 önlisans/lisans GY-GK kapsam tablosu ve yerel konu bağlantıları. 110 sıralı JS modülü. Madde bazlı denetim kaydı tools/question-audit-035.json.
 
 V0.3.6: extension036.js üç konu ve 18 soru, resmî kaynak kayıtları source-policy.js, scope035.js kapsam bağlantıları. Madde bazlı denetim araçları altında saklanır.
+
+V0.3.7: extension037.js, MEB/AYM/MFA kaynakları ve kapsam eşleştirmesi; kaynak politikası korunur.

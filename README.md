@@ -1,13 +1,13 @@
-# Memurium V0.3.6
+# Memurium V0.3.7
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Eğitim içeriği: 28 konu, 84 mikro ders, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu, 84 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
+Eğitim içeriği: 33 konu, 99 mikro ders, 198 klasik + 12 interaktif + 51 ayrı deneme sorusu, 99 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
 Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları ve nitelik kodları tam; otomatik uygunluk kararı veya güncel ilan yok.
 
 PDF aktarımını yeniden doğrulama: 10 orijinal PDF'yi ayrı bir klasöre koy. `python tools/extract_osym_2026.py PDF_KLASORU extracted.json` ardından `python tools/merge_osym.py extracted.json merged.json`. `tools/osym-2026-1-manifest.json` dosyasındaki SHA256, sayfa ve satır sayılarını karşılaştır. Kaynak modüllerini `node build.cjs` ile derle. Aktarım araçları JSON üretir, otomatik yayımlamaz. PDF tablolarındaki özel koşulların yönlendirdiği ek kılavuz metinleri bu pakette yok.
 
-Test: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; tarayıcı testleri Python Playwright/Chromium ile, PDF sentetik testleri `python tests/import_osym_test.py`. Ayrıntı TEST_REPORT_V0.3.2.md. Fiziksel Android ve gerçek origin depolama henüz doğrulanmadı.
+Test: `for f in tests/*.cjs; do node "$f" index.html || exit; done`; tarayıcı testleri Python Playwright/Chromium ile, PDF sentetik testleri `python tests/import_osym_test.py`. Ayrıntı TEST_REPORT_V0.3.7.md. Fiziksel Android ve gerçek origin depolama henüz doğrulanmadı.
 
 Tercih Stüdyosu: 2026/1 için öğrenim alan/dal kodu eşleşmesi, ayrı gerçek KPSS puanı ve geçmiş taban puan farkı, 30 sıralı tercih provası, üç kadro karşılaştırması, profil bazlı yerel kayıt. Ek koşulların tamamı denetlenmez; mezuniyet eşleşmesi iki dönemin ayrı sözlüğüyle hesaplanır; tercih listesi 2026/1 ile sınırlıdır. `node tests/studio.cjs index.html` ve `python tests/studio_browser.py index.html`.
 
@@ -37,3 +37,5 @@ V0.3.4: 28 konu resmî kaynak kaydı, 84 mikro ders metni gözden geçirme, 11 i
 
 
 V0.3.6: 31 konu, 93 mikro ders/kart, 186 klasik + 12 interaktif + 51 deneme = 249 soru. Nüfus/göç, ekonomik sektörler ve idarenin kuruluşu. Ayrıntılı soru denetimi `tools/question-audit-036.json`; 75 eski soru ayrıntılı kaynak denetimi bekliyor. `node tests/extension036.cjs index.html` ve `python tests/extension036_browser.py index.html`.
+
+V0.3.7: Hukuk başlangıcı ve savaş sonrası Türkiye (BM/NATO). 12 yeni özgün soru, 6 mikro ders/kart. 26 eski anayasa sorusunun cevap dayanağı AYM Temel Metinler 2025 metniyle karşılaştırıldı. 49 eski soru ayrıntılı teyit bekliyor. `tools/question-audit-037.json`; 593 Node VM + 269 Chromium + 4 sentetik PDF = 866 kontrol.

@@ -1,5 +1,16 @@
 # Memurium — güncel durum
 
+## V0.3.7 — 2026-12-02
+
+- 33 konu, 99 mikro ders/kart; 198 klasik + 12 interaktif + 51 deneme sorusu = 261. 7 deneme ve 7 laboratuvar, 2.497 gerçek kadro ve 781 onaylı karar korunur.
+- Hukuk başlangıcı ve çağdaş tarih alanlarına resmî MEB, AYM, Dışişleri kaynaklı içerik. 12/13 kapsam başlığında kısmi içerik. 49 soru ayrıntılı kaynak teyidi bekliyor; uzman onayı yok.
+- 593 Node VM + 269 Chromium + 4 sentetik PDF = 866 başarılı kontrol. Fiziksel Android ve gerçek origin depolama açık. Kaynakça ayrı ekranda. Yeni harici asset yok.
+- Sırada genel kültür ve kalan soru teyidi.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.3.6 — 2026-12-02
 
 - 31 konu, 93 mikro ders/kart; 186 klasik, 12 interaktif, 51 deneme sorusu = 249. Nüfus/göç, ekonomik sektörler ve idarenin kuruluşu eklendi; MEB ve Anayasa kaynakları.

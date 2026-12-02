@@ -5,11 +5,11 @@ const scope035=[
  ['Genel Kültür','Osmanlı öncesi Türk devletleri tarihi',5,['earlyTurks'],'Hunlar, Türk-İslam devletleri, kültür ve medeniyet'],
  ['Genel Kültür','Osmanlı tarihi',15,['ottomanOrhan'],'Kuruluşun devamı, yükselme, değişim, dağılma, kültür ve medeniyet'],
  ['Genel Kültür','Atatürk ilkeleri ve inkılap tarihi',20,['congresses','assembly1920','peace1923'],'Cepheler, inkılaplar, ilkeler, dış politika'],
- ['Genel Kültür','Çağdaş Türk ve dünya tarihi',5,[],'20. yüzyıl ve sonrası'],
+ ['Genel Kültür','Çağdaş Türk ve dünya tarihi',5,['postwarTurkey'],'Soğuk Savaş, diğer 20. yüzyıl gelişmeleri'],
  ['Genel Kültür','Türkiye’nin fiziki özellikleri',12,['climate','climateTurkey','riverBasins'],'Yer şekilleri, toprak, bitki örtüsü ve diğer fiziki özellikler'],
  ['Genel Kültür','Türkiye’nin beşerî özellikleri',5,['populationMigration'],'Yerleşme türleri, nüfusun yapısı ve daha ayrıntılı göç analizi'],
  ['Genel Kültür','Türkiye’nin ekonomik özellikleri',13,['economicSectors'],'Türkiye’de tarım, hayvancılık, enerji, sanayi, ulaşım ve ticaret ayrıntıları'],
- ['Genel Kültür','Hukuk başlangıcı',5,[],'Hukukun temel kavramları'],
+ ['Genel Kültür','Hukuk başlangıcı',5,['lawIntro'],'Hukukun dalları, kaynakları ve diğer temel kavramlar'],
  ['Genel Kültür','Anayasa ve insan hakları hukuku',5,['powers','basicRights'],'Anayasal ilkeler, devlet organları ve diğer haklar'],
  ['Genel Kültür','İdare',5,['administrationBasics'],'İdari işlemler, denetim ve kamu hizmetleri'],
  ['Genel Kültür','Genel, kültürel ve sosyoekonomik konular',10,[],'Tarihli ve resmî kaynaklı içerik gerekli']

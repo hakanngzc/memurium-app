@@ -87,3 +87,5 @@ V0.3.5: tests/audit035.cjs, tests/editorial035.cjs ve tests/scope035_browser.py;
 
 ## V0.3.6
 553/553 VM + 258/258 Chromium + 4/4 sentetik PDF; TEST_REPORT_V0.3.6.md. Üretim kabulü açık.
+
+V0.3.7: TEST_REPORT_V0.3.7.md; 866 başarılı kontrol, üretim kabul kapısı açık.
