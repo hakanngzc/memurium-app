@@ -1,3 +1,11 @@
+# Memurium V0.5.6 — 2026-12-02
+
+- Tam çevrimdışı uygulama. 90 konu, 284 mikro ders ve hazır kart, 1.200 soru, 19 deneme, 2.497 atama kaydı.
+- Sekiz matematik konusunda yeni çözümlü uygulama adımı. Genel aramadan ders, ünite ve adım başlığıyla konuya geçiş. Ders adımı cihazda profil ve konu bazında saklanır. Konu tamamlanınca işaret temizlenir.
+- V0.5.3 denetim defteri üzerine 22 yeni MEB madde dayanağı eklendi. Daha önce denetlenmiş beş kaydın uygulama etiketi düzeltildi. Kalan 99 kimlik birebir eşleşiyor. Ayrıntılı dayanak kaydı 1.101/1.200. Bu sürümün kayıtları src/update056.js içindedir.
+- İşlem ve model kurma gereksinimi tek tek incelenen 38 matematik sorusuna editoryal zorluk verildi. 441 geçici etiket kaldı. Gerçek aday verisiyle kalibrasyon açık.
+- Test: node build.cjs ve node tests/release056.cjs index.html. Veri bütünlüğü, deneme bağlantıları, kaynak defteri, arama, kartlar, kayıt yenileme ve profil ayrımı geçti. Fiziksel Android, APK ve tam tarayıcı etkileşimi doğrulanmadı.
+
 # Memurium V0.5.1 — 2026-12-02
 ## İçerik ve kalite
 - 1.200 soru (+165), 90 konu (+6), 270 kart (+18), 19 deneme (4 tam, 15 mini/branş), 11 mevcut laboratuvar, 2.497 atama kaydı.
