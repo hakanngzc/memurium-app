@@ -76,3 +76,6 @@ V0.3.1: extension031.js konu ve paragraf verisi, questionPassage ortak güvenli 
 
 ## V0.3.2
 extension032.js: konu verileri, özgün paragraf ve ders görselleri; exam032.js: iki bağımsız branş mini denemesi. Mevcut ortak 81 il geometrisi salt görsel ders amacıyla kullanılır. Sıralı modül birleştirme ve merkezi kaynakça korunur.
+
+## V0.3.3
+extension033.js gerçek arşivden grafik/tablo hesaplaması ve iki tarih konusu; exam033.js yeni bağımsız mini deneme. questionPassage ortak renderer grafik ile özgün alıştırma metnini ayrıştırır. Merkezi Kaynaklar ek referansları gösterir. 108 sıralı JS modülü; eski kadro veri modülleri değişmedi.

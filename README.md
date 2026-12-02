@@ -1,7 +1,7 @@
-# Memurium V0.3.2
+# Memurium V0.3.3
 Geliştirme prototipi; `index.html` çevrimdışı tek dosya. `node build.cjs` ile yeniden üretilir.
 
-Eğitim içeriği: 25 konu, 75 mikro ders, 150 klasik + 12 interaktif + 45 ayrı deneme sorusu, 75 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
+Eğitim içeriği: 28 konu, 84 mikro ders, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu, 84 bilgi kartı, 7 laboratuvar. Merkezi Kaynaklar ekranı korunur.
 
 Atanma: KPSS 2026/1 üç düzeyin tam 1.106 program kaydı, 2.083 kontenjan, 2.082 yerleşen; 2025/1 üç düzeyin 1.391 program kaydı, 2.673 kontenjan ve 2.655 yerleşen ile birlikte 2.497 kayıt. 2026/1 tüm nitelik kodları eşleştirildi. 1.187 ayrı açıklama; 207 kullanılan kod. 2025/1 sonuçları ve nitelik kodları tam; otomatik uygunluk kararı veya güncel ilan yok.
 
@@ -22,3 +22,6 @@ V0.2.8: Çember ve daire, hareket problemleri, büyük harflerin kullanımı. 18
 V0.3.1: Paragrafta anlam, Mudanya ve Lozan, iklim tipleri ve yağış rejimi. 18 normal + 10 ayrı deneme sorusu, iki yeni mini branş denemesi. Paragraf metni öğrenme, klasik, deneme ve yanlış tekrar ekranlarına bağlandı. 323 mantık, 211 Chromium ve 4 sentetik PDF kontrolü; 538 kontrol. Kaynaklar ayrı ekranda; yeni harici görsel asset yok. Fiziksel Android doğrulaması açık.
 
 V0.3.2: Paragrafın yapısı, akarsular ve havzalar, temel haklar. 18 klasik (6 yeni uzun paragraf), 20 deneme sorusu, iki 10 soruluk branş mini denemesi. Lisanslı 81 il geometrisi ders görselinde tekrar kullanıldı; yeni şemalar özgün. 365 VM, 222 Chromium, 4 sentetik PDF kontrolü; 591 kontrol. Android ve gerçek origin depolama açık.
+
+
+V0.3.3: 28 konu, 84 mikro ders/kart, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu (231), 7 mini deneme. Yeni tarih konuları ve gerçek 2025/1 ÖSYM arşivinden türetilen grafik/tablo soruları. 20/20 yüklenen PDF dosya özeti yeniden eşleşti. 394 VM + 234 Chromium + 4 sentetik PDF = 632/632. Kaynak denetimi ve sınırlar: TEST_REPORT_V0.3.3.md.

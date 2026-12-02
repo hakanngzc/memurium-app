@@ -1,5 +1,18 @@
 # Memurium — güncel durum
 
+## V0.3.3 — 2026-12-02
+
+- 28 konu, 84 mikro ders/örnek/kart, 168 klasik + 12 interaktif + 51 ayrı deneme sorusu = 231. Yeni 18 klasik ve 6 ayrı deneme sorusu; 7 mini deneme. Göktürkler/Uygurlar, Orhan Gazi ve gerçek ÖSYM verisiyle grafik/tablo okuma.
+- TDV İslâm Ansiklopedisi ile yeni tarih bilgileri, TDK ve Atatürk Ansiklopedisi ile seçili önceki bilgiler karşılaştırıldı. Eski içeriklerin tüm iddiaları ayrı kaynaklarla yeniden teyit edilmiş değildir. Özgün alıştırma metinleri gerçek olay veya resmî ÖSYM sorusu olarak sunulmaz. Kaynaklar ve lisanslar merkezi sayfada; yeni harici asset yok.
+- 2.497 gerçek kadro, 2025/1 ve 2026/1 arşivi ve nitelik sözlükleri aynen korundu. Yüklenen 20 PDF'nin SHA256 özeti eski manifestlerle yeniden karşılaştırıldı, 20/20 eşleşti. Yeni PDF ayrıştırması değil; veri modülleri değişmedi.
+- 394/394 Node VM, 234/234 Chromium DOM, 4/4 sentetik PDF, toplam 632/632. Yeni 29 mantık + 12 tarayıcı kontrolü. 231 benzersiz soru kimliği; klasik/deneme köklerinde normalize birebir tekrar yok. Bu, anlamsal benzerlik veya uzman onayı anlamına gelmez. Yeni grafik cevapları bağımsız hesaplandı. Ayrıntı TEST_REPORT_V0.3.3.md ve tools/source-audit-033.json.
+- Açık: tam müfredat, soru çeldiricilerinin ve tüm eski tarih/coğrafya/vatandaşlık iddialarının tek tek kaynak denetimi, zorluk kalibrasyonu, hazır görsel assetler, tam denemeler, gerçek Android ve origin depolama testleri, sunucu ve APK. 781 onaylı karar dosyası değişmedi. 8 dakikalık yeni mini deneme süresi geçici. HTML blob d3825d80972411c70813b2751884da1ff1262ddb.
+- Sonraki öncelik: sistematik madde bazlı kaynak denetimi, eğitim kapsamı ve kaliteli görsel materyaller, daha uzun denemeler.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.3.2 — 2026-12-02
 
 - 25 konu, 75 mikro ders/örnek/kart, 150 klasik + 12 interaktif + 45 ayrı deneme sorusu = 207. 18 yeni klasik soru (6 uzun özgün paragraf) ve 20 ayrı deneme sorusu; 6 mini deneme (genel + 5 branş).
