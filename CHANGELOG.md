@@ -1,3 +1,9 @@
+# Memurium V0.6.6 — 2026-12-02
+
+- Preserves concurrent V0.6.5 (12 practice questions, 6 cards, full exam trend, optical continuity). Sixth independent GY–GK full mock: 120 original questions, 130 min; Turkish 30, mathematics 30, history 27, geography 18, citizenship 9, general culture 6. All 30 math answers recomputed; GK answers linked to official MEB, AYM and KTB sources (AYM full page inaccessible; indexed provisions and official decisions used). 14 legacy factual items given explicit answer evidence, 111 → 97 pending; eight new worked micro-lessons/cards.
+- Search by title/type/subject with combined type/status filters, without replacing input; retained scroll/focus on choice actions; V0.6.5 trend and optical continuity preserved. Explicit exam deadline continues while away. Backup metadata updated; existing IDs and progress retained.
+- 1,736 questions (735 practice, 953 exam, 48 interactive), 103 topics, 393 cards, 25 exams (6 full), 14 labs, 2,497 appointment records. 6341 JavaScript V8 mock-DOM assertions, 1505980 lexical comparisons, no threshold warnings or exact duplicates. 424 provisional difficulty tags remain; lexical screen does not establish semantic uniqueness. Expert review, real browser/device testing, new CI/APK pending. Main unchanged.
+
 # Memurium V0.6.5 — 2026-12-02
 
 - Full exam trend: latest five 120-item attempts per profile; net change, GY/GK deltas, negative net bars, empty and single-result states. Branch and mini exams excluded. Reattempts included; difficulty not equated. Optical sheet stays open during navigation of the same exam. No persistence schema change.
