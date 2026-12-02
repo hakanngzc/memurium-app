@@ -338,7 +338,7 @@ const full043Questions=[
     "subject": "Türkçe",
     "topic": "Büyük harflerin kullanımı",
     "topicId": "capitals",
-    "prompt": "Hangi yazımda özel adın ilk harfi doğru kullanılmıştır?",
+    "prompt": "Aşağıdaki cümlelerden hangisinde şehir adının yazımı bütünüyle doğrudur?",
     "options": [
       "ankara'ya gitti.",
       "ANKara'ya gitti.",
@@ -347,7 +347,7 @@ const full043Questions=[
       "anKara'ya gitti."
     ],
     "answer": 3,
-    "solution": "Şehir adı büyük harfle başlar.",
+    "solution": "Şehir adı büyük harfle başlar; diğer harfler ve kesme işareti doğru kullanılmalıdır.",
     "sourceRefs": [
       "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
     ],

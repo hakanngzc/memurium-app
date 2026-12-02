@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.4.3</title>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.4.4</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#123f48;font:16px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de8c39;outline-offset:2px}#app{max-width:640px;min-height:100dvh;margin:auto;background:#fffcf5;padding:24px 22px 32px}h1{font-size:30px;letter-spacing:-1.1px;margin:12px 0}h2{font-size:20px;margin:12px 0}p{line-height:1.55;color:#567178}small{color:#567178}button,.choice{border:1px solid #dce8e4;border-radius:16px;background:white;color:#123f48;min-height:48px;padding:12px 16px;font-weight:650}button.primary{background:#087e79;color:white;border:0;box-shadow:0 4px 0 #075e5b}.wide{width:100%;margin:8px 0}.plain{background:transparent;border:0;box-shadow:none;color:#08716d}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:10px}.card{background:white;border:1px solid #e4e9e2;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #123f4809}.hero{background:#e1f3eb;border-radius:26px;text-align:center;padding:18px}.fox{width:126px;height:144px;display:inline-block;vertical-align:middle}.hero .fox{width:186px;height:202px;animation:bow .8s ease both}.tiny .fox{width:60px;height:70px}.bubble{background:white;border-radius:18px;padding:13px;margin:12px 0;text-align:left}.track{height:6px;background:#dfebe5;border-radius:9px;overflow:hidden}.track i{display:block;background:#159b8b;height:100%;transition:width .3s}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:block;text-align:left;width:100%}.choice[aria-pressed=true]{background:#d9f2e9;border:2px solid #09867c}label{display:block;margin:12px 0 5px;font-weight:600}input:not([type=checkbox]):not([type=range]),select{width:100%;padding:13px;border:1px solid #cbded8;border-radius:13px;background:#fff;color:#123f48}input[type=checkbox]{accent-color:#087e79;width:18px;height:18px}input[type=range]{width:100%;accent-color:#087e79}.muted{color:#567178;font-size:13px}.error{color:#a62b27;min-height:20px;font-size:14px}.nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#fffcf5;padding:10px 0 max(10px,env(safe-area-inset-bottom));border-top:1px solid #e3e9e2}.nav button{padding:5px 1px;border:0;background:none;font-size:11px}.nav b{display:block;font-size:20px}.nav [aria-current=page]{color:#087e79;background:#e0f1e9}.route{border-left:3px solid #abd9cc;padding-left:16px}.route p{margin:6px 0}.week{display:flex;justify-content:space-between;text-align:center}.week i{display:block;width:23px;height:23px;background:#e1ebe5;border-radius:7px;margin:5px auto}.splash{position:fixed;inset:0;background:radial-gradient(circle at 70% 25%,#269e99,transparent 45%),linear-gradient(145deg,#103e4c,#087d80);color:white;display:grid;place-content:center;text-align:center;overflow:hidden;z-index:5}.stage{position:relative;width:min(90vw,350px);height:218px;display:flex;align-items:center;justify-content:center}.stage .fox{position:absolute;left:0;top:0;animation:walk 3s ease both}.stage strong{position:absolute;top:145px;left:0;width:100%;font-size:37px;letter-spacing:-2px;animation:word 3s ease both}.splash p{color:#fff;animation:appear 3.4s both}.dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:white;margin:4px;animation:pulse .9s infinite alternate}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}.door:before,.door:after{content:'';position:absolute;top:0;bottom:0;width:50%;background:#104e57;animation:open .5s forwards}.door:before{left:0;transform-origin:left}.door:after{right:0;transform-origin:right}@keyframes open{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes walk{0%{transform:translateX(-180px) rotate(-7deg)}25%{transform:translateX(25px) rotate(7deg)}48%{transform:translateX(47px) rotate(15deg)}70%{transform:translateX(73px) scaleX(-1) rotate(-12deg)}100%{transform:translateX(108px) rotate(0)}}@keyframes word{0%{opacity:0;transform:translateX(75px)}25%{opacity:1;transform:translateX(75px)}100%{opacity:1;transform:translateX(0)}}@keyframes appear{0%,75%{opacity:0}100%{opacity:1}}@keyframes pulse{to{opacity:.25;transform:translateY(-5px)}}@keyframes bow{from{transform:rotate(8deg)}to{transform:rotate(0)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}@media(min-width:700px){#app{border-inline:1px solid #e2e8e0}} 
 
@@ -10666,7 +10666,7 @@ const full043Questions=[
     "subject": "Türkçe",
     "topic": "Büyük harflerin kullanımı",
     "topicId": "capitals",
-    "prompt": "Hangi yazımda özel adın ilk harfi doğru kullanılmıştır?",
+    "prompt": "Aşağıdaki cümlelerden hangisinde şehir adının yazımı bütünüyle doğrudur?",
     "options": [
       "ankara'ya gitti.",
       "ANKara'ya gitti.",
@@ -10675,7 +10675,7 @@ const full043Questions=[
       "anKara'ya gitti."
     ],
     "answer": 3,
-    "solution": "Şehir adı büyük harfle başlar.",
+    "solution": "Şehir adı büyük harfle başlar; diğer harfler ve kesme işareti doğru kullanılmalıdır.",
     "sourceRefs": [
       "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/"
     ],
@@ -13012,6 +13012,686 @@ const full043Exam={
   }
 };
 examQuestions.push(...full043Questions);exams.push(full043Exam);
+// MODULE: review044.js
+// V0.4.4 · Individual answer source checks. Does not imply expert approval.
+const reviewed044={
+  "ca4101": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Lastiğin patlaması gecikmeye sebep olmuştur."
+  },
+  "ca4102": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Fotoğraf çekmek ulaşılmak istenen hedeftir."
+  },
+  "ca4103": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Değerlendirme formu doldurmaya bağlıdır."
+  },
+  "ca4104": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Eşyaları korumak hedeflenen durumdur."
+  },
+  "ca4105": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Bozulma gerçekleşmiş bir sebeptir."
+  },
+  "ca4106": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Amaç belirtilir, gerçekleşmesi kesin değildir."
+  },
+  "ex04101": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Gürültü artışı kapatma sebebidir."
+  },
+  "ex04102": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Uçağı kaçırmamak hedeftir."
+  },
+  "ex04103": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Dosyanın açılması şifreye bağlıdır."
+  },
+  "ex04104": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Amaç belirtilir, gerçekleşme değil."
+  },
+  "ex04105": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Kesinti durmanın sebebidir."
+  },
+  "q042043": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Koşmak eylem adı olarak kullanılır."
+  },
+  "q042044": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Açılan, kapıyı niteler."
+  },
+  "q042045": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Gülümseyerek, girmenin biçimini belirtir."
+  },
+  "q042046": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Yaz-ma-yı eylem adının belirtme hâlidir."
+  },
+  "q042047": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Okuyup zarf-fiil, bitirdiği kitabı niteleyen sıfat-fiildir."
+  },
+  "q042048": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Gelecek, yüklem olarak gelecek zaman kipindedir."
+  },
+  "q042049": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-yor şimdiki zaman ekidir."
+  },
+  "q042050": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-iz birinci çoğul kişi bildirir."
+  },
+  "q042051": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-malı gereklilik kipidir."
+  },
+  "q042052": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-di görülen geçmiş zaman kipidir."
+  },
+  "q042053": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-sa şart, -m birinci tekil kişidir."
+  },
+  "q042054": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-miş öğrenilen geçmiş, -ler üçüncü çoğul."
+  },
+  "ex04229": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Sormadan eylemin biçimini belirtir."
+  },
+  "ex04230": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Bekleyen, yolcuları niteler."
+  },
+  "ex04231": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Yüzmek eylem adı olarak kullanılır."
+  },
+  "ex04232": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Dönünce haber verme eyleminin zamanını belirtir."
+  },
+  "ex04233": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-acak gelecek zaman ekidir."
+  },
+  "ex04234": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-e istek kipidir."
+  },
+  "ex04235": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-sunuz ikinci çoğul kişiyi gösterir."
+  },
+  "ex04236": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Kişi eki olmayan bu çekim üçüncü tekildir."
+  },
+  "q043025": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Yaprağı niteler."
+  },
+  "q043026": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Kişinin yerine geçen kişi zamiridir."
+  },
+  "q043027": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Güzel sıfatının derecesini belirtir."
+  },
+  "q043028": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Kitabı belirtir."
+  },
+  "q043029": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Bir ismin yerine geçer."
+  },
+  "q043030": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Konuşma eyleminin biçimini belirtir."
+  },
+  "q043031": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Uçma işini yapan kuşlardır."
+  },
+  "q043032": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Neyi açtı? Çantayı."
+  },
+  "q043033": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Ne zaman geldi? Dün."
+  },
+  "q043034": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Nereye çıktı? Bahçeye."
+  },
+  "q043035": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Temel yargı koştu sözcüğündedir."
+  },
+  "q043036": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Ela özne, akşam zaman, defteri nesne, topladı yüklem."
+  },
+  "ix04302": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Sözcüğün görevi bağlama göre değişebilir."
+  },
+  "ix04306": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Ada özne, dün zarf, kitabı nesne, okudu yüklemdir."
+  },
+  "full043001": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Güzergâh seçiminin hedefi belirtilmiştir."
+  },
+  "full043002": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Solmanın nedeni toprağın kurumasıdır."
+  },
+  "full043003": {
+    "topic": "sentenceMeaning",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "İkinci giriş biletin saklanmasına bağlıdır."
+  },
+  "full043004": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Öğrencilerin sayısını belirtir."
+  },
+  "full043005": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Nesnelerin adı yerine kullanılmıştır."
+  },
+  "full043006": {
+    "topic": "wordTypes",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Soğuk sıfatının derecesini belirtir."
+  },
+  "full043007": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Neyi sildi? Tahtayı."
+  },
+  "full043008": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Nereye uğradı? Kütüphaneye."
+  },
+  "full043009": {
+    "topic": "sentenceParts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Özne yolcular, yüklem bekledi."
+  },
+  "full043010": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Gülmek eylem adı olarak kullanılmıştır."
+  },
+  "full043011": {
+    "topic": "verbals",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Alıp, çıkma eylemine eşlik eden hareketi bildirir."
+  },
+  "full043012": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-ecek gelecek zaman, -sin ikinci tekil."
+  },
+  "full043013": {
+    "topic": "verbTense",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "-yiz birinci çoğul kişiyi bildirir."
+  },
+  "full043014": {
+    "topic": "spelling",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Bağlaç ayrı yazılır."
+  },
+  "full043015": {
+    "topic": "spelling",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Soru eki ayrı yazılır."
+  },
+  "full043016": {
+    "topic": "punctuation",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Açıklayıcı sıralama öncesinde iki nokta kullanılabilir."
+  },
+  "full043017": {
+    "topic": "capitals",
+    "sourceRefs": [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/",
+      "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+    ],
+    "review": "tdk_rule",
+    "evidence": "Şehir adı büyük harfle başlar."
+  },
+  "full043076": {
+    "topic": "fronts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx?Id=10799"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "Doğu Cephesi ve Gümrü ilişkisi."
+  },
+  "full043077": {
+    "topic": "fronts",
+    "sourceRefs": [
+      "https://ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx?Id=10799"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "20 Ekim 1921 Ankara Antlaşması."
+  },
+  "full043086": {
+    "topic": "postwarTurkey",
+    "sourceRefs": [
+      "https://www.mfa.gov.tr/turkiye-nato-60-yildir-birlikte.tr.mfa"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "1952 yılında üye olmuştur."
+  },
+  "full043087": {
+    "topic": "postwarTurkey",
+    "sourceRefs": [
+      "https://www.mfa.gov.tr/turkiye-nato-60-yildir-birlikte.tr.mfa"
+    ],
+    "review": "official_answer_reference",
+    "evidence": "1952, 1945 sonrasındadır."
+  }
+};
+const reviewRefs044={
+  "sentenceMeaning": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15",
+      "MEB · Cümlede anlam, PDF s. 15"
+    ]
+  ],
+  "verbals": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "MEB · Fiilimsiler, isim-fiil"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+      "MEB · Fiilimsi türleri ve zarf-fiil"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf",
+      "MEB · Çekimli fiiller"
+    ]
+  ],
+  "verbTense": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf",
+      "MEB · Fiil çekim ekleri ve kişi"
+    ]
+  ],
+  "wordTypes": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+      "MEB · Zarf ve bağlam"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+      "MEB · İşaret sıfatı ve zamir"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "MEB · Sözcük türü örnekleri"
+    ]
+  ],
+  "sentenceParts": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html",
+      "MEB · Temel ögeler"
+    ],
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html",
+      "MEB · Nesne, yer tamlayıcısı ve zarf tümleci"
+    ]
+  ],
+  "spelling": [
+    [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/",
+      "TDK · da/de bağlacı"
+    ],
+    [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/",
+      "TDK · Soru eki"
+    ]
+  ],
+  "punctuation": [
+    [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+      "TDK · İki nokta ve kesme"
+    ]
+  ],
+  "capitals": [
+    [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/",
+      "TDK · Büyük harfler"
+    ],
+    [
+      "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+      "TDK · Özel adlara gelen ekler"
+    ]
+  ],
+  "fronts": [
+    [
+      "https://ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx?Id=10799",
+      "MEB · Doğu Cephesi, Gümrü ve Ankara Antlaşması"
+    ]
+  ],
+  "postwarTurkey": [
+    [
+      "https://www.mfa.gov.tr/turkiye-nato-60-yildir-birlikte.tr.mfa",
+      "Dışişleri Bakanlığı · 1952 NATO üyeliği"
+    ]
+  ]
+};
+for(const q of [...questionBank,...examQuestions,...interactiveBank]){const a=reviewed044[q.id];if(!a)continue;q.sourceRefs=a.sourceRefs;q.sourceStatus=a.review==='tdk_rule'?'tdk-rule-reviewed':'official-answer-reference';}
+for(const [id,refs] of Object.entries(reviewRefs044)){const target=educationContent.topics.find(t=>t.id===id),old=officialTopicSources[id];if(!target||!old)throw Error('Missing source topic: '+id);for(const [url,label] of refs){if(!approvedEducationalSource(url))throw Error('Unapproved answer source');if(!old.some(([u])=>u===url)){old.push([url,label]);target.additionalSources.push([url,label])}}}
+validateOfficialTopicSources();
 // MODULE: exam.js
 // Deadline-based, locally persisted exam sessions. No server score or production entitlement.
 const examNow=()=>Date.now();
@@ -13313,7 +13993,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.`;
 const sourceLink=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
-function sourcesView(){leaveEducation();const lessons=subjects.map(subject=>{const rows=educationContent.topics.filter(t=>t.subject===subject);return '<section class="card sources-group"><h2>'+esc(subject)+'</h2>'+rows.map(t=>'<div class="source-entry"><strong>'+esc(t.title)+'</strong><p>'+sourceLink(t.source,t.sourceName)+(t.extraSource?' · '+sourceLink(t.extraSource,'Ek konu özeti'):'')+(t.additionalSources||[]).map(([u,l])=>' · '+sourceLink(u,l)).join('')+'</p></div>').join('')+'</section>'}).join('');set(eduBtn('‹ Profil','profileGo','','plain')+'<div class="edu-head"><h1>Kaynaklar</h1><p>Resmî ders kaynakları ve açık lisanslı materyaller. Konu kaynakları eşleştirildi; her sorunun ayrı kaynak incelemesi sürüyor. Sorular özgün alıştırmadır; gerçek ÖSYM sınav sorusu değildir. Okuma metinleri örnek senaryolardır. Tarihî ve sayısal bilgiler ilgili kaynaklara dayanır.</p><p>'+sourceLink(officialKpssScope.url,officialKpssScope.label)+' · '+sourceLink(scopeGuide035,'ÖSYM 2026 Ön Lisans · Tablo 1, s. 30')+' · '+sourceLink(scopeLisans035,'ÖSYM 2026 Lisans GY-GK · Tablo 1, s. 34')+'</p></div>'+lessons+'<section class="card sources-group"><h2>Atanma arşivi</h2>'+Object.values(careerSources).map(x=>'<div class="source-entry">'+sourceLink(x.url,'ÖSYM '+x.period+' · '+x.level)+'</div>').join('')+'<p>'+sourceLink(careerGuide,'2026/1 Tercih kılavuzu ve nitelik kodları')+'</p><p>2025/1: yüklenen ÖSYM TABLO-1/2/3, ortaöğretim, önlisans ve lisans nitelik listeleri ve özel koşullar kod listesi (Temmuz 2025).</p><p>2025/1 ve 2026/1 üç öğrenim düzeyinde tam sonuç arşivi. Her iki dönemin tercih tabloları ve nitelik kodu belgeleri işlendi.</p></section><section class="card sources-group"><h2>Laboratuvar</h2><div class="source-entry"><strong>Tarih</strong><p>'+sourceLink('https://www.ataturkansiklopedisi.gov.tr/detay/330/Mill%C3%AE-M%C3%BCcadele-D%C3%B6neminde-Kongreler','Atatürk Ansiklopedisi')+' · '+sourceLink('https://www.tbmm.gov.tr/Haber/Detay?Id=d2752d22-108e-4185-a79b-a0ce75c656e5','TBMM')+'</p></div><div class="source-entry"><strong>Vatandaşlık</strong><p>'+sourceLink('https://anayasa.gov.tr/tr/mevzuat/anayasa/','Anayasa m. 7–9')+'</p></div><div class="source-entry"><strong>Türkçe</strong><p>'+sourceLink('https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html','TDK Yazım Kuralları')+'</p></div></section><section class="card sources-group"><h2>Görseller ve lisanslar</h2><strong>Türkiye il haritası</strong><p>'+sourceLink('https://github.com/ali-han/Turkey-SVG-Map','Ali Han · Turkey-SVG-Map')+' · MIT</p><p>Orijinal SVG haritasından hafifletilmiş vektör şekilleri. Eğitim amaçlı, resmî sınır ölçümü değildir; deniz noktaları yaklaşık konumdadır.</p><details><summary>MIT lisans metni</summary><pre class="license-text">'+esc(mapLicense)+'</pre></details></section>'+nav())}
+function sourcesView(){leaveEducation();const lessons=subjects.map(subject=>{const rows=educationContent.topics.filter(t=>t.subject===subject);return '<section class="card sources-group"><h2>'+esc(subject)+'</h2>'+rows.map(t=>'<div class="source-entry"><strong>'+esc(t.title)+'</strong><p>'+sourceLink(t.source,t.sourceName)+(t.extraSource?' · '+sourceLink(t.extraSource,'Ek konu özeti'):'')+(t.additionalSources||[]).map(([u,l])=>' · '+sourceLink(u,l)).join('')+'</p></div>').join('')+'</section>'}).join('');set(eduBtn('‹ Profil','profileGo','','plain')+'<div class="edu-head"><h1>Kaynaklar</h1><p>Resmî ders kaynakları ve açık lisanslı materyaller. Konu kaynakları eşleştirildi; 42 soru henüz yalnız konu referansı düzeyindedir. Cevap dayanağı denetimi uzman onayı değildir. Sorular özgün alıştırmadır; gerçek ÖSYM sınav sorusu değildir. Okuma metinleri örnek senaryolardır. Tarihî ve sayısal bilgiler ilgili kaynaklara dayanır.</p><p>'+sourceLink(officialKpssScope.url,officialKpssScope.label)+' · '+sourceLink(scopeGuide035,'ÖSYM 2026 Ön Lisans · Tablo 1, s. 30')+' · '+sourceLink(scopeLisans035,'ÖSYM 2026 Lisans GY-GK · Tablo 1, s. 34')+'</p></div>'+lessons+'<section class="card sources-group"><h2>Atanma arşivi</h2>'+Object.values(careerSources).map(x=>'<div class="source-entry">'+sourceLink(x.url,'ÖSYM '+x.period+' · '+x.level)+'</div>').join('')+'<p>'+sourceLink(careerGuide,'2026/1 Tercih kılavuzu ve nitelik kodları')+'</p><p>2025/1: yüklenen ÖSYM TABLO-1/2/3, ortaöğretim, önlisans ve lisans nitelik listeleri ve özel koşullar kod listesi (Temmuz 2025).</p><p>2025/1 ve 2026/1 üç öğrenim düzeyinde tam sonuç arşivi. Her iki dönemin tercih tabloları ve nitelik kodu belgeleri işlendi.</p></section><section class="card sources-group"><h2>Laboratuvar</h2><div class="source-entry"><strong>Tarih</strong><p>'+sourceLink('https://www.ataturkansiklopedisi.gov.tr/detay/330/Mill%C3%AE-M%C3%BCcadele-D%C3%B6neminde-Kongreler','Atatürk Ansiklopedisi')+' · '+sourceLink('https://www.tbmm.gov.tr/Haber/Detay?Id=d2752d22-108e-4185-a79b-a0ce75c656e5','TBMM')+'</p></div><div class="source-entry"><strong>Vatandaşlık</strong><p>'+sourceLink('https://anayasa.gov.tr/tr/mevzuat/anayasa/','Anayasa m. 7–9')+'</p></div><div class="source-entry"><strong>Türkçe</strong><p>'+sourceLink('https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html','TDK Yazım Kuralları')+'</p></div></section><section class="card sources-group"><h2>Görseller ve lisanslar</h2><strong>Türkiye il haritası</strong><p>'+sourceLink('https://github.com/ali-han/Turkey-SVG-Map','Ali Han · Turkey-SVG-Map')+' · MIT</p><p>Orijinal SVG haritasından hafifletilmiş vektör şekilleri. Eğitim amaçlı, resmî sınır ölçümü değildir; deniz noktaları yaklaşık konumdadır.</p><details><summary>MIT lisans metni</summary><pre class="license-text">'+esc(mapLicense)+'</pre></details></section>'+nav())}
 // MODULE: lab-humanities.js
 const humanitiesTools=[{id:'map',title:'Türkiye harita atölyesi',desc:'Denizleri ve 81 ili keşfet',topic:'climate',symbol:'◈',subject:'Coğrafya'},{id:'timeline',title:'Tarih kronolojisi',desc:'Millî Mücadele olaylarını sırala',topic:'congresses',symbol:'↗',subject:'Tarih'},{id:'civics',title:'Devletin yetkileri',desc:'Görevleri doğru organla eşleştir',topic:'powers',symbol:'§',subject:'Vatandaşlık'},{id:'spellingLab',title:'Yazım atölyesi',desc:'Doğru-yanlış ve boşluk doldurma',topic:'spelling',symbol:'Aa',subject:'Türkçe'}];
 humanitiesTools.push({id:'workLab',title:'İş ve havuz atölyesi',desc:'Altı hız ve iş alıştırması',topic:'work',symbol:'1/t',subject:'Matematik'});
