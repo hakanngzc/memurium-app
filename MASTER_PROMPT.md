@@ -14,3 +14,5 @@ Bu yeni ve bağımsız KPSS Android projesidir. Eski Memurium kodu/kararları ot
 - Her yeni onaydan sonra GitHub karar arşivi güncellenir ve doğrulanır.
 
 - 2026-12-02 kullanıcı talimatı: DNS_OFFLINE_POLICY.md kalıcı geliştirme kuralıdır. Yerel DNS arızası varsa yetkili GitHub bağlantısı ve bağımlılıksız çevrimdışı derleme yolu kullanılır; erişim, aktarım veya sistem DNS onarımı doğrulanmadan tamamlandı denmez.
+
+- 2026-12-02 kullanıcı talimatı: Her teslimatta mevcut bütün modülleri ve verileri içeren tam, tek dosyalı çalıştırılabilir HTML uygulamasını ver. Özellik demosu veya azaltılmış soru havuzu tam sürümün yerine geçmez. Sohbet eki olarak aktarım mümkünse doğrulanmış tam HTML ekle; engel varsa aynı sürüme sabitlenmiş GitHub tam HTML indirmesini ver ve engeli açıkça raporla. Demo teslimatını tam uygulama sayma.
