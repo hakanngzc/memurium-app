@@ -350,3 +350,7 @@
 - 873 soru, 78 konu, 234 kart, 17 deneme, 9 laboratuvar, 2497 atama kaydı.
 - 42 yeni özgün soru (32 tarih, 10 matematik), 5 konu, 15 anlatım bölümü. MEB HTML kitapları ve AYM/MFA/KTB resmî kaynakları kullanıldı.
 - 15 eski deneme sorusu ayrıntılı cevap dayanağına bağlandı; 36 eski soru açık. Uzman incelemesi yapılmadı.
+
+# V0.4.8 — paket 1
+
+885 soru, 81 konu, 243 kart, 17 deneme, 10 laboratuvar, 2497 atama kaydı. 12 yeni soru, 3 konu, 6 laboratuvar alıştırması. 9 V8 mock DOM kontrolü başarılı. 36 önceki soru açık. Üçüncü deneme, gerçek tarayıcı, APK ve uzman incelemesi henüz yok.
