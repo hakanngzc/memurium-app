@@ -23,3 +23,6 @@ src/state.js (durum ve profil), components.js (Foksi/UI), onboarding.js, dashboa
 
 ## V0.1.3 eğitim katmanı
 content.js statik sürümlü içerik, education.js öğrenme ve soru akışları, state.js ile temizlenen profil bazlı activity olayları. Yerel kota, XP ve saat güvenilir sunucu doğrulaması değildir. Klasik birleştirme ile yedi modül.
+
+## V0.1.4
+expansion.js çok dersli içerik; classic.js filtreler ve klasik test oturum yönetimi; education.js öğrenme modu ve faaliyet kaydı. Klasik oturum bellekte, yerel istemci kota/XP sunucu yetkilendirmesi değildir.

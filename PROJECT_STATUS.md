@@ -1,5 +1,19 @@
 # Memurium — güncel durum
 
+## V0.1.4 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki kararsız alan korunur. Karar arşivi değiştirilmedi.
+- 9 JS kaynak modülü: expansion.js ve classic.js eklendi. 3 ders (Matematik, Türkçe, Tarih), 4 ünite, 6 konu, 18 mikro ders, 18 çözümlü örnek, 36 özgün beş seçenekli soru (12 kolay/12 orta/12 zor). Yeni konular birinci dereceden denklemler, bağlaç ve soru eki yazımı, Millî Mücadele genelge ve kongreleri.
+- Kaynaklar: OpenStax Prealgebra 2e bölüm 8, TDK Yazım Kılavuzu, Atatürk Ansiklopedisi. Öğretmen incelemesi ve gerçek ÖSYM zorluk kalibrasyonu yok.
+- Klasik test: ders/konu/zorluk/soru sayısı filtreleri, ileri/geri, numaralı kitapçık, cevap değiştirme ve boş bırakma; bitiriş onayı ve sonuçta doğru/yanlış/boş/net, yanlış ve boş açıklamaları. Öğrenme modu korunur. Cevaplar yalnız bitişte yazılır; boşlar kota/XP tüketmez ve tekrar çözülebilir. Yerel ortak 50 soru kotası korunur. Sıralama deterministik; klasik oturum geçici bellekte. Bunlar geçici prototip uygulama tercihleri, yeni anket onayı değil.
+- 69/69 Node VM ve 46/46 Chromium DOM/tıklama kontrolü; 115/115 toplam. Önceki testler genişleyen konu ve soru sayılarına göre güncellendi. 24 matematik cevabı bağımsız aritmetikle, 12 yeni Türkçe/tarih cevap anahtarı kaynak incelemesi ve beklenen cevap testiyle kontrol edildi. localStorage mock; gerçek origin, fiziksel Android, performans, yük, tam erişilebilirlik ve servis testleri yok.
+- Açık: Coğrafya/Vatandaşlık, tam müfredat ve soru bankası, interaktif türler, deneme motoru, gerçek hesap/ödeme/AI/atama, not ve kartlar, APK. Üretim yayını yok.
+- V0.1.5: Coğrafya ve Vatandaşlık başlangıcı, içerik genişletme, bilgi kartı/not temeli ve kalite kontrolleri.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.1.3 — 2026-12-01
 
 - 29 anket, 781 cevap, iki açık karar ve MASTER_PROMPT korunur. Karar arşivi değişmedi.

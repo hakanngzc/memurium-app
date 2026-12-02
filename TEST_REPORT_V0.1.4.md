@@ -1,0 +1,8 @@
+# V0.1.4 test raporu — 2026-12-02
+
+- Node VM: prototype 19/19; education 27/27 (büyüyen bankaya göre sayı beklentileri güncellendi); expansion 23/23. Toplam 69/69.
+- Chromium / Playwright: browser 12/12; profiles 10/10; education_browser 12/12 (4 matematik konusu ve yeni kart seçicisi); classic_browser 12/12. Toplam 46/46. Gerçek render ve tıklama, mock localStorage. Dört viewport: 320×568, 390×844, 844×390, 768×1024. Yatay taşma kontrolü.
+- Birikimli 115 kontrol; 18 eski ve 6 yeni matematik sorusunun bağımsız aritmetik kontrolü; 12 yeni Türkçe/tarih cevap anahtarı kaynak ve yazım kuralı incelemesi, testte beklenen cevapla eşleştirme. 36 farklı soru kimliği ve metni, 12 kolay/12 orta/12 zor, seçenek/geri bildirim şeması. Zorluk düzeyi kalibre edilmedi.
+- Klasik test: filtre kesişimi, cevap değişimi, boş bırakma, soru numarasına geçiş, sonuçtan önce cevap açıklamama, bitiriş onayı, 1 doğru 1 yanlış 3 boş → 0,75 net, boşların çözülmüş sayılmaması, kota ve tekrar kayıt koruması, terk etme, JS hatası olmaması.
+- Kaynaklar: OpenStax Prealgebra 2e, bölüm 8; TDK Yazım Kılavuzu, bazı kelime ve eklerin yazılışı; Atatürk Ansiklopedisi, Amasya Genelgesi, Erzurum ve Sivas kongreleri. Özgün anlatımlar, örnekler, sorular. Bağımsız öğretmen incelemesi yok.
+- Sınırlamalar: gerçek origin kalıcılığı, fiziksel Android, FPS/RAM, yük, tam erişilebilirlik ve servisler test edilmedi. Klasik test durumu geçici bellekte; yalnız bitirilen işaretli cevaplar yazılır. Boşlar kota/XP tüketmez. Bu üretim kotası veya deneme motoru değildir. Süre aktif dikkat ölçümü değildir. Seçim sırası deterministik, rastgele karıştırma yok. 
