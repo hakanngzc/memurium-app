@@ -1,3 +1,9 @@
+# Memurium V0.7.0 — 2026-12-02
+
+- Local daily study route integrated into coach and dashboard. Uses current profile, remaining daily study/question/topic targets, shared daily 50-new-question quota, first-attempt and exam records, due reviews, declared weak subjects, and partial lessons. Review-first, then unfinished lesson, then fresh quiz; estimated 1 min/review, 5–10 min/lesson, 2 min/question, caps five review and ten new questions per tour. No AI service or score prediction, no additional storage schema. Estimates are editorial; review time does not add to tracked study minutes. Existing timer, manual checklist, weekly report preserved.
+- 12 original Turkish practice questions and six worked micro-lessons/cards. Existing topic references retained; no fresh external fact audit. 1,788 questions (763 practice, 953 exam, 72 interactive), 103 topics, 419 cards, 25 exams (6 full), 21 labs, 2,497 appointment records. 97 legacy source checks and 424 provisional difficulty tags remain.
+- 7200 V8 mock-DOM assertions, 1597578 lexical comparisons, zero threshold flags and exact duplicates; legacy audit ledger checks passed. Actual mobile rendering, full Node filesystem build, CI and APK not verified. Main unchanged.
+
 # Memurium V0.6.9 — 2026-12-02
 
 - Four new humanities labs: sentence analysis, political reform chronology, climate factors and constitutional rights. Sixteen tasks; single/multiple/ordered card selection, explanatory feedback and direct official source links. Correct-only profile-isolated progress, failed-save rollback and duplicate prevention; existing 17 labs retained (21 total).
