@@ -43,3 +43,9 @@
   ]
 }
 ```
+
+## Ek regresyon ve editoryal kontrol
+
+- 10 seçilmiş JavaScript test dosyası, sahte DOM/depolama ve VM uyumluluk katmanında yürütüldü: 298 PASS.
+- Son metin düzeltmesinden sonra 8 ek hesap, içerik ve görsel üretimi kontrolü başarılı. sm4101 günleri açıkça belirtir. Venn görselinin erişilebilir açıklaması düzeltildi.
+- Eski sürüm denetim dosyaları korunur. Eski Chromium testlerindeki katalog sayıları güncellendi; gerçek tarayıcı çalıştırılmadı. Tam regresyon açık.

@@ -3792,7 +3792,7 @@ const topics041=[
         "title": "Tablo kurma",
         "text": "Bir yerleştirme sorusunda kişiler, günler veya görevler açıkça ayrılmalıdır. Her satırın olası seçenekleri yazılır; kesin bilgi ve yasaklar farklı işaretlenir.",
         "rule": "Kesin bilgi ✓; yasak ×",
-        "example": "Ece pazartesi, Bora salı çalışıyor. Çarşamba kalan Can’a mı aittir?",
+        "example": "Ece, Bora ve Can pazartesi, salı ve çarşamba günlerinde birer gün çalışıyor. Ece pazartesi, Bora salı ise Can hangi gün çalışır?",
         "steps": [
           "Üç kişi ve üç günü belirle.",
           "Ece ve Bora’yı yerleştir.",
@@ -4609,7 +4609,7 @@ const questions041=[
   {
     "id": "sm4101",
     "topic": "verbalLogic",
-    "prompt": "Üç kişi üç farklı gün çalışır. Ece pazartesi, Bora çarşamba ise Can hangi gündedir?",
+    "prompt": "Ece, Bora ve Can pazartesi, salı ve çarşamba günlerinde birer gün çalışır. Ece pazartesi, Bora çarşamba ise Can hangi gündedir?",
     "options": [
       "Pazartesi",
       "Çarşamba",
@@ -5113,7 +5113,7 @@ const questions041=[
 ];
 educationContent.topics.push(...topics041);questionBank.push(...questions041);
 const diagrams041={"yavuz":[["1514","Çaldıran"],["1516","Mercidabık"],["1517","Ridaniye"]],"kanuni":[["1521","Belgrad"],["1522","Rodos"],["1526","Mohaç"],["1529","I. Viyana"]],"landforms":[["Bafra","Kızılırmak"],["Çarşamba","Yeşilırmak"],["Çukurova","Seyhan + Ceyhan"]],"sentenceMeaning":[["Sebep","Olayı doğuran durum"],["Amaç","Hedeflenen durum"],["Koşul","Gerekli şart"]],"verbalLogic":[["✓","Kesin bilgi"],["×","Yasak"],["?","Olası bilgi"]],"sets":[["A ∩ B","Ortak elemanlar"],["A ∪ B","Tüm farklı elemanlar"],["A \\ B","Yalnız A’da olanlar"]],"radicals":[["√72","√(36 × 2)"],["√36","6"],["Sonuç","6√2"]]};
-function lessonVisual041(id,step){const t=topics041.find(x=>x.id===id);if(!t)return lessonVisual033(id,step);const m=t.sections[step];const d=diagrams041[id];const venn=id==='sets'?'<svg viewBox="0 0 300 140" role="img" aria-label="İki kümenin kesişimi: 3 ortak eleman örneği"><rect width="300" height="140" rx="12" fill="#eaf5f4"/><circle cx="111" cy="70" r="52" fill="#a1dcd4"/><circle cx="189" cy="70" r="52" fill="#b4c9ed" fill-opacity=".8"/><g fill="#15374c" font-size="17" text-anchor="middle"><text x="90" y="54">A</text><text x="210" y="54">B</text><text x="90" y="90">1, 2</text><text x="150" y="85">3</text><text x="210" y="90">4</text></g></svg>':'';return '<figure class="card lesson-visual study041"><figcaption>Görsel özet</figcaption>'+venn+'<div class="visual-flow">'+d.map(([k,v])=>'<b>'+esc(k)+'</b><span>'+esc(v)+'</span>').join('')+'</div><details class="recall041"><summary>Kendini dene: '+esc(m.example)+'</summary><ol>'+m.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol><p>'+esc(m.rule)+'</p></details></figure>'}
+function lessonVisual041(id,step){const t=topics041.find(x=>x.id===id);if(!t)return lessonVisual033(id,step);const m=t.sections[step];const d=diagrams041[id];const venn=id==='sets'?'<svg viewBox="0 0 300 140" role="img" aria-label="A ve B kümelerinin ortak elemanı 3"><rect width="300" height="140" rx="12" fill="#eaf5f4"/><circle cx="111" cy="70" r="52" fill="#a1dcd4"/><circle cx="189" cy="70" r="52" fill="#b4c9ed" fill-opacity=".8"/><g fill="#15374c" font-size="17" text-anchor="middle"><text x="90" y="54">A</text><text x="210" y="54">B</text><text x="90" y="90">1, 2</text><text x="150" y="85">3</text><text x="210" y="90">4</text></g></svg>':'';return '<figure class="card lesson-visual study041"><figcaption>Görsel özet</figcaption>'+venn+'<div class="visual-flow">'+d.map(([k,v])=>'<b>'+esc(k)+'</b><span>'+esc(v)+'</span>').join('')+'</div><details class="recall041"><summary>Kendini dene: '+esc(m.example)+'</summary><ol>'+m.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol><p>'+esc(m.rule)+'</p></details></figure>'}
 // MODULE: source-policy.js
 // V0.3.4 — official institutional references; full item-by-item verification remains open.
 const officialKpssScope={url:"https://www.osym.gov.tr/2026-kpss-ortaogretim-pazar-gunu-yapilacak",label:"ÖSYM · 2026 KPSS Ortaöğretim sınav kapsamı"};
