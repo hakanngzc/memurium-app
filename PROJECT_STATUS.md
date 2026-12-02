@@ -561,3 +561,5 @@ Kullanıcı 29. anket sonunda uzun anketlerden sıkıldığını ve artık soru 
 ## V0.4.5 — 2026-12-02
 
 681 soru, 70 konu, 210 kart, 16 deneme. Kalan 42 eski konu referansı cevap dayanağına dönüştürüldü. Sırada ikinci tam deneme, 800+ soru, laboratuvar ve gerçek cihaz testleri.
+
+V0.4.5 ikinci paket tamamlandı: 801 soru, 70 konu, 210 kart, 17 deneme (2 tam). Yeni denemede 69 ayrıntılı kaynak kontrolü bekliyor. İşlem önceliği 6 etkinlik. Gerçek tarayıcı/cihaz, APK ve uzman kontrolü açık.

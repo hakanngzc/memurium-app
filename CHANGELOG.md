@@ -336,3 +336,5 @@
 ## V0.4.5 — 2026-12-02
 
 42 cevap dayanağı, 14 yeni soru, eşitsizlikler ve tımar sistemi. 681 soru; gerçek tarayıcı/APK testi yapılmadı.
+
+- V0.4.5 ikinci paket: 120 yeni deneme sorusu, toplam 801; işlem önceliği 3→6 deney.

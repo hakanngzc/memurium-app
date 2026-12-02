@@ -20,10 +20,11 @@
     "https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html"
   ],
   "counts": {
-    "calculation": 203,
+    "calculation": 236,
     "tdk_rule": 26,
     "official_answer_reference": 424,
-    "passage_evidence": 28
+    "passage_evidence": 46,
+    "topic_reference_only": 69
   },
   "items": [
     {
@@ -8049,9 +8050,1630 @@
       "evidence": "Üretim, tımar gelirlerinin kaynağını oluşturur.",
       "edited": false,
       "expert_review": false
+    },
+    {
+      "id": "full045001",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Hataları incelemesi sonraki çalışmasını geliştirmeye yöneliktir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045002",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Farklı görüşlerin karşılaşması düşünsel etkileşimi gösterir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045003",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Hedef ve uygulama yolu farklıdır; yöntem esnek olabilir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045004",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Tohum örneği bilginin kullanılarak gelişebileceğini anlatır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045005",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Sonucu kişisel beklentilerine göre değiştirmemesi nesnelliktir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045006",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Metin düzenli kayıt tutmayı önerir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045007",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Farklı bitkilerin uyumu çeşitliliğin yararını gösterir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045008",
+      "bank": "exam",
+      "topic": "paragraph",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/turkdiliveedebiyati/files/basic-html/page827.html",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563"
+      ],
+      "evidence": "Dinleyicinin bilgi düzeyi dikkate alınmamıştır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045009",
+      "bank": "exam",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "source": "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-turkce-dersi/unite/74"
+      ],
+      "evidence": "Metindeki üç bölüm sorunu, çözümü ve değerlendirmeyi izler.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045010",
+      "bank": "exam",
+      "topic": "paragraphStructure",
+      "review": "passage_evidence",
+      "source": "https://tymm.meb.gov.tr/ortaokul-yazarlik-ve-yazma-becerileri-dersi/unite/1563",
+      "additional_sources": [
+        "https://tymm.meb.gov.tr/ortaokul-turkce-dersi/unite/74"
+      ],
+      "evidence": "Bu yüzden ifadesi önceki nedenle sonucu bağlar.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045011",
+      "bank": "exam",
+      "topic": "sentenceMeaning",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page24.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+      ],
+      "evidence": "Ama bağlacı karşıt iki durumu bağlar.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045012",
+      "bank": "exam",
+      "topic": "sentenceMeaning",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page24.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+      ],
+      "evidence": "Sapmamak haritayı kontrol etme koşuluna bağlanır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045013",
+      "bank": "exam",
+      "topic": "sentenceMeaning",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page24.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+      ],
+      "evidence": "Üzere ifadesi geçme eyleminin amacını belirtir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045014",
+      "bank": "exam",
+      "topic": "sentenceMeaning",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page24.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tde/files/basic-html/page28.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/buwsf2scxgg.pdf#page=15"
+      ],
+      "evidence": "İki farklı zamanın su tüketimi karşılaştırılır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045015",
+      "bank": "exam",
+      "topic": "spelling",
+      "review": "topic_reference_only",
+      "source": "https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html",
+      "additional_sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/",
+        "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+      ],
+      "evidence": "Bağlaç olan de ayrı yazılır ve kesme işareti almaz.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045016",
+      "bank": "exam",
+      "topic": "spelling",
+      "review": "topic_reference_only",
+      "source": "https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html",
+      "additional_sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/",
+        "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+      ],
+      "evidence": "Soru eki ayrı, ardından gelen kişi eki bitişik yazılır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045017",
+      "bank": "exam",
+      "topic": "spelling",
+      "review": "topic_reference_only",
+      "source": "https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html",
+      "additional_sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/baglac-olan-da-denin-yazilisi/",
+        "https://tdk.gov.tr/icerik/yazim-kurallari/soru-eki-mi-mi-mu-munun-yazilisi/"
+      ],
+      "evidence": "Bulunma eki sözcüğe bitişik yazılır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045018",
+      "bank": "exam",
+      "topic": "punctuation",
+      "review": "topic_reference_only",
+      "source": "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/",
+      "additional_sources": [],
+      "evidence": "İki nokta kendisinden sonra gelecek açıklamayı ve listeyi bildirir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045019",
+      "bank": "exam",
+      "topic": "capitals",
+      "review": "topic_reference_only",
+      "source": "https://tdk.gov.tr/icerik/yazim-kurallari/buyuk-harflerin-kullanildigi-yerler/",
+      "additional_sources": [
+        "https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/"
+      ],
+      "evidence": "Coğrafi özel adın iki sözcüğü de büyük harfle başlar; çekim eki ayrılır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045020",
+      "bank": "exam",
+      "topic": "verbals",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+      ],
+      "evidence": "Koşarak, zarf-fiil eki almıştır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045021",
+      "bank": "exam",
+      "topic": "verbals",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+      ],
+      "evidence": "Okunacak sözcüğü kitapları niteler.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045022",
+      "bank": "exam",
+      "topic": "verbals",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page56.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/edebiyat/tek/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tde/files/basic-html/page59.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+      ],
+      "evidence": "−mek ekiyle eylem adı oluşturulmuştur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045023",
+      "bank": "exam",
+      "topic": "verbTense",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+      ],
+      "evidence": "−ecek gelecek zaman ekidir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045024",
+      "bank": "exam",
+      "topic": "verbTense",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=101",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/wl1g5mqhiki.pdf"
+      ],
+      "evidence": "−ür geniş zaman, −üm birinci tekil kişi ekidir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045025",
+      "bank": "exam",
+      "topic": "wordTypes",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/dersler-cepte-fasikul?d=58&k=0&s=6&u=302",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f4/10/edebiyat/files/basic-html/page1.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+        "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+      ],
+      "evidence": "Ağır sözcüğü çantanın niteliğini bildirir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045026",
+      "bank": "exam",
+      "topic": "wordTypes",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/dersler-cepte-fasikul?d=58&k=0&s=6&u=302",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f4/10/edebiyat/files/basic-html/page1.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/fasikul/g3towrfsgrd.pdf",
+        "https://ogmmateryal.eba.gov.tr/kitap/mebi-konu-ozetleri/tyt-turkce/tyt-turkce.pdf#page=82",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f8/9/edebiyat/files/basic-html/page29.html"
+      ],
+      "evidence": "Fiilin nasıl gerçekleştiğini belirtir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045027",
+      "bank": "exam",
+      "topic": "sentenceParts",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page39.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html"
+      ],
+      "evidence": "Neyi yazdı sorusunun cevabı mektubu sözcüğüdür.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045028",
+      "bank": "exam",
+      "topic": "sentenceParts",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page39.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page64.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/11/edebiyat/files/basic-html/page35.html"
+      ],
+      "evidence": "Ötme eylemini yapan varlık bahçedeki kuşlardır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045029",
+      "bank": "exam",
+      "topic": "verbalLogic",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/panel/CozumluSoruOnizle.aspx?alistirmaId=8369",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page8.html"
+      ],
+      "evidence": "A önce, B ortada, C sonda olmak zorundadır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045030",
+      "bank": "exam",
+      "topic": "verbalLogic",
+      "review": "passage_evidence",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/panel/CozumluSoruOnizle.aspx?alistirmaId=8369",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page8.html"
+      ],
+      "evidence": "Kırmızı Ece'dedir, yeşil Can'da değildir; Can mavi alır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045031",
+      "bank": "exam",
+      "topic": "integers",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/hzr/unite1/files/basic-html/page25.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page3.html"
+      ],
+      "evidence": "Çarpma önce yapılır: −8−12=−20.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045032",
+      "bank": "exam",
+      "topic": "integers",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/hzr/unite1/files/basic-html/page25.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page3.html"
+      ],
+      "evidence": "−3+9−4=2.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045033",
+      "bank": "exam",
+      "topic": "fractions",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/9y/matematik/files/basic-html/page57.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/hzr/unite1/files/basic-html/page48.html"
+      ],
+      "evidence": "1/4=2/8; toplam 5/8.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045034",
+      "bank": "exam",
+      "topic": "fractions",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/9y/matematik/files/basic-html/page57.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/hzr/unite1/files/basic-html/page48.html"
+      ],
+      "evidence": "24/6=4.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045035",
+      "bank": "exam",
+      "topic": "ratio",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page77.html",
+      "additional_sources": [],
+      "evidence": "1 cm 3 km, 7 cm 21 km.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045036",
+      "bank": "exam",
+      "topic": "ratio",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page77.html",
+      "additional_sources": [],
+      "evidence": "7 birim 560 g, 2 birim 160 g.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045037",
+      "bank": "exam",
+      "topic": "percent",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page103.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page77.html"
+      ],
+      "evidence": "800×0,85=680.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045038",
+      "bank": "exam",
+      "topic": "percent",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page103.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page77.html"
+      ],
+      "evidence": "1,2x=96; x=80.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045039",
+      "bank": "exam",
+      "topic": "equations",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page34.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page7.html"
+      ],
+      "evidence": "5x−10=3x+8, 2x=18.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045040",
+      "bank": "exam",
+      "topic": "equations",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page34.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page7.html"
+      ],
+      "evidence": "3x−7=29; x=12.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045041",
+      "bank": "exam",
+      "topic": "inequalities",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematiktemelduzey/11/unite1/files/basic-html/page104.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/matematik/files/basic-html/page84.html"
+      ],
+      "evidence": "−4x≥12, x≤−3.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045042",
+      "bank": "exam",
+      "topic": "inequalities",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematiktemelduzey/11/unite1/files/basic-html/page104.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/matematik/files/basic-html/page84.html"
+      ],
+      "evidence": "2≤x<5; 2,3,4.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045043",
+      "bank": "exam",
+      "topic": "exponents",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page3.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/index.html"
+      ],
+      "evidence": "Üsler 2+3−4=1.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045044",
+      "bank": "exam",
+      "topic": "exponents",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page3.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/index.html"
+      ],
+      "evidence": "16−8=8.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045045",
+      "bank": "exam",
+      "topic": "divisibility",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematiktemelduzey/11/unite1/files/basic-html/page45.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page10.html"
+      ],
+      "evidence": "4+2+a=9 için a=3.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045046",
+      "bank": "exam",
+      "topic": "divisibility",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematiktemelduzey/11/unite1/files/basic-html/page45.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page10.html"
+      ],
+      "evidence": "47'nin 2,3,5'e bölümü tam değildir; karekökü 7'den küçüktür.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045047",
+      "bank": "exam",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page10.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/matematik/files/basic-html/page70.html"
+      ],
+      "evidence": "18=2×3², 24=2³×3; EKOK=72.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045048",
+      "bank": "exam",
+      "topic": "gcdlcm",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page10.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/matematik/files/basic-html/page70.html"
+      ],
+      "evidence": "EBOB(48,60)=12.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045049",
+      "bank": "exam",
+      "topic": "absolutevalue",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/9/matematik/files/basic-html/page3.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page60.html"
+      ],
+      "evidence": "x=7 veya −3; toplam 4.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045050",
+      "bank": "exam",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/9y/matematik/files/basic-html/page165.html",
+      "additional_sources": [],
+      "evidence": "2×(9+14)=46.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045051",
+      "bank": "exam",
+      "topic": "geometryarea",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/9y/matematik/files/basic-html/page165.html",
+      "additional_sources": [],
+      "evidence": "15×8/2=60.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045052",
+      "bank": "exam",
+      "topic": "circle",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/11/unite5/files/basic-html/page34.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/11/unite5/files/basic-html/page1.html"
+      ],
+      "evidence": "Çevre π×çap=44.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045053",
+      "bank": "exam",
+      "topic": "radicals",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page141.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page8.html"
+      ],
+      "evidence": "5√3−2√3=3√3.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045054",
+      "bank": "exam",
+      "topic": "motion",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page96.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page204.html"
+      ],
+      "evidence": "Süre=150/75=2.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045055",
+      "bank": "exam",
+      "topic": "motion",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page96.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page204.html"
+      ],
+      "evidence": "Yaklaşma hızı 90 km/sa; 180/90=2.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045056",
+      "bank": "exam",
+      "topic": "age",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page175.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page104.html"
+      ],
+      "evidence": "36+t=2(12+t), t=12.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045057",
+      "bank": "exam",
+      "topic": "work",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page180.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite3/files/basic-html/page123.html"
+      ],
+      "evidence": "Saatlik iş 1/6+1/3=1/2.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045058",
+      "bank": "exam",
+      "topic": "mixture",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/matematik/files/basic-html/page194.html",
+      "additional_sources": [],
+      "evidence": "20 g tuz /300 g çözelti ×100=6,67.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045059",
+      "bank": "exam",
+      "topic": "sets",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite2/files/basic-html/page12.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite2/files/basic-html/page15.html"
+      ],
+      "evidence": "14+11−5=20.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045060",
+      "bank": "exam",
+      "topic": "officialCharts",
+      "review": "calculation",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematiktemelduzey/12/unite1/files/basic-html/page84.html",
+      "additional_sources": [
+        "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH1/minmaxort23072025.pdf",
+        "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH1/minmaxonl23072025.pdf",
+        "https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/TERCIH1/minmaxlisans23072025.pdf"
+      ],
+      "evidence": "66/3=22.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045061",
+      "bank": "exam",
+      "topic": "earlyTurks",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite4/files/basic-html/page17.html"
+      ],
+      "evidence": "Yazıtlar döneme ait yazılı belgelerdir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045062",
+      "bank": "exam",
+      "topic": "earlyTurks",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page119.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite4/files/basic-html/page17.html"
+      ],
+      "evidence": "Orhun Yazıtları Eski Türkçe metinlerdir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045063",
+      "bank": "exam",
+      "topic": "karahan",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html"
+      ],
+      "evidence": "Kutadgu Bilig devlet yönetimi ve ideal insan üzerine öğütler içerir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045064",
+      "bank": "exam",
+      "topic": "gazne",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/tar/files/basic-html/page36.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page196.html"
+      ],
+      "evidence": "1040 Dandanakan Savaşı Selçuklular ile Gazneliler arasındadır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045065",
+      "bank": "exam",
+      "topic": "anatSeljuk",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page8.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page27.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page15.html"
+      ],
+      "evidence": "1243 Kösedağ Savaşı Moğollara karşıdır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045066",
+      "bank": "exam",
+      "topic": "ottomanOrhan",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/10/tarih/files/basic-html/page11.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite3/icerik/TAR10S79.2/index.html"
+      ],
+      "evidence": "Medrese bir eğitim kurumudur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045067",
+      "bank": "exam",
+      "topic": "ottomanOrhan",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/10/tarih/files/basic-html/page11.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite5/files/basic-html/page18.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite3/icerik/TAR10S79.2/index.html"
+      ],
+      "evidence": "Bursa kuruluş döneminde yönetim merkezi olmuştur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045068",
+      "bank": "exam",
+      "topic": "ottomanTimar",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page131.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/panel/CozumluSoruOnizle.aspx?alistirmaId=50346"
+      ],
+      "evidence": "Miri arazi mülkiyeti devlette kalır; hizmet karşılığı gelir tahsis edilir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045069",
+      "bank": "exam",
+      "topic": "ottomanTimar",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page131.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/panel/CozumluSoruOnizle.aspx?alistirmaId=50346"
+      ],
+      "evidence": "Tımarlı sipahiler eyalet süvari kuvvetlerindendir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045070",
+      "bank": "exam",
+      "topic": "conquest",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/tar/files/basic-html/page10.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page212.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/tar/files/basic-html/page11.html"
+      ],
+      "evidence": "1453'te Bizans'ın başkenti fethedildi.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045071",
+      "bank": "exam",
+      "topic": "conquest",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/tar/files/basic-html/page10.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page212.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/tar/files/basic-html/page11.html"
+      ],
+      "evidence": "İstanbul'un alınması iki yakadaki Osmanlı topraklarının bütünlüğünü güçlendirdi.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045072",
+      "bank": "exam",
+      "topic": "yavuz",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page227.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/11/unite1/files/basic-html/page9.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite5/files/basic-html/page20.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite5/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/ayt/tarih/files/basic-html/page131.html"
+      ],
+      "evidence": "Yavuz Sultan Selim Safevilerle Çaldıran'da savaştı.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045073",
+      "bank": "exam",
+      "topic": "yavuz",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page227.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/11/unite1/files/basic-html/page9.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite5/files/basic-html/page20.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite5/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/ayt/tarih/files/basic-html/page131.html"
+      ],
+      "evidence": "Memlük Devleti'nin yenilmesiyle Mısır Osmanlı yönetimine girdi.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045074",
+      "bank": "exam",
+      "topic": "kanuni",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite5/files/basic-html/page21.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page234.html"
+      ],
+      "evidence": "1521 Belgrad ve 1526 Mohaç Kanuni dönemindedir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045075",
+      "bank": "exam",
+      "topic": "kanuni",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite5/files/basic-html/page21.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page234.html"
+      ],
+      "evidence": "Rodos Doğu Akdeniz'de stratejik bir adadır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045076",
+      "bank": "exam",
+      "topic": "congresses",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tarih/files/basic-html/page223.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page12.html"
+      ],
+      "evidence": "Sivas'ta millî cemiyetler ortak yapı altında toplandı.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045077",
+      "bank": "exam",
+      "topic": "congresses",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page14.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/tyt/tarih/files/basic-html/page223.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page12.html"
+      ],
+      "evidence": "Çözümün milletin kararına bağlanması millî iradeyi vurgular.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045078",
+      "bank": "exam",
+      "topic": "assembly1920",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page48.html",
+      "additional_sources": [
+        "https://www.tbmm.gov.tr/anayasa/yirmi-bir-teskilati-esasiye-kanunu-metin-degisiklik",
+        "https://www.anayasa.gov.tr/tr/mevzuat/onceki-anayasalar/1921-anayasasi"
+      ],
+      "evidence": "Egemenliğin kaynağı millet olarak belirtilir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045079",
+      "bank": "exam",
+      "topic": "fronts",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page24.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx?Id=10799",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page37.html"
+      ],
+      "evidence": "Yunan kuvvetlerine karşı Batı Cephesi'nde savaşılmıştır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045080",
+      "bank": "exam",
+      "topic": "fronts",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page24.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page42.html",
+        "https://ogmmateryal.eba.gov.tr/panel/panel/EKitapUygulamaGoster.aspx?Id=10799",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page37.html"
+      ],
+      "evidence": "Sakarya 1921, Büyük Taarruz 1922'dir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045081",
+      "bank": "exam",
+      "topic": "peace1923",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page37.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page38.html"
+      ],
+      "evidence": "Ateşkesi Lozan barış görüşmeleri izlemiştir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045082",
+      "bank": "exam",
+      "topic": "peace1923",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page37.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f3/12/tarih/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page38.html"
+      ],
+      "evidence": "Lozan, Sevr'in yerine Türkiye'nin barış düzenini kurmuştur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045083",
+      "bank": "exam",
+      "topic": "reforms",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page10.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page11.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/ayt/tarih/files/basic-html/page245.html"
+      ],
+      "evidence": "1924 kanunu öğretim kurumlarını ortak düzen altında toplamayı amaçladı.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045084",
+      "bank": "exam",
+      "topic": "reforms",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page8.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page10.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page11.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/ayt/tarih/files/basic-html/page245.html"
+      ],
+      "evidence": "Hanedana dayalı siyasal yetki kaldırılmıştır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045085",
+      "bank": "exam",
+      "topic": "principles",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page7.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page6.html"
+      ],
+      "evidence": "Devletçilik ekonomik alanda devletin rolünü ifade eder.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045086",
+      "bank": "exam",
+      "topic": "principles",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page34.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/tarih/files/basic-html/page48.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page5.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page7.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page6.html"
+      ],
+      "evidence": "Halkçılık sınıf ve zümre ayrıcalığını reddeden eşitliği vurgular.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045087",
+      "bank": "exam",
+      "topic": "postwarTurkey",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite3/files/basic-html/page42.html",
+      "additional_sources": [
+        "https://www.mfa.gov.tr/nato.tr.mfa",
+        "https://www.mfa.gov.tr/birlesmis-milletler-teskilati-ve-turkiye.tr.mfa",
+        "https://www.mfa.gov.tr/turkiye-nato-60-yildir-birlikte.tr.mfa"
+      ],
+      "evidence": "Türkiye'nin NATO üyeliği 1952'dir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045088",
+      "bank": "exam",
+      "topic": "mountains",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page49.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/9y/cografya/files/basic-html/page126.html"
+      ],
+      "evidence": "Dağlar deniz etkisinin iç kesimlere ulaşmasını sınırlandırabilir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045089",
+      "bank": "exam",
+      "topic": "mountains",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page49.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/9y/cografya/files/basic-html/page126.html"
+      ],
+      "evidence": "Ege'de dağların kıyıya dik uzanması vadilerle iç kesimlere geçişi kolaylaştırır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045090",
+      "bank": "exam",
+      "topic": "soils",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/cog/files/basic-html/page4.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/bolum2/files/basic-html/page25.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/bolum2/files/basic-html/page10.html"
+      ],
+      "evidence": "Alüvyal toprak akarsu biriktirmesiyle oluşur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045091",
+      "bank": "exam",
+      "topic": "soils",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/cog/files/basic-html/page4.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/bolum2/files/basic-html/page25.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/bolum2/files/basic-html/page10.html"
+      ],
+      "evidence": "Terra rossa Akdeniz koşullarında gelişebilen kırmızı topraktır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045092",
+      "bank": "exam",
+      "topic": "vegetation",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/cografya/files/basic-html/page106.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/cografya/files/basic-html/page107.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/cografya/tek/files/basic-html/page123.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/cog/files/basic-html/page63.html"
+      ],
+      "evidence": "Akdeniz ikliminin yazları sıcak ve kuraktır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045093",
+      "bank": "exam",
+      "topic": "vegetation",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/cografya/files/basic-html/page106.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/cografya/files/basic-html/page107.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/cografya/tek/files/basic-html/page123.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/10/cog/files/basic-html/page63.html"
+      ],
+      "evidence": "Yarı kurak karasal şartlar bozkır oluşumunu destekler.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045094",
+      "bank": "exam",
+      "topic": "landforms",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page50.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page51.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f2/10/cografya/files/basic-html/page18.html"
+      ],
+      "evidence": "Çarşamba Ovası Yeşilırmak'ın biriktirmesiyle oluşur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045095",
+      "bank": "exam",
+      "topic": "riverBasins",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page81.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page71.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/cografya/files/basic-html/page36.html",
+        "https://www.dsi.gov.tr/Haber/Detay/16916",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/cografya/tek/files/basic-html/page121.html"
+      ],
+      "evidence": "Kapalı havzaların denize yüzey akışı yoktur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045096",
+      "bank": "exam",
+      "topic": "climateTurkey",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/cog/files/basic-html/page29.html",
+      "additional_sources": [
+        "https://www.mgm.gov.tr/iklim/iklim.aspx?key=C"
+      ],
+      "evidence": "Akdeniz ikliminde yaz kuraklığı belirgindir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045097",
+      "bank": "exam",
+      "topic": "populationMigration",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "evidence": "Ülke sınırları içinde yerleşim değişikliği iç göçtür.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045098",
+      "bank": "exam",
+      "topic": "populationMigration",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page28.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page37.html"
+      ],
+      "evidence": "İş olanakları yeni yerleşim yerine göçü teşvik edebilir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045099",
+      "bank": "exam",
+      "topic": "agri",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page34.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page41.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/11/cografya/files/basic-html/page67.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page31.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/11/cografya/files/basic-html/page139.html"
+      ],
+      "evidence": "Sulama yağış açığını karşılamak amacıyla yapılır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045100",
+      "bank": "exam",
+      "topic": "stock",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page49.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/elazig-telafi/cografya/files/basic-html/page47.html"
+      ],
+      "evidence": "Mera, otlayan hayvanlar için yem kaynağıdır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045101",
+      "bank": "exam",
+      "topic": "mining",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page62.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page75.html",
+        "https://etimaden.gov.tr/index.php/adresler",
+        "https://www.etimaden.gov.tr/yurt-ici-satis"
+      ],
+      "evidence": "Eti Maden'in Emet ve Kırka işletmeleri bor üretimiyle ilişkilidir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045102",
+      "bank": "exam",
+      "topic": "industry",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page8.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/cografya/files/basic-html/page135.html"
+      ],
+      "evidence": "İmalat ikincil ekonomik faaliyettir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045103",
+      "bank": "exam",
+      "topic": "economicSectors",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/liseye-hosgeldin/cografya/files/basic-html/page42.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/12/cografya/files/basic-html/page27.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/cografya/files/basic-html/page135.html"
+      ],
+      "evidence": "Taşımacılık bir hizmet faaliyetidir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045104",
+      "bank": "exam",
+      "topic": "energy",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite4/files/basic-html/page11.html",
+      "additional_sources": [
+        "https://www.enerji.gov.tr/bilgi-merkezi-enerji-ruzgar",
+        "https://enerji.gov.tr/bilgi-merkezi-enerji-jeotermal",
+        "https://www.enerji.gov.tr/eigm-yenilenebilir-enerji-kaynaklar-ruzgar"
+      ],
+      "evidence": "Rüzgârın kinetik enerjisi elektrik enerjisine dönüştürülür.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045105",
+      "bank": "exam",
+      "topic": "industry",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page71.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/cog/files/basic-html/page4.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page8.html",
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/cografya/files/basic-html/page135.html"
+      ],
+      "evidence": "Mesafe kısaldığında ürünlerin taşınma gideri azalabilir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045106",
+      "bank": "exam",
+      "topic": "powers",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "Anayasa m.7 yasama yetkisini TBMM'ye verir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045107",
+      "bank": "exam",
+      "topic": "powers",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "Yargı yetkisi bağımsız ve tarafsız mahkemelerce kullanılır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045108",
+      "bank": "exam",
+      "topic": "basicRights",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "20. madde özel hayatın gizliliğini düzenler.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045109",
+      "bank": "exam",
+      "topic": "basicRights",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "42. madde eğitim ve öğrenim hakkı ve ödevine ilişkindir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045110",
+      "bank": "exam",
+      "topic": "parliament",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "75. madde 600 milletvekili öngörür.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045111",
+      "bank": "exam",
+      "topic": "parliament",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "Anayasa m.77 beş yıllık seçim dönemini düzenler.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045112",
+      "bank": "exam",
+      "topic": "president",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "101. madde kırk yaşını doldurmuş olmayı şart koşar.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045113",
+      "bank": "exam",
+      "topic": "administrationBasics",
+      "review": "topic_reference_only",
+      "source": "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/",
+      "additional_sources": [],
+      "evidence": "123. madde idarenin bütünlüğünü düzenler.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045114",
+      "bank": "exam",
+      "topic": "lawIntro",
+      "review": "topic_reference_only",
+      "source": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/isletme/sec/unite1/files/basic-html/page53.html",
+      "additional_sources": [
+        "https://www.anayasa.gov.tr/media/ewjjqfrt/temel-metinler-892025.pdf"
+      ],
+      "evidence": "Anayasa üstün ve bağlayıcı temel normdur.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045115",
+      "bank": "exam",
+      "topic": "worldHeritage",
+      "review": "topic_reference_only",
+      "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
+      "additional_sources": [
+        "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
+        "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
+      ],
+      "evidence": "Miras yönetiminde korunma ve sürdürülebilirlik esastır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045116",
+      "bank": "exam",
+      "topic": "worldHeritage",
+      "review": "topic_reference_only",
+      "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
+      "additional_sources": [
+        "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
+        "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
+      ],
+      "evidence": "Geçici liste adaylık envanteridir; kesin kayıt ayrı süreçtir.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045117",
+      "bank": "exam",
+      "topic": "worldHeritage",
+      "review": "topic_reference_only",
+      "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
+      "additional_sources": [
+        "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
+        "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
+      ],
+      "evidence": "Göbeklitepe Şanlıurfa'da yer alır.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045118",
+      "bank": "exam",
+      "topic": "powerStats",
+      "review": "calculation",
+      "source": "https://www.enerji.gov.tr/bilgi-merkezi-enerji-elektrik?v=1.0.23",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/fizik/tek/files/basic-html/page37.html"
+      ],
+      "evidence": "Enerji=güç×zaman=15 MWh.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045119",
+      "bank": "exam",
+      "topic": "powerStats",
+      "review": "calculation",
+      "source": "https://www.enerji.gov.tr/bilgi-merkezi-enerji-elektrik?v=1.0.23",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/fizik/tek/files/basic-html/page37.html"
+      ],
+      "evidence": "Süre=24/6=4 saat.",
+      "edited": false,
+      "expert_review": false
+    },
+    {
+      "id": "full045120",
+      "bank": "exam",
+      "topic": "powerStats",
+      "review": "calculation",
+      "source": "https://www.enerji.gov.tr/bilgi-merkezi-enerji-elektrik?v=1.0.23",
+      "additional_sources": [
+        "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/fizik/tek/files/basic-html/page37.html"
+      ],
+      "evidence": "Eşit zamanda enerji güçle orantılıdır.",
+      "edited": false,
+      "expert_review": false
     }
   ],
-  "limitations": "Kaynak ve hesap dayanağı kontrolü uzman incelemesi değildir. Gerçek cihaz, tarayıcı ve mevzuat değişiklikleri ayrı doğrulama gerektirir.",
+  "limitations": "İlk 681 soru cevap dayanağı düzeyinde denetlendi. Yeni denemede konu referansı düzeyindeki 69 soru ayrıntılı resmî kaynak denetimi bekliyor. Hesap ve metin dayanağı uzman incelemesi değildir. Gerçek cihaz ve tarayıcı testi yapılmadı.",
   "prior_report": "tools/question-audit-044.json",
   "source_discrepancies": [
     {
