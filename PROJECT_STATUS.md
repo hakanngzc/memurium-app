@@ -1,5 +1,19 @@
 # Memurium — güncel durum
 
+## V0.1.9 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap ve iki açık karar korundu; karar dosyaları değiştirilmedi.
+- 19 JS modülü; 5 ders, 14 konu, 42 mikro ders ve örnek, 84 normal soru, 15 ayrı deneme sorusu, 42 hazır kart. EBOB/EKOK konusu ve 6 yeni özgün soru.
+- 7 laboratuvar: önceki üç matematik aracı ile dört yeni araç (Türkiye haritası/4 deniz, tarih/4 kronoloji olayı, vatandaşlık/3 organ görevi, Türkçe/4 yazım alıştırması). Doğru-yanlış, boşluk, eşleştirme ve sıralama laboratuvarda; ortak soru motoruna taşınmadı. 15 yeni alıştırma soru bankası sayısına dahil değil.
+- Natural Earth 1:110m kamu malı admin-0 genelleştirilmiş TUR geometrisi; il sınırları yok, deniz noktaları yaklaşık. Kaynaklar ve sınırlamalar TEST_REPORT_V0.1.9.md içinde.
+- 178/178 Node VM ve 114/114 Chromium DOM/tıklama, toplam 292/292. localStorage mock. Fiziksel Android, gerçek origin, performans, kapsamlı erişilebilirlik ve sunucu testleri yapılmadı.
+- Geçici kararlar: sabit alıştırma sırası, yaklaşık harita işaretleri, kongre başlangıç tarihleri, laboratuvar oturumu geçici bellekte; XP/kota etkisi yok. Tam müfredat, il/bölge haritası, ortak interaktif soru motoru, atama, gerçek üyelik/ödeme/AI ve APK açık. Üretim yayını yok.
+- V0.2.0 önerilen hedef: ortak interaktif soru motoru ve laboratuvar içeriklerinin genişletilmesi, kayıt/tekrar altyapısı.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.1.8 — 2026-12-02
 
 - 29 anket, 781 onaylı cevap ve iki kararsız alan korunur. Karar arşivi değişmedi.

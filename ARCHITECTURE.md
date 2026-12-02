@@ -38,3 +38,6 @@ extension017.js yeni eğitim içeriği, coach.js yerel süre ve standart görev/
 
 ## V0.1.8
 lab.js geçici etkileşim durumu ve saf hesap fonksiyonları, extension018.js eğitim veri modülü. Controller range input ve laboratuvar navigasyonu. Yerel deneyler kalıcı eğitim olayları oluşturmaz. 17 modül.
+
+## V0.1.9
+extension019.js eğitim verisi; lab-humanities.js çevrimdışı harita ve etkileşimli alıştırmalar; lab.js ortak yönlendirme. Oturum bellekte, ortak soru bankası ve XP/kota ayrı. 19 sıralı kaynak modülü.
