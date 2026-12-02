@@ -1,5 +1,17 @@
 # Memurium — güncel durum
 
+## V0.1.6 — 2026-12-02
+
+- 29 anket, 781 onaylı cevap, iki kararsız karar korunur. 13 JS modülü; 5 ders, 11 konu, 33 mikro ders, 66 normal soru ve 33 hazır kart korunur. Yeni 15 bağımsız deneme sorusu ile toplam 81 soru.
+- Genel mini deneme (10 soru, 12 dk, beş dersin her birinden iki soru) ve matematik branş denemesi (5 soru, 8 dk). Tam ÖSYM denemesi değildir. Süre cihaz saatine dayalı mutlak bitiş, duraklatma yok; çıkış/devam, optik, işaretleme, boş bırakma, bitiş onayı, zaman aşımı, ders analizi, yanlışların çözümü, net, geçmiş ve grafik. Profil başına son 20 sonuç; yeni profil oluşturma sırasında kayıtlar korunur.
+- Geçici uygulama kararları: kısa denemeler tüm misafir profillerinde erişilebilir, deneme tekrarları mümkün, deneme soruları normal bankadan ayrıdır ve geçici olarak normal kota/XP tüketmez. Üretim Premium/ücretsiz yetkilendirmesi, tam deneme ve gerçek sınav puanı yok. Saat manipülasyonu ve eşzamanlı cihaz güvenliği çözülmedi.
+- Önceki 165 ve yeni 39 kontrol: 131/131 Node VM ve 73/73 Chromium DOM/tıklama, toplam 204/204. Gerçek origin localStorage, fiziksel Android, performans, erişilebilirlik ve sunucu testleri açık. 15 yeni deneme sorusu cevap anahtarı kontrol edildi; öğretmen incelemesi ve zorluk kalibrasyonu yok. Ayrıntılar TEST_REPORT_V0.1.6.md.
+- Bu sürümde normal eğitim içerikleri artırılmadı, öncelik deneme motoru. V0.1.7: çalışma koçu ve Pomodoro temeli, gerçek yerel çalışma kayıtları, müfredat ve soru genişletme. Üretim yayını yok.
+
+---
+
+# Memurium — güncel durum
+
 ## V0.1.5 — 2026-12-02
 
 - 29 anket, 781 cevap ve iki kararsız alan korunur. Karar arşivi değişmedi.

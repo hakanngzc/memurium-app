@@ -29,3 +29,6 @@ expansion.js çok dersli içerik; classic.js filtreler ve klasik test oturum yö
 
 ## V0.1.5
 extension015.js yeni eğitim içeriği; library.js profil bazlı not ve kart yönetimi, state.js temizleme ve migrasyon. Yerel veri üretim DB/sunucu yetkilendirmesi değildir.
+
+## V0.1.6
+exam-content.js bağımsız sınav veri kümesi, exam.js mutlak zamanlı oturum ve analiz. examState yerel profil bazlı aktif oturum/geçmiş; normal soru bankası ve kota ayrıdır. Sunucu yetkisi veya güvenilir saat yok.
