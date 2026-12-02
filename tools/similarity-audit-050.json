@@ -1,0 +1,76 @@
+{
+  "version": "0.5.0",
+  "algorithm": "Türkçe küçük harf + noktalama normalizasyonu, benzersiz kelime kümeleri Jaccard ≥ 0.75, en az beş kelime; tüm çiftler kontrol edildi. Anlam veya pedagojik kalite ölçümü değildir.",
+  "total": 1035,
+  "textPrompts": 1035,
+  "pairs": 535095,
+  "exactNormalizedGroups": [
+    [
+      "pa06",
+      "full043025"
+    ],
+    [
+      "br02",
+      "full043111"
+    ]
+  ],
+  "flagCount": 10,
+  "flagged": [
+    {
+      "a": "pa06",
+      "b": "full043025",
+      "similarity": 1
+    },
+    {
+      "a": "br02",
+      "b": "full043111",
+      "similarity": 1
+    },
+    {
+      "a": "full043015",
+      "b": "full045016",
+      "similarity": 1
+    },
+    {
+      "a": "ex13",
+      "b": "full045031",
+      "similarity": 0.857
+    },
+    {
+      "a": "ci03",
+      "b": "full043049",
+      "similarity": 0.8
+    },
+    {
+      "a": "ex14",
+      "b": "full045038",
+      "similarity": 0.778
+    },
+    {
+      "a": "full043014",
+      "b": "full045015",
+      "similarity": 0.778
+    },
+    {
+      "a": "q042032",
+      "b": "q042033",
+      "similarity": 0.769
+    },
+    {
+      "a": "f03",
+      "b": "full043034",
+      "similarity": 0.75
+    },
+    {
+      "a": "ex04219",
+      "b": "full048047",
+      "similarity": 0.75
+    }
+  ],
+  "difficultyCounts": {
+    "Kolay": 168,
+    "Orta": 243,
+    "Zor": 145,
+    "not-labelled": 479
+  }
+}
