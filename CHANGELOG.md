@@ -164,3 +164,11 @@
 - 241/241 Node VM ve 163/163 Chromium DOM/tıklama kontrolü, toplam 404/404. 9 yeni mantık ve 12 yeni tarayıcı kontrolü; dört viewport, koyu tema, profil izolasyonu. Mock localStorage; gerçek origin ve Android, performans ve sunucu testleri açık.
 - Geçici kararlar: 12 kadro/sayfa, düşük puan varsayılan sıralaması, sınırlı tarihî arşiv. Yeni eğitim içeriği eklenmedi; gerçek üyelik ve ödeme, AI, bildirim, APK ve üretim kabul kapısı açık.
 - V0.2.4 hedefi: atama arşivini büyütme, dönem ve nitelik açıklamalarını genişletme, tercih karşılaştırması, eğitim içeriğini artırma.
+
+## V0.2.4 — 2026-12-02
+
+- 171 gerçek tarihî kadro: 55 ortaöğretim, 37 önlisans, 79 lisans (40 2025/1, 39 2026/1). 120 nitelik kodu eşleşmesi; 12 kısa kod açıklaması.
+- 39 yeni lisans satırı 2026/1 sonuç PDF s.1'den elle aktarıldı; 35 lisans, 30 mevcut önlisans satırı tercih tablolarının ilk sayfalarından tam program koduyla eşleştirildi. Tam dönem arşivi veya tüm satırların bağımsız denetimi değil.
+- Doğrudan HTTP ve dosya indirme yardımcısı başarısız; web görüntüleyicide resmî belgeler okunabilir. tools/import_osym.py yerel PDF tablo çıkarımı ve inceleme raporu üretir; otomatik yayınlamaz. Gerçek ÖSYM PDF ham dosyaları henüz alınmadı. Dört sentetik test geçti.
+- 242 Node VM, 163 Chromium (mock localStorage), 4 sentetik PDF kontrolü; toplam 409. Android, gerçek origin, kapsamlı erişilebilirlik ve gerçek PDF uyumu açık.
+- Tercih listesi, kadro karşılaştırma, tam kod rehberi ve yeni eğitim içeriği bu sürümde tamamlanmadı. 781 onaylı cevap korunur. Main değiştirilmez.

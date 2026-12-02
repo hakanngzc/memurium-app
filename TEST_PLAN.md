@@ -54,3 +54,6 @@ Durum: henüz uygulama veya test çalıştırılmadı. Bu belge test planıdır,
 
 ## V0.2.3
 241/241 Node VM, 163/163 Chromium DOM. Atanma verisi kısmi; tüm satırların bağımsız denetimi ve cihaz testleri açık. TEST_REPORT_V0.2.3.md.
+
+## V0.2.4
+242 Node VM, 163 Chromium, 4 sentetik PDF. Gerçek PDF ve Android kabul kapıları açık.

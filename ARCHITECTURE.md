@@ -53,3 +53,6 @@ extension022.js alan/çevre; interactive.js dört ortak soru türü ve profil ba
 
 ## V0.2.3
 career-data.js kaynaklı tarihî arşiv, career.js filtreler ve profil bazlı yerel favoriler; state.js normalizasyonu; merkezi kaynakça. Otomatik PDF aktarımı ve canlı sunucu yok.
+
+## V0.2.4
+Yerel Python/pdfplumber PDF grid okuyucusu ayrı geliştirici aracı; doğrulama ve inceleme JSON'u. Otomatik yayın yok; ham PDF ile doğrulama zorunlu.
