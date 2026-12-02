@@ -22,9 +22,9 @@
   "counts": {
     "calculation": 196,
     "tdk_rule": 22,
-    "official_answer_reference": 308,
+    "official_answer_reference": 313,
     "passage_evidence": 28,
-    "topic_reference_only": 113
+    "topic_reference_only": 108
   },
   "items": [
     {
@@ -6823,7 +6823,7 @@
         "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/matematik/09/unite3/files/basic-html/page10.html"
       ],
       "evidence": "4+7+a=18, a=7.",
-      "edited": false,
+      "edited": true,
       "expert_review": false
     },
     {
@@ -7762,7 +7762,7 @@
       "id": "full043115",
       "bank": "exam",
       "topic": "worldHeritage",
-      "review": "topic_reference_only",
+      "review": "official_answer_reference",
       "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
       "additional_sources": [
         "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
@@ -7771,13 +7771,14 @@
       ],
       "evidence": "Kültür ve Turizm Bakanlığı listeyi ortak mirasın korunmasıyla ilişkilendirir.",
       "edited": false,
-      "expert_review": false
+      "expert_review": false,
+      "review_date": "2026-12-02"
     },
     {
       "id": "full043116",
       "bank": "exam",
       "topic": "worldHeritage",
-      "review": "topic_reference_only",
+      "review": "official_answer_reference",
       "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
       "additional_sources": [
         "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
@@ -7786,28 +7787,30 @@
       ],
       "evidence": "Liste ortak mirasın korunmasına katkı amaçlar.",
       "edited": false,
-      "expert_review": false
+      "expert_review": false,
+      "review_date": "2026-12-02"
     },
     {
       "id": "full043117",
       "bank": "exam",
       "topic": "worldHeritage",
-      "review": "topic_reference_only",
-      "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
+      "review": "official_answer_reference",
+      "source": "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html",
       "additional_sources": [
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
         "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
-        "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
-        "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
+        "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html"
       ],
       "evidence": "Göbeklitepe Şanlıurfa'dadır.",
       "edited": false,
-      "expert_review": false
+      "expert_review": false,
+      "review_date": "2026-12-02"
     },
     {
       "id": "full043118",
       "bank": "exam",
       "topic": "worldHeritage",
-      "review": "topic_reference_only",
+      "review": "official_answer_reference",
       "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
       "additional_sources": [
         "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
@@ -7816,22 +7819,24 @@
       ],
       "evidence": "Divriği Sivas'a bağlıdır.",
       "edited": false,
-      "expert_review": false
+      "expert_review": false,
+      "review_date": "2026-12-02"
     },
     {
       "id": "full043119",
       "bank": "exam",
       "topic": "worldHeritage",
-      "review": "topic_reference_only",
-      "source": "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
+      "review": "official_answer_reference",
+      "source": "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
       "additional_sources": [
-        "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
+        "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
         "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
         "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
       ],
       "evidence": "Geçici liste adaylık envanteridir; kesin kayıt değildir.",
       "edited": false,
-      "expert_review": false
+      "expert_review": false,
+      "review_date": "2026-12-02"
     },
     {
       "id": "full043120",

@@ -56,3 +56,10 @@
 
 - Seçilmiş 11 JavaScript test dosyası uyumluluk katmanında başarıyla yürütüldü: 313 PASS satırı. Okuma soruları benzersizliği metin + soru kökü üzerinden kontrol edilir. Eski 5 metinlik deneme testi 16 yeni toplam metne uyarlandı.
 - Hız birimi km/sa olarak açıklaştırıldı. Önceki sürümlerin denetim filtreleri güncellendi, bu adımda yürütülmedi. 113 soru konu referansı seviyesindedir; ayrıntılı cevap kaynak denetimi açık.
+
+## Tam deneme kullanılabilirlik ve kalite düzeltmesi
+
+- GY/GK optik bölümleri, bölüm başı cevap sayacı, sonraki boş/işaretli soruya atlama, seçili soruda aria-current; tam deneme katalogda ilk sırada. GY ve GK netleri ayrı gösterilir. Kayıt şeması değiştirilmedi.
+- 30 matematik anahtarı bağımsız hesaplarla karşılaştırıldı; 47a sorusunda rakam ve üç basamak koşulu açıklandı.
+- Kültür ve Turizm Bakanlığı'nın Dünya Miras Listesi, Göbeklitepe ve geçici liste sayfalarından 5 genel kültür sorusuna doğrudan kaynak dayanağı işlendi. 108 soru yalnız konu referansı düzeyinde. Uzman incelemesi ve gerçek cihaz testi hâlâ açık.
+- JavaScript uyumluluk kontrolü: 120 optik düğmesi, boş/işaretli kısayollar, 53,75 GY + 43,25 GK = 97 net, süre bitimi, mini deneme uyumluluğu; 30 matematik anahtarı doğrulandı.

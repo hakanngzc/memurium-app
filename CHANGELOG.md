@@ -1,3 +1,11 @@
+
+## Tam deneme kullanılabilirlik ve kalite düzeltmesi
+
+- GY/GK optik bölümleri, bölüm başı cevap sayacı, sonraki boş/işaretli soruya atlama, seçili soruda aria-current; tam deneme katalogda ilk sırada. GY ve GK netleri ayrı gösterilir. Kayıt şeması değiştirilmedi.
+- 30 matematik anahtarı bağımsız hesaplarla karşılaştırıldı; 47a sorusunda rakam ve üç basamak koşulu açıklandı.
+- Kültür ve Turizm Bakanlığı'nın Dünya Miras Listesi, Göbeklitepe ve geçici liste sayfalarından 5 genel kültür sorusuna doğrudan kaynak dayanağı işlendi. 108 soru yalnız konu referansı düzeyinde. Uzman incelemesi ve gerçek cihaz testi hâlâ açık.
+- JavaScript uyumluluk kontrolü: 120 optik düğmesi, boş/işaretli kısayollar, 53,75 GY + 43,25 GK = 97 net, süre bitimi, mini deneme uyumluluğu; 30 matematik anahtarı doğrulandı.
+
 ## V0.4.3 — 2026-12-02
 
 - 68 konu, 204 kart, 408 klasik + 20 interaktif + 239 deneme = 667 soru. 36 klasik, 8 interaktif ve 120 bağımsız tam deneme sorusu eklendi. 16 deneme, 8 laboratuvar. 2.497 gerçek atama kaydı korundu.

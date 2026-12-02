@@ -872,7 +872,7 @@ const full043Questions=[
     "subject": "Matematik",
     "topic": "Bölünebilme ve asal sayılar",
     "topicId": "divisibility",
-    "prompt": "47a sayısı 9'a tam bölünebiliyorsa a kaçtır?",
+    "prompt": "Üç basamaklı 47a doğal sayısı 9'a tam bölünebiliyorsa a rakamı kaçtır?",
     "options": [
       "1",
       "2",
@@ -2431,7 +2431,7 @@ const full043Questions=[
       "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
       "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
     ],
-    "sourceStatus": "topic-reference"
+    "sourceStatus": "official-answer-reference"
   },
   {
     "id": "full043116",
@@ -2454,7 +2454,7 @@ const full043Questions=[
       "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
       "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
     ],
-    "sourceStatus": "topic-reference"
+    "sourceStatus": "official-answer-reference"
   },
   {
     "id": "full043117",
@@ -2472,12 +2472,12 @@ const full043Questions=[
     "answer": 2,
     "solution": "Göbeklitepe Şanlıurfa'dadır.",
     "sourceRefs": [
+      "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html",
       "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
       "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
-      "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
-      "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
+      "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html"
     ],
-    "sourceStatus": "topic-reference"
+    "sourceStatus": "official-answer-reference"
   },
   {
     "id": "full043118",
@@ -2500,7 +2500,7 @@ const full043Questions=[
       "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
       "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
     ],
-    "sourceStatus": "topic-reference"
+    "sourceStatus": "official-answer-reference"
   },
   {
     "id": "full043119",
@@ -2518,12 +2518,12 @@ const full043Questions=[
     "answer": 4,
     "solution": "Geçici liste adaylık envanteridir; kesin kayıt değildir.",
     "sourceRefs": [
-      "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
       "https://kvmgm.ktb.gov.tr/tr-44395/dunya-miras-gecici-listesi.html",
+      "https://kvmgm.ktb.gov.tr/tr-44423/dunya-miras-listesi.html",
       "https://kvmgm.ktb.gov.tr/TR-44430/divrigi-ulu-camii-ve-darussifasi-sivas.html",
       "https://kvmgm.ktb.gov.tr/TR-44420/gobeklitepe-sanliurfa.html"
     ],
-    "sourceStatus": "topic-reference"
+    "sourceStatus": "official-answer-reference"
   },
   {
     "id": "full043120",
