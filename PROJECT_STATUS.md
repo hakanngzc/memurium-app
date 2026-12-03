@@ -1,3 +1,8 @@
+# Memurium V0.7.26 — 2026-12-03
+
+- Added two independent 30-question mathematics and Turkish branch exams, 60 original five-option questions, 12 worked lessons/cards. 9 existing official MEB item-level evidence reviews and 4 calculation reviews; 134 → 121 pending. 35 individual editorial difficulty reviews; 129 → 94 provisional. No teacher or empirical validation.
+- 2902 questions, 541 cards, 41 exams (12 full), 21 labs. V8 mock-DOM regression and legacy evidence ledger passed. New filesystem CI and physical Android not yet verified. V0.7.25 offline HTML and APK workflows passed. Main unchanged.
+
 
 - Follow-up: 40 existing difficulty estimates reviewed with individual reasoning; provisional labels 169 → 129. No empirical learner calibration claimed. Offline shell and generated HTML title updated to V0.7.25. New targeted difficulty checks: 41; full JS regression and evidence ledger passed.
 # Memurium V0.7.25 — 2026-12-03
