@@ -1,3 +1,8 @@
+# Memurium V0.7.27 — 2026-12-03
+
+- Added one independent full KPSS GY–GK exam (120 new original items, 130 minutes, 30/30/27/18/9/6). New factual items with unresolved direct official evidence remain explicitly marked: 38. 8 existing item-level audits, 35 individual editorial difficulty reviews, 12 worked lesson cards, 6 new lab missions. Corrected V0.7.26 congress reference to actual MEB textbook page. No teacher or empirical validation.
+- Foksi uses the latest retained attempt of up to three different exams in active profile, excludes other profiles and completed exams, and ranks remaining exams by matched weakness topics. No persistence migration. 3022 questions, 553 cards, 42 exams (13 full), 21 labs, 151 pending evidence, 59 provisional difficulty. Mock-DOM V8 regression and evidence ledger passed. New filesystem CI/APK and physical Android not yet verified. Main unchanged.
+
 # Memurium V0.7.26 — 2026-12-03
 
 - Added two independent 30-question mathematics and Turkish branch exams, 60 original five-option questions, 12 worked lessons/cards. 9 existing official MEB item-level evidence reviews and 4 calculation reviews; 134 → 121 pending. 35 individual editorial difficulty reviews; 129 → 94 provisional. No teacher or empirical validation.
