@@ -107,3 +107,11 @@
 
 /* V0.7.16: accessible compact exam actions. */
 .exam-save-error0716{border:1px solid currentColor;overflow-wrap:anywhere}.exam-save-error0716 button,.exam-optical .answer-grid button,.exam-types064 button,.exam-card064 button,.classic-nav button{min-height:44px}.exam-card064 button{flex-shrink:0}@media(max-width:380px){.exam-optical .answer-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.exam-card064{flex-wrap:wrap}.exam-card064 button{width:100%}}
+
+/* V0.7.18: neutral completion summary, no answer correctness disclosure */
+.exam-confirm0718 .exam-summary0718{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.exam-summary0718>div{border:1px solid currentColor;border-radius:12px;padding:10px 4px;text-align:center;min-width:0}
+.exam-summary0718 b,.exam-summary0718 span{display:block}.exam-summary0718 b{font-size:1.45rem}.exam-summary0718 span{font-size:.72rem;overflow-wrap:anywhere}
+.exam-section-summary0718{display:grid;gap:10px;margin:16px 0}.exam-section-summary0718>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 8px}.exam-section-summary0718 span{font-size:.75rem;text-align:right}.exam-section-summary0718 progress{grid-column:1/-1;width:100%;height:8px;accent-color:#159c94}
+.exam-confirm0718 button{min-height:44px}
+@media(max-width:350px){.exam-section-summary0718>div{grid-template-columns:1fr}.exam-section-summary0718 span{text-align:left}.exam-summary0718 b{font-size:1.2rem}}
