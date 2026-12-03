@@ -104,3 +104,6 @@
 
 /* V0.7.2 topic report */
 .topic-filters072,.topic-actions072{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.topic-filters072 button,.topic-actions072 button{flex:1 1 40%;min-height:44px;white-space:normal}.topic-filters072 [aria-pressed=true]{border:2px solid #159b8b}.topic-actions072 button{font-size:13px}
+
+/* V0.7.16: accessible compact exam actions. */
+.exam-save-error0716{border:1px solid currentColor;overflow-wrap:anywhere}.exam-save-error0716 button,.exam-optical .answer-grid button,.exam-types064 button,.exam-card064 button,.classic-nav button{min-height:44px}.exam-card064 button{flex-shrink:0}@media(max-width:380px){.exam-optical .answer-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.exam-card064{flex-wrap:wrap}.exam-card064 button{width:100%}}

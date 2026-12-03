@@ -832,3 +832,16 @@ V0.5.6 development tabanına V0.5.7 yedekleme/geri yükleme, profil istatistikle
 23 mevcut deneme sorusuna ayrıntılı resmî kaynak dayanağı, 14 özgün soru ve 9 çözümlü mikro ders eklendi. Deneme analizi konu bazında net, cevap filtreleri ve konu bağlantıları içeriyor.
 
 1214 soru (595 bağımsız, 599 deneme, 20 interaktif), 90 konu, 293 mikro ders/kart, 19 deneme, 2497 atama kaydı. 76 ayrıntılı dayanak ve 424 editoryal zorluk incelemesi bekliyor. Önceki yerel Node VM test sonucu 32/32; fiziksel Android ve APK testi yok. Tam HTML blobu yerel teslimat ile eşleşti. Kararlı main dalı korunuyor.
+
+
+# Memurium V0.7.16 — 2026-12-03
+
+- 30 bağımsız özgün matematik sorusu, 40 dakikalık branş denemesi.
+- 8 çözümlü konu anlatımı ve bunlardan üretilen 8 bilgi kartı.
+- 1 MEB coğrafya dayanağı (damla sulama, 12. sınıf s.27, indekslenen HTML metni); 87 açık kaynak kontrolü.
+- Sınav başlatma, cevap, gezinme, işaretleme, bitirme, süre dolumu ve yanlış senkronizasyonu kayıt başarısızlığında geri alınır. Yeniden deneme ekranı. Mobil hedef boyutları.
+- 9637 simüle regresyon kontrolü başarılı; 2778903 metin benzerlik çifti, 0 uyarı; 2.358 soru, 499 kart, 103 konu, 32 deneme (9 tam). Arşiv kontrolleri geçti.
+- Kontroller JavaScript izolatında mevcut çevrimdışı doğrulayıcının simüle DOM bloğu ve arşiv doğrulama bölümü kullanılarak çalıştırıldı; Node komutu, gerçek tarayıcı, fiziksel telefon, APK ve öğretmen incelemesi bu ortamda doğrulanmadı. HTML mevcut tam dosyaya modül bazında eşleşmeli olarak uygulandı; kaynak derleme CI'da doğrulanmalı.
+- 10. bağımsız tam deneme henüz eklenmedi; sorular yeniden kullanılarak tamamlanmış gösterilmedi. Zorluk değerlendirmesi bekleyen 234 soru.
+
+Sonraki: bağımsız 10. tam deneme, kaynak denetimi, cihaz testi.
