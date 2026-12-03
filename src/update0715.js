@@ -1,0 +1,46 @@
+// V0.7.15: indexed official evidence, review persistence and topic-specific review.
+const refs0715={"aym":"https://www.anayasa.gov.tr/tr/mevzuat/anayasa/","law":"https://anayasa.gov.tr/tr/mahkeme-gundemi/genel-kurul/201023-e-sayili-dosyaya-ait-danistay-12-dairenin-2112010-tarihli-basvuru-karari/","offer":"https://www.anayasa.gov.tr/tr/bildirimler/norm-denetimi-basin-duyurulari/turkiye-buyuk-millet-meclisi-ictuzugu-nun-bazi-kurallarinin-iptali/","private":"https://anayasa.gov.tr/tr/bireysel-basvuru/temel-hak-ve-ozgurluklerin-ihlaline-dair-emsal-kararlar/ozel-hayatin-korunmasi-hakkina-dair-emsal-kararlar/ozel-hayatin-korunmasi-hakkina-dair-emsal-kararlar-tum-liste/"};
+const audited0715=[["full051113","Hukuk devleti","law","Anayasa m.2: Cumhuriyetin nitelikleri arasında hukuk devleti bulunur."],["full075106","Millete","aym","Anayasa m.6: Egemenliğin sahibi millettir."],["full075108","Türkiye Büyük Millet Meclisi","aym","Anayasa m.7: Yasama yetkisi TBMM'ye aittir."],["full075113","Hukuk devleti","aym","Anayasa m.125 uyarınca idari işlemlere karşı yargı yolu genel kuraldır; AYM 2021/142 başvuru numaralı kararında bu güvence hukukun üstünlüğü ve hukuk güvenliğiyle ilişkilendirilir."],["full075114","Mahallî idare","aym","Anayasa m.127: Yerel ortak ihtiyaçlara yönelik, seçilmiş karar organlı kamu tüzel kişileri düzenlenir."],["full078107","Eşitlik","law","Anayasa m.10: Devlet organları ve idare işlemlerinde eşitlik ilkesine uygun hareket eder."],["full078109","Yasama","aym","Anayasa m.7 ve 87: TBMM'nin kanun yapma görevi yasama yetkisi kapsamındadır."],["full078110","Cumhurbaşkanı","aym","Anayasa m.106: Cumhurbaşkanı yardımcılarının atanması Cumhurbaşkanına aittir."],["full078113","Yargısal denetim","aym","Anayasa m.125: İdari işlemlere karşı yargı yolu güvence altındadır; mahkeme incelemesi yargısal denetimdir."],["full078114","Mahallî idareler","aym","Anayasa m.127 il, belediye ve köy halkının yerel ortak ihtiyaçlarına yönelik idareleri kapsar."],["full0713106","1","aym","Anayasa m.4, Cumhuriyet şeklini belirleyen hükmün 1. maddede bulunduğunu belirtir."],["full0713107","Türkiye Büyük Millet Meclisi","aym","Anayasa m.7 yasama yetkisini millet adına TBMM'ye verir."],["full0713108","Özel hayatın gizliliği","private","AYM emsal kararları özel hayata saygı hakkının Anayasa m.20 güvencesinde olduğunu açıklar."],["full0713109","Milletvekillerine","offer","AYM İçtüzük kararı basın duyurusunda m.88 uyarınca milletvekillerinin kanun teklifi yetkisi açıklanır."],["full0713111","Mahkemelerin bağımsızlığı","aym","Anayasa m.138: Hâkimlere yargı yetkisinin kullanılması konusunda emir veya talimat verilemez."],["full0713113","Belediye","aym","Anayasa m.127 belediye halkının yerel ortak ihtiyaçlarını karşılayan kamu tüzel kişilerini kapsar."],["full0713114","Yargısal denetim","aym","Anayasa m.125 idari işlemlere karşı yargı yolunu güvence altına alır; iptal davası bu denetimin bir türüdür."]];
+const difficulty0715=[["full043001","Amaç-sonuç","Kolay","Açık amaç ifadesi."],["full043002","Toprağın kuruması","Kolay","Doğrudan neden."],["full043003","Bileti saklamak","Kolay","Koşul ekinden şartı bulma."],["full043004","Sayı sıfatı","Kolay","İsmin sayısını belirten sözcük."],["full043005","İşaret zamiri","Kolay","İsim yerine kullanılan işaret sözcüğü."],["full043006","Zarf","Kolay","Sıfatın derecesini belirten sözcük."],["full043007","Tahtayı","Kolay","Neyi sorusunun yanıtı."],["full043008","Kütüphaneye","Kolay","Yönelme anlamlı yer tamlayıcısı."],["full043009","Yolcular – bekledi","Orta","Özne ve yüklemi diğer ögeden ayırma."],["full043010","Gülmek","Kolay","-mek isim-fiilini tanıma."],["full043011","Zarf-fiil","Kolay","-ıp ekini tanıma."],["full043012","Gelecek zaman – ikinci tekil","Orta","Kip ve kişi eklerini ayrı belirleme."],["full043013","Birinci çoğul","Kolay","Kişi ekini tanıma."],["full043014","Siz de gelebilirsiniz.","Kolay","Bağlaç yazımını tanıma."],["full043015","Yol açık mı?","Kolay","Soru ekinin ayrı yazımı."],["full043016","İki nokta","Kolay","Listeyi başlatan işaret."],["full043017","Ankara'ya gitti.","Kolay","Özel ada gelen çekim ekini ayırma."],["full043018","Çarşamba","Kolay","İki sabit günden kalan günü çıkarma."],["full043019","C ikinci sıradadır.","Orta","Birden çok geçerli sıralamayı değerlendirme."]];
+const lessons0715=[["constitution062","Egemenliğin sahibi ve kullanıcısı","Egemenliğin millete ait olması ile yetkilerin anayasal organlar eliyle kullanılması ayrı kavramlardır.","Millet → yetkili organlar","Yasama yetkisini TBMM kullanıyorsa egemenliğin sahibi TBMM midir?",["Egemenliğin sahibi m.6 uyarınca millettir.","TBMM m.7 uyarınca yasama yetkisini millet adına kullanır."],"Yetkiyi kullanan organla egemenliğin sahibini karıştırma.","aym"],["parliament","Kanun teklifi ve kanun yapma","Kanun teklifi yetkisi milletvekillerine, kanun yapma yetkisi ise kurum olarak TBMM'ye aittir.","m.88: teklif; m.7 ve 87: yasama","Milletvekili teklif sunduğunda kanun doğrudan yürürlüğe girer mi?",["Teklif kanunlaşma sürecinin başlangıcıdır.","TBMM'nin görüşmesi ve anayasal usullerin tamamlanması gerekir."],"Teklif sunmayı kanun kabulüyle karıştırma.","offer"],["judicial063","Hâkime talimat yasağı","Mahkemelerin bağımsızlığı kararların hukuk çerçevesinde verilmesini ve yargının dışarıdan yönlendirilmemesini güvenceye alır.","m.138 → yargı bağımsızlığı","Bir makam hâkime uyuşmazlığın hangi yönde karara bağlanacağını bildirebilir mi?",["Yargı yetkisi bağımsız kullanılır.","Karar yönünde emir ve talimat verilemez."],"İdari hiyerarşiyi mahkeme kararlarına uygulama.","aym"],["administrationBasics","Yerel ihtiyaç ve kamu tüzel kişiliği","Mahallî idareler yerel ortak ihtiyaçların karşılanması amacıyla oluşturulur; karar organları seçmenler tarafından seçilir.","m.127 → yerel ortak ihtiyaçlar","Belediyenin yerel temizlik hizmeti hangi idari yapıya örnektir?",["Hizmet belde halkının ortak ihtiyacına yöneliktir.","Belediye mahallî idare örneğidir."],"Belediyeyi merkezî idarenin taşra birimi sanma.","aym"]];
+for(const [id,answer,key,evidence] of audited0715){const q=examQ(id),url=refs0715[key];if(!q||q.options[q.answer]!==answer||q.sourceStatus!=='topic-reference'||!approvedEducationalSource(url))throw Error('0715 audit '+id);q.sourceStatus='official-answer-reference';q.sourceEvidence=evidence;q.sourceRefs=[...new Set([url,...q.sourceRefs])];}
+for(const [id,answer,d,reason] of difficulty0715){const q=examQ(id);if(!q||q.options[q.answer]!==answer||q.difficultyBasis!=='provisional-heuristic')throw Error('0715 difficulty '+id);q.difficulty=d;q.difficultyBasis='editorial-estimate';q.difficultyNote=reason;}
+for(const [id,title,text,rule,example,steps,pitfall,key] of lessons0715){const t=topicBy(id),url=refs0715[key];if(!t||!approvedEducationalSource(url))throw Error('0715 lesson '+id);t.sections.push({title,text,rule,example,steps,pitfall});if(!officialTopicSources[id].some(r=>r[0]===url))officialTopicSources[id].push([url,'Resmî kaynak · V0.7.15']);}
+validateOfficialTopicSources();
+function topicReviewIds0715(id,rows=reviewRows()){
+ if(!topicBy(id))return [];
+ return reviewReadyQueue(rows.filter(r=>r.level===s.level&&r.question&&(r.question.topicId||r.question.topic)===id));
+}
+function startTopicReview0715(id){
+ if(!s.done||!topicBy(id))return false;
+ const ids=topicReviewIds0715(id);
+ if(!ids.length){msg('Bu konuda hazır tekrar kalmadı.');return false;}
+ leaveEducation();reviewFilter='all';reviewSession={level:s.level,ids,index:0,selected:null,result:null,correct:0,wrong:0};renderReview();return true;
+}
+const baseTopicView0715=topicView072;
+topicView072=function(){
+ baseTopicView0715();
+ const byId=new Map(topicRows072().map(r=>[r.topic.id,r]));
+ app.innerHTML=app.innerHTML.replace(/<div class="topic-actions072">([\s\S]*?)<\/div>/g,(whole,body)=>{
+ const match=body.match(/data-a="lesson"[^>]*data-v="([^"]+)"/);if(!match)return whole;
+ const row=byId.get(match[1]);if(!row||!row.due)return whole;
+ return '<div class="topic-actions072">'+body+eduBtn('Hazır tekrarları çöz','topicReview0715',row.topic.id,'choice')+'</div>';
+ });
+};
+const baseTopicAction0715=topicAction072;
+topicAction072=function(a,v){if(a==='topicReview0715'){startTopicReview0715(v);return true;}return baseTopicAction0715(a,v);};
+reviewAnswer=function(id,selected,day=dayKey()){
+ if(!s.done||!Number.isInteger(selected)||selected<0||selected>4)return null;
+ const r=s.reviews.find(x=>x.level===s.level&&x.id===id),q=reviewQuestion(id);if(!r||!q||r.due>day)return null;
+ const before={...r},correct=selected===q.answer,stage=correct?Math.min(5,r.stage+1):0;
+ Object.assign(r,{stage,attempts:Math.min(1000000,r.attempts+1),due:reviewDay(day,correct?reviewIntervals[stage-1]:1),last:selected});
+ if(!save()){Object.assign(r,before);return null;}return {correct,due:r.due,stage};
+};
+reviewCheck=function(){
+ const z=reviewSession;if(!z||z.level!==s.level||z.result)return;
+ if(z.selected===null)return msg('Bir seçenek seç.');
+ const result=reviewAnswer(z.ids[z.index],z.selected);
+ if(!result){if(!storageOK)return msg('Tekrar kaydedilemedi. Cevabın ve tekrar seviyesi değiştirilmedi; yeniden dene.');return reviewView();}
+ z.result=result;if(result.correct)z.correct++;else z.wrong++;renderReview();
+};
+const basePack0715=packBackup057;packBackup057=function(){return {...basePack0715(),appVersion:'0.7.15'};};

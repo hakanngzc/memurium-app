@@ -1,0 +1,5 @@
+# Memurium V0.7.15 — 2026-12-03
+
+- 17 citizenship answers reviewed against indexed official AYM constitutional text and decision excerpts; full text page inaccessible during retrieval. 105 → 88 pending. 19 previous difficulty tags individually reviewed (253 → 234 provisional), 4 worked lessons/cards. No new questions or answer changes; no teacher review or difficulty calibration.
+- Topic report starts only due practice/exam review items for that topic and active profile, at most 20. Failed review save rolls back stage, due date, attempt count, selection metadata; session retains answer and permits retry. No schema migration. Automatic review-sync persistence unchanged.
+- 2,328 questions, 103 topics, 491 cards, 31 exams (9 full), 21 labs, 2,497 appointments. 9547 V8 mock-DOM assertions, 2708628 lexical comparisons, 0 threshold warnings/exact duplicates; legacy ledger passed. V0.7.14 HTML and Android workflows succeeded. Current filesystem build, fresh CI/APK and physical Android/real browser not verified. Main unchanged.
