@@ -1,0 +1,5 @@
+# Memurium V0.7.14 — 2026-12-03
+
+- 13 earlier factual exam answers audited against four retrieved official MEB HTML textbook/learning pages (some answers are inferences from the stated principles); open answer evidence 118 → 105. 24 previous difficulty tags individually reviewed (277 → 253 provisional). Six worked micro-lessons/cards with source links. No new questions, answer changes, teacher review or difficulty calibration.
+- Full-mock subject analysis now links to the existing topic report filtered by subject; the report uses all study records and is explicitly distinguished from the independent full-mock summary. Read-only, no new storage schema.
+- 2,328 questions (853 practice, 1,403 exam, 72 interactive), 103 topics, 487 cards, 31 exams (9 full), 21 labs, 2,497 appointments. 9491 V8 mock-DOM assertions, 2708628 lexical comparisons, 0 threshold warnings/exact duplicates; legacy ledger passed. V0.7.13 HTML and Android workflows succeeded. This turn's full filesystem build, fresh CI/APK and physical Android/real browser not verified. Main unchanged.
