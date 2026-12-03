@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.7.15</title>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.7.24</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#123f48;font:16px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de8c39;outline-offset:2px}#app{max-width:640px;min-height:100dvh;margin:auto;background:#fffcf5;padding:24px 22px 32px}h1{font-size:30px;letter-spacing:-1.1px;margin:12px 0}h2{font-size:20px;margin:12px 0}p{line-height:1.55;color:#567178}small{color:#567178}button,.choice{border:1px solid #dce8e4;border-radius:16px;background:white;color:#123f48;min-height:48px;padding:12px 16px;font-weight:650}button.primary{background:#087e79;color:white;border:0;box-shadow:0 4px 0 #075e5b}.wide{width:100%;margin:8px 0}.plain{background:transparent;border:0;box-shadow:none;color:#08716d}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:10px}.card{background:white;border:1px solid #e4e9e2;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #123f4809}.hero{background:#e1f3eb;border-radius:26px;text-align:center;padding:18px}.fox{width:126px;height:144px;display:inline-block;vertical-align:middle}.hero .fox{width:186px;height:202px;animation:bow .8s ease both}.tiny .fox{width:60px;height:70px}.bubble{background:white;border-radius:18px;padding:13px;margin:12px 0;text-align:left}.track{height:6px;background:#dfebe5;border-radius:9px;overflow:hidden}.track i{display:block;background:#159b8b;height:100%;transition:width .3s}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:block;text-align:left;width:100%}.choice[aria-pressed=true]{background:#d9f2e9;border:2px solid #09867c}label{display:block;margin:12px 0 5px;font-weight:600}input:not([type=checkbox]):not([type=range]),select{width:100%;padding:13px;border:1px solid #cbded8;border-radius:13px;background:#fff;color:#123f48}input[type=checkbox]{accent-color:#087e79;width:18px;height:18px}input[type=range]{width:100%;accent-color:#087e79}.muted{color:#567178;font-size:13px}.error{color:#a62b27;min-height:20px;font-size:14px}.nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#fffcf5;padding:10px 0 max(10px,env(safe-area-inset-bottom));border-top:1px solid #e3e9e2}.nav button{padding:5px 1px;border:0;background:none;font-size:11px}.nav b{display:block;font-size:20px}.nav [aria-current=page]{color:#087e79;background:#e0f1e9}.route{border-left:3px solid #abd9cc;padding-left:16px}.route p{margin:6px 0}.week{display:flex;justify-content:space-between;text-align:center}.week i{display:block;width:23px;height:23px;background:#e1ebe5;border-radius:7px;margin:5px auto}.splash{position:fixed;inset:0;background:radial-gradient(circle at 70% 25%,#269e99,transparent 45%),linear-gradient(145deg,#103e4c,#087d80);color:white;display:grid;place-content:center;text-align:center;overflow:hidden;z-index:5}.stage{position:relative;width:min(90vw,350px);height:218px;display:flex;align-items:center;justify-content:center}.stage .fox{position:absolute;left:0;top:0;animation:walk 3s ease both}.stage strong{position:absolute;top:145px;left:0;width:100%;font-size:37px;letter-spacing:-2px;animation:word 3s ease both}.splash p{color:#fff;animation:appear 3.4s both}.dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:white;margin:4px;animation:pulse .9s infinite alternate}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}.door:before,.door:after{content:'';position:absolute;top:0;bottom:0;width:50%;background:#104e57;animation:open .5s forwards}.door:before{left:0;transform-origin:left}.door:after{right:0;transform-origin:right}@keyframes open{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes walk{0%{transform:translateX(-180px) rotate(-7deg)}25%{transform:translateX(25px) rotate(7deg)}48%{transform:translateX(47px) rotate(15deg)}70%{transform:translateX(73px) scaleX(-1) rotate(-12deg)}100%{transform:translateX(108px) rotate(0)}}@keyframes word{0%{opacity:0;transform:translateX(75px)}25%{opacity:1;transform:translateX(75px)}100%{opacity:1;transform:translateX(0)}}@keyframes appear{0%,75%{opacity:0}100%{opacity:1}}@keyframes pulse{to{opacity:.25;transform:translateY(-5px)}}@keyframes bow{from{transform:rotate(8deg)}to{transform:rotate(0)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}@media(min-width:700px){#app{border-inline:1px solid #e2e8e0}} 
 
@@ -20990,6 +20990,68 @@ const exam={...full043Exam,id:'full0723_'+(j+1),title:'KPSS GY–GK tam deneme '
 }
 validateOfficialTopicSources();
 const pack0723=packBackup057;packBackup057=function(){return {...pack0723(),appVersion:'0.7.23'};};
+// MODULE: update0724.js
+// Item-level evidence for the previous pair of full examinations.
+const sources0724 = {
+  "anayasa": "https://anayasa.gov.tr/tr/mevzuat/anayasa/",
+  "yargi": "https://anayasa.gov.tr/media/9881/temel-metinler-892025.pdf#page=98",
+  "olcu": "https://www.anayasa.gov.tr/media/6986/kd_56_02.pdf#page=91",
+  "fizik": "https://ogmmateryal.eba.gov.tr/kitap/telafi-egitimi/egitim-materyalleri/fizik/9/fizik.pdf#page=29",
+  "sinif": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page174.html",
+  "ulufe": "https://ogmmateryal.eba.gov.tr/panel/upload/files/qnokxr3l4hs.pdf#page=5",
+  "tugra": "https://ogmmateryal.eba.gov.tr/panel/upload/kitap/nhzdzknmyjb.pdf#page=9",
+  "sektor": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/10/cografya/files/basic-html/page135.html",
+  "daginik": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/ankara/unite2/files/basic-html/page12.html",
+  "cizgi": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/usak/unite2/files/basic-html/page14.html",
+  "havza": "https://ogmmateryal.eba.gov.tr/kitap/sinif-ici-degerlendirme/cografya-10/cografya.pdf#page=26",
+  "erozyon": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite4/files/basic-html/page22.html",
+  "nufus": "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/cografya/files/basic-html/page120.html"
+};
+const audited0724 = [
+  ["full07231_108","Konut dokunulmazlığı","anayasa","Madde 21, kişinin konutuna giriş ve arama için anayasal güvenceler getirir."],
+  ["full07231_109","TBMM","anayasa","Madde 87, kanun yapma, değiştirme ve yürürlükten kaldırma yetkisini TBMM’ye verir."],
+  ["full07232_109","Norm koyma ve değiştirme","anayasa","Madde 87’deki kanun değiştirme yetkisi, yasama organının hukuk kurallarını belirleme işlevine örnektir."],
+  ["full07232_108","İfade özgürlüğü","anayasa","Madde 26, düşüncenin başkalarına aktarılmasını ve yayılmasını güvenceye alır."],
+  ["full07232_113","Köy idaresi","anayasa","Madde 127, köy halkının ortak yerel ihtiyaçlarını karşılayan mahallî idareyi kapsar."],
+  ["full07231_114","Yargısal","yargi","Madde 125 uyarınca mahkeme, idari işlemin hukuka uygunluğunu inceler."],
+  ["full07232_114","Hukuk devleti","yargi","Madde 125’teki yargı yolu, idarenin hukukla bağlılığını mahkeme önünde denetlenebilir kılar."],
+  ["full07231_112","Ölçülülük","olcu","AYM E.2017/16, K.2019/64, §52. Amaç ile hakka yüklenen külfet arasındaki denge, ölçülülüğün orantılılık boyutudur."],
+  ["full07232_112","Gereklilik","olcu","Aynı kararın 52. paragrafında daha hafif ve aynı derecede etkili bir aracın varlığı gereklilik değerlendirmesine bağlanır."],
+  ["full07231_118","Enerji","fizik","Enerji gücün zamanla çarpımıdır. kW ile saat çarpıldığında elde edilen kWh, enerji miktarını gösterir."],
+  ["full07232_118","Güç","fizik","MEB Fizik 9, basılı s.27. Watt saniye başına joule değerine karşılık gelir ve gücü ölçer."],
+  ["full07232_119","Enerji tüketimi","fizik","Güç sabitse E = P × t bağıntısında süre arttıkça enerji tüketimi de artar."],
+  ["full07231_072","Resmî yazışma ve tuğra","tugra","Divan üyeleri tablosunda nişancının padişah tuğrasını çektiği ve resmî yazışmaları yürüttüğü açıklanır."],
+  ["full07231_073","İlmiye","sinif","MEB’in yönetici sınıflar şemasında kazasker yargı ve eğitim işlerinden sorumlu ilmiye içinde gösterilir."],
+  ["full07232_072","Kalemiye","sinif","Defterdar mali kayıtları tutan kalemiye mensupları arasında sayılır."],
+  ["full07232_070","Merkezden maaş alan kapıkulu düzeni","ulufe","Tımarlı sipahiye belirli toprak gelirleri tahsis edilirken kapıkulu askeri ulufesini hazineden alır."],
+  ["full07231_071","Askerî teşkilat","ulufe","Tımara ayrılan gelir, sipahinin askerî hizmetini sürdürmesine kaynak sağlar."],
+  ["full07231_092","İkincil","sektor","Pamuğun dokuma fabrikasında yeni ürüne dönüşmesi, MEB sınıflamasında sanayi grubundadır."],
+  ["full07232_092","Birincil","sektor","Ürünü doğrudan tarladan elde etmek tarımsal üretimdir ve birincil faaliyetler arasında yer alır."],
+  ["full07232_105","Üçüncül","sektor","Konaklama turizm hizmetidir. MEB örneklerinde turizm üçüncül faaliyetler arasında gösterilir."],
+  ["full07231_102","Dağınık","daginik","Suya farklı noktalarda ulaşılabilen engebeli arazide küçük tarım alanları çevresinde ayrı ev kümeleri gelişebilir."],
+  ["full07232_102","Çizgisel","cizgi","Evlerin bir ulaşım hattını izlemesi, yerleşmenin çizgisel bir biçim almasına örnektir."],
+  ["full07231_090","Kapalı havza","havza","Açık havza denize dışa akış verir. Sularını denize ulaştıramayan alan kapalı havzadır."],
+  ["full07231_093","Teraslama","erozyon","Eğimli tarlanın basamaklandırılması akışın hızını düşürerek toprak kaybını sınırlar."],
+  ["full07231_100","Erozyon","erozyon","Eğimli arazide bitki örtüsünün azalması, yüzeydeki toprağın suyla taşınmasını kolaylaştırır."],
+  ["full07232_100","Toprak taşınması","erozyon","Merada aşırı otlatma yüzeyi koruyan örtüyü azaltır ve erozyona elverişli koşullar yaratır."],
+  ["full07231_103","700","nufus","Doğal artış yalnızca doğumlarla ölümlerin farkını alır. 1.200 − 500 = 700 kişi."]
+];
+for (const [id, answer, key, evidence] of audited0724) {
+  const question = examQ(id);
+  const url = sources0724[key];
+  if (!question || question.options[question.answer] !== answer || question.sourceStatus !== 'topic-reference' || !approvedEducationalSource(url)) throw Error('Source audit ' + id);
+  question.sourceStatus = 'official-answer-reference';
+  question.sourceEvidence = evidence;
+  question.solution = evidence;
+  question.sourceRefs = [...new Set([url, ...question.sourceRefs])];
+  const references = officialTopicSources[question.topicId];
+  if (!references.some(ref => ref[0] === url)) references.push([url, 'Cevap dayanağı · ' + question.topic]);
+}
+validateOfficialTopicSources();
+const backupBefore0724 = packBackup057;
+packBackup057 = function () {
+  return {...backupBefore0724(), appVersion: '0.7.24'};
+};
 // MODULE: controller.js
 let tour=0;function resume(){set(header('Kaldığın yerden devam et')+'<p>Kurulum taslağın cihazında kayıtlı.</p>'+btn('Devam et','resume','wide primary')+btn('Baştan başla','restart'))}
 app.addEventListener('input',e=>{if(e.target.id==='examQuery066'){examSearch066(e.target.value);return;}if(e.target.id==='courseQuery'){courseQuery=e.target.value.slice(0,100);courseRefresh();return}if(e.target.id==='studioSearch'){studioSearch(e.target.value);return}if(labInput(e.target.id,e.target.value))return;if(['careerQuery','careerScore'].includes(e.target.id)&&careerChange(e.target.id,e.target.value))return;if(e.target.id==='query'){searchResults(e.target.value);return}if(e.target.id==='score')$('scoreOut').value=e.target.value;if(app.querySelector('.track')&&!s.done&&$('err'))capture()});app.addEventListener('change',e=>{if(e.target.id==='examSubject076'){examReviewSubjectChange076(e.target.value);return;}if(e.target.id==='topicSubject072'){topicSubjectChange072(e.target.value);return;}if(e.target.id==='labSubject068'){labLobby068(e.target.value);return;}if(e.target.id==='examStatus064'){setExamFilter064('status',e.target.value);return}if(e.target.id==='examFilter059'){renderExamResult059(result059,e.target.value);return}if(e.target.id==='adaptiveSubject058'){adaptiveSubject058=subjects.includes(e.target.value)?e.target.value:'all';adaptiveView058();return}if(e.target.id==='backupFile057'){chooseBackup057(e.target.files?.[0]);return}if(e.target.id==='courseStatus'){courseStatus=['all','todo','done'].includes(e.target.value)?e.target.value:'all';courseRefresh();return}if(analysisChange(e.target.id,e.target.value))return;if(!['careerQuery','careerScore'].includes(e.target.id)&&careerChange(e.target.id,e.target.value))return;if(e.target.id==='ixType'||e.target.id==='ixSubject'){if(e.target.id==='ixType')interactiveFilter=e.target.value;else interactiveSubject=e.target.value;interactiveLobby();return}if(e.target.id==='reviewSubject'){reviewFilter=e.target.value;reviewPage067=1;reviewView();return}if(e.target.id==='provinceSelect'){if(provinceSelect(e.target.value)){redrawMap()}else{mapSelected='';redrawMap()}return;}if(e.target.id==='cardSubject'||e.target.id==='cardStatus'){if(e.target.id==='cardSubject')cardFilter=e.target.value;else cardStatus=e.target.value;cardsView();return}if(e.target.id==='filterSubject'||e.target.id==='filterTopic'||e.target.id==='filterDifficulty'||e.target.id==='filterMode'||e.target.id==='filterCount'){updateFilters(e.target.id);return}if(!s.done&&$('err')&&app.querySelector('.track'))capture()});app.addEventListener('submit',e=>{e.preventDefault();if(mode==='register'&&$('pw').value!==$('pw2').value)return msg('Şifreler eşleşmiyor.');msg('Hesap servisi bağlı değil. Hiçbir bilgi gönderilmedi.')});

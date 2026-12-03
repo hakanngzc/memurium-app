@@ -1,3 +1,8 @@
+# Memurium V0.7.24 — 2026-12-03
+
+- Deneme 11 ve 12 içindeki 27 sorunun doğru cevabı ve açıklaması MEB ve AYM kaynaklarıyla madde düzeyinde karşılaştırıldı. Kaynaklar konu ekranına eklendi. Açık cevap denetimi 193 → 166. Öğretmen incelemesi açık.
+- Tam uygulamanın tarayıcı başlığındaki eski sürüm düzeltildi. 2.746 soru ve 12 tam deneme. V0.7.23 HTML ve Android test APK derlemeleri başarılı.
+
 
 - CI follow-up: fixed a missing closing parenthesis in the source-audit ledger assertion. Full verifier syntax and legacy audit ledger checked in V8 before re-triggering CI; no question or HTML changes.
 # Memurium V0.7.23 — 2026-12-03

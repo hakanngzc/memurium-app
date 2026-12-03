@@ -1,3 +1,8 @@
+# Memurium V0.7.24 — 2026-12-03
+
+- Deneme 11 ve 12 içindeki 27 sorunun doğru cevabı ve açıklaması MEB ve AYM kaynaklarıyla madde düzeyinde karşılaştırıldı. Kaynaklar konu ekranına eklendi. Açık cevap denetimi 193 → 166. Öğretmen incelemesi açık.
+- Tam uygulamanın tarayıcı başlığındaki eski sürüm düzeltildi. 2.746 soru ve 12 tam deneme. V0.7.23 HTML ve Android test APK derlemeleri başarılı.
+
 # Memurium V0.7.23 — 2026-12-03
 
 - Two new independent full GY–GK mocks 11 and 12, 240 new questions, 120 each and 130 minutes each. No reused question IDs; exact subject distribution 30/30/27/18/9/6. 60 maths answers independently checked (including symbolic cases); 8 constitutional answers supported by official AYM indexed text, two general culture calculations checked by author; 110 new factual answers still require item-level official source audit. Existing topic references retained, no teacher review or empirical calibration. General culture coverage remains restricted to existing heritage/electricity topics.
