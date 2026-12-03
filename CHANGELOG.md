@@ -1,3 +1,8 @@
+# Memurium V0.7.23 — 2026-12-03
+
+- Two new independent full GY–GK mocks 11 and 12, 240 new questions, 120 each and 130 minutes each. No reused question IDs; exact subject distribution 30/30/27/18/9/6. 60 maths answers independently checked (including symbolic cases); 8 constitutional answers supported by official AYM indexed text, two general culture calculations checked by author; 110 new factual answers still require item-level official source audit. Existing topic references retained, no teacher review or empirical calibration. General culture coverage remains restricted to existing heritage/electricity topics.
+- 2746 questions, 529 cards, 35 exams (12 full), 21 labs. 324 targeted assertions, full JS regression passed. Pending answer evidence 193, provisional difficulty unchanged at 169. V0.7.22 HTML CI succeeded; new filesystem CI/APK and physical Android not verified. Main unchanged.
+
 # Memurium V0.7.22 — 2026-12-03
 
 - 12 new original Turkish practice questions and 4 general culture questions based on the MEB geography heritage table; 4 worked lessons/cards. Two earlier history answers audited against retrieved official MEB HTML sources. Pending answer evidence 83; provisional difficulty 169 unchanged. No answer changes or calibrated difficulty claims.
