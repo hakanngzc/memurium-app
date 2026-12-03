@@ -9,14 +9,37 @@ function noteBack(){if(noteOrigin==='lesson'&&lessonSession){resumeStudy();rende
 function readyCards(){return educationContent.topics.flatMap(t=>t.sections.map((m,i)=>({id:t.id+'-'+i,topic:t.id,front:m.example,back:m.steps.join(' → '),custom:false}))) }
 function allCards(){return [...readyCards(),...notebook().cards.filter(c=>c.level===s.level).map(c=>({...c,custom:true}))]}
 function cardRating(id){return notebook().ratings.find(x=>x.level===s.level&&x.id===id)?.value||''}
-function rateCard(id,value){const c=allCards().find(x=>x.id===id);if(!s.done||!c||!['known','unknown'].includes(value))return false;const l=notebook();l.ratings=l.ratings.filter(x=>x.level!==s.level||x.id!==id);l.ratings.push({level:s.level,topic:c.topic,id,value});save();return true}
+function rateCard(id,value){
+ const card=allCards().find(x=>x.id===id);
+ if(!s.done||!card||!['known','unknown'].includes(value))return false;
+ const library=notebook(),previous=library.ratings;
+ library.ratings=previous.filter(x=>x.level!==s.level||x.id!==id);
+ library.ratings.push({level:s.level,topic:card.topic,id,value});
+ if(save())return true;
+ library.ratings=previous;
+ return false;
+}
 function upsertCard(id,topic,front,back){if(!s.done||!topicBy(topic)||typeof front!=='string'||typeof back!=='string'||!front.trim()||!back.trim()||front.length>300||back.length>1000)return false;const l=notebook();if(id){const c=l.cards.find(x=>x.level===s.level&&x.id===id);if(!c)return false;Object.assign(c,{topic,front:front.trim(),back:back.trim()});l.ratings=l.ratings.filter(x=>x.level!==s.level||x.id!==id)}else{if(l.cards.filter(c=>c.level===s.level).length>=300)return false;let suffix=0;const prefix='u-'+Date.now().toString(36)+'-';while(l.cards.some(c=>c.id===prefix+suffix))suffix++;l.cards.push({id:prefix+suffix,level:s.level,topic,front:front.trim(),back:back.trim()})}save();return true}
 function deleteCard(id){const l=notebook();if(!l.cards.some(c=>c.id===id&&c.level===s.level))return false;l.cards=l.cards.filter(c=>c.id!==id||c.level!==s.level);l.ratings=l.ratings.filter(c=>c.id!==id||c.level!==s.level);save();return true}
 let cardSession=null,cardFilter='all',cardStatus='all';
 function filteredCards(){return allCards().filter(c=>(cardFilter==='all'||topicBy(c.topic).subject===cardFilter)&&(cardStatus==='all'||(cardStatus==='new'?!cardRating(c.id):cardRating(c.id)===cardStatus)))}
 function cardsView(){leaveEducation();cardSession=null;const cards=allCards(),filtered=filteredCards();set(eduBtn('‹ Ana sayfa','goHome','','plain')+'<div class="edu-head"><small>HATIRLA VE ÖĞREN</small><h1>Bilgi kartları</h1><p>Hazır kartları çalış veya kendi kartlarını oluştur.</p></div><div class="card card-stats"><b>'+cards.length+' kart</b><span>'+cards.filter(c=>cardRating(c.id)==='known').length+' biliyorum</span><span>'+cards.filter(c=>cardRating(c.id)==='unknown').length+' bilmiyorum</span></div><label for="cardSubject">Ders</label><select id="cardSubject">'+['all',...subjects].map(x=>'<option value="'+esc(x)+'" '+(cardFilter===x?'selected':'')+'>'+esc(x==='all'?'Tüm dersler':x)+'</option>').join('')+'</select><label for="cardStatus">Durum</label><select id="cardStatus">'+[['all','Tümü'],['new','Yeni'],['known','Biliyorum'],['unknown','Bilmiyorum']].map(([k,v])=>'<option value="'+k+'" '+(cardStatus===k?'selected':'')+'>'+v+'</option>').join('')+'</select><p>'+filtered.length+' kart hazır</p>'+eduBtn('Kartları çalış','cardsStart','','wide primary')+eduBtn('Kendi kartını oluştur','cardNew')+eduBtn('Kartlarımı düzenle','cardManage')+eduBtn('Not defterim','notes')+nav())}
 function startCards(){const ids=filteredCards().map(c=>c.id);if(!ids.length)return msg('Bu filtrede kart yok.');cardSession={ids,index:0,revealed:false};renderCard()}
-function renderCard(){const z=cardSession,c=z&&allCards().find(x=>x.id===z.ids[z.index]);if(!c)return cardsView();set(eduBtn('‹ Kartlar','cards','','plain')+'<div class="row between"><small>'+esc(topicBy(c.topic).subject)+'</small><small>'+(z.index+1)+' / '+z.ids.length+'</small></div><div class="track"><i style="width:'+100*(z.index+1)/z.ids.length+'%"></i></div><article class="flash-card"><small>'+(z.revealed?'CEVAP':'SORU')+'</small><h2>'+esc(c.front)+'</h2>'+(z.revealed?'<p>'+esc(c.back)+'</p>':'<p>Önce cevabı hatırlamaya çalış.</p>')+'</article>'+(z.revealed?'<div class="grid">'+eduBtn('Bilmiyorum','cardRate','unknown')+eduBtn('Biliyorum','cardRate','known','primary')+'</div>':eduBtn('Cevabı göster','cardReveal','','wide primary'))+'<p class="muted">Kartlar soru kotasını ve XP’yi değiştirmez.</p>')}
-function nextCard(value){const z=cardSession;if(!z?.revealed||!rateCard(z.ids[z.index],value))return;if(++z.index>=z.ids.length){cardSession=null;set(header('Kart çalışması tamamlandı')+'<p>Seçtiğin durumlar kaydedildi.</p>'+eduBtn('Kartlara dön','cards','','wide primary')+nav())}else{z.revealed=false;renderCard()}}
+function renderCard(){const z=cardSession,c=z&&allCards().find(x=>x.id===z.ids[z.index]);if(!c)return cardsView();set(eduBtn('‹ Kartlar','cards','','plain')+'<div class="row between"><small>'+esc(topicBy(c.topic).subject)+'</small><small>'+(z.index+1)+' / '+z.ids.length+'</small></div><div class="track"><i style="width:'+100*(z.index+1)/z.ids.length+'%"></i></div><article class="flash-card"><small>'+(z.revealed?'CEVAP':'SORU')+'</small><h2>'+esc(c.front)+'</h2>'+(z.revealed?'<p>'+esc(c.back)+'</p>':'<p>Önce cevabı hatırlamaya çalış.</p>')+'</article>'+(z.revealed?'<div class="grid">'+eduBtn('Bilmiyorum','cardRate','unknown')+eduBtn('Biliyorum','cardRate','known','primary')+'</div>':eduBtn('Cevabı göster','cardReveal','','wide primary'))+'<p class="muted">Kartlar soru kotasını ve XP’yi değiştirmez.</p>'+err)}
+function nextCard(value){
+ const session=cardSession;
+ if(!session?.revealed)return;
+ if(!rateCard(session.ids[session.index],value)){
+  if(!storageOK)msg('Kart durumu kaydedilemedi. Yeniden dene.');
+  return;
+ }
+ if(++session.index>=session.ids.length){
+  cardSession=null;
+  set(header('Kart çalışması tamamlandı')+'<p>Seçtiğin durumlar kaydedildi.</p>'+eduBtn('Kartlara dön','cards','','wide primary')+nav());
+ }else{
+  session.revealed=false;
+  renderCard();
+ }
+}
 let editCardId='';function cardEditor(id=''){const c=id&&allCards().find(x=>x.id===id&&x.custom);if(id&&!c)return;editCardId=id;set(eduBtn('‹ Kartlar','cards','','plain')+'<h1>'+(id?'Kartı düzenle':'Kendi kartını oluştur')+'</h1><label for="cardTopic">Konu</label><select id="cardTopic">'+educationContent.topics.map(t=>'<option value="'+t.id+'" '+(c?.topic===t.id?'selected':'')+'>'+esc(t.subject+' · '+t.title)+'</option>').join('')+'</select><label for="cardFront">Ön yüz / soru</label><textarea id="cardFront" maxlength="300" rows="3">'+esc(c?.front||'')+'</textarea><label for="cardBack">Arka yüz / cevap</label><textarea id="cardBack" maxlength="1000" rows="5">'+esc(c?.back||'')+'</textarea>'+err+eduBtn('Kartı kaydet','cardSave','','wide primary')+eduBtn('Vazgeç','cards','','plain'))}
 function manageCards(){const cards=allCards().filter(c=>c.custom);set(eduBtn('‹ Kartlar','cards','','plain')+'<h1>Kendi kartlarım</h1>'+(cards.length?cards.map(c=>'<article class="card"><h2>'+esc(c.front)+'</h2><p>'+esc(c.back)+'</p><div class="row">'+eduBtn('Düzenle','cardEdit',c.id)+eduBtn('Sil','cardDelete',c.id)+'</div></article>').join(''):'<p>Henüz kendi kartını oluşturmadın.</p>')+eduBtn('Yeni kart','cardNew','','wide primary')+nav())}

@@ -1,3 +1,12 @@
+# Memurium V0.7.30 — 2026-12-04
+
+- Temel işlemler, problemler ve geometri/sayma için 12'şer soruluk üç matematik odak denemesi eklendi. 36 özgün sorunun tamamı beş seçenekli, çözümlü ve bağımsız hesapla denetlendi.
+- 37 tarih ve 15 coğrafya sorusunun cevabı, 20 resmî belge veya sayfayla soru düzeyinde karşılaştırıldı. Bekleyen resmî dayanak sayısı 143'ten 91'e düştü.
+- Foksi açılışı 2,48 saniye sürüyor. Atla düğmesi klavye ve dokunmayla çalışıyor. Azaltılmış hareket tercihinde açılış doğrudan ilgili ekrana geçiyor.
+- Bilgi kartı durumu kaydedilemezse önceki değer ve açık kart korunuyor. Çevrimdışı derleme denetimi karşılaştırma dosyasını geçici dizinde üretiyor.
+- 3.172 soru, 50 deneme (13 tam), 103 konu, 573 kart. Bağımlılıksız çevrimdışı denetim, resmî kaynak kayıt denetimi ve yeni Foksi/kart regresyonları geçti.
+- Fiziksel Android cihaz ve öğretmen incelemesi yapılmadı. Mobil ekran görünümü tarayıcıda doğrulanmadı.
+
 # Memurium V0.7.29 — 2026-12-03
 
 - Three focused 18-question branch exams (history: national struggle, geography: climate and human geography, citizenship: constitutional law). 54 new five-option questions and 12 worked lesson cards. Item-level MEB HTML and AYM indexed constitutional evidence; some questions are inferences. Full AYM page could not be retrieved directly. Eight old evidence reviews, 20 individual editorial difficulty reviews. No teacher review or calibration.

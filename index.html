@@ -1,12 +1,47 @@
 <!doctype html>
-<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.7.29</title>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Memurium · V0.7.30</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#123f48;font:16px system-ui,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de8c39;outline-offset:2px}#app{max-width:640px;min-height:100dvh;margin:auto;background:#fffcf5;padding:24px 22px 32px}h1{font-size:30px;letter-spacing:-1.1px;margin:12px 0}h2{font-size:20px;margin:12px 0}p{line-height:1.55;color:#567178}small{color:#567178}button,.choice{border:1px solid #dce8e4;border-radius:16px;background:white;color:#123f48;min-height:48px;padding:12px 16px;font-weight:650}button.primary{background:#087e79;color:white;border:0;box-shadow:0 4px 0 #075e5b}.wide{width:100%;margin:8px 0}.plain{background:transparent;border:0;box-shadow:none;color:#08716d}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:10px}.card{background:white;border:1px solid #e4e9e2;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 4px 16px #123f4809}.hero{background:#e1f3eb;border-radius:26px;text-align:center;padding:18px}.fox{width:126px;height:144px;display:inline-block;vertical-align:middle}.hero .fox{width:186px;height:202px;animation:bow .8s ease both}.tiny .fox{width:60px;height:70px}.bubble{background:white;border-radius:18px;padding:13px;margin:12px 0;text-align:left}.track{height:6px;background:#dfebe5;border-radius:9px;overflow:hidden}.track i{display:block;background:#159b8b;height:100%;transition:width .3s}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{display:block;text-align:left;width:100%}.choice[aria-pressed=true]{background:#d9f2e9;border:2px solid #09867c}label{display:block;margin:12px 0 5px;font-weight:600}input:not([type=checkbox]):not([type=range]),select{width:100%;padding:13px;border:1px solid #cbded8;border-radius:13px;background:#fff;color:#123f48}input[type=checkbox]{accent-color:#087e79;width:18px;height:18px}input[type=range]{width:100%;accent-color:#087e79}.muted{color:#567178;font-size:13px}.error{color:#a62b27;min-height:20px;font-size:14px}.nav{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#fffcf5;padding:10px 0 max(10px,env(safe-area-inset-bottom));border-top:1px solid #e3e9e2}.nav button{padding:5px 1px;border:0;background:none;font-size:11px}.nav b{display:block;font-size:20px}.nav [aria-current=page]{color:#087e79;background:#e0f1e9}.route{border-left:3px solid #abd9cc;padding-left:16px}.route p{margin:6px 0}.week{display:flex;justify-content:space-between;text-align:center}.week i{display:block;width:23px;height:23px;background:#e1ebe5;border-radius:7px;margin:5px auto}.splash{position:fixed;inset:0;background:radial-gradient(circle at 70% 25%,#269e99,transparent 45%),linear-gradient(145deg,#103e4c,#087d80);color:white;display:grid;place-content:center;text-align:center;overflow:hidden;z-index:5}.stage{position:relative;width:min(90vw,350px);height:218px;display:flex;align-items:center;justify-content:center}.stage .fox{position:absolute;left:0;top:0;animation:walk 3s ease both}.stage strong{position:absolute;top:145px;left:0;width:100%;font-size:37px;letter-spacing:-2px;animation:word 3s ease both}.splash p{color:#fff;animation:appear 3.4s both}.dots span{display:inline-block;width:8px;height:8px;border-radius:50%;background:white;margin:4px;animation:pulse .9s infinite alternate}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}.door:before,.door:after{content:'';position:absolute;top:0;bottom:0;width:50%;background:#104e57;animation:open .5s forwards}.door:before{left:0;transform-origin:left}.door:after{right:0;transform-origin:right}@keyframes open{from{transform:scaleX(1)}to{transform:scaleX(0)}}@keyframes walk{0%{transform:translateX(-180px) rotate(-7deg)}25%{transform:translateX(25px) rotate(7deg)}48%{transform:translateX(47px) rotate(15deg)}70%{transform:translateX(73px) scaleX(-1) rotate(-12deg)}100%{transform:translateX(108px) rotate(0)}}@keyframes word{0%{opacity:0;transform:translateX(75px)}25%{opacity:1;transform:translateX(75px)}100%{opacity:1;transform:translateX(0)}}@keyframes appear{0%,75%{opacity:0}100%{opacity:1}}@keyframes pulse{to{opacity:.25;transform:translateY(-5px)}}@keyframes bow{from{transform:rotate(8deg)}to{transform:rotate(0)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important}}@media(min-width:700px){#app{border-inline:1px solid #e2e8e0}} 
 
 /* V0.1.1 presentation and rig; one shared vector, no external assets. */
-:root{--ink:#123f48;--petrol:#174b54;--accent:#087e79;--paper:#fffcf5;--line:#e3ebe4;--motion:4.8s}body{background:#e7efe9}#app{position:relative;padding:24px 22px 32px;box-shadow:0 0 48px #173c4510}h1{font-size:clamp(26px,7vw,34px);line-height:1.15;letter-spacing:-1.1px}p{margin:10px 0 16px}button{transition:transform .15s,background .2s}button:active{transform:scale(.98)}button.primary{min-height:54px;background:#087e79}button.plain{min-height:44px}.card{border-radius:20px}.hero{overflow:hidden}.hero .fox{width:190px;height:210px;animation:none}.fox-head,.fox-body,.fox-tail,.fox-arm,.fox-leg,.fox-eyes{transform-box:fill-box;transform-origin:center}.fox-tail{transform-origin:10% 80%;animation:tail-sway 3s ease-in-out infinite}.fox-eyes{animation:blink 5s infinite}.fox-relief{opacity:0}.fox-idle .fox-body{transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}.fox-bow .fox-body{transform-origin:50% 90%;animation:greeting 1.1s ease both}.fox-bow .right-arm{transform-origin:10% 10%;animation:wave 1.1s ease both}@keyframes tail-sway{50%{transform:rotate(-8deg)}}@keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}@keyframes breathe{50%{transform:scaleY(1.025)}}@keyframes greeting{0%,100%{transform:rotate(0)}45%{transform:rotate(12deg) translateY(3px)}}@keyframes wave{45%{transform:rotate(-32deg)}}
+:root{--ink:#123f48;--petrol:#174b54;--accent:#087e79;--paper:#fffcf5;--line:#e3ebe4}body{background:#e7efe9}#app{position:relative;padding:24px 22px 32px;box-shadow:0 0 48px #173c4510}h1{font-size:clamp(26px,7vw,34px);line-height:1.15;letter-spacing:-1.1px}p{margin:10px 0 16px}button{transition:transform .15s,background .2s}button:active{transform:scale(.98)}button.primary{min-height:54px;background:#087e79}button.plain{min-height:44px}.card{border-radius:20px}.hero{overflow:hidden}.hero .fox{width:190px;height:210px;animation:none}.fox-head,.fox-body,.fox-tail,.fox-arm,.fox-leg,.fox-eyes{transform-box:fill-box;transform-origin:center}.fox-tail{transform-origin:10% 80%;animation:tail-sway 3s ease-in-out infinite}.fox-eyes{animation:blink 5s infinite}.fox-relief{opacity:0}.fox-idle .fox-body{transform-origin:50% 100%;animation:breathe 3s ease-in-out infinite}.fox-bow .fox-body{transform-origin:50% 90%;animation:greeting 1.1s ease both}.fox-bow .right-arm{transform-origin:10% 10%;animation:wave 1.1s ease both}@keyframes tail-sway{50%{transform:rotate(-8deg)}}@keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}@keyframes breathe{50%{transform:scaleY(1.025)}}@keyframes greeting{0%,100%{transform:rotate(0)}45%{transform:rotate(12deg) translateY(3px)}}@keyframes wave{45%{transform:rotate(-32deg)}}
 .welcome-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.welcome-top small{font-weight:700;letter-spacing:.08em;text-transform:uppercase}.welcome-scene{position:relative;min-height:290px;isolation:isolate;background:linear-gradient(155deg,#e6f3e9,#ccece2);border-radius:32px;padding:16px 16px 8px;text-align:center;overflow:hidden}.welcome-scene:before{content:'';position:absolute;z-index:-1;inset:30px 35px 20px;background:#ffffff65;border-radius:50%}.welcome-scene .fox{width:194px;height:214px;position:relative;z-index:1}.scene-icon{position:absolute;display:grid;place-items:center;width:56px;height:56px;border-radius:19px;background:#fff8e9;box-shadow:0 6px 16px #174b5415;color:#087e79;font-size:27px;font-weight:bold;transform:rotate(-10deg)}.scene-icon.one{left:18px;top:87px}.scene-icon.two{right:18px;top:55px;transform:rotate(10deg)}.scene-icon.three{right:20px;bottom:62px;transform:rotate(-7deg)}.welcome-scene .bubble{position:relative;z-index:2;max-width:280px;margin:-1px auto 10px;border:1px solid #c6ded3;font-size:15px;line-height:1.45;box-shadow:0 5px 12px #174b540c;text-align:center}.welcome-scene .bubble:before{content:'';position:absolute;top:-7px;left:50%;width:12px;height:12px;background:white;border-left:1px solid #c6ded3;border-top:1px solid #c6ded3;transform:rotate(45deg)}.welcome-copy{text-align:center;padding:12px 4px}.welcome-copy p{font-size:15px}.one-dot{width:8px;height:8px;border-radius:50%;background:#087e79;margin:6px auto 18px}.welcome-bottom{text-align:center}.provider{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:58px;margin:0}.provider-icon{width:32px;height:32px;background:#e4f2ec;color:#16645e;border-radius:10px;display:grid;place-items:center;font-size:19px}.provider small{margin-left:auto;font-size:17px}.auth-options{display:grid;gap:10px;margin:18px 0}.auth-options .guest-choice{background:#e0f3eb;border-color:#a9d5c9}.auth-note{padding:12px 14px;border-radius:14px;background:#f4eee0;color:#6c5b3c;font-size:13px}.setup-intro .tiny .fox{height:64px;width:59px}
-.splash{background:radial-gradient(ellipse at 76% 22%,#43b4ad44,transparent 48%),radial-gradient(ellipse at 20% 80%,#24968c44,transparent 45%),linear-gradient(145deg,#143e4d,#087e80)}.stage{width:min(96vw,440px);height:258px;display:block;isolation:isolate;--unit:clamp(0.7px,0.24vw,1px)}.stage:after{content:'';position:absolute;bottom:39px;left:10%;width:80%;height:1px;background:#c3f4e13b}.stage .fox{left:0;top:12px;width:142px;height:156px;animation:none}.stage .rig{position:absolute;top:48px;left:0;width:142px;height:156px;z-index:2;animation:rig-travel var(--motion) linear both}.stage .fox-splash{position:absolute;top:0;left:0;animation:rig-facing var(--motion) linear both}.stage .wordmark{position:absolute;top:153px;left:0;width:100%;font-size:clamp(32px,9vw,43px);font-weight:800;letter-spacing:-2px;line-height:1.1;white-space:nowrap;animation:word-travel var(--motion) linear both}.stage .fox-splash .left-arm,.stage .fox-splash .right-arm{transform-origin:50% 5%;animation:push-arm var(--motion) both}.stage .fox-splash .left-leg,.stage .fox-splash .right-leg{transform-origin:50% 5%;animation:step-leg .42s ease-in-out 9 alternate}.stage .fox-splash .right-leg{animation-direction:alternate-reverse}.stage .fox-splash .fox-body{transform-origin:50% 90%;animation:effort var(--motion) both}.stage .fox-splash .fox-smile{animation:smile var(--motion) both}.stage .fox-splash .fox-relief{animation:relief var(--motion) both}.splash p{margin:-20px 0 14px;animation:slogan var(--motion) both}.door:before,.door:after{z-index:6;background:#134a54;animation:open .5s both}
+.splash{background:radial-gradient(ellipse at 76% 22%,#43b4ad44,transparent 48%),radial-gradient(ellipse at 20% 80%,#24968c44,transparent 45%),linear-gradient(145deg,#143e4d,#087e80)}.stage{width:min(96vw,440px);height:258px;display:block;isolation:isolate;--unit:clamp(0.7px,0.24vw,1px)}.stage:after{content:'';position:absolute;bottom:39px;left:10%;width:80%;height:1px;background:#c3f4e13b}.stage .fox{left:0;top:12px;width:142px;height:156px;animation:none}.stage .rig{position:absolute;top:48px;left:0;width:142px;height:156px;z-index:2;animation:rig-travel var(--motion) linear both}.stage .fox-splash{position:absolute;top:0;left:0;animation:rig-facing var(--motion) linear both}.stage .wordmark{position:absolute;top:153px;left:0;width:100%;font-size:clamp(32px,9vw,43px);font-weight:800;letter-spacing:-2px;line-height:1.1;white-space:nowrap;animation:word-travel var(--motion) linear both}.stage .fox-splash .left-arm,.stage .fox-splash .right-arm{transform-origin:50% 5%;animation:push-arm var(--motion) both}.stage .fox-splash .left-leg,.stage .fox-splash .right-leg{transform-origin:50% 5%;animation:step-leg .24s ease-in-out 7 alternate}.stage .fox-splash .right-leg{animation-direction:alternate-reverse}.stage .fox-splash .fox-body{transform-origin:50% 90%;animation:effort var(--motion) both}.stage .fox-splash .fox-smile{animation:smile var(--motion) both}.stage .fox-splash .fox-relief{animation:relief var(--motion) both}.splash p{margin:-20px 0 0;animation:slogan var(--motion) both}.door:before,.door:after{z-index:6;background:#134a54;animation:open var(--door-motion) both}
+
+.splash {
+  grid-template-columns: minmax(0, 1fr);
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  padding-block: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-bottom));
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+
+#app .splash .splash-skip {
+  position: relative;
+  z-index: 7;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-color: #d4f1e9;
+  background-color: #134a54;
+  color: #fff;
+  font-size: 14px;
+}
+
+@media (max-height: 440px) {
+  .splash .stage {
+    margin-block: -31px;
+    transform: scale(.76);
+  }
+}
+
+@media (max-height: 310px) {
+  .splash .stage {
+    margin-block: -60px;
+    transform: scale(.56);
+  }
+}
+
 @keyframes rig-travel{0%{transform:translateX(-155px)}18%{transform:translateX(calc(min(48vw,220px) - 205px))}38%{transform:translateX(calc(min(48vw,220px) - 187px))}43%{transform:translateX(calc(min(48vw,220px) - 187px))}66%{transform:translateX(calc(min(48vw,220px) - 169px))}72%{transform:translateX(calc(min(48vw,220px) - 169px))}100%{transform:translateX(calc((min(96vw,440px) - 142px)/2)) translateY(-55px)}}@keyframes rig-facing{0%,38%{transform:scaleX(1)}43%,69%{transform:scaleX(-1)}74%,100%{transform:scaleX(1)}}@keyframes word-travel{0%{opacity:0;transform:translateX(calc(-36 * var(--unit)))}18%{opacity:1;transform:translateX(calc(-36 * var(--unit)))}38%,43%{opacity:1;transform:translateX(calc(-18 * var(--unit)))}66%,100%{opacity:1;transform:translateX(0)}}@keyframes push-arm{0%,17%,73%,100%{transform:rotate(0)}22%,38%{transform:rotate(-75deg)}44%,68%{transform:rotate(18deg)}}@keyframes step-leg{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}@keyframes effort{0%,18%,74%,100%{transform:rotate(0)}24%,38%{transform:rotate(13deg) scaleY(.94)}44%,68%{transform:rotate(-11deg) scaleY(.95)}}@keyframes smile{0%,68%,86%,100%{opacity:1}72%,82%{opacity:0}}@keyframes relief{0%,68%,86%,100%{opacity:0}72%,82%{opacity:1}}@keyframes slogan{0%,82%{opacity:0;transform:translateY(5px)}100%{opacity:1;transform:translateY(0)}}
 @media(max-height:650px){.welcome-top{margin-bottom:8px}.welcome-scene{min-height:240px}.welcome-scene .fox{width:156px;height:172px}.welcome-copy{padding:5px 2px}.welcome-copy h1{font-size:26px}.welcome-copy p{margin:6px 0 10px}}@media(max-width:350px){#app{padding-inline:15px}.scene-icon{width:42px;height:42px;font-size:21px}.scene-icon.one{left:9px}.scene-icon.two,.scene-icon.three{right:9px}.nav button{font-size:10px}}@media(prefers-reduced-motion:reduce){.stage .rig{animation:none;left:50%;transform:translateX(-50%) translateY(-55px)}.stage .wordmark,.splash p{animation:none}.fox-relief{opacity:0}}
 
@@ -18535,15 +18570,38 @@ function noteBack(){if(noteOrigin==='lesson'&&lessonSession){resumeStudy();rende
 function readyCards(){return educationContent.topics.flatMap(t=>t.sections.map((m,i)=>({id:t.id+'-'+i,topic:t.id,front:m.example,back:m.steps.join(' → '),custom:false}))) }
 function allCards(){return [...readyCards(),...notebook().cards.filter(c=>c.level===s.level).map(c=>({...c,custom:true}))]}
 function cardRating(id){return notebook().ratings.find(x=>x.level===s.level&&x.id===id)?.value||''}
-function rateCard(id,value){const c=allCards().find(x=>x.id===id);if(!s.done||!c||!['known','unknown'].includes(value))return false;const l=notebook();l.ratings=l.ratings.filter(x=>x.level!==s.level||x.id!==id);l.ratings.push({level:s.level,topic:c.topic,id,value});save();return true}
+function rateCard(id,value){
+ const card=allCards().find(x=>x.id===id);
+ if(!s.done||!card||!['known','unknown'].includes(value))return false;
+ const library=notebook(),previous=library.ratings;
+ library.ratings=previous.filter(x=>x.level!==s.level||x.id!==id);
+ library.ratings.push({level:s.level,topic:card.topic,id,value});
+ if(save())return true;
+ library.ratings=previous;
+ return false;
+}
 function upsertCard(id,topic,front,back){if(!s.done||!topicBy(topic)||typeof front!=='string'||typeof back!=='string'||!front.trim()||!back.trim()||front.length>300||back.length>1000)return false;const l=notebook();if(id){const c=l.cards.find(x=>x.level===s.level&&x.id===id);if(!c)return false;Object.assign(c,{topic,front:front.trim(),back:back.trim()});l.ratings=l.ratings.filter(x=>x.level!==s.level||x.id!==id)}else{if(l.cards.filter(c=>c.level===s.level).length>=300)return false;let suffix=0;const prefix='u-'+Date.now().toString(36)+'-';while(l.cards.some(c=>c.id===prefix+suffix))suffix++;l.cards.push({id:prefix+suffix,level:s.level,topic,front:front.trim(),back:back.trim()})}save();return true}
 function deleteCard(id){const l=notebook();if(!l.cards.some(c=>c.id===id&&c.level===s.level))return false;l.cards=l.cards.filter(c=>c.id!==id||c.level!==s.level);l.ratings=l.ratings.filter(c=>c.id!==id||c.level!==s.level);save();return true}
 let cardSession=null,cardFilter='all',cardStatus='all';
 function filteredCards(){return allCards().filter(c=>(cardFilter==='all'||topicBy(c.topic).subject===cardFilter)&&(cardStatus==='all'||(cardStatus==='new'?!cardRating(c.id):cardRating(c.id)===cardStatus)))}
 function cardsView(){leaveEducation();cardSession=null;const cards=allCards(),filtered=filteredCards();set(eduBtn('‹ Ana sayfa','goHome','','plain')+'<div class="edu-head"><small>HATIRLA VE ÖĞREN</small><h1>Bilgi kartları</h1><p>Hazır kartları çalış veya kendi kartlarını oluştur.</p></div><div class="card card-stats"><b>'+cards.length+' kart</b><span>'+cards.filter(c=>cardRating(c.id)==='known').length+' biliyorum</span><span>'+cards.filter(c=>cardRating(c.id)==='unknown').length+' bilmiyorum</span></div><label for="cardSubject">Ders</label><select id="cardSubject">'+['all',...subjects].map(x=>'<option value="'+esc(x)+'" '+(cardFilter===x?'selected':'')+'>'+esc(x==='all'?'Tüm dersler':x)+'</option>').join('')+'</select><label for="cardStatus">Durum</label><select id="cardStatus">'+[['all','Tümü'],['new','Yeni'],['known','Biliyorum'],['unknown','Bilmiyorum']].map(([k,v])=>'<option value="'+k+'" '+(cardStatus===k?'selected':'')+'>'+v+'</option>').join('')+'</select><p>'+filtered.length+' kart hazır</p>'+eduBtn('Kartları çalış','cardsStart','','wide primary')+eduBtn('Kendi kartını oluştur','cardNew')+eduBtn('Kartlarımı düzenle','cardManage')+eduBtn('Not defterim','notes')+nav())}
 function startCards(){const ids=filteredCards().map(c=>c.id);if(!ids.length)return msg('Bu filtrede kart yok.');cardSession={ids,index:0,revealed:false};renderCard()}
-function renderCard(){const z=cardSession,c=z&&allCards().find(x=>x.id===z.ids[z.index]);if(!c)return cardsView();set(eduBtn('‹ Kartlar','cards','','plain')+'<div class="row between"><small>'+esc(topicBy(c.topic).subject)+'</small><small>'+(z.index+1)+' / '+z.ids.length+'</small></div><div class="track"><i style="width:'+100*(z.index+1)/z.ids.length+'%"></i></div><article class="flash-card"><small>'+(z.revealed?'CEVAP':'SORU')+'</small><h2>'+esc(c.front)+'</h2>'+(z.revealed?'<p>'+esc(c.back)+'</p>':'<p>Önce cevabı hatırlamaya çalış.</p>')+'</article>'+(z.revealed?'<div class="grid">'+eduBtn('Bilmiyorum','cardRate','unknown')+eduBtn('Biliyorum','cardRate','known','primary')+'</div>':eduBtn('Cevabı göster','cardReveal','','wide primary'))+'<p class="muted">Kartlar soru kotasını ve XP’yi değiştirmez.</p>')}
-function nextCard(value){const z=cardSession;if(!z?.revealed||!rateCard(z.ids[z.index],value))return;if(++z.index>=z.ids.length){cardSession=null;set(header('Kart çalışması tamamlandı')+'<p>Seçtiğin durumlar kaydedildi.</p>'+eduBtn('Kartlara dön','cards','','wide primary')+nav())}else{z.revealed=false;renderCard()}}
+function renderCard(){const z=cardSession,c=z&&allCards().find(x=>x.id===z.ids[z.index]);if(!c)return cardsView();set(eduBtn('‹ Kartlar','cards','','plain')+'<div class="row between"><small>'+esc(topicBy(c.topic).subject)+'</small><small>'+(z.index+1)+' / '+z.ids.length+'</small></div><div class="track"><i style="width:'+100*(z.index+1)/z.ids.length+'%"></i></div><article class="flash-card"><small>'+(z.revealed?'CEVAP':'SORU')+'</small><h2>'+esc(c.front)+'</h2>'+(z.revealed?'<p>'+esc(c.back)+'</p>':'<p>Önce cevabı hatırlamaya çalış.</p>')+'</article>'+(z.revealed?'<div class="grid">'+eduBtn('Bilmiyorum','cardRate','unknown')+eduBtn('Biliyorum','cardRate','known','primary')+'</div>':eduBtn('Cevabı göster','cardReveal','','wide primary'))+'<p class="muted">Kartlar soru kotasını ve XP’yi değiştirmez.</p>'+err)}
+function nextCard(value){
+ const session=cardSession;
+ if(!session?.revealed)return;
+ if(!rateCard(session.ids[session.index],value)){
+  if(!storageOK)msg('Kart durumu kaydedilemedi. Yeniden dene.');
+  return;
+ }
+ if(++session.index>=session.ids.length){
+  cardSession=null;
+  set(header('Kart çalışması tamamlandı')+'<p>Seçtiğin durumlar kaydedildi.</p>'+eduBtn('Kartlara dön','cards','','wide primary')+nav());
+ }else{
+  session.revealed=false;
+  renderCard();
+ }
+}
 let editCardId='';function cardEditor(id=''){const c=id&&allCards().find(x=>x.id===id&&x.custom);if(id&&!c)return;editCardId=id;set(eduBtn('‹ Kartlar','cards','','plain')+'<h1>'+(id?'Kartı düzenle':'Kendi kartını oluştur')+'</h1><label for="cardTopic">Konu</label><select id="cardTopic">'+educationContent.topics.map(t=>'<option value="'+t.id+'" '+(c?.topic===t.id?'selected':'')+'>'+esc(t.subject+' · '+t.title)+'</option>').join('')+'</select><label for="cardFront">Ön yüz / soru</label><textarea id="cardFront" maxlength="300" rows="3">'+esc(c?.front||'')+'</textarea><label for="cardBack">Arka yüz / cevap</label><textarea id="cardBack" maxlength="1000" rows="5">'+esc(c?.back||'')+'</textarea>'+err+eduBtn('Kartı kaydet','cardSave','','wide primary')+eduBtn('Vazgeç','cards','','plain'))}
 function manageCards(){const cards=allCards().filter(c=>c.custom);set(eduBtn('‹ Kartlar','cards','','plain')+'<h1>Kendi kartlarım</h1>'+(cards.length?cards.map(c=>'<article class="card"><h2>'+esc(c.front)+'</h2><p>'+esc(c.back)+'</p><div class="row">'+eduBtn('Düzenle','cardEdit',c.id)+eduBtn('Sil','cardDelete',c.id)+'</div></article>').join(''):'<p>Henüz kendi kartını oluşturmadın.</p>')+eduBtn('Yeni kart','cardNew','','wide primary')+nav())}
 // MODULE: map-asset.js
@@ -21201,11 +21259,228 @@ validateOfficialTopicSources();
 // Report normalized gaps separately; do not equate difficulty or persist new fields.
 function weakRate0729(history=examHistory(),level=s.level){const w=examWeakness0727(history,level);return {...w,topics:w.topics.map(x=>({...x,gap:(x.wrong*1.25+x.blank)/x.total})).sort((a,b)=>b.gap-a.gap||b.total-a.total||a.title.localeCompare(b.title,'tr'))};}
 const coach0729=coachView;coachView=function(){const original=coach0729(),w=weakRate0729();if(!w.count||!w.topics.length)return original;const markup='<details class="card"><summary>Foksi · Oransal konu analizi</summary><p>Son '+w.count+' farklı deneme · az soru içeren konularda sonuç ön değerlendirmedir.</p>'+w.topics.slice(0,5).map(x=>'<article class="focus-topic0719"><b>'+esc(x.title)+'</b><small>'+x.total+' soru · '+x.wrong+' yanlış · '+x.blank+' boş'+(x.total<5?' · sınırlı örneklem':'')+'</small><div class="focus-actions0719">'+eduBtn('Derse git','lesson',x.id,'choice')+eduBtn('Yeni soru çöz','focusPractice0719',x.id,'choice')+'</div></article>').join('')+'<small>Net kaybı soru sayısına bölünerek sıralanır. KPSS puanı veya kesin konu seviyesi değildir.</small></details>';return original.replace('<section class="card coach-timer">',()=>markup+'<section class="card coach-timer">');};
-const pack0729=packBackup057;packBackup057=function(){return {...pack0729(),appVersion:'0.7.29'};};
+const pack0729=packBackup057;packBackup057=function(){return {...pack0729(),appVersion:'0.7.30'};};
+// MODULE: evidence0730.js
+// Item-level review of previously pending exam answers.
+const evidenceSources0730 = {
+  fronts: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite1/files/basic-html/page21.html', 'MEB · 12. sınıf İnkılap Tarihi · Kanal ve Çanakkale cepheleri'],
+  resistance: ['https://ogmmateryal.eba.gov.tr/panel/upload/files/p5vzllnnduh.pdf#page=46', 'MEB · Tarih 12 yardımcı kaynak · Kuvayı Milliye'],
+  protests: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/3adim/tyt/tarih/tarih.pdf#page=119', 'MEB · 3 Adım TYT Tarih · Mütareke sonrası mitingler'],
+  assembly: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page48.html', 'MEB · Türk Kültür ve Medeniyet Tarihi 11 · Cumhuriyet dönemi devlet teşkilatı'],
+  army: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page21.html', 'MEB · 12. sınıf İnkılap Tarihi · Düzenli ordunun kuruluşu'],
+  circular: ['https://ogmmateryal.eba.gov.tr/panel/upload/kitap/omddjuzc1ox.pdf#page=37', 'MEB · Amasya Genelgesi · Genelgenin üçüncü maddesi'],
+  literacy: ['https://ogmmateryal.eba.gov.tr/panel/upload/pdf/0k21zctmwhm.pdf#page=196', 'MEB · Türk Kültür ve Medeniyet Tarihi · Cumhuriyet döneminde eğitim, s. 196'],
+  egypt: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/ayt/tarih/files/basic-html/page131.html', 'MEB · Dört Dörtlük AYT Tarih · Osmanlı ve Memlükler, s. 131'],
+  tanzimat: ['https://ogmmateryal.eba.gov.tr/panel/upload/pdf/0k21zctmwhm.pdf#page=121', 'MEB · Türk Kültür ve Medeniyet Tarihi · Tanzimat ve Islahat fermanları, s. 121'],
+  parliament: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite3/files/basic-html/page22.html', 'MEB · Türk Kültür ve Medeniyet Tarihi 11 · Meşrutiyet ve Kanun-i Esasi'],
+  suez: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f6/12/cografya/cografya.pdf#page=3', 'MEB · 12. sınıf Coğrafya Çalışma Defteri · Süveyş Kanalı, s. 3'],
+  relief: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/ankara/unite1/bolum1234/files/basic-html/page58.html', 'MEB · Coğrafya 9 · Plato ve delta ovası, s. 58'],
+  aspect: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/ankara/unite1/bolum5/files/basic-html/page13.html', 'MEB · Coğrafya 9 · Bakı ve yükselti'],
+  erosion: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite4/files/basic-html/page22.html', 'MEB · Coğrafya 10 · Erozyon önlemleri, s. 251'],
+  sectors: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page53.html', 'MEB · Coğrafya 10 · Ekonomik faaliyet türleri'],
+  solar: ['https://www.enerji.gov.tr/gunes-bilgimerkezi', 'Enerji ve Tabii Kaynaklar Bakanlığı · Fotovoltaik güneş hücreleri'],
+  nato: ['https://www.mfa.gov.tr/turkiye-nato-60-yildir-birlikte.tr.mfa', 'Dışişleri Bakanlığı · Türkiye ve NATO, müşterek savunma'],
+  karahan: ['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page194.html', 'MEB · Defterim Tarih 9 · İlk Türk-İslam edebî eserleri, s. 194'],
+  siyasetname: ['https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf#page=200', 'MEB · Tarih 9 · Nizâmülmülk ve Siyasetnâme, s. 200'],
+  preveze: ['https://ogmmateryal.eba.gov.tr/panel/upload/pdf/rw0hf3ajmga.pdf#page=158', 'MEB · Tarih 10 · Preveze Deniz Zaferi, s. 158']
+};
+
+const audited0730 = [
+  ['full051079', 'Çanakkale Boğazı', 'fronts', 'MEB, İtilaf donanmasının Çanakkale Boğazı’nı geçme girişimini cephe anlatımında açıklar.'],
+  ['full061079', 'Boğazların denetimi', 'fronts', 'İtilaf Devletleri, İstanbul ve Boğazların denetimi için Çanakkale Cephesi’ni açtı.'],
+  ['full075101', 'Güneş ışınımı', 'solar', 'Bakanlığın fotovoltaik bölümüne göre güneş hücreleri gelen ışınımı elektrik enerjisine dönüştürür.'],
+  ['full078079', 'Kanal Cephesi', 'fronts', 'MEB, Osmanlı kuvvetlerinin Süveyş’e yönelik harekâtını Kanal Cephesi başlığı altında açıklar.'],
+  ['full078080', 'Kuvayı Milliye', 'resistance', 'MEB, işgallere tepki olarak yerel halkın gönüllü katılımıyla oluşan güçleri Kuvayı Milliye olarak adlandırır.'],
+  ['full078082', 'Yönetim yetkisinin millet iradesine dayanması', 'assembly', '1921 Anayasası’nın millî egemenlik ilkesi, yönetim yetkisinin dayanağının millet iradesi olduğunu gösterir.'],
+  ['full078083', 'TBMM', 'army', 'MEB, I. İnönü’nün düzenli ordu tarafından kazanıldığını ve ordunun kurulması için Meclis’in aldığı önlemleri açıklar.'],
+  ['full078092', 'Bakı', 'aspect', 'Güneşe dönük yamaç daha çok ısınır. MEB, karın bu yamaçta daha erken erimesini bakıyla açıklar.'],
+  ['full0713062', 'Türkçe ve İslam kültürü', 'karahan', 'MEB, Karahanlıların Türkçeyi resmî dil olarak kullanmasını ve bu dönemdeki Türk-İslam edebiyatını birlikte ele alır.'],
+  ['full0713078', 'Hukuki ve idari yenileşme', 'tanzimat', 'MEB, 1839 Fermanı’nın güvenlik, yargı ve vergilendirme düzenlemelerini açıklar. Bu başlıklar hukuk ve idarenin yenilenmesini gösterir.'],
+  ['full0713083', 'Millî egemenliğe dayalı yönetim', 'assembly', 'MEB, 23 Nisan 1920’de TBMM’nin açılmasını halk egemenliğinin kurumsallaşmasıyla ilişkilendirir.'],
+  ['full0713086', 'Eğitim', 'literacy', 'MEB’in eğitim bölümünde Tevhid-i Tedrisat ile okulların eğitim idaresine bağlanarak öğretim birliğinin kurulduğu belirtilir.'],
+  ['full0713090', 'Plato', 'relief', 'Çevresinden yüksek bir düzlüğün derin akarsu vadileriyle yarılması platonun ayırt edici özelliğidir.'],
+  ['full0717063', 'Dil araştırmaları', 'karahan', 'MEB, Kaşgarlı Mahmud’un Dîvânu Lugâti’t-Türk adlı eserini Türkçeye ilişkin bir sözlük olarak tanımlar.'],
+  ['full0717065', 'Siyasetname', 'siyasetname', 'MEB, Büyük Selçuklu veziri Nizâmülmülk’ün yönetim ve hükümdarlık üzerine görüşlerini Siyasetnâme adlı eserinden aktarır.'],
+  ['full0717073', 'Yavuz Sultan Selim', 'egypt', 'Mercidabık 1516’da, Ridaniye 1517’de Yavuz Sultan Selim’in saltanatında gerçekleşti.'],
+  ['full0717080', 'Farklı coğrafyalarda mücadele ettiğini', 'fronts', 'MEB, Kafkas harekâtını doğuda, Kanal Cephesi’ni Mısır ve Süveyş çevresinde ele alır. Bu iki konum farklı coğrafyalardaki mücadeleyi gösterir.'],
+  ['full0717083', 'Yönetim anlayışının hukuki temele kavuşmasını', 'assembly', 'MEB’e göre 1921 Anayasası egemenliği millete dayandırır. Anayasaya yazılması bu yönetim anlayışına hukuki dayanak kazandırdı.'],
+  ['full0717088', 'Yükselti', 'aspect', 'MEB’in sıcaklığın dağılışında yükseklik bölümüne göre diğer koşullar benzerken yükseldikçe sıcaklık genel olarak düşer.'],
+  ['full0717091', 'Plato', 'relief', 'Akarsu vadilerinin parçaladığı yüksek düzlük, hayvancılık kullanımından bağımsız olarak plato biçimidir.'],
+  ['full07231_063', 'Türk yazı kültürüne', 'karahan', 'MEB, Kutadgu Bilig ile Dîvânu Lugâti’t-Türk’ü dönemin Türk-İslam edebiyatının ilk yazılı ürünleri arasında gösterir.'],
+  ['full07231_069', 'Yavuz Sultan Selim', 'egypt', 'MEB, Memlüklere karşı Mercidabık ve Ridaniye savaşlarını Yavuz Sultan Selim devrinde tarihler.'],
+  ['full07231_077', 'Bireyin hukuki güvenliği', 'tanzimat', 'Ferman, tebaanın canı ve malı için güvence öngörür. Bu hükümler bireyin hukuki güvenliğine ilişkindir.'],
+  ['full07231_080', 'Boğaz geçişini denetleyerek', 'fronts', 'İtilaf donanması İstanbul yolunu açmak için Çanakkale Boğazı’nı geçmeyi denedi. Osmanlı savunması bu geçişi önledi.'],
+  ['full07231_081', 'İşgaller', 'resistance', 'MEB, yerel direnişin ortaya çıkışını Mondros sonrasındaki işgallere verilen tepkiyle açıklar.'],
+  ['full07231_083', 'Temsile dayalı merkezî yönetim', 'assembly', 'Meclisin açılmasıyla halk egemenliği merkezî bir karar ve temsil organında kurumsallaştı.'],
+  ['full07231_086', 'Okuryazarlığı yaygınlaştırma', 'literacy', 'Yeni harfler okuma yazmayı kolaylaştırmayı, Millet Mektepleri bu harflerin daha geniş bir nüfusa öğretilmesini amaçladı.'],
+  ['full07231_095', 'Güneş ışığı', 'solar', 'Fotovoltaik hücre, güneşten gelen ışığı elektrik enerjisine dönüştürür.'],
+  ['full07231_098', 'Delta', 'relief', 'MEB, akarsuyun taşıdığı alüvyonların deniz kıyısında birikmesiyle oluşan şekli delta ovası olarak açıklar.'],
+  ['full07232_076', 'Hukuki eşitlik', 'tanzimat', 'MEB, Islahat hükümlerini farklı dinlere mensup Osmanlı tebaasının hakları ve eşit muamele hedefiyle ilişkilendirir.'],
+  ['full07232_079', 'Akdeniz ve Kızıldeniz', 'suez', 'MEB, Süveyş Kanalı’nı Akdeniz ile Kızıldeniz arasında Mısır’da açılmış bir su yolu olarak tanımlar.'],
+  ['full07232_080', 'Toplumsal ve siyasi', 'protests', 'MEB, işgallere karşı düzenlenen Fatih ve Sultanahmet mitinglerini örnek verir. Halkın kolektif protestosu toplumsal katılım ve siyasi tepki içerir.'],
+  ['full07232_081', 'Ulusal iradeye dayanma', 'circular', 'Amasya Genelgesi’nin üçüncü maddesi bağımsızlığa ulaşma sorumluluğunu milletin kararlılığına ve kararına bağlar.'],
+  ['full07232_082', 'Millî egemenlik', 'assembly', 'MEB, 1921 Anayasası’nın yönetim düzenini egemenliğin millete ait olması ilkesiyle açıklar.'],
+  ['full07232_087', 'Ortak savunma', 'nato', 'Dışişleri Bakanlığı, Türkiye’nin NATO üyeliğini Vaşington Antlaşması’nın müşterek savunma hükmüyle ilişkilendirir.'],
+  ['full07232_098', 'Plato', 'relief', 'MEB’in yer şekilleri tanımında vadilerce yarılmış yüksek düzlük plato olarak sınıflandırılır.'],
+  ['full07232_099', 'Bakı', 'aspect', 'Güneşe göre yamaç yönü, ışınların gelişini ve ısınmayı değiştirir. Bu nedenle bakıya dönük yamaçta kar daha erken eriyebilir.'],
+  ['full0727_065', 'Siyasetname', 'siyasetname', 'MEB, Selçuklu veziri Nizâmülmülk’ün hükümdarın nitelikleri ve yönetim üzerine görüşlerini Siyasetnâme’ye bağlar.'],
+  ['full0727_073', 'Mercidabık ve Ridaniye', 'egypt', 'Mercidabık Suriye’de, Ridaniye Mısır’da Osmanlı hâkimiyetinin kurulmasıyla ilişkilidir.'],
+  ['full0727_074', 'Preveze', 'preveze', 'MEB, Barbaros Hayreddin Paşa komutasındaki donanmanın 1538’deki zaferini Preveze olarak tarihler.'],
+  ['full0727_077', 'Hukuki güvenceyi artırma', 'tanzimat', 'Can ve mal emniyetine ilişkin ferman hükümleri, bireylerin hukuken korunmasını güçlendirmeyi hedefledi.'],
+  ['full0727_078', 'I. Meşrutiyet', 'parliament', 'MEB, 1876’da Kanun-i Esasi’nin ilanıyla meşruti yönetime geçildiğini ve Meclis-i Umumi’nin yasamadaki rolünü açıklar.'],
+  ['full0727_080', 'İstanbul\'a denizden ulaşma', 'fronts', 'MEB, İstanbul’un denetimini İtilaf Devletlerinin hedefleri arasında sayar. Boğaz savunması aşılsaydı İstanbul’a denizden yaklaşmaları kolaylaşabilirdi.'],
+  ['full0727_081', 'Millî direnişin örgütlenmesi', 'resistance', 'İşgallere karşı yerel halkın kurduğu Kuvayı Milliye birlikleri, MEB’e göre Millî Mücadele’nin örgütlenmesine katkı sağladı.'],
+  ['full0727_083', 'Millî temsilin merkezleşmesi', 'assembly', 'TBMM’nin Ankara’da açılması ve yasama yetkisini kullanması, milletin siyasal temsilini bu merkezde topladı.'],
+  ['full0727_086', 'Yeni yazıyla okuryazarlığı artırma', 'literacy', 'MEB, Millet Mekteplerinin yeni harfleri öğretmek ve halkın okuryazarlığını artırmak amacıyla açıldığını belirtir.'],
+  ['full0727_089', 'Yükselti', 'aspect', 'MEB, yükselti arttıkça sıcaklığın genellikle düştüğünü açıklar. Bu etki yüksek iç bölgede dona elverişli koşulları artırabilir.'],
+  ['full0727_090', 'Delta ovası', 'relief', 'Akarsuyun ağzında alüvyon birikirse kıyıda delta ovası gelişebilir.'],
+  ['full0727_092', 'Birincil-ikincil-üçüncül', 'sectors', 'MEB’in sınıflamasında balıkçılık doğal kaynaktan elde etme, konserve yapımı işleme, market satışı ticarettir. Bunlar sırasıyla birincil, ikincil ve üçüncül faaliyetlerdir.'],
+  ['full0727_098', 'Akarsularla yarılmış yüksek düzlük olması', 'relief', 'Yüksek bir düzlüğün akarsu vadileriyle parçalanması, platonun MEB’de verilen tanımının parçasıdır.'],
+  ['full0727_100', 'Yüzey akışıyla toprak kaybını', 'erosion', 'MEB, eğime dik sürümü yüzey suyu akışını ve buna bağlı erozyonu azaltan bir önlem olarak verir.'],
+  ['full0727_105', 'İmalat ve perakende', 'sectors', 'Unun ekmeğe dönüştürülmesi ikincil kapsamda imalat, üretilen ekmeğin dükkânda tüketiciye satılması üçüncül kapsamda perakendedir.']
+];
+
+for (const [id, expectedAnswer, source, note] of audited0730) {
+  const question = examQ(id);
+  const [url, label] = evidenceSources0730[source];
+  if (!question || question.sourceStatus !== 'topic-reference' ||
+      question.options[question.answer] !== expectedAnswer || !approvedEducationalSource(url)) {
+    throw Error('V0.7.30 source audit ' + id);
+  }
+
+  question.sourceStatus = 'official-answer-reference';
+  question.sourceEvidence = note;
+  question.sourceRefs = [...new Set([url, ...question.sourceRefs])];
+
+  const topicSources = officialTopicSources[question.topicId];
+  if (!topicSources.some(reference => reference[0] === url)) topicSources.push([url, label]);
+}
+
+validateOfficialTopicSources();
+// MODULE: study-practice0730.js
+// Original mathematics practice with individually worked answers.
+const mathematicsPractice0730 = [
+  {id:'focus0730temel', title:'Matematik odak denemesi · Temel işlemler', minutes:15, items:[
+    ['integers','Orta','−18 − [7 − (−9)] + 4 × (−3) işleminin sonucu kaçtır?','−46',['−34','−28','−22','−10'],'Köşeli parantez 16, çarpım −12 olur. Sonuç −18 − 16 − 12 = −46.'],
+    ['fractions','Orta','5/6 − (1/4 ÷ 9/10) işleminin sonucu kaçtır?','5/9',['1/3','23/60','7/12','7/9'],'Parantez içi 1/4 × 10/9 = 5/18. 5/6 = 15/18 olduğundan fark 10/18 = 5/9.'],
+    ['absolutevalue','Orta','|2x − 7| < 5 eşitsizliğini sağlayan kaç tam sayı vardır?','4',['3','5','6','7'],'−5 < 2x − 7 < 5 eşitsizliğinden 1 < x < 6 çıkar. 2, 3, 4 ve 5 uygundur. 1 ve 6 uç değerlerdir ve alınmaz.'],
+    ['divisibility','Orta','Dört basamaklı 47a2 sayısı 12 ile tam bölünüyor. a rakamı kaçtır?','5',['1','2','7','8'],'Son iki basamağın 4 ile bölünebilmesi için a tek olmalı. Rakamlar toplamı 13 + a, 3 ile bölünmelidir. Bu iki koşulu yalnızca 5 sağlar.'],
+    ['ratio','Orta','Kırmızı ve beyaz boyaların kütleleri 4:7 oranındadır. 12 kg kırmızı boya eklenince oran 8:7 oluyor. Son toplam kaç kg’dır?','45',['33','39','42','54'],'Beyaz boya 7k olarak sabit kalır. Kırmızı boya 4k’dan 8k’ya yükselir. 4k = 12, k = 3 ve son toplam 15k = 45 kg’dır.'],
+    ['percent','Orta','Bir ürünün alınan miktarı %25 artıyor, birim fiyatı %12 azalıyor. Buna göre toplam ödeme yüzde kaç artar?','10',['7','12','13','15'],'Toplam ödeme miktar ile birim fiyatın çarpımıdır. Değişim katsayısı 1,25 × 0,88 = 1,10; artış %10’dur.'],
+    ['exponents','Orta','(8³ ÷ 4²) × 2⁻³ işleminin sonucu kaçtır?','4',['2','8','16','32'],'Tabanları 2 yapınca üsler 9 − 4 − 3 = 2 olur. Sonuç 2² = 4.'],
+    ['radicals','Kolay','(√80 + √45) ÷ √5 işleminin sonucu kaçtır?','7',['5','6','8','9'],'√80 = 4√5 ve √45 = 3√5. Pay 7√5 olduğundan bölüm 7’dir.'],
+    ['equations','Kolay','3(x − 2) − 2(5 − x) = 19 denkleminde x kaçtır?','7',['3','5','6','9'],'İkinci parantezin her iki terimi de −2 ile çarpılır. 3x − 6 − 10 + 2x = 19 denklemi 5x = 35 sonucunu verir.'],
+    ['gcdlcm','Orta','İki alarm 09.12’de birlikte çalıyor. Biri 18, öteki 24 dakikada bir tekrarlanıyor. 09.12’den sonra saat 15.00’e kadar kaç kez daha birlikte çalarlar?','4',['3','5','6','7'],'EKOK(18,24) = 72 dakikadır. Başlangıçtan 15.00’e kadar 348 dakika geçer. Bu süre içinde 72, 144, 216 ve 288. dakikalarda birlikte çalarlar.'],
+    ['sets','Orta','50 öğrenciden 31’i satranç, 27’si tiyatro etkinliğine katılıyor. 14 öğrenci iki etkinliğe de katılıyor. Yalnız bir etkinliğe katılanların sayısı, ikisine de katılmayanların sayısından kaç fazladır?','24',['16','20','28','30'],'Yalnız satrançta 17, yalnız tiyatroda 13 öğrenci var. En az birine katılan 44 kişi, ikisine de katılmayan 6 kişidir. Fark 30 − 6 = 24.'],
+    ['factorization','Orta','x sıfırdan farklı bir gerçek sayı ve x + 1/x = 5 ise x² + 1/x² kaçtır?','23',['20','24','25','27'],'Eşitliğin karesi x² + 2 + 1/x² = 25 olur. Aranan toplam 25 − 2 = 23.']
+  ]},
+  {id:'focus0730problem', title:'Matematik odak denemesi · Problemler', minutes:20, items:[
+    ['motion','Orta','Bir araç 80 km’yi 64 km/sa, sonraki 40 km’yi 80 km/sa hızla gidiyor. Arada 15 dakika mola veriyor. Mola dâhil tüm yolculuğun ortalama hızı kaç km/sa olur?','60',['50','64','68','72'],'Süreler 80/64 = 1,25, 40/80 = 0,50 ve 15/60 = 0,25 saattir. Toplam 120 km, 2 saatte tamamlanır.'],
+    ['work','Orta','Bir işi birinci makine 12, ikinci makine 18 saatte bitiriyor. Birlikte 3 saat çalıştıktan sonra birinci makine ayrılıyor. İkinci makine kalan işi kaç saatte bitirir?','10,5',['7,5','9','12','13,5'],'İlk 3 saatte 3 × (1/12 + 1/18) = 5/12 iş biter. İkinci makine kalan 7/12’yi 18 × 7/12 = 10,5 saatte bitirir.'],
+    ['mixture','Orta','Kütlece %30 tuz içeren 200 g homojen karışımdan 50 g alınıp yerine kütlece %10 tuz içeren 50 g karışım ekleniyor. Son karışımın tuz yüzdesi kaçtır?','25',['20','22,5','27,5','30'],'Başlangıçta 60 g tuz vardır. Alınan bölümle 15 g gider, eklenen bölümle 5 g gelir. Son oran 50/200 = %25.'],
+    ['age','Orta','İki kardeşin yaşları toplamı 4 yıl önce 48’di. Yaşları arasında 14 yıl olduğuna göre 7 yıl sonra büyük kardeşin yaşının küçük kardeşin yaşına oranı kaçtır?','3/2',['4/3','5/3','7/4','2'],'Bugünkü toplam 56, fark 14’tür. Yaşlar 35 ve 21’dir. 7 yıl sonra 42/28 = 3/2.'],
+    ['statistics051','Orta','Bir gruptaki 12 ölçümün ortalaması 18, başka gruptaki 8 ölçümün ortalaması 23’tür. 20 ölçümün tamamının ortalaması kaçtır?','20',['19','19,5','20,5','21'],'Toplam değer 12 × 18 + 8 × 23 = 400’dür. Ölçüm başına ortalama 400/20 = 20.'],
+    ['equations','Orta','Bir etkinlikte öğrenci bileti 30 TL, tam bilet 50 TL’dir. Satılan 14 biletin toplam bedeli 560 TL ise kaç tam bilet satılmıştır?','7',['5','6','8','9'],'Tümü öğrenci bileti olsaydı 420 TL olurdu. Her tam bilet 20 TL ekler. Fark 140 TL olduğundan 140/20 = 7 tam bilet vardır.'],
+    ['work','Zor','Başlangıçta içinde 18 L su bulunan 72 L’lik depoya dakikada 9 L su akıyor. 4 dakika sonra, dakikada 3 L su boşaltan gider açılıyor ve su akmaya devam ediyor. Depo başlangıçtan kaç dakika sonra dolar?','7',['5','6','8','9'],'İlk 4 dakikada su miktarı 54 L’ye ulaşır. Gider açılınca net dolum 6 L/dk’dır. Kalan 18 L için 3 dakika, toplam 7 dakika gerekir.'],
+    ['percent','Orta','Bir ürünün fiyatı önce %20 artıyor. Yeni fiyata yüzde kaç indirim uygulanırsa ilk fiyatın %90’ına düşülür?','25',['20','24','28','30'],'İndirimden sonraki fiyatın zamlı fiyata oranı 0,90/1,20 = 0,75’tir. Geriye %75 kaldığına göre indirim %25’tir.'],
+    ['motion','Zor','Aralarında 150 km olan iki bisikletli birbirine doğru gidiyor. Saatte 24 km giden ilk bisikletli, saatte 18 km giden ikinciden 1 saat önce yola çıkıyor. İlk bisikletli karşılaşma anına kadar kaç km gider?','96',['72','84','90','108'],'İkinci bisikletli başladığında aralarında 126 km kalır. Birlikte bu farkı saatte 42 km kapatırlar, 3 saat sonra karşılaşırlar. İlk bisikletli 4 × 24 = 96 km gider.'],
+    ['ratio','Orta','Bir çizimin ölçeği 1:250’dir. Gerçekte 15 m olan bir kenar çizimde kaç cm olur?','6',['0,6','3,75','37,5','60'],'Gerçek uzunluk 1.500 cm’dir. Çizimde 1.500/250 = 6 cm olur.'],
+    ['percent','Zor','Birim maliyetleri eşit ürünlerin dörtte biri %20 kârla, kalanı %10 zararla satılıyor. Tüm satışın toplam maliyete göre sonucu nedir?','%2,5 zarar',['%2,5 kâr','%5 zarar','%5 kâr','Başabaş'],'Toplam maliyet 100 birim alınırsa ilk grupta 25 × 0,20 = 5 kâr, diğer grupta 75 × 0,10 = 7,5 zarar olur. Net 2,5 birim zarar vardır.'],
+    ['inequalities','Orta','Sabit servis ücreti 42 TL olan bir siparişte her ürün 18 TL’dir. Ödeme 200 TL’yi geçmeyecekse en çok kaç ürün alınabilir?','8',['7','9','10','11'],'Ürün bütçesi en fazla 200 − 42 = 158 TL’dir. 8 ürün 144 TL, 9 ürün 162 TL tuttuğundan en çok 8 ürün alınabilir.']
+  ]},
+  {id:'focus0730geosay', title:'Matematik odak denemesi · Geometri ve sayma', minutes:20, items:[
+    ['polygons051','Kolay','İç açıları toplamı 1.260° olan dışbükey çokgen kaç kenarlıdır?','9',['7','8','10','11'],'Bir köşeden çizilen köşegenler çokgeni n − 2 üçgene ayırır. (n − 2) × 180° = 1.260° eşitliğinden n = 9.'],
+    ['pythagoras','Orta','25 dm uzunluğundaki merdivenin alt ucu önce dik duvardan 7 dm, sonra 15 dm uzakta duruyor. Duvara dayanan üst uç kaç dm aşağı iner?','4',['3','5','6','8'],'İlk yükseklik √(25² − 7²) = 24 dm. İkincisi √(25² − 15²) = 20 dm. Düşüş 4 dm’dir.'],
+    ['geometryarea','Orta','Dış ölçüleri 18 cm ve 12 cm olan dikdörtgen bir çerçevenin dört kenarı da 2 cm genişliğindedir. Açıklık hariç çerçeve kaç cm²’dir?','104',['56','76','96','112'],'Açıklığın her boyutundan iki karşı kenar için toplam 4 cm çıkarılır. Çerçeve alanı 18 × 12 − 14 × 8 = 104 cm².'],
+    ['circle','Orta','Altı santimetre yarıçaplı yuvarlak bir pizzadan merkezden iki düz kesim yapılarak alanı 15π cm² olan bir dilim çıkarılıyor. Dilimin sivri ucundaki açı kaç derecedir?','150',['90','120','135','180'],'Bütün pizzanın alanı 36π cm²’dir. Dilim, alanın 15/36’sını kaplar. Merkez açısı da 360° × 15/36 = 150° olur.'],
+    ['probability051','Zor','Adil ve birbirinden ayırt edilebilen iki standart zar atılıyor. Toplamın 9’dan büyük olması ve zarlardan en az birinin 6 gelmesi olasılığı kaçtır?','5/36',['1/12','1/9','1/6','7/36'],'Uygun sıralı çiftler (6,4), (4,6), (6,5), (5,6) ve (6,6)’dır. 36 eş olasılıklı çiftin 5’i uygundur.'],
+    ['combination051','Orta','Bir kurul için 5 öğretmenden 2’si, 4 öğrenciden 1’i seçilecektir. Kaç farklı kurul oluşturulabilir?','40',['20','30','50','80'],'Öğretmen çifti 5 × 4 ÷ 2 = 10 biçimde seçilir. Her çift için 4 öğrenci seçeneği olduğundan 40 kurul vardır.'],
+    ['permutation051','Zor','Beş farklı kitap yan yana dizilecektir. Belirli iki kitap yan yana gelmeyecekse kaç farklı diziliş yapılabilir?','72',['24','48','60','96'],'Toplam 5! = 120 dizilişten, iki kitabı tek blok sayınca elde edilen 4! × 2 = 48 bitişik diziliş çıkarılır.'],
+    ['counting051','Zor','0, 1, 2, 3 ve 4 rakamları kullanılarak rakamları farklı kaç üç basamaklı çift sayı yazılabilir?','30',['18','24','28','36'],'Birler 0 ise 4 × 3 = 12 sayı vardır. Birler 2 veya 4 ise yüzler basamağına 3, onlar basamağına 3 aday kalır. Toplam 12 + 2 × 3 × 3 = 30.'],
+    ['triangleSimilarity','Zor','Benzer iki üçgenin karşılıklı kenarları 3:5 oranındadır. Alanları arasındaki fark 64 cm² olduğuna göre büyük üçgenin alanı kaç cm²’dir?','100',['80','96','120','160'],'Alan oranı 9:25’tir. Fark 16 pay ve 64 cm² olduğundan bir pay 4 cm², büyük alan 25 × 4 = 100 cm²’dir.'],
+    ['triangleInequality','Zor','İki kenarı 4 cm ve 9 cm olan bir üçgenin üçüncü kenarı tam sayı, çevresi 3’ün katıdır. Üçüncü kenar için mümkün uzunlukların toplamı kaç cm’dir?','19',['14','17','20','21'],'Üçüncü kenar x için 5 < x < 13 olmalıdır. 13 + x, 3’ün katıysa uygun x değerleri 8 ve 11’dir. Toplam 19’dur.'],
+    ['statistics051','Orta','Küçükten büyüğe sıralanmış 4, 7, x, 16, 20, 24 veri grubunun ortancası 13’tür. x kaçtır?','10',['7','9','12','13'],'Altı değer olduğu için ortanca, üçüncü ve dördüncü değerlerin ortalamasıdır. (x + 16)/2 = 13 ise x = 10.'],
+    ['circle','Orta','Aynı çember üzerindeki iki yayın uzunlukları 2:3 oranındadır. Büyük yayın merkez açısı küçük yayın merkez açısından 60° fazladır. Küçük yayın merkez açısı kaç derecedir?','120',['40','60','90','150'],'Aynı çemberde yay uzunlukları merkez açılarıyla doğru orantılıdır. Açılar 2k ve 3k ise fark k = 60°, küçük açı 120° olur.']
+  ]}
+];
+
+const practiceAnswerPositions0730 = [
+  [1,3,0,4,2,3,1,2,4,0,3,1],
+  [2,4,1,3,0,4,2,0,3,1,4,2],
+  [3,0,2,1,4,0,2,3,1,4,0,2]
+];
+
+for (const [examIndex, {id, title, minutes, items}] of mathematicsPractice0730.entries()) {
+  const ids = [];
+  for (const [itemIndex, [topicId, difficulty, prompt, key, distractors, solution]] of items.entries()) {
+    const topic = topicBy(topicId);
+    const questionId = id + '_' + String(itemIndex + 1).padStart(2, '0');
+    const answer = practiceAnswerPositions0730[examIndex][itemIndex];
+    const options = [...distractors];
+    options.splice(answer, 0, key);
+    const sourceRefs = (officialTopicSources[topicId] ?? []).map(([url]) => url);
+    if (topic?.subject !== 'Matematik' || examQ(questionId) || options.length !== 5 ||
+        new Set(options).size !== 5 || !sourceRefs.length ||
+        !sourceRefs.every(url => approvedEducationalSource(url))) {
+      throw new Error('Geçersiz matematik deneme sorusu: ' + questionId);
+    }
+    examQuestions.push({
+      id:questionId, subject:topic.subject, topic:topic.title, topicId,
+      prompt, options, answer, solution, difficulty,
+      difficultyBasis:'editorial-estimate',
+      sourceStatus:'calculation-reviewed', sourceEvidence:solution, sourceRefs
+    });
+    ids.push(questionId);
+  }
+  exams.push({id, title, type:'Branş', minutes, ids});
+}
 // MODULE: controller.js
 let tour=0;function resume(){set(header('Kaldığın yerden devam et')+'<p>Kurulum taslağın cihazında kayıtlı.</p>'+btn('Devam et','resume','wide primary')+btn('Baştan başla','restart'))}
 app.addEventListener('input',e=>{if(e.target.id==='examQuery066'){examSearch066(e.target.value);return;}if(e.target.id==='courseQuery'){courseQuery=e.target.value.slice(0,100);courseRefresh();return}if(e.target.id==='studioSearch'){studioSearch(e.target.value);return}if(labInput(e.target.id,e.target.value))return;if(['careerQuery','careerScore'].includes(e.target.id)&&careerChange(e.target.id,e.target.value))return;if(e.target.id==='query'){searchResults(e.target.value);return}if(e.target.id==='score')$('scoreOut').value=e.target.value;if(app.querySelector('.track')&&!s.done&&$('err'))capture()});app.addEventListener('change',e=>{if(e.target.id==='examSubject076'){examReviewSubjectChange076(e.target.value);return;}if(e.target.id==='topicSubject072'){topicSubjectChange072(e.target.value);return;}if(e.target.id==='labSubject068'){labLobby068(e.target.value);return;}if(e.target.id==='examStatus064'){setExamFilter064('status',e.target.value);return}if(e.target.id==='examFilter059'){renderExamResult059(result059,e.target.value);return}if(e.target.id==='adaptiveSubject058'){adaptiveSubject058=subjects.includes(e.target.value)?e.target.value:'all';adaptiveView058();return}if(e.target.id==='backupFile057'){chooseBackup057(e.target.files?.[0]);return}if(e.target.id==='courseStatus'){courseStatus=['all','todo','done'].includes(e.target.value)?e.target.value:'all';courseRefresh();return}if(analysisChange(e.target.id,e.target.value))return;if(!['careerQuery','careerScore'].includes(e.target.id)&&careerChange(e.target.id,e.target.value))return;if(e.target.id==='ixType'||e.target.id==='ixSubject'){if(e.target.id==='ixType')interactiveFilter=e.target.value;else interactiveSubject=e.target.value;interactiveLobby();return}if(e.target.id==='reviewSubject'){reviewFilter=e.target.value;reviewPage067=1;reviewView();return}if(e.target.id==='provinceSelect'){if(provinceSelect(e.target.value)){redrawMap()}else{mapSelected='';redrawMap()}return;}if(e.target.id==='cardSubject'||e.target.id==='cardStatus'){if(e.target.id==='cardSubject')cardFilter=e.target.value;else cardStatus=e.target.value;cardsView();return}if(e.target.id==='filterSubject'||e.target.id==='filterTopic'||e.target.id==='filterDifficulty'||e.target.id==='filterMode'||e.target.id==='filterCount'){updateFilters(e.target.id);return}if(!s.done&&$('err')&&app.querySelector('.track'))capture()});app.addEventListener('submit',e=>{e.preventDefault();if(mode==='register'&&$('pw').value!==$('pw2').value)return msg('Şifreler eşleşmiyor.');msg('Hesap servisi bağlı değil. Hiçbir bilgi gönderilmedi.')});
 app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;if(focusAction0719(a,v)||examReviewAction076(a,v)||topicAction072(a,v)||progressAction071(a,v)||routeAction070(a,v)||labAction069(a,v)||labAction068(a,v)||recoveryAction067(a,v)||mobileAction066(a,v)||analysisAction(a,v)||studioAction(a,v))return;switch(a){case'lessonJump064':lessonJump064(v);break;case'examType064':setExamFilter064('type',v);break;case'examReset064':examType064='all';examStatus064='all';showExamLobby();break;case'careerAll':careerFilter.favorites=false;careerPage=1;careerView();break;case'careerFavView':careerFilter.favorites=true;careerPage=1;careerView();break;case'careerReset':careerView(true);break;case'careerToggle':if(careerToggle(v))careerView();break;case'careerDetailToggle':if(careerToggle(v))careerDetail(v);break;case'careerDetail':careerDetail(v);break;case'careerBack':careerView();break;case'careerPage':careerPage=Number(v);careerRenderResults();$('careerResults')?.scrollIntoView?.({block:'start'});break;case'ixLobby':interactiveLobby();break;case'ixStart':interactiveStart(v==='repeat');break;case'ixTF':case'ixAdd':case'ixRemove':case'ixCheck':case'ixNext':interactiveAction(a,v);break;case'adaptive058':adaptiveSubject058='all';adaptiveView058();break;case'adaptiveStart058':adaptiveStart058();break;case'adaptiveTopic058':adaptiveStart058(v);break;case'backup057':pendingBackup057=null;backupView057();break;case'backupExport057':exportBackup057();break;case'backupApply057':if(pendingBackup057&&confirm('Mevcut kayıtların yerine bu yedek yüklensin mi?')){if(applyBackup057()){if(s.done)home();else if(s.started)resume();else welcome()}else backupView057('Yerel kayıt başarısız. Önceki kayıtlar korundu.','error')}break;case'backupBack057':pendingBackup057=null;if(s.done){tab='Profil';home()}else welcome();break;case'progress057':progressView057();break;case'welcome':welcome();break;case'auth':auth();break;case'google':case'apple':msg('Bu sağlayıcı henüz bağlı değil.');break;case'email':mode='login';email();break;case'toggle':mode=mode==='login'?'register':'login';email();break;case'show':for(const k of ['pw','pw2'])if($(k))$(k).type=$(k).type==='password'?'text':'password';break;case'phone':phone();break;case'sms':msg('SMS servisi bağlı değil; kod gönderilmedi.');break;case'recover':set(header('Hesap kurtarma')+btn('E-posta','recoverBlocked')+btn('Telefon','recoverBlocked')+btn('Geri','auth','plain')+err);break;case'recoverBlocked':msg('Kurtarma servisi bağlı değil.');break;case'policy':msg('Taslak: misafir verisi yalnız cihazda tutulur. Nihai politika ve koşullar henüz yayınlanmadı.');break;case'guest':guest();break;case'start':if(!s.started)s=fresh();s.started=true;save();setup();break;case'resume':setup();break;case'restart':if(confirm('Kurulum taslağı silinsin mi?')){if(cancelNewProfile()){tab='Profil';home()}else{s=fresh();save();welcome()}}break;case'pick':capture();if(b.dataset.k==='level'&&s.profiles[v])return msg('Bu profil zaten var. Vazgeçip Profil ekranından geçiş yap.');s[b.dataset.k]=v;if(b.dataset.k==='level'&&v!=='Lisans')s.year='';save();setup();break;case'back':capture();if(s.step>0){s.step--;save();setup()}else if(cancelNewProfile()){tab='Profil';home()}else guest();break;case'next':capture();if(valid())return msg(valid());s.step++;save();setup();break;case'finish':s.done=true;s.draftOrigin='';save();tab='Ana sayfa';home();break;case'tab':leaveEducation();tab=v;home();break;case'lessons':leaveEducation();tab='Dersler';home();break;case'feature':if(v==='Soru çöz')quizLobby();else if(v==='Bilgi kartları')cardsView();else if(v==='Laboratuvar')labLobby();else featureView(v);break;case'notes':notesView();break;case'noteOpen':noteView(v);break;case'noteLesson':noteView(v,'lesson');break;case'noteBack':noteBack();break;case'noteSave':if(saveNote(noteTopic,$('noteText').value))noteBack();else msg('Not kaydedilemedi.');break;case'noteDelete':if(confirm('Bu not silinsin mi?')){saveNote(noteTopic,'');noteBack()}break;case'cards':cardsView();break;case'cardsStart':startCards();break;case'cardReveal':if(cardSession){cardSession.revealed=true;renderCard()}break;case'cardRate':nextCard(v);break;case'cardNew':cardEditor();break;case'cardEdit':cardEditor(v);break;case'cardSave':if(upsertCard(editCardId,$('cardTopic').value,$('cardFront').value,$('cardBack').value))manageCards();else msg('Konu, soru ve cevap gerekli; kart sınırlarını kontrol et.');break;case'cardManage':manageCards();break;case'cardDelete':if(confirm('Kart silinsin mi?')&&deleteCard(v))manageCards();break;case'math':mathView();break;case'course':mathView(v);break;case'courseReset':courseQuery='';courseStatus='all';mathView();break;case'filterStart':startFiltered();break;case'classicPick':classicPick(+v);break;case'classicClear':classicPick(null);break;case'classicJump':classicJump(+v);break;case'classicFinish':classicConfirm();break;case'coachStart':{const n=v==='watch'?120:Number($(v==='focus'?'focusMins':'breakMins')?.value);if(coachStart(v,n))home();else msg('Geçerli bir süre seç.');break}case'coachPause':if(coachPause())home();break;case'coachResume':if(coachResume())home();break;case'coachFinish':if(coachFinish())home();break;case'coachDiscard':if(confirm('Sayaç kaydedilmeden sıfırlansın mı?')&&coachDiscard())home();break;case'coachTask':if(coachToggle(v))home();break;case'examStart':if(startExam(v))renderExam();else{showExamLobby();if(!storageOK)msg('Deneme başlatılamadı: cihaz kaydı başarısız.');}break;case'examResume':renderExam();break;case'examLobby':showExamLobby();break;case'examPick':case'examClear':case'examJump':case'examFlag':{const z=activeExam();if(z&&!remainingExam(z)){renderExam();break}const changed=examChange(a==='examJump'?'jump':a==='examFlag'?'flag':'pick',a==='examClear'?null:Number(v));renderExam();if(!changed&&!storageOK&&activeExam()&&remainingExam(activeExam()))msg('Değişiklik kaydedilemedi; önceki cevap korundu.');break}case'examFinish':confirmExam();break;case'examSubmit':{const result=finishExam(activeExam());if(result)renderExamResult(result);else examSaveFailed0716();break;}case'examResult':renderExamResult(examHistory()[Number(v)]);break;case'classicSubmit':submitClassic();break;case'classicContinue':renderClassic();break;case'classicExit':if(confirm('Test bırakılacak; henüz cevaplar kaydedilmedi.'))quizLobby();break;case'lesson':openLesson(v);break;case'lessonNext':moveLesson(1);break;case'lessonPrev':moveLesson(-1);break;case'lessonFinish':finishLesson();break;case'quizLobby':quizLobby();break;case'quizStart':startQuiz(v);break;case'quizPick':if(quizSession&&!quizSession.answered&&/^[0-4]$/.test(v)){quizSession.selected=+v;renderQuiz()}break;case'quizHint':if(quizSession&&!quizSession.answered){quizSession.hint=true;renderQuiz()}break;case'quizCheck':checkQuiz();break;case'quizNext':nextQuiz();break;case'reviewView':reviewFilter='all';reviewView();break;case'reviewStart':startReview();break;case'reviewOne':startReview(v);break;case'reviewPick':if(reviewSession&&!reviewSession.result&&/^[0-4]$/.test(v)){reviewSession.selected=+v;renderReview()}break;case'reviewCheck':reviewCheck();break;case'reviewNext':reviewNext();break;case'labRecord':labRecordExperiment();break;case'scope035':scopeView035();break;case'sources':sourcesView();break;case'mapTab':if(mapSetMode(v))redrawMap(false);break;case'mapProvince':if(provinceSelect(v))redrawMap();break;case'mapZoom':if(v==='0')mapZoom=1;else mapSetZoom(Number(v));redrawMap(false);break;case'humanPick':humanPick(v);if(labMode==='map')redrawMap();else labRender();break;case'humanText':if($('humanText')&&$('humanText').value.trim()){humanPick($('humanText').value);labRender()}break;case'humanNext':humanNext();labRender();break;case'labLobby':labLobby();break;case'labOpen':labOpen(v);break;case'labPick':labOrderPick(v);labRender();break;case'labNext':labOrder={index:(labOrder.index+1)%labProblems.length,step:0,message:''};labRender();break;case'labLesson':labMode='';openLesson(v);break;case'notice':set(header('Bildirimler')+'<div class="empty-feature"><h2>Henüz bildirimin yok.</h2><p>Gerçek bildirim servisi bağlı değil.</p></div>'+btn('Ana sayfaya dön','goHome','wide plain')+nav());break;case'search':searchView();break;case'other':set(header('Diğer özellikler')+['Sıralama','Arkadaşlar','Mağaza','Ayarlar'].map(x=>btn(x,x==='Ayarlar'?'profileGo':'pending')).join('')+err+btn('Geri','goHome','plain')+nav());break;case'pending':msg('Bu modül henüz bağlı değil.');break;case'profileGo':tab='Profil';home();break;case'goHome':leaveEducation();tab='Ana sayfa';home();break;case'tourNext':tour++;if(tour>=3){s.tour=true;save();home()}else home();break;case'tourEnd':s.tour=true;save();home();break;case'edit':editGoals();break;case'saveEdit':commitEdit();break;case'cancelEdit':tab='Profil';home();break;case'theme':s.theme=s.theme==='dark'?'light':'dark';save();home();break;case'switchProfile':cardFilter=cardStatus='all';cardSession=null;if(switchProfile(v)){tour=0;home()}break;case'newProfile':if(newProfile(v)){tour=0;setup()}break;case'cancelNew':if(cancelNewProfile()){tab='Profil';home()}break;case'preset':if($(b.dataset.k)){$(b.dataset.k).value=v;capture();setup()}break;case'reset':if(confirm('Bu cihazdaki profil ve kurulum silinsin mi?')){s=fresh();tab='Ana sayfa';tour=0;save();welcome()}break}});
 app.addEventListener('keydown',e=>{if(e.target.dataset.a==='analysisCity'&&['Enter',' '].includes(e.key)){e.preventDefault();analysisAction('analysisCity',e.target.dataset.v);return}if(e.target.dataset.a==='mapProvince'&&['Enter',' '].includes(e.key)){e.preventDefault();if(provinceSelect(e.target.dataset.v))redrawMap()}});
-function boot(){set('<div class="splash" role="status"><div class="stage"><div class="rig">'+fox('splash')+'</div><strong class="wordmark">Memurium</strong></div><p>Memuriyete açılan kapı</p><div class="dots"><span></span><span></span><span></span></div></div>');const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(()=>{const el=app.querySelector('.splash');el.classList.add('door');setTimeout(()=>s.done?home():s.started?resume():welcome(),reduced?0:500)},reduced?0:4800)}s=load();boot();
+function boot() {
+  function showStartScreen() {
+    if (s.done) home();
+    else if (s.started) resume();
+    else welcome();
+  }
+
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setTimeout(showStartScreen, 0);
+    return;
+  }
+
+  const animationMs = 2200;
+  const doorMs = 280;
+  set(`<div class="splash" style="--motion:${animationMs}ms;--door-motion:${doorMs}ms">
+    <div class="stage"><div class="rig">${fox('splash')}</div><strong class="wordmark">Memurium</strong></div>
+    <p>Memuriyete açılan kapı</p>
+    <button type="button" class="splash-skip">Açılışı geç</button>
+  </div>`);
+  const splash = app.querySelector('.splash');
+  const skip = splash.querySelector('.splash-skip');
+
+  function finish(focusHeading) {
+    showStartScreen();
+    if (focusHeading) {
+      const heading = app.querySelector('h1');
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({preventScroll: true});
+      }
+    }
+  }
+
+  let timer = setTimeout(() => {
+    splash.classList.add('door');
+    timer = setTimeout(() => finish(document.activeElement === skip), doorMs);
+  }, animationMs);
+  skip.addEventListener('click', () => {
+    clearTimeout(timer);
+    finish(true);
+  }, {once: true});
+}
+s = load();
+boot();
 </script></html>
