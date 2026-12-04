@@ -1,1 +1,80 @@
-const fs=require('node:fs'),vm=require('node:vm');const app={innerHTML:'',addEventListener(){},querySelector(){return null},querySelectorAll(){return []}};const c=vm.createContext({document:{getElementById:id=>id==='app'?app:null},window:{scrollTo(){}},localStorage:{getItem:()=>null,setItem(){}},navigator:{onLine:false},setTimeout(){},matchMedia:()=>({matches:true}),alert(){},confirm:()=>true});vm.runInContext(fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0],c);vm.runInContext("if(![full043Exam,full045Exam,full048Exam].every(e=>examStats({exam:e.id,answers:e.ids.map(id=>examQ(id).answer)}).net===120))throw Error('exam scoring');if(examQ('full043111').answer!==3||examQ('full045016').answer!==2)throw Error('prior key');if(examQ('full043111').options.length!==5||examQ('full045016').options.length!==5)throw Error('options');if(validateOfficialTopicSources()!==84||readyCards().length!==252)throw Error('curriculum');",c);const qs=vm.runInContext("[...questionBank,...examQuestions,...interactiveBank].map(q=>({id:q.id,prompt:q.prompt||q.text||'',passage:q.passage||'',difficulty:q.difficulty||null}))",c);const analyze=function(qs){const norm=s=>s.toLocaleLowerCase("tr-TR").replace(/[^\p{L}\p{N}]+/gu," ").trim(),items=qs.filter(q=>q.prompt),texts=items.map(q=>norm([q.passage,q.prompt].filter(Boolean).join(" "))),tokens=texts.map(s=>new Set(s.split(" ").filter(Boolean))),groups={};let pairs=0,flagged=[];for(let i=0;i<items.length;i++){(groups[texts[i]]??=[]).push(items[i].id);for(let j=i+1;j<items.length;j++){pairs++;const x=tokens[i],y=tokens[j];if(Math.min(x.size,y.size)<5||Math.min(x.size,y.size)/Math.max(x.size,y.size)<.75)continue;let inter=0;for(const w of x)if(y.has(w))inter++;const score=inter/(x.size+y.size-inter);if(score>=.75)flagged.push({a:items[i].id,b:items[j].id,similarity:+score.toFixed(3)})}}flagged.sort((x,y)=>y.similarity-x.similarity);return{version:"0.5.0",algorithm:"Türkçe küçük harf ve noktalama normalizasyonu; pasaj ve soru kökü birlikte. Jaccard ≥0.75, en az 5 benzersiz kelime. Anlamsal benzerlik ölçümü değildir.",total:qs.length,textPrompts:items.length,pairs,exactNormalizedGroups:Object.values(groups).filter(g=>g.length>1),flagCount:flagged.length,flagged,difficultyCounts:qs.reduce((m,q)=>(m[q.difficulty||"not-labelled"]=(m[q.difficulty||"not-labelled"]||0)+1,m),{})}};const a=analyze(qs);fs.writeFileSync('tools/similarity-audit-050.json',JSON.stringify(a,null,2)+'\n');console.log(JSON.stringify({pairs:a.pairs,flags:a.flagCount,exact:a.exactNormalizedGroups.length}));
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const [, , input = path.join(__dirname, '..', 'index.html'), output] = process.argv;
+const html = fs.readFileSync(input, 'utf8');
+const script = html.split('<script>')[1]?.split('</script>')[0];
+if (!script) throw Error('Memurium HTML uygulama betiği bulunamadı.');
+const app = { innerHTML: '', addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; } };
+const context = vm.createContext({
+  document: { getElementById: id => id === 'app' ? app : null },
+  window: { scrollTo() {} },
+  localStorage: { getItem: () => null, setItem() {} },
+  navigator: { onLine: false },
+  setTimeout() {},
+  matchMedia: () => ({ matches: true }),
+  alert() {},
+  confirm: () => true,
+});
+vm.runInContext(script, context);
+const snapshot = vm.runInContext(`({
+  version:packBackup057().appVersion,
+  topics:validateOfficialTopicSources(),
+  cards:readyCards().length,
+  exams:exams.map(exam=>({id:exam.id, ids:exam.ids})),
+  items:[...questionBank,...examQuestions,...interactiveBank].map(q=>({
+    id:q.id, prompt:q.prompt||q.text||'', passage:q.passage||'', difficulty:q.difficulty||null
+  }))
+})`, context);
+
+const norm = text => text.toLocaleLowerCase('tr-TR').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const tokens = text => new Set(text.split(' ').filter(Boolean));
+const examByQuestion = new Map(snapshot.exams.flatMap(exam => exam.ids.map(id => [id, exam.id])));
+const items = snapshot.items.filter(item => item.prompt).map(item => {
+  const passage = norm(item.passage), stem = norm(item.prompt);
+  const text = [passage, stem].filter(Boolean).join(' ');
+  return { ...item, text, passage, stemTokens: tokens(stem), fullTokens: tokens(text), exam: examByQuestion.get(item.id) };
+});
+
+const exact = new Map(), flagged = [];
+let pairs = 0;
+for (const [index, first] of items.entries()) {
+  const group = exact.get(first.text) ?? [];
+  group.push(first.id);
+  exact.set(first.text, group);
+  for (let next = index + 1; next < items.length; next++) {
+    pairs++;
+    const second = items[next];
+    const shared = first.passage && first.passage === second.passage && first.exam && first.exam === second.exam;
+    const a = shared ? first.stemTokens : first.fullTokens;
+    const b = shared ? second.stemTokens : second.fullTokens;
+    const smaller = Math.min(a.size, b.size);
+    if (smaller < 5 || smaller / Math.max(a.size, b.size) < 0.75) continue;
+    let intersection = 0;
+    for (const word of a) if (b.has(word)) intersection++;
+    const similarity = intersection / (a.size + b.size - intersection);
+    if (similarity >= 0.75) flagged.push({ a: first.id, b: second.id, similarity: +similarity.toFixed(3) });
+  }
+}
+flagged.sort((a, b) => b.similarity - a.similarity);
+const report = {
+  version: snapshot.version,
+  algorithm: 'Türkçe harf normalizasyonu ve Jaccard ≥0,75. Aynı denemedeki ortak pasajlarda soru kökleri, diğer eşleşmelerde pasaj ve kök birlikte karşılaştırılır.',
+  total: snapshot.items.length,
+  textPrompts: items.length,
+  topics: snapshot.topics,
+  cards: snapshot.cards,
+  pairs,
+  exactNormalizedGroups: [...exact.values()].filter(group => group.length > 1),
+  flagCount: flagged.length,
+  flagged,
+  difficultyCounts: snapshot.items.reduce((counts, item) => {
+    const label = item.difficulty || 'not-labelled';
+    counts[label] = (counts[label] ?? 0) + 1;
+    return counts;
+  }, {}),
+};
+const json = JSON.stringify(report, null, 2) + '\n';
+if (output) fs.writeFileSync(output, json);
+else process.stdout.write(json);

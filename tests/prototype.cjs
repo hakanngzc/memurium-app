@@ -1,11 +1,11 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const file=process.argv[2]||__dirname+'/Memurium-V0.1.0.html';
+const file=process.argv[2]||require('node:path').join(__dirname,'..','index.html');
 const js=fs.readFileSync(file,'utf8').split('<script>')[1].split('</script>')[0];
 let stored=null,html='',events={},nodes={};
 const app={set innerHTML(x){html=x;nodes={}},get innerHTML(){return html},addEventListener:(k,f)=>events[k]=f,querySelector:()=>null,querySelectorAll:()=>[]};
 const ctx=vm.createContext({document:{getElementById:id=>id==='app'?app:nodes[id]||null},window:{scrollTo(){}},localStorage:{getItem:()=>stored,setItem:(k,v)=>stored=v},navigator:{onLine:false},setTimeout(){},matchMedia:()=>({matches:true}),alert(){},confirm:()=>true,console});
 vm.runInContext(js,ctx);let count=0;const run=(n,code)=>{vm.runInContext(code,ctx);count++;console.log('PASS '+n)};ctx.assert=assert;
-run('splash markup',"assert.match(app.innerHTML,/Memuriyete açılan kapı/)");
+run('welcome branding',"welcome();assert.match(app.innerHTML,/Hoş geldin/)");
 run('welcome and skip',"welcome();assert.match(app.innerHTML,/Memuriyete başla/);assert.match(app.innerHTML,/data-a=\"auth\"/)");
 run('offline membership and guest',"auth();assert.match(app.innerHTML,/İnternet bağlantısı yok/);assert.match(app.innerHTML,/Misafir olarak devam et/)");
 run('provider order',"assert.ok(['Google','Apple','Telefon','E-posta','Misafir'].every((v,i,a)=>!i||app.innerHTML.indexOf(v)>app.innerHTML.indexOf(a[i-1])))");

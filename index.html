@@ -159,6 +159,104 @@
 
 /* V0.7.20 responsive insights */
 .insight0720{min-width:0;overflow-wrap:anywhere}.insight0720 summary{font-weight:750;cursor:pointer}.insight-group0720{padding:12px 0;border-top:1px solid currentColor}.insight-row0720{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;padding:8px 0}.insight-row0720 small,.insight-lab0720 small{display:block;opacity:.8}.insight-axis0720{position:relative;height:8px;border-radius:5px;background:#8495a32b;grid-column:1/-1;overflow:hidden}.insight-axis0720:after{content:'';position:absolute;left:50%;top:0;bottom:0;width:1px;background:currentColor}.insight-axis0720 i{position:absolute;height:100%;border-radius:5px}.insight-metrics0720{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.insight-metrics0720>div{border:1px solid #879ba54d;border-radius:12px;padding:10px;display:grid;gap:4px}.insight-metrics0720 b{font-size:1.35rem}.insight-metrics0720 span{font-size:.75rem}.insight-week0720{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;align-items:end;text-align:center}.insight-week0720>div>div{height:64px;display:flex;align-items:flex-end;justify-content:center}.insight-week0720 i{width:70%;max-width:24px;background:#159b8b;border-radius:5px 5px 0 0}.insight-week0720 small{font-size:.65rem}.insight-lab0720{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0}.insight-lab0720>div{min-width:0}.insight-lab0720 button{flex-shrink:0;min-height:44px}@media(max-width:340px){.insight-lab0720{flex-wrap:wrap}.insight-metrics0720{grid-template-columns:1fr}}
+
+/* Narrow-screen controls and reading surface. */
+#app {
+  min-width: 0;
+  padding-inline: max(12px, env(safe-area-inset-left)) max(12px, env(safe-area-inset-right));
+}
+#app .nav {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding-inline: 2px;
+}
+#app .nav button {
+  min-width: 0;
+  padding-inline: 0;
+  line-height: 1.2;
+}
+#app .nav button span {overflow-wrap: anywhere;}
+#app .nav button[aria-current="page"] {
+  box-shadow: inset 0 -3px 0 var(--accent, #159b8b);
+  font-weight: 800;
+}
+#app :is(summary, a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent, #087e79);
+  outline-offset: 2px;
+}
+#app :is(.quiz-option, .choice, .exam-card064, .career-card, .reader-content064, .coach-summary, .flash-card, .topic064) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#app :is(.reader-index064, .studio-table-wrap) {
+  max-width: 100%;
+}
+#app .reader-content064 > p {
+  max-width: 67ch;
+  line-height: 1.7;
+}
+#app .reader-example064 ol {padding-inline-start: 22px;}
+#app .reader-top064 > span,
+#app .reader-actions064 > button {min-width: 0;}
+#app .exam-optical .answer-grid button {
+  min-width: 0;
+  min-height: 44px;
+  padding-inline: 2px;
+  font-variant-numeric: tabular-nums;
+}
+#app .exam-optical .answer-grid button.marked {
+  color: #064a40;
+  background: #ccece1;
+  box-shadow: inset 0 -3px 0 #08776a;
+  font-weight: 750;
+}
+[data-theme=dark] #app .exam-optical .answer-grid button.marked {
+  color: #e7fff3;
+  background: #225a51;
+  box-shadow: inset 0 -3px 0 #79dbc6;
+}
+#app .exam-optical .answer-grid button[aria-current="step"] {outline-offset: 1px;}
+#app .studio-table-wrap {overflow-inline: auto;}
+#app .studio-table td, #app .studio-table th {vertical-align: top;}
+#app .splash > .stage,
+#app .splash > p {transition: opacity var(--door-motion) ease;}
+#app .splash.door > .stage,
+#app .splash.door > p {opacity: .7;}
+#app .splash.door::after,
+#app .splash.door::before {pointer-events: none;}
+#app .fox-idle *,
+#app .fox-welcome * {animation-iteration-count: 3;}
+
+@media (max-width: 380px) {
+  #app .exam-card064 {grid-template-columns: minmax(0, 1fr);}
+  #app .exam-optical-shell064 {padding-inline: 8px;}
+  #app .exam-optical-shell064 .exam-optical {padding-inline: 0;}
+  #app .career-pair {grid-template-columns: minmax(0, 1fr);}
+  #app .career-banner {gap: 5px; padding-inline: 6px;}
+  #app .career-numbers > div {min-width: 0;}
+  #app .career-numbers strong {overflow-wrap: anywhere;}
+  #app .reader-example064 {padding-inline: 12px;}
+  #app .reader-content064 > h1 {line-height: 1.27;}
+  #app .route-step070 {grid-template-columns: minmax(0, 1fr);}
+  #app .route-step070 button {width: 100%;}
+  #app .progress-grid071 > div,
+  #app .route-metrics070 > div {padding-inline: 6px;}
+  #app .lab-mission068 {flex-wrap: wrap;}
+  #app .lab-mission068 button {flex-basis: 42%;}
+}
+@media (max-width: 340px) {
+  #app .nav .ui-icon {width: 20px; height: 20px;}
+  #app .nav button {letter-spacing: -.15px;}
+  #app .exam-types064 {gap: 4px;}
+  #app .exam-types064 button {padding-inline: 2px;}
+}
+@media (max-height: 360px) and (orientation: landscape) {
+  #app .nav {padding-block: 2px;}
+  #app .nav button {min-height: 44px; gap: 2px;}
+}
+@media (prefers-reduced-motion: reduce) {
+  #app .splash > .stage,
+  #app .splash > p {transition: none;}
+}
 </style><main id="app" aria-live="polite"></main>
 <script>
 // MODULE: career-data.js
@@ -349,7 +447,29 @@ function careerRows(level,filter={}){const f={...careerDefaults(),...filter},q=c
 function careerOptions(rows,k){return [...new Set(rows.map(r=>r[k]))].sort((a,b)=>a.localeCompare(b,'tr'))}
 function careerSelect(id,label,options,value){return '<label for="'+id+'">'+label+'</label><select id="'+id+'"><option value="">Tümü</option>'+options.map(x=>'<option value="'+esc(x)+'" '+(value===x?'selected':'')+'>'+esc(careerTitle(x))+'</option>').join('')+'</select>'}
 function careerView(reset=false){leaveEducation();if(reset||careerLevel!==s.level){careerLevel=s.level;careerFilter=careerDefaults();careerPage=1}const f=careerFilter,base=careerBank.filter(r=>r.level===s.level);set(eduBtn('‹ Ana sayfa','goHome','','plain')+'<div class="edu-head"><small>TERCİH STÜDYOSU</small><h1>Atanma rehberi</h1><p>'+esc(s.level)+' · Geçmiş yerleştirmeler</p></div><section class="career-banner"><div><strong>'+base.length+'</strong><small>Arşivdeki kadro</small></div><div><strong>'+new Set(base.map(r=>r.city)).size+'</strong><small>İl</small></div><div><strong>'+s.career.filter(x=>x.level===s.level).length+'</strong><small>Favori</small></div></section><p class="career-disclaimer">2025/1 ve 2026/1 tam sonuç arşivi. Güncel ilan değildir.</p>'+studioToolbar()+eduBtn('İllere göre atama analizi','analysisOpen','','wide')+'<div class="row career-tabs"><button class="choice" data-a="careerAll" aria-pressed="'+!f.favorites+'">Tüm kadrolar</button><button class="choice" data-a="careerFavView" aria-pressed="'+f.favorites+'">♡ Favoriler</button></div><div class="card career-filter"><label for="careerQuery">Kadro, kurum veya şehir ara</label><input id="careerQuery" type="search" value="'+esc(f.query)+'" placeholder="Örn. memur, Ankara"><div class="grid career-pair"><div>'+careerSelect('careerPeriod','Dönem',careerOptions(base,'period'),f.period)+'</div><div>'+careerSelect('careerCity','İl',careerOptions(base,'city'),f.city)+'</div></div><details '+(f.institution||f.title||f.code||f.special||f.score!==''?'open':'')+'><summary>Diğer filtreler</summary>'+careerSelect('careerInstitution','Kurum',careerOptions(base,'institution'),f.institution)+careerSelect('careerTitle','Kadro unvanı',careerOptions(base,'title'),f.title)+careerSelect('careerCode','Nitelik kodu',[...new Set(base.flatMap(r=>r.codes))].sort(),f.code)+'<label for="careerSpecial">Ek şartlar</label><select id="careerSpecial"><option value="">Tümü</option><option value="none" '+(f.special==='none'?'selected':'')+'>Yalnız öğrenim kodları</option><option value="any" '+(f.special==='any'?'selected':'')+'>Ek koşul kodu olanlar</option>'+[...new Set(base.filter(r=>!f.period||r.period===f.period).flatMap(r=>r.codes.filter(c=>c[0]!==studioUniversal[r.level]?.[0])))].sort().map(c=>'<option value="'+c+'" '+(f.special===c?'selected':'')+'>'+esc(c+' · '+(careerCodeDescriptions[c]||''))+'</option>').join('')+'</select><label for="careerScore">En fazla taban puan</label><input id="careerScore" type="number" min="0" max="100" step="0.00001" value="'+esc(f.score)+'" placeholder="Örn. 80"><small>Yalnız geçmiş taban puan karşılaştırmasıdır; nitelik uygunluğu anlamına gelmez.</small></details><label for="careerEducation">Mezuniyet filtresi</label><select id="careerEducation"><option value="">Tümü</option><option value="match" '+(f.education==='match'?'selected':'')+'>Eşleşenler</option><option value="unknown" '+(f.education==='unknown'?'selected':'')+'>Belirsiz olanlar</option></select><div class="career-sort"><label for="careerSort">Sırala</label><select id="careerSort"><option value="low" '+(f.sort==='low'?'selected':'')+'>En düşük taban puan</option><option value="high" '+(f.sort==='high'?'selected':'')+'>En yüksek taban puan</option><option value="quota" '+(f.sort==='quota'?'selected':'')+'>Kontenjan</option></select><button class="plain" data-a="careerReset">Temizle</button></div></div><div id="careerResults" aria-live="polite"></div>');careerRenderResults()}
-function careerRenderResults(){const target=$('careerResults');if(!target)return;const rows=careerRows(s.level,careerFilter);const pages=Math.max(1,Math.ceil(rows.length/12));careerPage=Math.min(pages,Math.max(1,careerPage));const cards=rows.slice((careerPage-1)*12,careerPage*12).map(r=>'<article class="card career-card"><div class="row between"><small>'+esc(r.period)+' · '+esc(careerTitle(r.city))+'</small><button class="career-heart" aria-label="'+(careerFav(r.id)?'Favoriden çıkar':'Favoriye ekle')+'" aria-pressed="'+careerFav(r.id)+'" data-a="careerToggle" data-v="'+r.id+'">'+(careerFav(r.id)?'♥':'♡')+'</button></div><h2>'+esc(careerTitle(r.title))+'</h2><p>'+esc(careerTitle(r.institution))+'</p><div class="career-numbers"><div><small>Taban puan</small><strong>'+careerScore(r.min)+'</strong></div><div><small>Kontenjan</small><strong>'+r.quota+'</strong></div></div>'+studioSummary(r)+eduBtn('Kadro ayrıntısı','careerDetail',r.id,'wide')+'</article>').join('');target.innerHTML='<div class="row between"><strong>'+rows.length+' kadro</strong><small>'+careerPage+'/'+pages+'</small></div>'+(cards||'<div class="card"><h2>Sonuç bulunamadı</h2><p>Filtreleri değiştir veya tüm arşive dön.</p></div>')+'<div class="row between">'+(careerPage>1?eduBtn('‹ Önceki','careerPage',String(careerPage-1),''):'<span></span>')+(careerPage<pages?eduBtn('Sonraki ›','careerPage',String(careerPage+1),''):'')+'</div>'}
+function careerPeriodSummary(rows,score){
+ const periods=new Map();
+ for(const row of rows){
+  const group=periods.get(row.period)??{period:row.period,jobs:0,quota:0,placed:0,vacant:0,min:null,max:null,under:0};
+  group.jobs++;group.quota+=row.quota;group.placed+=row.placed;group.vacant+=row.vacant;
+  if(row.min!==null){
+   group.min=Math.min(group.min??Infinity,row.min);
+   group.max=Math.max(group.max??-Infinity,row.min);
+   if(score!==null&&row.min<=score) group.under++;
+  }
+  periods.set(row.period,group);
+ }
+ return [...periods.values()].sort((a,b)=>b.period.localeCompare(a.period));
+}
+function careerPeriodMarkup(rows,score,open){
+ if(!rows.length) return '';
+ return '<details id="careerPeriodStats" class="card" '+(open?'open':'')+'><summary>Dönemlere göre filtre özeti</summary>'+
+  careerPeriodSummary(rows,score).map(x=>'<section><h3>'+esc(x.period)+'</h3><p>'+x.jobs+' kadro · '+x.quota+
+   ' kontenjan · '+x.placed+' yerleşen · '+x.vacant+' boş</p><p>'+
+   (x.min===null?'Taban puanı oluşmadı':'Taban puan aralığı '+careerScore(x.min)+' – '+careerScore(x.max))+
+   (score===null?'':' · Profil puanına eşit veya daha düşük '+x.under+' taban')+'</p></section>').join('')+'</details>';
+}
+function careerRenderResults(){const target=$('careerResults');if(!target)return;const rows=careerRows(s.level,careerFilter);const pages=Math.max(1,Math.ceil(rows.length/12));careerPage=Math.min(pages,Math.max(1,careerPage));const cards=rows.slice((careerPage-1)*12,careerPage*12).map(r=>'<article class="card career-card"><div class="row between"><small>'+esc(r.period)+' · '+esc(careerTitle(r.city))+'</small><button class="career-heart" aria-label="'+(careerFav(r.id)?'Favoriden çıkar':'Favoriye ekle')+'" aria-pressed="'+careerFav(r.id)+'" data-a="careerToggle" data-v="'+r.id+'">'+(careerFav(r.id)?'♥':'♡')+'</button></div><h2>'+esc(careerTitle(r.title))+'</h2><p>'+esc(careerTitle(r.institution))+'</p><div class="career-numbers"><div><small>Taban puan</small><strong>'+careerScore(r.min)+'</strong></div><div><small>Kontenjan</small><strong>'+r.quota+'</strong></div></div>'+studioSummary(r)+eduBtn('Kadro ayrıntısı','careerDetail',r.id,'wide')+'</article>').join('');target.innerHTML='<div class="row between"><strong>'+rows.length+' kadro</strong><small>'+careerPage+'/'+pages+'</small></div>'+careerPeriodMarkup(rows,studioProfile().score,$('careerPeriodStats')?.open)+(cards||'<div class="card"><h2>Sonuç bulunamadı</h2><p>Filtreleri değiştir veya tüm arşive dön.</p></div>')+'<div class="row between">'+(careerPage>1?eduBtn('‹ Önceki','careerPage',String(careerPage-1),''):'<span></span>')+(careerPage<pages?eduBtn('Sonraki ›','careerPage',String(careerPage+1),''):'')+'</div>'}
 function careerChange(id,value){const keys={careerQuery:'query',careerCity:'city',careerPeriod:'period',careerInstitution:'institution',careerTitle:'title',careerCode:'code',careerScore:'score',careerSort:'sort',careerEducation:'education',careerSpecial:'special'};if(!keys[id])return false;careerFilter[keys[id]]=value;careerPage=1;careerRenderResults();return true}
 function careerDetail(id){const r=careerBy(id);if(!r||r.level!==s.level)return careerView();set(eduBtn('‹ Kadrolar','careerBack','','plain')+'<div class="edu-head"><small>'+r.period+' · '+esc(r.level)+'</small><h1>'+esc(careerTitle(r.title))+'</h1><p>'+esc(careerTitle(r.institution))+'</p><p>'+esc(careerTitle(r.city))+' · '+esc(careerTitle(r.org))+(r.district?' · '+esc(careerTitle(r.district)):'')+'</p>'+(r.employment?'<p>'+esc(careerTitle(r.employment))+'</p>':'')+'</div><div class="career-banner"><div><small>Taban puan</small><strong>'+careerScore(r.min)+'</strong></div><div><small>Tavan puan</small><strong>'+careerScore(r.max)+'</strong></div></div><section class="card"><div class="row between"><span>Kontenjan</span><strong>'+r.quota+'</strong></div><div class="row between"><span>Yerleşen</span><strong>'+r.placed+'</strong></div><div class="row between"><span>Boş</span><strong>'+r.vacant+'</strong></div><div class="row between"><span>ÖSYM kodu</span><strong>'+r.code+'</strong></div></section><section class="card"><h2>Nitelikler</h2>'+(r.codes.length?'<div class="row">'+r.codes.map(c=>'<div class="career-code-item"><span class="career-tag">'+esc(c)+'</span><span>'+esc(careerDescriptionsFor(r.period)[c]||'Açıklama henüz aktarılmadı')+'</span></div>').join('')+'</div><p>Kodların tamamını tercih kılavuzundan kontrol et.</p>':'<p>Bu kadronun nitelik kodları henüz arşive eklenmedi.</p>')+'<small>Geçmiş taban puan, başvuru uygunluğunu veya gelecekte atanmayı göstermez.</small></section>'+studioSummary(r)+studioActions(r)+'<p id="studioLimit" role="alert"></p>'+studioToolbar()+eduBtn('İllere göre atama analizi','analysisOpen','','wide')+eduBtn(careerFav(id)?'♥ Favoriden çıkar':'♡ Favoriye ekle','careerDetailToggle',id,'wide primary'))}
 // MODULE: studio.js
@@ -361,18 +481,66 @@ function studioClean(raw){const out={};for(const level of Object.keys(studioUniv
 function studioProfile(){return s.studio[s.level]??={area:'',branch:'',score:null,preferences:[],compare:[]}}
 function studioEducation(r,p){if(!r.codes.length||!Object.keys(careerAreasFor(r.period)).length)return 'unknown';const areas=careerAreasFor(r.period);if(!p.area)return 'unset';const codes=r.codes.filter(c=>c[0]===studioUniversal[r.level]?.[0]);if(!codes.length)return 'unknown';const known=studioCodeMatches(r.level,p.area,p.branch,r.period);const areaKnown=studioEducationCodes(r.level,r.period).some(c=>areas[c].some(v=>Array.isArray(v)?v[0]===p.area:v===p.area));if(!areaKnown)return 'unknown';if(codes.includes(studioUniversal[r.level])||codes.some(c=>known.includes(c)))return 'match';if(r.level==='Ortaöğretim'&&!p.branch&&codes.some(c=>(areas[c]||[]).some(v=>Array.isArray(v)&&v[0]===p.area)))return 'unknown';return codes.every(c=>Object.hasOwn(areas,c))?'no':'unknown'}
 function studioGap(r,p){return p.score===null||r.min===null?null:Math.round((p.score-r.min)*100000)/100000}
-function studioToggle(id,key){const r=careerBy(id),p=studioProfile();if(!r||r.level!==s.level||(key==='preferences'&&r.period!=='2026/1')||!['preferences','compare'].includes(key))return false;const a=p[key],i=a.indexOf(id);if(i>=0)a.splice(i,1);else{if(a.length>=(key==='preferences'?30:3))return false;a.push(id)}save();return true}
-function studioMove(id,delta){const a=studioProfile().preferences,i=a.indexOf(id),j=i+delta;if(i<0||![-1,1].includes(delta)||j<0||j>=a.length)return false;[a[i],a[j]]=[a[j],a[i]];save();return true}
-function studioSet(area,branch,score){area=area.trim();branch=branch.trim();score=score.trim().replace(',','.');if(area&&!/^\d{4}$/.test(area)||branch&&!/^\d{1,3}$/.test(branch)||score!==''&&(!/^\d{1,3}(\.\d{1,5})?$/.test(score)||Number(score)>100))return false;const p=studioProfile();p.area=area;p.branch=s.level==='Ortaöğretim'?branch:'';p.score=score===''?null:Number(score);save();return true}
+function studioSaveChange(profile,change){
+ const previous=Object.fromEntries(Object.keys(change).map(key=>[key,profile[key]]));
+ Object.assign(profile,change);
+ if(save()) return true;
+ Object.assign(profile,previous);
+ return false;
+}
+function studioToggle(id,key){
+ const row=careerBy(id),profile=studioProfile();
+ if(!row||row.level!==s.level||!['preferences','compare'].includes(key)||(key==='preferences'&&row.period!=='2026/1')) return false;
+ const ids=profile[key];
+ if(ids.includes(id)) return studioSaveChange(profile,{[key]:ids.filter(value=>value!==id)});
+ if(ids.length>=(key==='preferences'?30:3)) return false;
+ return studioSaveChange(profile,{[key]:[...ids,id]});
+}
+function studioMove(id,delta){
+ const profile=studioProfile(),ids=[...profile.preferences],i=ids.indexOf(id),j=i+delta;
+ if(i<0||![-1,1].includes(delta)||j<0||j>=ids.length) return false;
+ [ids[i],ids[j]]=[ids[j],ids[i]];
+ return studioSaveChange(profile,{preferences:ids});
+}
+function studioSet(area,branch,score){
+ area=area.trim();branch=branch.trim();score=score.trim().replace(',','.');
+ if(area&&!/^\d{4}$/.test(area)||branch&&!/^\d{1,3}$/.test(branch)||
+  score!==''&&(!/^\d{1,3}(\.\d{1,5})?$/.test(score)||Number(score)>100)) return false;
+ return studioSaveChange(studioProfile(),{area,branch:s.level==='Ortaöğretim'?branch:'',score:score===''?null:Number(score)});
+}
 const studioStatus={match:'Mezuniyet eşleşiyor',no:'Mezuniyet eşleşmiyor',unknown:'Mezuniyet belirsiz',unset:'Mezuniyet seçilmedi'};
 function studioSummary(r){const p=studioProfile(),k=studioEducation(r,p),g=studioGap(r,p);return '<div class="studio-status"><span class="studio-pill '+k+'">'+studioStatus[k]+'</span>'+(g===null?'':'<span class="studio-gap '+(g<0?'negative':'positive')+'">'+(g>=0?'+':'')+g.toFixed(2).replace('.',',')+' puan</span>')+'</div>'}
 function studioToolbar(){const p=studioProfile();return '<div class="studio-tools"><button data-a="studioSetup" class="choice">Mezuniyet ve puan</button><button data-a="studioList" class="choice">Tercihler '+p.preferences.length+'/30</button><button data-a="studioCompare" class="choice">Karşılaştır '+p.compare.length+'/3</button></div>'}
 function studioActions(r){const p=studioProfile();return '<div class="studio-actions">'+(r.period==='2026/1'?eduBtn(p.preferences.includes(r.id)?'Tercihten çıkar':'Tercihe ekle','studioPref',r.id,''):'')+eduBtn(p.compare.includes(r.id)?'Karşılaştırmadan çıkar':'Karşılaştırmaya ekle','studioComp',r.id,'')+'</div>'}
 function studioSetup(){const p=studioProfile();set(eduBtn('‹ Kadrolar','careerBack','','plain')+'<div class="edu-head"><h1>Mezuniyet ve puan</h1><p>'+esc(s.level)+'</p></div><section class="card"><label for="studioArea">Mezuniyet alan kodu</label><input id="studioArea" inputmode="numeric" maxlength="4" value="'+esc(p.area)+'" placeholder="ÖSYM alan kodu">'+(s.level==='Ortaöğretim'?'<label for="studioBranch">Dal numarası (varsa)</label><input id="studioBranch" inputmode="numeric" maxlength="3" value="'+esc(p.branch)+'">':'')+'<label for="studioScore">Gerçek KPSS puanın (isteğe bağlı)</label><input id="studioScore" inputmode="decimal" value="'+esc(p.score??'')+'" placeholder="Örn. 82,54321"><p>Hedef puanından ayrı tutulur.</p>'+eduBtn('Kaydet','studioSave','','wide primary')+'<p id="studioError" role="alert"></p></section><section class="card"><h2>Nitelikten alan kodunu bul</h2><label for="studioSearch">Bölüm veya alan adı</label><input id="studioSearch" type="search" placeholder="Örn. Eczane Hizmetleri"><p>Kendi mezuniyet kodunu doğrula. Bir koşul birden fazla alan kodu içerebilir.</p><div id="studioSearchResults"></div></section>');studioSearch('')}
 function studioSearch(q){const target=$('studioSearchResults');if(!target)return;const query=careerFold(q.trim());if(query.length<2){target.innerHTML='<p>En az iki karakter yaz.</p>';return}const hits=studioEducationCodes(s.level).filter(c=>careerFold(c+' '+careerCodeDescriptions[c]).includes(query));target.innerHTML=hits.slice(0,15).map(c=>'<div class="studio-hit"><strong>'+c+'</strong><p>'+esc(careerCodeDescriptions[c])+'</p><div class="studio-code-options">'+careerGraduationAreas[c].map(v=>{const a=Array.isArray(v)?v[0]:v,b=Array.isArray(v)&&v[1]!=='*'?v[1]:'',label=Array.isArray(v)?v[2]+' · '+a+(b?' / '+b:''):a;return eduBtn(esc(label),'studioChoose',a+'|'+b,'choice')}).join('')+'</div></div>').join('')||( '<p>Sonuç bulunamadı.</p>');if(hits.length>15)target.innerHTML+='<p>Aramayı daralt.</p>'}
-function studioList(){const p=studioProfile();set(eduBtn('‹ Kadrolar','careerBack','','plain')+'<div class="edu-head"><h1>Tercih listem</h1><p>2026/1 · '+p.preferences.length+'/30 · geçmiş dönem provası</p></div>'+(p.preferences.length?p.preferences.map((id,i)=>{const r=careerBy(id);return '<article class="card studio-list-row"><div class="row between"><strong>'+ (i+1)+'. '+esc(careerTitle(r.title))+'</strong><small>'+r.code+'</small></div><p>'+esc(careerTitle(r.institution))+' · '+esc(careerTitle(r.city))+'</p>'+studioSummary(r)+'<div class="row studio-actions">'+(i?eduBtn('↑ Yukarı','studioUp',id,''):'')+(i<p.preferences.length-1?eduBtn('↓ Aşağı','studioDown',id,''):'')+eduBtn('Çıkar','studioRemove',id,'')+eduBtn('Ayrıntı','careerDetail',id,'')+'</div></article>'}).join(''):'<div class="card"><h2>Listen henüz boş</h2><p>Kadro ayrıntısından tercih ekle.</p></div>')+'<p class="career-disclaimer">ÖSYM’ye gönderilmez. Ek koşulları kontrol et.</p>')}
-function studioCompare(){const p=studioProfile(),rows=p.compare.map(careerBy);set(eduBtn('‹ Kadrolar','careerBack','','plain')+'<div class="edu-head"><h1>Kadro karşılaştır</h1><p>Geçmiş dönemler · '+rows.length+'/3</p></div>'+(rows.length?'<div class="studio-table-wrap"><table class="studio-table"><thead><tr><th>Özellik</th>'+rows.map(r=>'<th>'+esc(careerTitle(r.title))+'<small>'+esc(careerTitle(r.city))+'</small></th>').join('')+'</tr></thead><tbody>'+[['Dönem',r=>r.period],['Kurum',r=>careerTitle(r.institution)],['ÖSYM kodu',r=>r.code],['Taban',r=>careerScore(r.min)],['Tavan',r=>careerScore(r.max)],['Kontenjan',r=>r.quota],['Yerleşen',r=>r.placed],['Nitelik',r=>r.codes.join(', ')],['Mezuniyet',r=>studioStatus[studioEducation(r,p)]],['Puan farkı',r=>studioGap(r,p)===null?'—':studioGap(r,p).toFixed(2).replace('.',',')]].map(([label,fn])=>'<tr><th>'+label+'</th>'+rows.map(r=>'<td>'+esc(fn(r))+'</td>').join('')+'</tr>').join('')+'<tr><th></th>'+rows.map(r=>'<td>'+eduBtn('Çıkar','studioCompRemove',r.id,'')+'</td>').join('')+'</tr></tbody></table></div>':'<div class="card"><p>Karşılaştırmak için kadro ayrıntısından seçim yap.</p></div>')+'<p class="career-disclaimer">Geçmiş puanlar gelecekteki yerleşmeyi garanti etmez.</p>')}
-function studioAction(a,v){switch(a){case'studioSetup':studioSetup();break;case'studioList':studioList();break;case'studioCompare':studioCompare();break;case'studioChoose':{const [area,branch]=v.split('|');$('studioArea').value=area;if($('studioBranch'))$('studioBranch').value=branch;$('studioArea').scrollIntoView?.({block:'center'});break}case'studioSave':if(studioSet($('studioArea').value,$('studioBranch')?.value||'',$('studioScore').value)){careerPage=1;careerView()}else $('studioError').textContent='Alan/dal kodu veya puan geçersiz.';break;case'studioPref':case'studioComp':if(studioToggle(v,a==='studioPref'?'preferences':'compare'))careerDetail(v);else{const x=$('studioLimit');if(x)x.textContent='Liste sınırına ulaşıldı.'}break;case'studioRemove':studioToggle(v,'preferences');studioList();break;case'studioCompRemove':studioToggle(v,'compare');studioCompare();break;case'studioUp':case'studioDown':studioMove(v,a==='studioUp'?-1:1);studioList();break;default:return false}return true}
+function studioExtraCodes(row){
+ return row.codes.filter(code=>code[0]!==studioUniversal[row.level]?.[0]);
+}
+function studioReviewSummary(rows,profile){
+ const education={match:0,no:0,unknown:0,unset:0};let withConditions=0,pastMinimumReached=0;
+ for(const row of rows){
+  education[studioEducation(row,profile)]++;
+  if(studioExtraCodes(row).length) withConditions++;
+  if((studioGap(row,profile)??-Infinity)>=0) pastMinimumReached++;
+ }
+ return {education,withConditions,pastMinimumReached};
+}
+function studioPreferenceCheck(row){
+ const codes=studioExtraCodes(row),source=Object.values(careerSources).find(x=>x.period===row.period&&x.level===row.level);
+ return '<details><summary>Ek nitelikler ve resmî sonuç</summary>'+
+  (codes.length?'<ul>'+codes.map(code=>'<li>'+esc(code+' · '+(careerDescriptionsFor(row.period)[code]||'Kılavuzdan kontrol et'))+'</li>').join('')+'</ul>':
+    '<p>'+(row.codes.length?'Arşivde ek nitelik kodu yok.':'Nitelik kodları eksik.')+'</p>')+
+  (source?'<p><a href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">ÖSYM '+esc(row.period)+' sonuç tablosu</a></p>':'')+'</details>';
+}
+function studioList(){const p=studioProfile(),rows=p.preferences.map(careerBy),report=studioReviewSummary(rows,p);
+ const checklist=rows.length?'<section class="card"><h2>Tercih listesi kontrolü</h2><p>'+report.education.match+' mezuniyet eşleşmesi · '+report.education.no+' uyuşmayan · '+(report.education.unset+report.education.unknown)+' belirsiz</p><p>'+report.withConditions+' kadroda ek nitelik'+(p.score===null?'':' · '+report.pastMinimumReached+' geçmiş taban puanı profil puanına eşit veya daha düşük')+'</p></section>':'';
+ set(eduBtn('‹ Kadrolar','careerBack','','plain')+'<div class="edu-head"><h1>Tercih listem</h1><p>2026/1 · '+p.preferences.length+'/30 · geçmiş dönem provası</p></div>'+checklist+(rows.length?rows.map((r,i)=>{const id=r.id;return '<article class="card studio-list-row"><div class="row between"><strong>'+ (i+1)+'. '+esc(careerTitle(r.title))+'</strong><small>'+r.code+'</small></div><p>'+esc(careerTitle(r.institution))+' · '+esc(careerTitle(r.city))+'</p>'+studioSummary(r)+studioPreferenceCheck(r)+'<div class="row studio-actions">'+(i?eduBtn('↑ Yukarı','studioUp',id,''):'')+(i<p.preferences.length-1?eduBtn('↓ Aşağı','studioDown',id,''):'')+eduBtn('Çıkar','studioRemove',id,'')+eduBtn('Ayrıntı','careerDetail',id,'')+'</div></article>'}).join(''):'<div class="card"><h2>Listen henüz boş</h2><p>Kadro ayrıntısından tercih ekle.</p></div>')+'<p id="studioListError" role="alert"></p><p class="career-disclaimer">ÖSYM’ye gönderilmez. Ek koşulları kontrol et.</p>')}
+function studioCompare(){const p=studioProfile(),rows=p.compare.map(careerBy);set(eduBtn('‹ Kadrolar','careerBack','','plain')+'<div class="edu-head"><h1>Kadro karşılaştır</h1><p>Geçmiş dönemler · '+rows.length+'/3</p></div>'+(rows.length?'<div class="studio-table-wrap"><table class="studio-table"><thead><tr><th>Özellik</th>'+rows.map(r=>'<th>'+esc(careerTitle(r.title))+'<small>'+esc(careerTitle(r.city))+'</small></th>').join('')+'</tr></thead><tbody>'+[['Dönem',r=>r.period],['Kurum',r=>careerTitle(r.institution)],['ÖSYM kodu',r=>r.code],['Taban',r=>careerScore(r.min)],['Tavan',r=>careerScore(r.max)],['Kontenjan',r=>r.quota],['Yerleşen',r=>r.placed],['Nitelik',r=>r.codes.join(', ')],['Mezuniyet',r=>studioStatus[studioEducation(r,p)]],['Puan farkı',r=>studioGap(r,p)===null?'—':studioGap(r,p).toFixed(5).replace('.',',')]].map(([label,fn])=>'<tr><th>'+label+'</th>'+rows.map(r=>'<td>'+esc(fn(r))+'</td>').join('')+'</tr>').join('')+'<tr><th></th>'+rows.map(r=>'<td>'+eduBtn('Çıkar','studioCompRemove',r.id,'')+'</td>').join('')+'</tr></tbody></table></div>':'<div class="card"><p>Karşılaştırmak için kadro ayrıntısından seçim yap.</p></div>')+'<p id="studioListError" role="alert"></p><p class="career-disclaimer">Geçmiş puanlar gelecekteki yerleşmeyi garanti etmez.</p>')}
+function studioListError(){const node=$('studioListError');if(node&&!storageOK)node.textContent='Liste kaydedilemedi. Yeniden dene.';}
+function studioAction(a,v){switch(a){case'studioSetup':studioSetup();break;case'studioList':studioList();break;case'studioCompare':studioCompare();break;case'studioChoose':{const [area,branch]=v.split('|');$('studioArea').value=area;if($('studioBranch'))$('studioBranch').value=branch;$('studioArea').scrollIntoView?.({block:'center'});break}case'studioSave':if(studioSet($('studioArea').value,$('studioBranch')?.value||'',$('studioScore').value)){careerPage=1;careerView()}else $('studioError').textContent=storageOK?'Alan/dal kodu veya puan geçersiz.':'Profil kaydedilemedi. Yeniden dene.';break;case'studioPref':case'studioComp':if(studioToggle(v,a==='studioPref'?'preferences':'compare'))careerDetail(v);else{const x=$('studioLimit');if(x)x.textContent=storageOK?'Liste sınırına ulaşıldı.':'Liste kaydedilemedi. Yeniden dene.'}break;case'studioRemove':if(studioToggle(v,'preferences'))studioList();else studioListError();break;
+case'studioCompRemove':if(studioToggle(v,'compare'))studioCompare();else studioListError();break;
+case'studioUp':case'studioDown':if(studioMove(v,a==='studioUp'?-1:1))studioList();else studioListError();break;default:return false}return true}
 // MODULE: career-analysis.js
 // Historic archive analytics. Never interpret missing rows as zero vacancies in partial periods.
 let analysisPeriod='2026/1',analysisCity='',analysisTitle='',analysisMetric='quota';
@@ -18747,7 +18915,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.`;
 const sourceLink=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
-function sourcesView(){leaveEducation();const lessons=subjects.map(subject=>{const rows=educationContent.topics.filter(t=>t.subject===subject);return '<section class="card sources-group"><h2>'+esc(subject)+'</h2>'+rows.map(t=>'<div class="source-entry"><strong>'+esc(t.title)+'</strong><p>'+sourceLink(t.source,t.sourceName)+(t.extraSource?' · '+sourceLink(t.extraSource,'Ek konu özeti'):'')+(t.additionalSources||[]).map(([u,l])=>' · '+sourceLink(u,l)).join('')+'</p></div>').join('')+'</section>'}).join('');set(eduBtn('‹ Profil','profileGo','','plain')+'<div class="edu-head"><h1>Kaynaklar</h1><p>Resmî ders kaynakları ve açık lisanslı materyaller. Ayrıntılı cevap dayanağı bekleyen soru sayısı: '+examQuestions.filter(q=>q.sourceStatus==='topic-reference').length+'. Cevap dayanağı denetimi uzman onayı değildir. Sorular özgün alıştırmadır; gerçek ÖSYM sınav sorusu değildir. Okuma metinleri örnek senaryolardır. Tarihî ve sayısal bilgiler ilgili kaynaklara dayanır.</p><p>'+sourceLink(officialKpssScope.url,officialKpssScope.label)+' · '+sourceLink(scopeGuide035,'ÖSYM 2026 Ön Lisans · Tablo 1, s. 30')+' · '+sourceLink(scopeLisans035,'ÖSYM 2026 Lisans GY-GK · Tablo 1, s. 34')+'</p></div>'+lessons+'<section class="card sources-group"><h2>Atanma arşivi</h2>'+Object.values(careerSources).map(x=>'<div class="source-entry">'+sourceLink(x.url,'ÖSYM '+x.period+' · '+x.level)+'</div>').join('')+'<p>'+sourceLink(careerGuide,'2026/1 Tercih kılavuzu ve nitelik kodları')+'</p><p>2025/1: yüklenen ÖSYM TABLO-1/2/3, ortaöğretim, önlisans ve lisans nitelik listeleri ve özel koşullar kod listesi (Temmuz 2025).</p><p>2025/1 ve 2026/1 üç öğrenim düzeyinde tam sonuç arşivi. Her iki dönemin tercih tabloları ve nitelik kodu belgeleri işlendi.</p></section><section class="card sources-group"><h2>Laboratuvar</h2><div class="source-entry"><strong>Tarih</strong><p>'+sourceLink('https://www.ataturkansiklopedisi.gov.tr/detay/330/Mill%C3%AE-M%C3%BCcadele-D%C3%B6neminde-Kongreler','Atatürk Ansiklopedisi')+' · '+sourceLink('https://www.tbmm.gov.tr/Haber/Detay?Id=d2752d22-108e-4185-a79b-a0ce75c656e5','TBMM')+'</p></div><div class="source-entry"><strong>Vatandaşlık</strong><p>'+sourceLink('https://anayasa.gov.tr/tr/mevzuat/anayasa/','Anayasa m. 7–9')+'</p></div><div class="source-entry"><strong>Türkçe</strong><p>'+sourceLink('https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html','TDK Yazım Kuralları')+'</p></div></section><section class="card sources-group"><h2>Görseller ve lisanslar</h2><strong>Türkiye il haritası</strong><p>'+sourceLink('https://github.com/ali-han/Turkey-SVG-Map','Ali Han · Turkey-SVG-Map')+' · MIT</p><p>Orijinal SVG haritasından hafifletilmiş vektör şekilleri. Eğitim amaçlı, resmî sınır ölçümü değildir; deniz noktaları yaklaşık konumdadır.</p><details><summary>MIT lisans metni</summary><pre class="license-text">'+esc(mapLicense)+'</pre></details></section>'+nav())}
+function sourcesView(){leaveEducation();const lessons=subjects.map(subject=>{const rows=educationContent.topics.filter(t=>t.subject===subject);return '<section class="card sources-group"><h2>'+esc(subject)+'</h2>'+rows.map(t=>'<div class="source-entry"><strong>'+esc(t.title)+'</strong><p>'+officialTopicSources[t.id].map(([url,label])=>sourceLink(url,label)).join(' · ')+'</p></div>').join('')+'</section>'}).join('');set(eduBtn('‹ Profil','profileGo','','plain')+'<div class="edu-head"><h1>Kaynaklar</h1><p>Resmî ders kaynakları ve açık lisanslı materyaller. Ayrıntılı cevap dayanağı bekleyen soru sayısı: '+examQuestions.filter(q=>q.sourceStatus==='topic-reference').length+'. Cevap dayanağı denetimi uzman onayı değildir. Sorular özgün alıştırmadır; gerçek ÖSYM sınav sorusu değildir. Okuma metinleri örnek senaryolardır. Tarihî ve sayısal bilgiler ilgili kaynaklara dayanır.</p><p>'+sourceLink(officialKpssScope.url,officialKpssScope.label)+' · '+sourceLink(scopeGuide035,'ÖSYM 2026 Ön Lisans · Tablo 1, s. 30')+' · '+sourceLink(scopeLisans035,'ÖSYM 2026 Lisans GY-GK · Tablo 1, s. 34')+'</p></div>'+lessons+'<section class="card sources-group"><h2>Atanma arşivi</h2>'+Object.values(careerSources).map(x=>'<div class="source-entry">'+sourceLink(x.url,'ÖSYM '+x.period+' · '+x.level)+'</div>').join('')+'<p>'+sourceLink(careerGuide,'2026/1 Tercih kılavuzu ve nitelik kodları')+'</p><p>2025/1: yüklenen ÖSYM TABLO-1/2/3, ortaöğretim, önlisans ve lisans nitelik listeleri ve özel koşullar kod listesi (Temmuz 2025).</p><p>2025/1 ve 2026/1 üç öğrenim düzeyinde tam sonuç arşivi. Her iki dönemin tercih tabloları ve nitelik kodu belgeleri işlendi.</p></section><section class="card sources-group"><h2>Laboratuvar</h2><div class="source-entry"><strong>Tarih</strong><p>'+sourceLink('https://www.ataturkansiklopedisi.gov.tr/detay/330/Mill%C3%AE-M%C3%BCcadele-D%C3%B6neminde-Kongreler','Atatürk Ansiklopedisi')+' · '+sourceLink('https://www.tbmm.gov.tr/Haber/Detay?Id=d2752d22-108e-4185-a79b-a0ce75c656e5','TBMM')+'</p></div><div class="source-entry"><strong>Vatandaşlık</strong><p>'+sourceLink('https://anayasa.gov.tr/tr/mevzuat/anayasa/','Anayasa m. 7–9')+'</p></div><div class="source-entry"><strong>Türkçe</strong><p>'+sourceLink('https://yazim.tdk.gov.tr/content/03-bazi-kelime-ve-eklerin-yazilisi.html','TDK Yazım Kuralları')+'</p></div></section><section class="card sources-group"><h2>Görseller ve lisanslar</h2><strong>Türkiye il haritası</strong><p>'+sourceLink('https://github.com/ali-han/Turkey-SVG-Map','Ali Han · Turkey-SVG-Map')+' · MIT</p><p>Orijinal SVG haritasından hafifletilmiş vektör şekilleri. Eğitim amaçlı, resmî sınır ölçümü değildir; deniz noktaları yaklaşık konumdadır.</p><details><summary>MIT lisans metni</summary><pre class="license-text">'+esc(mapLicense)+'</pre></details></section>'+nav())}
 // MODULE: lab-humanities.js
 const humanitiesTools=[{id:'map',title:'Türkiye harita atölyesi',desc:'Denizleri ve 81 ili keşfet',topic:'climate',symbol:'◈',subject:'Coğrafya'},{id:'timeline',title:'Tarih kronolojisi',desc:'Millî Mücadele olaylarını sırala',topic:'congresses',symbol:'↗',subject:'Tarih'},{id:'civics',title:'Devletin yetkileri',desc:'Görevleri doğru organla eşleştir',topic:'powers',symbol:'§',subject:'Vatandaşlık'},{id:'spellingLab',title:'Yazım atölyesi',desc:'Doğru-yanlış ve boşluk doldurma',topic:'spelling',symbol:'Aa',subject:'Türkçe'}];
 humanitiesTools.push({id:'workLab',title:'İş ve havuz atölyesi',desc:'Altı hız ve iş alıştırması',topic:'work',symbol:'1/t',subject:'Matematik'});
@@ -20101,13 +20269,9 @@ function examSearchRows066(rows,query=examQuery066){const key=courseFold(String(
 function examList066(z=activeExam(),hist=examHistory()){const rows=examSearchRows066(examRows064(examType064,examStatus064,hist));return '<p class="muted" id="examCount066" role="status">'+rows.length+' deneme · Tam deneme 120 soru / 130 dk</p><div class="exam-list064">'+(rows.length?rows.map(e=>{const last=hist.find(r=>r.exam===e.id);return '<article class="exam-card064"><div><small>'+esc(e.type)+' · '+(last?'Sonucu kayıtlı':'Yeni')+'</small><h2>'+esc(e.title)+'</h2><p>'+e.ids.length+' soru · '+e.minutes+' dk'+(last?' · Son net '+examNet(examStats(last).net):'')+'</p></div><button type="button" class="primary" data-a="examStart" data-v="'+esc(e.id)+'" '+(z?'disabled':'')+'>'+(last?'Tekrar çöz':'Başla')+'</button></article>'}).join(''):'<div class="card"><p>Arama ve filtreye uygun deneme yok.</p>'+eduBtn('Arama ve filtreyi temizle','examReset064','','wide')+'</div>')+'</div>';}
 function examSearch066(value){examQuery066=String(value??'').slice(0,100);const list=$('examResults066');if(list)list.innerHTML=examList066();return true;}
 examLobby=function(){settleExams();const z=activeExam(),hist=examHistory();return '<div class="edu-head compact-head064"><small>SINAV MERKEZİ</small><h1>Denemeler</h1><p>Yerel net analizi, resmî KPSS puanı değildir.</p></div>'+(z?'<div class="card exam-live"><small>DEVAM EDEN SINAV</small><h2>'+esc(examBy(z.exam).title)+'</h2><p data-exam-clock>'+examTime(remainingExam(z))+'</p><small>Sınavdan çıksan da süre işlemeye devam eder.</small>'+eduBtn('Sınava devam et','examResume','','wide primary')+'</div>':'')+'<div class="exam-types064" role="group" aria-label="Deneme türü">'+[['Tam','Tam'],['Branş','Branş'],['Mini','Mini'],['all','Tümü']].map(([id,l])=>'<button type="button" data-a="examType064" data-v="'+id+'" aria-pressed="'+(examType064===id)+'">'+l+'<small>'+exams.filter(e=>id==='all'||e.type===id).length+'</small></button>').join('')+'</div><label for="examQuery066">Deneme ara</label><input id="examQuery066" type="search" maxlength="100" placeholder="Deneme veya ders adı" value="'+esc(examQuery066)+'"><div class="exam-filter064"><label for="examStatus064">Durum</label><select id="examStatus064">'+[['all','Tümü'],['new','Çözülmemiş'],['done','Sonucu kayıtlı']].map(([v,l])=>'<option value="'+v+'" '+(examStatus064===v?'selected':'')+'>'+l+'</option>').join('')+'</select></div><section id="examResults066">'+examList066(z,hist)+'</section>'+fullTrendMarkup065(hist)+'<details class="card exam-history064"><summary>Sonuç geçmişi · '+hist.length+'</summary>'+(!hist.length?'<p>Henüz tamamlanmış deneme yok.</p>':hist.map((r,i)=>{const st=examStats(r);return '<button class="choice exam-history" data-a="examResult" data-v="'+i+'"><b>'+esc(examBy(r.exam).title)+'</b><small>'+new Date(r.ended).toLocaleDateString('tr-TR')+' · '+examNet(st.net)+' / '+st.total+' net</small></button>'}).join(''))+'</details><p class="muted">Özgün denemeler. Üyelik ve çevrimiçi sıralama bağlı değil. Son 20 kayıt bu profilde tutulur.</p>'};
-function retainScroll066(render,selector){const y=Number(window.scrollY)||0;render();window.scrollTo(0,y);if(selector)app.querySelector(selector)?.focus?.({preventScroll:true});}
-function mobileAction066(a,v){
- if(a==='examReset064'){examQuery066='';examType064='all';examStatus064='all';showExamLobby();return true;}
- 
- if(['examPick','examFlag','examClear'].includes(a)){const z=activeExam();if(!z)return false;if(!remainingExam(z)){renderExam();return true;}examChange(a==='examFlag'?'flag':'pick',a==='examClear'?null:Number(v));retainScroll066(renderExam,a==='examPick'?'[data-a="examPick"][data-v="'+Number(v)+'"]':null);return true;}
- if(a==='quizPick'&&quizSession&&!quizSession.answered&&/^[0-4]$/.test(v)){quizSession.selected=+v;retainScroll066(renderQuiz,'[data-a="quizPick"][data-v="'+Number(v)+'"]');return true;}
- return false;
+function mobileAction066(a){
+ if(a!=='examReset064')return false;
+ examQuery066='';examType064='all';examStatus064='all';showExamLobby();return true;
 }
 const previousPack066=packBackup057;packBackup057=function(){return {...previousPack066(),appVersion:'0.6.6'};};
 // MODULE: update067.js
@@ -21492,10 +21656,361 @@ function routePracticeIds0731(rows,limit){
  }
  return [...chosen];
 }
+// MODULE: lesson-depth0731.js
+// Worked examples are original and build on the official MEB topic sources.
+const lessonDepth0731 = [
+ ['fractions','Negatif kesirleri sayı doğrusunda karşılaştırma',
+  'Kesir bir bölme işlemidir. Karşılaştırmadan önce paydaları pozitif yaz. Negatif sayılarda mutlak değeri küçük olan sayı sıfıra daha yakın ve daha büyüktür.',
+  'Pozitif b ve d için a/b < c/d ancak ad < bc ise.',
+  '−5/8 ile −7/12’den hangisi büyüktür?',
+  ['Ortak payda 24 ile −15/24 ve −14/24 elde edilir.','−14, −15’ten büyüktür. Sonuç −7/12.','Kontrol: −7/12 ≈ −0,583. −5/8 = −0,625.'],
+  'Mutlak değerleri doğrudan büyükten küçüğe sıralamak negatif sayıların sırasını tersine çevirir.'],
+ ['fractions','Sonlu ondalıklar ve paydanın çarpanları',
+  'Sonlu bir ondalık sayının 10’un bir kuvveti paydalı kesir gösterimi vardır. Bu paydanın asal çarpanları yalnızca 2 ile 5’tir. En sade kesrin paydasında üçüncü bir asal çarpan kalırsa basamaklar sonlanmaz.',
+  'En sade payda 2ᵃ·5ᵇ biçimindeyse ondalık gösterim sonludur.',
+  '21/56 ve 17/56 kesirlerini ondalık gösterimlerinin sonluluğuna göre karşılaştır.',
+  ['21/56 = 3/8. Payda 2³ olduğu için sonlu ve değeri 0,375.','17 ile 56 aralarında asaldır. Paydada 7 kalır.','17/56 sonlanmaz. Aynı ilk payda iki farklı sonuca yol açabilir.'],
+  'Kararı sadeleştirme yapmadan verme.'],
+ ['fractions','Kesirler arasına birden çok sayı yerleştirme',
+  'İki farklı rasyonel sayının ortalaması aralarında bulunur. Birden çok sayı istenirse her iki ucu daha büyük bir ortak paydaya taşıyıp aradaki payları görünür kıl.',
+  'a < b ise a < (a+b)/2 < b.',
+  '7/15 ile 8/15 arasına iki farklı kesir yerleştir.',
+  ['Her iki kesri 3 ile genişlet: 21/45 ve 24/45.','22/45 ve 23/45 aradadır.','Paydalar eşit ve pozitif: 21 < 22 < 23 < 24.'],
+  'Verilen paydada ara tam sayı yok diye arada rasyonel sayı olmadığı sonucuna varma.'],
+ ['fractions','Payı ve paydayı aynı miktarda artırma',
+  'Pay ile paydaya aynı miktarı eklemek aralarındaki farkı korur, ancak paydayı büyütür. Kesrin 1’e uzaklığı azalır. İlk kesir 1’den küçükse değer artar, büyükse azalır.',
+  '(a+k)/(b+k) = 1+(a−b)/(b+k), b>0 ve k≥0.',
+  '4/9 → 7/12 ile 9/4 → 12/7 değişimleri hangi yöndedir?',
+  ['İlk çiftte 1’e uzaklık 5/9’dan 5/12’ye iner, değer büyür.','İkinci çiftte uzaklık 5/4’ten 5/7’ye iner, değer küçülür.','Her iki değişimde 1’e yaklaşılır.'],
+  'Payı ve paydayı aynı sayıyla çarpmak değeri korur. Aynı sayıyı eklemek farklı bir işlemdir.'],
+ ['percent','Yüzde puan ile göreli değişim',
+  'İki yüzde arasındaki doğrudan fark yüzde puandır. Göreli değişimde farkı başlangıç oranına bölersin. Başlangıç sıfırsa göreli değişim hesaplanamaz, ancak yüzde puan farkı bulunabilir.',
+  'Göreli değişim = (son oran−ilk oran)/ilk oran.',
+  'Tamamlanma oranı %40’tan %54’e çıktı. İki değişim türünü hesapla.',
+  ['54−40 = 14 yüzde puan.','14/40 = 0,35, yani göreli artış %35.','Kontrol: 40×1,35 = 54.'],
+  'Yüzde puanı bir artış yüzdesi gibi kullanma.'],
+ ['percent','Farklı büyüklükteki grupları birleştirme',
+  'Her grubun yüzdesi kendi toplamına göre anlam taşır. Birleşik oran için önce gerçekleşen sayıları, sonra grup toplamlarını topla. Basit yüzde ortalaması eşit büyüklükte gruplara uygundur.',
+  'Birleşik oran = toplam gerçekleşen/toplam gözlem.',
+  '25 kişilik grubun %84’ü, 75 kişilik grubun %60’ı başarılı. Birleşik oran nedir?',
+  ['İlk grubun başarılı sayısı 21, ikinci grubunki 45.','100 kişiden 66’sı başarılı. Sonuç %66.','%72 veren basit ortalama küçük grubu gereğinden fazla ağırlıklandırır.'],
+  'İki yüzdeyi toplamadan önce paydalarının neyi gösterdiğine bak.'],
+ ['percent','Miktar değişirken birim fiyatı dengeleme',
+  'Toplam ödeme birim fiyat ile miktarın çarpımıdır. Toplamın sabit kalması istenirse yeni fiyat katsayısı, miktar katsayısının çarpmaya göre tersi olur.',
+  'Miktar katsayısı × birim fiyat katsayısı = 1.',
+  'Miktar %20 azalırsa toplam bedel sabit kalsın diye birim fiyat yüzde kaç artmalı?',
+  ['Miktar katsayısı 0,80.','Birim fiyat katsayısı 1/0,80 = 1,25. Artış %25.','Sadece %20 artış uygulanırsa toplam katsayı 0,96 olur.'],
+  'Miktar ve fiyat yüzdelerinin birbirini aynı oranda dengeleyeceğini varsayma.'],
+ ['percent','Sabit tutar ve yüzde indiriminin sırası',
+  'Yüzde indirimi bir çarpan, sabit indirim bir çıkarma işlemidir. Bunların sırası değiştiğinde yüzde hesabının tabanı da değişebilir.',
+  'Yüzde indirimi kx, sabit indirim x−a.',
+  '840 TL’ye %25 ve 120 TL indirim iki sırayla uygulanırsa sonuçlar nedir?',
+  ['Yüzde önce: 840×0,75−120 = 510 TL.','Sabit önce: (840−120)×0,75 = 540 TL.','Fark 30 TL, yani sabit tutarın %25’i.'],
+  'İki yüzde çarpanının yer değiştirebilmesi, sabit tutarın da yer değiştirebileceği anlamına gelmez.'],
+ ['triangleSimilarity','Köşe sırasından kenarları eşleme',
+  'Benzerlik ifadesindeki harf sırası karşılıklı köşeleri belirler. İki açısı eşleşen üçgenlerde açı toplamı nedeniyle üçüncü açı da eşleşir. Tüm oranlarda aynı yönü koru.',
+  'ABC ∼ DFE ise AB ↔ DF, BC ↔ FE, AC ↔ DE.',
+  'AB = 9, DF = 6, BC = 12 ise FE nedir?',
+  ['Benzerlik oranı AB/DF = 3/2.','BC eşleniği FE. 12/FE = 3/2.','FE = 8. Kontrol: 9/6 = 12/8.'],
+  'Çizimin yönü değişse bile kenarları harf sırasıyla eşle.'],
+ ['triangleSimilarity','KAK kuralında aradaki açıyı bulma',
+  'İki kenar çifti orantılıysa eş açının bu kenarların birleştiği yerde bulunması gerekir. İki kenarın oranını ve aradaki açıyı birlikte kontrol et.',
+  'AB/DE = AC/DF ve ∠A = ∠D ise ABC ∼ DEF.',
+  'AB = 10, AC = 15, DE = 14, DF = 21 ve ∠A = ∠D ise BC/EF kaçtır?',
+  ['10/14 = 15/21 = 5/7.','A ve D, orantılı kenarların birleştiği köşeler.','KAK benzerliğinden BC/EF = 5/7.'],
+  'Rastgele iki kenar ve herhangi bir açı, bu benzerlik kuralını sağlamaz.'],
+ ['triangleSimilarity','Paralel kesitte parçayla bütünü ayırma',
+  'Tabana paralel bir doğru, üstteki küçük üçgenin açılarını büyük üçgenin açılarıyla eşler. Benzerlik oranında büyük kenarın tamamını kullan. Alt parçayı gerekirse çıkararak bul.',
+  'DE ∥ BC ise AD/AB = AE/AC = DE/BC.',
+  'AD = 6, DB = 4, AC = 15, DE = 9. EC ve BC’yi bul.',
+  ['AB = 10. Küçük/büyük oranı 3/5.','AE = 9, dolayısıyla EC = 6.','9/BC = 3/5 olduğundan BC = 15.'],
+  'AD/DB, iki kenar parçasını karşılaştırır. AD/AB, küçük üçgeni bütünle karşılaştırır.'],
+ ['triangleSimilarity','Benzerlikten kalan alanı hesaplama',
+  'Taban ve yükseklik aynı katsayıyla değişirse alan katsayının karesiyle değişir. Üçgenden ayrılan benzer bir parçanın dışında kalan alanı bulmak için iki alanı çıkar.',
+  'A(küçük)/A(büyük) = k².',
+  'Küçük üçgenin kenar ölçeği 2/5, alanı 36 cm². Büyük üçgenden geriye kaç cm² kalır?',
+  ['Alan oranı 4/25.','Büyük alan 36×25/4 = 225 cm².','Kalan alan 225−36 = 189 cm².'],
+  'Kalan alan payı 1−k². 1−k uzunlukla ilgilidir.'],
+ ['probability051','Eş olasılıklı çıktı birimini seçme',
+  'Çıktı sayılarının oranı, temel çıktıların aynı şansa sahip olmasını gerektirir. Çarktaki renkler farklı büyüklükteyse temel birim olarak eş genişlikte açısal dilimleri düşün.',
+  'Ayrık temel çıktıların olasılıkları toplanır.',
+  '180°, 120°, 60° büyüklüğünde üç çark diliminin son ikisine gelme olasılığı nedir?',
+  ['Açı konumu eş olasılıklı kabul edilir.','İstenen alan 120°+60° = 180°.','180°/360° = 1/2.'],
+  'İstenen iki renge 2/3 vermek renklerin aynı ağırlıkta olduğunu varsayar.'],
+ ['probability051','Veya bağlantısında ortak sonuç',
+  'A veya B ifadesi her iki olayı birden sağlayan sonuçları da içerir. Ayrı sayımlarda ortak sonuçlara iki kez yer verirsin. Birleşimi bulurken kesişimi bir defa çıkar.',
+  'P(A∪B) = P(A)+P(B)−P(A∩B).',
+  '1–30 arasından eş şansla seçilen bir tam sayının 4’ün veya 6’nın katı olma olasılığı kaçtır?',
+  ['4’ün 7, 6’nın 5 katı var.','Ortak sonuçlar 12 ve 24. Uygun sayı 7+5−2 = 10.','Olasılık 10/30 = 1/3.'],
+  '“Veya” her zaman ayrık iki olay anlamına gelmez.'],
+ ['probability051','Koşul geldiğinde örnek uzayı daraltma',
+  'Koşullu olasılıkta yalnız verilen bilgiyle uyumlu sonuçları tut. Yeni payda bu sonuçların olasılık toplamıdır. Paya hem koşulu hem sorulan özelliği sağlayanlar girer.',
+  'P(A | B) = P(A∩B)/P(B), P(B)>0.',
+  'Adil zarın tek geldiği biliniyor. Sayının 2’den büyük olma olasılığı nedir?',
+  ['Yeni örnek uzay 1, 3 ve 5.','3 ile 5 ayrıca 2’den büyük.','İstenen olasılık 2/3. 2/6 koşul olmadan ortak olayı ölçer.'],
+  'Başlangıçtaki tüm sonuçları yeni paydada bırakma.'],
+ ['probability051','Olasılık ağacında iki ayrı yolu toplama',
+  'Aynı yol üzerindeki koşullu olasılıkları çarp. Hedefe giden farklı ve kesişmeyen yolların olasılıklarını topla.',
+  'P(A ve B) = P(A)×P(B | A).',
+  'Eş şansla iki kutudan biri seçiliyor. İlk kutuda 3 beyaz 1 siyah, ikincide 1 beyaz 5 siyah bilye var. Seçilen kutudan beyaz çekme olasılığı nedir?',
+  ['İlk yolun olasılığı (1/2)×(3/4) = 3/8.','İkinci yolun olasılığı (1/2)×(1/6) = 1/12.','Toplam 3/8+1/12 = 11/24.'],
+  'Bütün bilyeleri tek kutuda saymak, eş şansla kutu seçme adımını siler.']
+];
+const depthRefs0731={
+ triangleSimilarity:['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/fenlisesimatematik/9/unite4/files/basic-html/page35.html','MEB · Matematik 9 · Benzerlik teoremleri'],
+ probability051:['https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/11/mat/files/basic-html/page66.html','MEB · Matematik 11 · Koşullu olasılık']
+};
+for(const [id,title,text,rule,example,steps,pitfall] of lessonDepth0731){
+ const t=topicBy(id);
+ if(!t||t.sections.some(x=>x.title===title)||!officialTopicSources[id]?.length) throw Error(title);
+ t.sections.push({title,text,rule,example,steps,pitfall});
+}
+for(const [id,ref] of Object.entries(depthRefs0731)){
+ if(!officialTopicSources[id].some(([url])=>url===ref[0])) officialTopicSources[id].push(ref);
+}
+validateOfficialTopicSources();
+// MODULE: evidence0731.js
+// Item-level verification of previously pending official answer evidence.
+const evidenceSources0731 = {
+  "ilk": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page5.html", "MEB · İnkılap Tarihi 12 · Cumhuriyetçilik ve halkçılık"],
+  "ilk2": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page6.html", "MEB · İnkılap Tarihi 12 · Devletçilik ve laiklik"],
+  "ilk3": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite3/files/basic-html/page7.html", "MEB · İnkılap Tarihi 12 · Laiklik"],
+  "vakif": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kavram_calismalari/10/tarih/tek/files/basic-html/page267.html", "MEB · Tarih 10 · Vakıf ve faaliyet alanları"],
+  "divan": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page283.html", "MEB · Defterim Tarih 10 · Divan-ı Hümayun ve üyeleri"],
+  "yazili": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/tarih/files/basic-html/page120.html", "MEB · Defterim Tarih 9 · Orhun Yazıtlarından alıntılar"],
+  "kut": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/beceri_temelli/9/tarih/files/basic-html/page303.html", "MEB · Tarih 9 Beceri Temelli Etkinlik Kitabı · Kut"],
+  "gazne": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html", "MEB · Tarih 9 · Gazneliler ve Hindistan"],
+  "kanuni": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkkulturvemedeniyettarihi/sec/unite1/files/basic-html/page40.html", "MEB · Türk Kültür ve Medeniyet Tarihi · Kanuni"],
+  "mondros": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite1/files/basic-html/page29.html", "MEB · İnkılap Tarihi 12 · Mondros Ateşkes Antlaşması"],
+  "sinif": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page174.html", "MEB · Defterim Tarih 10 · Yönetici zümreler"],
+  "sefaret": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/turkdiliveedebiyati/10/unite9/files/basic-html/page7.html", "MEB · Türk Dili ve Edebiyatı 10 · Sefaretname"],
+  "karlofca": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/11/unite1/files/basic-html/page16.html", "MEB · Tarih 11 · Karlofça sonrası Osmanlı diplomasisi"],
+  "tanzimat": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/calisma_defteri/f7/11/tarih/tarih.pdf#page=15", "MEB · Tarih 11 Çalışma Defteri · Tanzimat Fermanı"],
+  "pasarofca": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/11/unite2/files/basic-html/page29.html", "MEB · Tarih 11 · Lâle Devri yenilikleri"],
+  "matbaa": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/11/unite2/files/basic-html/page35.html", "MEB · Tarih 11 · İbrahim Müteferrika ve matbaa"],
+  "kutadgu": ["https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf#page=186", "MEB · Tarih 9 · Kutadgu Bilig"],
+  "imar": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page212.html", "MEB · Defterim Tarih 10 · İstanbul’un imarı ve iskânı"],
+  "baskent": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/10/tarih/files/basic-html/page210.html", "MEB · Defterim Tarih 10 · İstanbul’un Fethi’nin etkileri"],
+  "timar": ["https://ogmmateryal.eba.gov.tr/panel/panel/CozumluSoruOnizle.aspx?alistirmaId=50346", "MEB · Tarih 10 · Tımar sistemi çözümlü soru"],
+  "ordu": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tcinkilaptarihiveataturkculuk/12/unite2/files/basic-html/page24.html", "MEB · İnkılap Tarihi 12 · Millî Mücadele cepheleri"],
+  "medeni": ["https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wlsv5k54ndd.pdf#page=111", "MEB · İnkılap Tarihi 12 · Türk Medeni Kanunu"],
+  "ham": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page68.html", "MEB · Coğrafya 11 · Sanayi tesislerinin kuruluş etkenleri"],
+  "mera": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/11/unite2/bolum2/files/basic-html/page49.html", "MEB · Coğrafya 11 · Mera ve ahır hayvancılığı"],
+  "zengin": ["https://www.etimaden.gov.tr/maden-terimleri-sozlugu/z-harfi-ile-baslayanlar", "Eti Maden · Sözlük · Zenginleştirme"],
+  "kusak": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/bolum2/files/basic-html/page38.html", "MEB · Coğrafya 10 · Bitki örtüsü kuşakları"],
+  "karasal": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/9/ankara/unite1/bolum5/files/basic-html/page59.html", "MEB · Coğrafya 9 · Türkiye’de denizlerin iklime etkisi"],
+  "yenilen": ["https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/defterim/9/fizik/files/basic-html/page152.html", "MEB · Defterim Fizik 9 · Yenilenebilir enerji kaynakları"],
+  "restore": ["https://kvmgm.ktb.gov.tr/TR-44311/ilke-karari--karar-no-660--karar-tarihi-05111999.html", "Kültür ve Turizm Bakanlığı · 660 sayılı İlke Kararı"],
+};
+
+const audited0731 = [
+  ["full051115", "Tarihsel özgünlüğün sürdürülmesine", "restore", "Restorasyon, yapının özgün niteliklerinin korunmasını gözetir. Özgün yapı malzemesi tarihsel yapım tekniğinin ve dokunun parçasıdır."],
+  ["full075075", "Eğitim hizmetinin sürekli finansmanı", "vakif", "Vakıf bir malı belirli bir hizmete tahsis eder. Dükkân gelirinin öğrenci barınmasına ayrılması, eğitim hizmetine sürekli kaynak sağlar."],
+  ["full078086", "Cumhuriyetçilik", "ilk", "Halk iradesini yönetimin temeline yerleştirmek, MEB ders kitabında cumhuriyetçilik ilkesiyle ilişkilendirilir."],
+  ["full078102", "Zenginleştirme ve işleme", "zengin", "Eti Maden, ham cevherin işlemden geçirilerek kullanılabilir ya da pazarlanabilir ürün elde edilmesini zenginleştirme olarak tanımlar."],
+  ["full0713087", "Halkçılık", "ilk", "Halkçılığın toplumsal boyutu eşitliği ve imtiyazlı sınıf ayrımının reddini içerir."],
+  ["full0713101", "Zenginleştirme", "zengin", "Çıkarılan cevherdeki yararlı bileşenin oranını artırmak için cevher zenginleştirme işlemleri uygulanır."],
+  ["full0717061", "Birincil tarihî kaynak", "yazili", "MEB, dönemin devlet anlayışını ilgili yazıtlardan aktarılan sözler üzerinden inceletir. Dönemden kalan yazıt bu nedenle birincil kaynaktır."],
+  ["full0717064", "Kültürel etkileşim", "gazne", "Ders kitabı, Gazneli Mahmud’un seferlerinin Hindistan’da İslamiyet’in yayılmasına katkısını belirtir. Bu dinî aktarım, bölgeler arası kültürel etkileşimin bir örneğidir."],
+  ["full0717070", "Merkezî yönetim", "divan", "Divan devlet meselelerini görüştüğü için toplantı ve karar kayıtları Osmanlı’nın merkezî yönetimini incelemeye elverişlidir."],
+  ["full0717071", "Kalemiye", "sinif", "Ders kitabı devlet yazışmasını kalemiye sınıfının görev alanında gösterir. Kâtiplerin yazışma işi bu sınıfa girer."],
+  ["full0717074", "Yavuz Sultan Selim", "kanuni", "MEB’in Kanuni bölümünde Yavuz Sultan Selim babası olarak ve Kanuni’nin tahta çıkışı 1520’de gösterilir. Kanuni tahta Yavuz’un ardından geçmiştir."],
+  ["full0717081", "Silahlı çatışmayı durdurmaya yönelik olması", "mondros", "Mondros metninde terhis ve silahların denetim altına alınması gibi askerî hükümler öne çıkar. Bunlar çatışmayı durdurmaya yönelen ateşkesin niteliğini gösterir."],
+  ["full0717087", "Laiklik", "ilk3", "MEB, laiklik kapsamında hukuk ve eğitim kurumlarının çağdaş esaslarla yeniden düzenlenmesini ele alır."],
+  ["full0717094", "İklim ve bitki örtüsü", "kusak", "Ders kitabı, yer şekillerinin sıcaklık ve yağış üzerinden bitki topluluklarını etkilediğini açıklar. Yamaçların yağış farkı örtü sınırlarına yansıyabilir."],
+  ["full0717103", "Ham maddeye yakınlık", "ham", "Çabuk bozulan ham maddelerde kaynağa yakınlık tesisin kurulacağı yeri belirleyebilir. Süt üreticisine yakınlık bu ölçüte uygundur."],
+  ["full07231_061", "Yazılı belge", "yazili", "Orhun Yazıtları biçim olarak taş üzerine işlenmiş bir metindir. Bu nedenle sözlü aktarımdan farklı olarak yazılı belge niteliği taşır."],
+  ["full07231_074", "Sosyal dayanışma", "vakif", "İmaret aracılığıyla yemek verilmesi, vakıf hizmetlerinin toplumun ihtiyaçlarını karşılamasına ve sosyal dayanışmaya örnektir."],
+  ["full07231_075", "Tanzimat Fermanı", "karlofca", "Karlofça, 1718 Pasarofça’dan önceki dönemdir. Tanzimat Fermanı 1839’da ilan edildiğinden Karlofça imzalandığında henüz yaşanmamıştır.", ["tanzimat"]],
+  ["full07231_076", "Dış dünyayı tanıma", "sefaret", "Sefaretnamelerde elçiler, görev yaptıkları ülkede gözlemledikleri kurumları ve uygulamaları aktarır. Bu raporların işlevi dış dünyayı tanımaya yardımcı olmaktır."],
+  ["full07231_087", "Laiklik", "ilk2", "Laiklikte kamu yönetimi inanç ayrımına dayandırılmaz. Kamu hizmetinin din ayrımı yapılmadan verilmesi bu ilkenin uygulamasıdır."],
+  ["full07231_094", "Mera hayvancılığı", "mera", "Mera hayvancılığında hayvanlar otlaklardan yararlanır. Geniş otlaklar bu üretim biçimini destekler."],
+  ["full07231_097", "Ham maddeye yakınlık", "ham", "Ders kitabında ham maddenin kaynağı, tesisin yerini etkileyen başlıca faktörlerdendir. Taşıma pahalıysa kaynağa yakınlık maliyeti azaltabilir."],
+  ["full07231_119", "Doğal süreçlerle yenilenebilme", "yenilen", "Yenilenebilir kaynaklar kullanıldıkça doğal biçimde yenilenebilen kaynaklardır. Bu sınıf, rezervi sonlu olan fosil yakıtlardan ayrılır."],
+  ["full07232_061", "Kut", "kut", "Kut anlayışı, hükümdarlık yetkisinin ilahî kaynaklı olduğu kabulünü ifade eder."],
+  ["full07232_062", "Siyasetname", "kutadgu", "Kutadgu Bilig, devletin ve yöneticinin nasıl hareket etmesi gerektiğine dair öğütleriyle siyasetname geleneğiyle ilişkilidir."],
+  ["full07232_067", "Şehir yaşamını canlandırmak", "imar", "MEB, fethin ardından İstanbul için imar ve iskânla birlikte bilim, kültür ve sanat merkezi kurma amacından söz eder. Bu çalışmalar şehir yaşamını canlandırmaya yöneliktir."],
+  ["full07232_071", "Devlet işlerini görüşme", "divan", "Divan-ı Hümayun yönetim, maliye ve yargıyla ilgili meselelerin merkezde görüşülmesinde görev yapmıştır."],
+  ["full07232_074", "18.", "pasarofca", "Pasarofça’nın imzalandığı 1718, 18. yüzyıla girer. MEB bu antlaşmayı Lâle Devri’nin başlangıcı kabul eder."],
+  ["full07232_075", "Basılı eser üretimi", "matbaa", "Matbaanın kurulması, eserlerin basılarak çoğaltılmasını sağladı. Bu değişiklik basılı eser üretimiyle ilgilidir."],
+  ["full07232_083", "Ortak askerî komuta", "ordu", "MEB, Batı Cephesi’nde yerel Kuvayımilliye birliklerinin ardından düzenli ordunun mücadele ettiğini belirtir. Düzenli ordu birimleri ortak askerî komuta altında toplar."],
+  ["full07232_085", "Aile ve özel hukuk", "medeni", "Türk Medeni Kanunu evlenme, boşanma ve miras gibi aile ve özel hukuk ilişkilerini düzenler."],
+  ["full07232_086", "Devletçilik", "ilk2", "Devletçilik, özel girişimin karşılayamadığı alanlarda devletin iktisadî rol üstlenmesini öngörür."],
+  ["full07232_089", "Karasallık artabilir", "karasal", "Denizlerden uzaklaşıldığında etkileri azalır. Dağların deniz etkisini sınırlandırdığı bir durumda iç kesimde daha karasal koşullar görülebilir."],
+  ["full07232_101", "Dikey kuşaklaşma", "kusak", "Yükseltinin sıcaklık ve yağış üzerindeki etkileri bitki topluluklarının dağ yamacında farklı yükselti kuşakları oluşturmasına yol açabilir."],
+  ["full07232_117", "Önleyici koruma", "restore", "660 sayılı karar bakımı yapının ömrünü sürdürmeye yönelik bir müdahale olarak ele alır. Hasar ilerlemeden periyodik bakım yapılması önleyici korumadır."],
+  ["full0727_063", "Siyasi düşünce tarihi", "kutadgu", "Kutadgu Bilig’in yöneticiye verdiği öğütler devlet ve yönetim düşüncesiyle ilgilidir. Eser siyasal düşünce tarihini incelemede kullanılabilir."],
+  ["full0727_068", "İstanbul", "baskent", "MEB, fetihle Anadolu ile Rumeli arasında bütünlüğün sağlandığını ve İstanbul’un yeni başkent yapıldığını belirtir."],
+  ["full0727_069", "Asker yetiştirme ve vergi düzeni", "timar", "MEB, vergi toplama hakkının asker yetiştirme şartıyla tımarlı sipahiye bırakıldığını açıklar. Bu düzen asker yetiştirme ve vergi tahsilini birleştirmiştir."],
+  ["full0727_070", "Defterdar", "divan", "Defterdarın Divan’daki görevi mali işlerden sorumlu olmaktır. Bu görev devletin mali hesaplarıyla doğrudan ilişkilidir."],
+  ["full0727_071", "İlmiye", "sinif", "Kadı ve müderris, Osmanlı yönetici zümreleri arasında yargı ve eğitimle görevli ilmiye sınıfında yer alır."],
+  ["full0727_072", "Vakıf", "vakif", "Bir malın ya da gelirlerinin sürekli hayır hizmetine tahsis edilmesi, vakıf kurumunun ayırt edici özelliğidir."],
+  ["full0727_076", "Diplomatik ve kültürel gözlem", "sefaret", "Sefaretname bir elçinin diplomatik görevi sırasında gözlemlediği kurumları ve toplumsal uygulamaları aktarabilir. Bu nedenle diplomatik ve kültürel gözlem kaynağıdır."],
+  ["full0727_087", "Laiklik", "ilk2", "Laiklik, kamu yönetiminin ve hukuk düzeninin belirli bir dinî inanca göre ayrım yapmamasının dayanağıdır."],
+  ["full0727_097", "Ham maddeye yakınlık", "ham", "Çabuk bozulan ürünlerde fabrikayı ham madde kaynağına yakın kurmak, ürün tesise ulaşıncaya kadarki süreyi azaltır."],
+  ["full0727_101", "Yükseklikle sıcaklığın değişmesi", "kusak", "Yükselti arttıkça sıcaklığın değişmesi, dağ yamaçlarında bitki kuşaklaşmasına yol açan nedenler arasındadır."],
+  ["full0727_115", "Onarım sırasında özgün düzenin izlenebilmesi", "restore", "Rölöve ve belgeleme özgün yapısal düzenin izlenmesini sağlar. Taşların sökümden önce konumlarıyla numaralandırılması bu ilkenin uygulamasıdır."],
+  ["full0727_117", "Özgün malzemeyi korumayı", "restore", "Müdahale öncesi belgeleme ve özgün nitelikleri gözetme, 660 sayılı kararın koruma esaslarıdır. Yalnız gerekli bölgeleri sağlamlaştırmak özgün malzemenin korunmasını destekler."],
+];
+for (const [id, expectedAnswer, key, explanation, additional = []] of audited0731) {
+  const question = examQ(id);
+  const refs = [key, ...additional].map(source => evidenceSources0731[source]);
+  if (!question || question.sourceStatus !== 'topic-reference' ||
+      question.options[question.answer] !== expectedAnswer || !refs.every(([url]) => approvedEducationalSource(url))) {
+    throw Error('V0.7.31 source audit ' + id);
+  }
+
+  question.sourceStatus = 'official-answer-reference';
+  question.sourceEvidence = explanation;
+  question.sourceRefs = [...new Set([...refs.map(([url]) => url), ...question.sourceRefs])];
+  const topicSources = officialTopicSources[question.topicId];
+  for (const [url, label] of refs) {
+    if (!topicSources.some(([reference]) => reference === url)) topicSources.push([url, label]);
+  }
+}
+validateOfficialTopicSources();
+// MODULE: evidence-edits0731.js
+// Preserve answer indexes already used in saved results.
+const evidenceEdits0731 = [
+ ['full051096','Üçüncül','Bir kırtasiye dükkânı, satın aldığı hazır defterleri işlem yapmadan tüketiciye satıyor. Bu satış hangi ekonomik faaliyet grubuna girer?',
+  ['Birincil','İkincil','Dördüncül','Beşincil','Üçüncül'],
+  'https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite2/files/basic-html/page53.html','MEB · Coğrafya 10 · Ekonomik faaliyetler',
+  'Kırtasiye hazır ürünü tüketiciye ulaştırıyor. MEB, ticareti üçüncül ekonomik faaliyetler arasında sınıflandırır.'],
+ ['full0727_064','Orta ve Güney Asya','Gazneli Mahmud’un Hint alt kıtasına yönelik seferleri bölgenin dinî yapısında hangi gelişmeye katkıda bulunmuştur?',
+  ['Budizmin Orta Asya’ya yayılmasına','Hristiyanlığın Kuzey Hindistan’da yayılmasına','Hinduizmin Horasan’da yayılmasına','İslamiyet’in Hindistan’da yayılmasına','Museviliğin Afganistan’da yayılmasına'],
+  'https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/9/unite6/files/basic-html/page9.html','MEB · Tarih 9 · Gazneliler',
+  'MEB Tarih 9, Gazneli Mahmud’un Hindistan seferlerini İslamiyet’in bölgede yayılmasına katkıda bulunan gelişmeler arasında açıklar.']
+];
+for(const [id,previous,prompt,options,url,label,note] of evidenceEdits0731){
+ const q=examQ(id);
+ if(!q||q.options[q.answer]!==previous||q.sourceStatus!=='topic-reference'||!approvedEducationalSource(url)) throw Error(id);
+ Object.assign(q,{prompt,options,solution:note,sourceEvidence:note,sourceStatus:'official-answer-reference',sourceRefs:[...new Set([url,...q.sourceRefs])]});
+ const refs=officialTopicSources[q.topicId];
+ if(!refs.some(([ref])=>ref===url)) refs.push([url,label]);
+}
+validateOfficialTopicSources();
+// MODULE: branch-practice0731.js
+// Original branch tests. Topic references point to official institutional material.
+const branchIds0731 = [];
+function addBranch0731(id, title, subject, minutes, records) {
+  if (examBy(id)) throw Error('V0.7.31 duplicate branch ' + id);
+  const ids = [];
+  for (const [index, line] of records.trim().split('\n').entries()) {
+    const fields = line.split('|');
+    const [topicId, difficulty, prompt, key, distractors, solution, passage] = fields;
+    const topic = topicBy(topicId), questionId = id + '_' + String(index+1).padStart(2,'0');
+    const answer = (index*3+Math.floor(index/5)+id.length)%5;
+    const options = distractors.split(';');
+    options.splice(answer,0,key);
+    const sourceRefs = officialTopicSources[topicId]?.map(([url]) => url) ?? [];
+    if (fields.length < 6 || fields.length > 7 || topic?.subject !== subject ||
+        !['Kolay','Orta','Zor'].includes(difficulty) || !prompt || !key || !solution ||
+        examQ(questionId) || options.length !== 5 || new Set(options).size !== 5 ||
+        !sourceRefs.length || !sourceRefs.every(approvedEducationalSource)) {
+      throw Error('V0.7.31 invalid branch item ' + questionId);
+    }
+    examQuestions.push({
+      id:questionId, subject, topic:topic.title, topicId, prompt, options, answer, solution,
+      difficulty, difficultyBasis:'editorial-estimate',
+      sourceStatus:subject==='Matematik'?'calculation-reviewed':passage?'passage-evidence':'original-language-reasoning',
+      sourceEvidence:solution, sourceRefs, ...(passage?{passage}:{})
+    });
+    ids.push(questionId);
+  }
+  exams.push({id,title,type:'Branş',minutes,ids});
+  branchIds0731.push(...ids);
+}
+
+addBranch0731('focus0731math','Matematik branş denemesi · Sayı ve işlem','Matematik',35,`
+digits062|Orta|İki basamaklı bir sayının rakamları toplamı 11’dir. Rakamlarının yeri değiştirildiğinde sayı 27 azalıyor. İlk sayı kaçtır?|74|47;65;83;92|Onlar basamağı a, birler basamağı b ise 9(a−b)=27 ve a+b=11. Buradan a=7, b=4 bulunur.
+sequence062|Orta|Beş ardışık tek tam sayıdan ortadaki çıkarılınca kalan sayıların toplamı 68 oluyor. Çıkarılan sayı kaçtır?|17|13;15;19;21|Ortadaki x ise kalanlar x−4, x−2, x+2 ve x+4. Toplamları 4x=68 olduğundan x=17.
+numberSets063|Orta|0,272727… devirli sayısının en sade kesir biçiminde pay ile paydanın toplamı kaçtır?|14|11;12;17;33|x=0,2727… için 100x−x=27. x=27/99=3/11 ve 3+11=14.
+gcdlcm|Orta|Pozitif iki tam sayının EBOB’u 6, EKOK’u 72’dir. Sayılardan biri 18 ise öteki kaçtır?|24|12;30;36;54|Sayıların çarpımı EBOB ile EKOK’un çarpımıdır. Öteki sayı 6×72/18=24.
+integers|Orta|−9 ile 7 arasındaki uçlar dâhil tam sayılardan 3’ün katları çıkarılıyor. Kalan sayıların toplamı kaçtır?|−8|−17;−9;−3;5|Tüm aralık 17 sayıdır ve ortalaması −1’dir. Çıkarılan −9, −6, −3, 0, 3 ve 6 toplamı −9 olduğundan kalan −17−(−9)=−8 olur.
+fractions|Orta|Bir doyum ölçümünde deponun 3/8’i dolu görülüyor. Depodaki suyun 2/5’i kullanılıyor ve depoya kapasitesinin 1/4’ü kadar su ekleniyor. Son doluluk kaçtır?|19/40|11/40;3/10;1/2;23/40|Başlangıcın 3/5’i kalır, bu da kapasitenin 9/40’ıdır. Eklenen 10/40 ile toplam 19/40 olur.
+radicals|Orta|Kenar uzunlukları √98 cm ve √32 cm olan bir dikdörtgenin alanı kaç santimetrekaredir?|56|14;28;42;64|Kökler 7√2 ve 4√2’dir. Alan bunların çarpımı olan 56’dır.
+exponents|Orta|8⁴ × 25³ ÷ 10⁶ işleminin sonucu kaçtır?|64|16;32;128;256|8⁴=2¹² ve 25³=5⁶. Payda 2⁶×5⁶ olduğundan sonuç 2⁶=64.
+divisibility|Orta|6a3 biçimindeki üç basamaklı sayı 9’a bölündüğünde 5 kalanını veriyor. a kaçtır?|5|2;3;6;8|Rakamlar toplamı 9+a’dır. 9’a bölümden kalan a’nın 9’a bölümünden kalandır. Rakamlar içinde yalnız 5 bu koşulu sağlar.
+absolutevalue|Orta|Sayı doğrusunda −3’e olan uzaklığı 5’ten küçük, 1’e olan uzaklığı 2’den büyük kaç tam sayı vardır?|6|2;3;4;5|İlk koşul −8<x<2, adaylar −7’den 1’e kadardır. İkinci koşul x<−1 veya x>3 verir. Kesişimden −7,−6,−5,−4,−3,−2 gelir.
+factorization|Orta|x+y=11 ve xy=24 ise (x−y)² kaçtır?|25|13;49;73;97|(x−y)²=(x+y)²−4xy=121−96=25.
+equations|Orta|Bir sayının dört katından 7 çıkarıldığında, sayının iki katına 19 eklenerek bulunan sonuçla aynı değer elde ediliyor. Sayı kaçtır?|13|6;11;17;26|4x−7=2x+19, dolayısıyla 2x=26 ve x=13.
+inequalities|Orta|Bir aracı kiralamanın sabit bedeli 480 TL, yol bedeli kilometre başına 9 TL’dir. Toplam bedel 700 TL’yi geçmeyecekse en fazla kaç tam kilometre gidilebilir?|24|20;23;25;27|Yol için 220 TL kalır. 9×24=216 TL sığar ancak 9×25=225 TL sınırı aşar.
+ratio|Orta|Bir arşivin X ve Y raflarındaki kutuların sayısı 5:8 oranındadır. Y’den X’e 6 kutu aktarılınca raflardaki kutu sayıları eşitleniyor. Başta Y rafında kaç kutu vardı?|32|18;24;30;40|5k+6=8k−6 olduğundan 3k=12 ve k=4. Y rafında 8k=32 kutu vardı.
+percent|Orta|Bir lambanın maliyeti 160 TL’dir. Satıcı etiketi maliyetin %50 fazlası olarak belirleyip etiket fiyatına %25 indirim yapıyor. Maliyete göre kâr yüzdesi nedir?|12,5|5;10;15;25|Etiket 240 TL, indirimli satış 180 TL. 20 TL kâr, maliyetin 20/160=%12,5’idir.
+mixture|Orta|Tuz oranları kütlece %12 ve %30 olan iki karışımdan toplam 90 g alınarak %22’lik bir karışım hazırlanıyor. %30’luk karışımdan kaç gram alınır?|50|35;40;45;60|Yoğun karışımdan x gram için 0,30x+0,12(90−x)=19,8 yazılır. 0,18x=9, x=50.
+motion|Zor|İki bisikletçi 84 km uzaklıktaki iki noktadan birbirine doğru aynı anda çıkıyor. Hızları 14 ve 21 km/sa. Yavaş bisikletçi ilk bir saat sonunda 20 dakika mola verip sürüşe dönüyor. Başlangıçtan kaç dakika sonra karşılaşırlar?|152|144;148;156;164|Molanın yol kaybı 14×1/3=14/3 km. 35t−14/3=84, buradan t=38/15 saat, yani 152 dakika bulunur.
+age|Orta|İki kardeşin yaşları 3:5 oranındadır. Dört yıl sonra yaşları 5:7 oranında olacaktır. Büyük kardeş bugün kaç yaşındadır?|10|8;12;14;20|(3k+4)/(5k+4)=5/7. 21k+28=25k+20, dolayısıyla k=2 ve büyük kardeş 10 yaşında.
+sets|Orta|28 kişiden 17’si öykü, 15’i deneme okur. Her ikisini okuyan 9 kişi ise iki türden de okumayan kaç kişidir?|5|3;4;6;9|En az birini okuyan 17+15−9=23 kişi. 28−23=5 kişi iki türden de okumuyor.
+statistics051|Orta|Altı tartımın ortalaması 19 g’dır. En düşük 11 g ve en yüksek 31 g ölçümleri çıkarılırsa kalanların ortalaması kaç gramdır?|18|15;16;17;21|Tüm toplam 114 g, çıkarılan toplam 42 g. Kalan 72 g dört ölçüme bölünür; ortalama 18 g.
+probability051|Orta|Bir kutudaki 3 mavi ve 4 gri boncuktan geri koymadan iki boncuk seçiliyor. İkisinin de gri olma olasılığı nedir?|2/7|1/7;3/7;8/21;4/7|İlk gri olasılığı 4/7, ilk griyse ikinci gri 3/6. Çarpım 12/42=2/7.
+combination051|Orta|6 adaydan üç kişilik bir kurul seçilecektir. Ece ve Bora’dan en az biri kurulda bulunmalıdır. Kaç farklı kurul seçilebilir?|16|8;12;14;20|Tüm üçlüler C(6,3)=20. İkisini de içermeyen C(4,3)=4 üçlü çıkarılır, 16 kalır.
+quad062|Orta|Bir yamuğun alanı 180 cm², yüksekliği 12 cm ve kısa tabanı uzun tabanından 8 cm kısadır. Uzun taban kaç santimetredir?|19|15;17;21;23|Tabanların toplamı 2×180/12=30 cm. Toplamı 30, farkı 8 olan iki değerin büyüğü 19 cm’dir.
+angles062|Orta|Bir üçgenin iki iç açısı 2:3 oranında ve bu iki açının toplamı üçüncü açıdan 20° fazladır. Bu iki açıdan küçük olanı kaç derecedir?|40|32;36;45;50|İki açının toplamı S ise S+(S−20)=180 olur. S=100°. Küçük açı 100×2/5=40°.
+pythagoras|Orta|Bir dikdörtgenin köşegeni 29 cm ve kısa kenarı 20 cm’dir. Çevresi kaç santimetredir?|82|78;80;84;88|Uzun kenar √(29²−20²)=√441=21 cm. Çevre 2(20+21)=82 cm.
+`);
+// MODULE: branch-expansion0731.js
+addBranch0731('focus0731num','Matematik branş denemesi · Problemler','Matematik',27,`
+work|Orta|Bir dolum hattı boş kabı 18 dakikada, ikinci hat 30 dakikada doldurur. İki hat birlikte 6 dakika çalıştıktan sonra ikinci hat kapatılıyor. Kalan dolum kaç dakika sürer?|8,4|7,2;8;9,6;10,8|İlk 6 dakikada 6/18+6/30=8/15’i dolar. Kalan 7/15’in birinci hatla dolma süresi 18×7/15=8,4 dakikadır.
+motion|Orta|Bir koşucu ilk 12 dakikada dakikada 160 m, sonraki 8 dakikada dakikada 110 m ilerliyor. Toplam yola göre dakikada ortalama kaç metre ilerlemiştir?|140|130;135;145;150|Toplam yol 12×160+8×110=2800 m’dir. 20 dakikaya bölünce ortalama 140 m/dk çıkar.
+percent|Orta|Bir atölyede önceki ay 240 parçanın %15’i kusurluydu. Bu ay 300 parçanın %8’i kusurluysa kusurlu parça sayısı yüzde kaç azalmıştır?|33⅓|20;25;30;40|Kusurlu sayısı 36’dan 24’e inmiştir. 12/36=1/3’lük azalma, %33⅓ demektir.
+age|Orta|Bir ebeveynin yaşı çocuğunun yaşının beş katıdır. Altı yıl önce yaşları toplamı 24’tü. Çocuk dokuz yıl sonra kaç yaşında olur?|15|12;14;16;18|Bugünkü yaş toplamı 24+12=36. Çocuk x ise 6x=36, x=6. Dokuz yıl sonra 15 olur.
+mixture|Orta|500 g ve kütlece %18 tuz içeren bir karışımdan yalnızca su buharlaşıyor. Tuz oranı %24’e çıktığında kaç gram su buharlaşmıştır?|125|90;100;110;140|Tuz miktarı 90 g ve sabittir. Son toplam 90/0,24=375 g. Buharlaşan miktar 500−375=125 g.
+ratio|Orta|Bir sahne dekorunda kullanılan turkuaz ile sarı boya 7:4 oranında karıştırılıyor. Hazırlanan karışımın tamamına 12 litre sarı eklenince oran 7:6 oluyor. İlk karışım kaç litredir?|66|42;48;60;72|Turkuaz miktarı değişmediği için eklenen 12 litre 2 oran payıdır. Bir pay 6 litredir. İlk 11 pay 66 litredir.
+fractions|Orta|Çantasındaki sayfaların 2/7’sini sabah, kalanların 3/5’ini akşam tarayan arşivcinin geriye 18 sayfası kalıyor. Başlangıçta kaç sayfa vardı?|63|42;48;54;72|Sabah 5/7 kalır. Akşam onun 2/5’i kaldığından ilk toplamın 2/7’si 18’dir. Toplam 63.
+equations|Orta|Bir mağaza üç özdeş lambayı ve bir pil paketini 710 TL’ye satıyor. İki lamba ve iki pil paketi 620 TL ise bir lambanın fiyatı kaç TL’dir?|200|170;180;190;220|Lamba L, pil paketi P olsun. 2L+2P=620’den L+P=310. Bunu 3L+P=710’dan çıkarırsak 2L=400.
+divisibility|Orta|Uzunlukları 84 cm ve 126 cm olan iki çıta artıksız, olabildiğince uzun eşit parçalara ayrılıyor. Toplam kaç parça elde edilir?|5|3;4;6;7|EBOB(84,126)=42 cm. Çıtalar sırasıyla 2 ve 3 parçaya ayrılır.
+counting051|Orta|Kantin iki çeşit çorba, beş çeşit ana yemek ve üç çeşit meyve sunuyor. Bir tepside bir çorba ve bir ana yemek zorunlu, meyve isteğe bağlı ve en fazla bir tane olabilir. Kaç farklı tepsi hazırlanabilir?|40|15;20;30;45|Meyve için üç meyveden biri veya meyvesiz olmak üzere dört seçenek vardır. 2×5×4=40.
+statistics051|Orta|Bir veri dizisinin küçükten büyüğe değerleri 4, 6, 10, 13 ve 18’dir. Diziye 21 ve 23 eklenirse ortanca kaç birim değişir?|3|1;2;4;5|Önce ortanca üçüncü değer 10. Yedi elemanlı dizinin dördüncü değeri 13 olur. Artış 3.
+absolutevalue|Orta|Bir termometre ayarı, hedefin en fazla 2 birim altı ya da üstü kabul edilerek belirleniyor. Hedef 18, cihazın tam sayı ayarları 12 ile 25 arasında ise kaç farklı ayar kabul edilir?|5|3;4;6;7|Kabul aralığı 16–20 ve uçlar dâhil. Beş tam sayı vardır.
+integers|Orta|Ali’nin oyun puanı her doğru hamlede 7 artıyor, her yanlış hamlede 4 azalıyor. 18 hamle sonunda puan artışı 49 ise kaç doğru hamle yapmıştır?|11|9;10;12;13|Doğru sayısı x ise 7x−4(18−x)=49. 11x=121; x=11.
+inequalities|Orta|Bir sergide bir stant kurmanın sabit işçilik süresi 35 dakikadır. Her pano için 14 dakika daha gerekiyor. Kuruluma 2 saat 12 dakika ayrılırsa en fazla kaç pano tamamlanabilir?|6|4;5;7;8|132−35=97 dakika kalır. 6 pano 84 dakika, 7 pano 98 dakika sürer. En fazla 6 pano.
+sets|Orta|Bir geziye 31 kişi katılıyor. 19’u makine sergisine, 16’sı resim sergisine girmiş, 4 kişi ikisine de girmemiştir. Yalnız resim sergisine giren kaç kişidir?|8|4;6;9;10|En az birine giren 27 kişidir. Makineye giren 19 kişi dışındaki 8 kişi yalnız resimdedir.
+motion|Orta|Bir tekne akıntıyla 44 km’yi 2 saatte, akıntıya karşı 48 km’yi 3 saatte alıyor. Akıntının hızı sabitse teknenin durgun sudaki hızı kaç km/saattir?|19|16;18;20;22|Akıntı yönünde hız 22, ters yönde 16 km/saattir. Toplamı ikiye bölünce durgun su hızı 19 çıkar.
+gcdlcm|Orta|Bir odada iki gösterge aynı anda yanıyor. İlki 22, ikincisi 33 saniyede bir yanıyor. Başlangıç anı hariç 4 dakika içinde kaç kez birlikte yanarlar?|3|2;4;5;6|EKOK(22,33)=66 saniye. 240 saniye içinde 66, 132 ve 198’de birlikte yanarlar.
+numberSets063|Orta|0,181818… sayısından 0,0777… sayısı çıkarılıyor. İkinci sayıda yalnızca 7’ler devrediyor. Sonuç aşağıdakilerden hangisidir?|103/990|11/99;2/19;1/9;104/990|İlk sayı 2/11. İkinci sayı 0,0+7/90=7/90. Fark 180/990−77/990=103/990.
+factorization|Orta|Kare biçimindeki iki masanın alanları farkı 160 dm², kenar uzunlukları farkı 4 dm’dir. Büyük masanın kenarı kaç desimetredir?|22|18;20;24;26|Kenarlar x>y ise (x−y)(x+y)=160. x+y=40 ve x−y=4 olduğundan x=22.
+exponents|Orta|Bir birimlik kare etiket her adımda dört eşit kareye ayrılıyor ve bütün parçalar bir sonraki adımda yeniden dört kareye bölünüyor. Beşinci adım sonunda tek bir küçük etiketin alanı nedir?|1/1024|1/256;1/625;1/512;1/2048|Beş bölme adımından sonra toplam 4⁵=1024 eş alanlı kare vardır. Her birinin alanı 1/1024 birimkaredir.
+`);
+
+addBranch0731('focus0731geo','Matematik branş denemesi · Geometri ve sayma','Matematik',26,`
+geometryarea|Orta|Bir dikdörtgen levhanın 24 cm ve 15 cm’lik kenarlarının her birinden içeriye doğru 2 cm genişliğinde çerçeve çiziliyor. Çerçeve alanı kaç santimetrekaredir?|140|96;120;132;160|İç ölçüler 20×11, dış ölçüler 24×15’tir. Çerçeve 360−220=140 cm².
+circle|Orta|Yarıçapı 9 cm bir çemberin 80° merkez açısının gördüğü yayın uzunluğu kaç santimetredir?|4π|2π;3π;5π;6π|Tüm çevre 18π cm. Yay bunun 80/360=2/9’u; sonuç 4π.
+quad062|Orta|Bir paralelkenarın alanı 156 cm²’dir. Bir kenar 12 cm ve bu kenara ait yükseklik, diğer kenara ait yüksekliğin 13/6 katıdır. Öteki kenar kaç santimetredir?|26|18;20;24;28|İlk yükseklik 156/12=13 cm olduğundan ikinci yükseklik 6 cm’dir. Öteki kenar 156/6=26 cm.
+triangleSimilarity|Orta|Boyu 2,4 m olan dik bir direğin gölgesi 3,2 m, aynı düz zeminde yakındaki ağacın gölgesi 12 m’dir. Güneş ışınları paralel kabul edilirse ağacın yüksekliği kaç metredir?|9|7,5;8;9,6;10,4|Benzer dik üçgenlerden yükseklik/gölge oranı 2,4/3,2=3/4. Ağaç 12×3/4=9 m.
+pythagoras|Orta|5 m’lik bir merdivenin duvara dayalı üst ucu yerden 4 m yüksektedir. Merdivenin ayağı duvardan 1 m daha uzağa çekilir ve üst uç duvara temas etmeyi sürdürürse yeni yükseklik kaç metre olur?|3|2;2,5;3,5;4|İlk ayak uzaklığı √(25−16)=3 m. Yeni uzaklık 4 m, yeni yükseklik √(25−16)=3 m.
+angles062|Orta|Bir üçgende A köşesindeki dış açı 137°’dir. Komşu olmayan iç açılardan biri diğerinden 19° büyüktür. Büyük olan iç açı kaç derecedir?|78|59;68;72;82|Dış açı uzak iki iç açının toplamıdır. Toplamı 137°, farkı 19° olan açıların büyüğü (137+19)/2=78°.
+triangleInequality|Orta|Bir üçgenin iki kenarı 9 ve 13 cm’dir. Üçüncü kenar tam sayı olduğunda bu uzunluğun alabileceği değerlerin kaç tanesi çift sayıdır?|8|7;9;10;11|4<x<22 olduğundan çift seçenekler 6, 8, 10, 12, 14, 16, 18 ve 20’dir.
+polygons051|Orta|Bütün köşelerinden toplam 35 köşegen çizilebilen bir dışbükey çokgenin kenar sayısı kaçtır?|10|7;8;9;12|Bir köşeden kendisine ve iki komşusuna köşegen çizilmez. Her doğru iki kez sayıldığından n(n−3)/2=35; n=10.
+geometryarea|Orta|Alanı 112 cm² olan bir dikdörtgenin kenarları 7 cm ve 16 cm’dir. Aynı çevreye sahip bir karenin alanı kaç santimetrekaredir?|132,25|121;129;138;144|Dikdörtgenin çevresi 46 cm. Karenin kenarı 11,5 cm ve alanı 132,25 cm².
+circle|Orta|Büyük yarıçapı 13 cm, küçük yarıçapı 5 cm olan eş merkezli iki çember arasındaki halkanın alanı kaç santimetrekaredir?|144π|64π;120π;156π;169π|Büyük dairenin alanı 169π, küçük dairenin alanı 25π cm². Fark 144π.
+permutation051|Orta|Bir rafta beş farklı klasör sıralanıyor. Kırmızı ile yeşil klasör yan yana bulunacaksa kaç farklı sıralama vardır?|48|24;36;60;72|İki klasörü bir blok sayarsak 4! düzen vardır. İki klasörün kendi sıra seçenekleriyle 4!×2=48.
+combination051|Zor|5 sanat ve 4 bilim kitabından seçilen 3 kitap arasında her iki alandan da en az birer kitap olacak. Kaç farklı seçim mümkündür?|70|50;60;74;80|Bir sanat iki bilim için 5×C(4,2)=30. İki sanat bir bilim için C(5,2)×4=40. Toplam 70.
+counting051|Orta|A, B, C, D, E harflerinden farklı üçü kullanılarak oluşturulan kodlar, yalnızca A veya B ile başlayabiliyor. Kaç kod vardır?|24|12;16;20;32|İlk harf için iki, ikinci için dört, üçüncü için üç seçenek var. 2×4×3=24.
+probability051|Orta|Adil bir zar ve adil bir madeni para atılıyor. Zarın tek gelmesi veya paranın yazı gelmesi olaylarından tam birinin gerçekleşme olasılığı nedir?|1/2|1/4;1/3;2/3;3/4|İki ayrık olasılık: tek ve tura 1/4, çift ve yazı 1/4. Toplam 1/2.
+probability051|Orta|3 yıldızlı ve 5 çizgili karttan geri koymadan iki kart çekiliyor. Çekilenler arasında en az bir yıldızlı kart bulunma olasılığı nedir?|9/14|5/14;3/7;4/7;5/7|Hiç yıldız olmama olasılığı 5/8×4/7=5/14. Tümleyen 9/14.
+permutation051|Zor|Yedi farklı panodan biri mavi, biri kırmızıdır. Mavi pano, kırmızı panonun hemen solunda olacak şekilde yan yana dizim sayısı kaçtır?|720|120;360;840;1440|Sırası sabit mavi-kırmızı ikilisini tek parça kabul et. Altı farklı birim 6!=720 biçimde sıralanır.
+quad062|Orta|Bir eşkenar dörtgenin köşegenleri 16 cm ve 30 cm’dir. Çevresi kaç santimetredir?|68|60;64;72;92|Köşegenler birbirini dik ortalar. Yarı uzunlukları 8 ile 15, kenar √(8²+15²)=17 cm. Çevre 68 cm.
+triangleSimilarity|Orta|Kenar uzunlukları oranı 3:5 olan iki benzer üçgenin alanları farkı 144 cm²’dir. Küçük üçgenin alanı kaç santimetrekaredir?|81|54;72;90;99|Alan oranı 9:25’tir. Fark 16 orantı birimi 144 ise küçük alan 9×9=81.
+statistics051|Orta|40 puanla biten üç oyun, 55 puanla biten iki oyun ve 70 puanla biten bir oyun kaydediliyor. Altı oyunun puan ortalaması kaçtır?|50|45;48;52;55|Toplam 3×40+2×55+70=300. 300/6=50.
+angles062|Orta|Bir açı, bütünlerinin dörtte biridir. Açının ölçüsü kaç derecedir?|36|30;40;45;60|Açı x, bütünleri 180−x. 4x=180−x olduğundan 5x=180 ve x=36°.
+`);
 // MODULE: controller.js
 let tour=0;function resume(){set(header('Kaldığın yerden devam et')+'<p>Kurulum taslağın cihazında kayıtlı.</p>'+btn('Devam et','resume','wide primary')+btn('Baştan başla','restart'))}
 app.addEventListener('input',e=>{if(e.target.id==='examQuery066'){examSearch066(e.target.value);return;}if(e.target.id==='courseQuery'){courseQuery=e.target.value.slice(0,100);courseRefresh();return}if(e.target.id==='studioSearch'){studioSearch(e.target.value);return}if(labInput(e.target.id,e.target.value))return;if(['careerQuery','careerScore'].includes(e.target.id)&&careerChange(e.target.id,e.target.value))return;if(e.target.id==='query'){searchResults(e.target.value);return}if(e.target.id==='score')$('scoreOut').value=e.target.value;if(app.querySelector('.track')&&!s.done&&$('err'))capture()});app.addEventListener('change',e=>{if(e.target.id==='examSubject076'){examReviewSubjectChange076(e.target.value);return;}if(e.target.id==='topicSubject072'){topicSubjectChange072(e.target.value);return;}if(e.target.id==='labSubject068'){labLobby068(e.target.value);return;}if(e.target.id==='examStatus064'){setExamFilter064('status',e.target.value);return}if(e.target.id==='examFilter059'){renderExamResult059(result059,e.target.value);return}if(e.target.id==='adaptiveSubject058'){adaptiveSubject058=subjects.includes(e.target.value)?e.target.value:'all';adaptiveView058();return}if(e.target.id==='backupFile057'){chooseBackup057(e.target.files?.[0]);return}if(e.target.id==='courseStatus'){courseStatus=['all','todo','done'].includes(e.target.value)?e.target.value:'all';courseRefresh();return}if(analysisChange(e.target.id,e.target.value))return;if(!['careerQuery','careerScore'].includes(e.target.id)&&careerChange(e.target.id,e.target.value))return;if(e.target.id==='ixType'||e.target.id==='ixSubject'){if(e.target.id==='ixType')interactiveFilter=e.target.value;else interactiveSubject=e.target.value;interactiveLobby();return}if(e.target.id==='reviewSubject'){reviewFilter=e.target.value;reviewPage067=1;reviewView();return}if(e.target.id==='provinceSelect'){if(provinceSelect(e.target.value)){redrawMap()}else{mapSelected='';redrawMap()}return;}if(e.target.id==='cardSubject'||e.target.id==='cardStatus'){if(e.target.id==='cardSubject')cardFilter=e.target.value;else cardStatus=e.target.value;cardsView();return}if(e.target.id==='filterSubject'||e.target.id==='filterTopic'||e.target.id==='filterDifficulty'||e.target.id==='filterMode'||e.target.id==='filterCount'){updateFilters(e.target.id);return}if(!s.done&&$('err')&&app.querySelector('.track'))capture()});app.addEventListener('submit',e=>{e.preventDefault();if(mode==='register'&&$('pw').value!==$('pw2').value)return msg('Şifreler eşleşmiyor.');msg('Hesap servisi bağlı değil. Hiçbir bilgi gönderilmedi.')});
-app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;if(focusAction0719(a,v)||examReviewAction076(a,v)||topicAction072(a,v)||progressAction071(a,v)||routeAction070(a,v)||labAction069(a,v)||labAction068(a,v)||recoveryAction067(a,v)||mobileAction066(a,v)||analysisAction(a,v)||studioAction(a,v))return;switch(a){case'lessonJump064':lessonJump064(v);break;case'examType064':setExamFilter064('type',v);break;case'examReset064':examType064='all';examStatus064='all';showExamLobby();break;case'careerAll':careerFilter.favorites=false;careerPage=1;careerView();break;case'careerFavView':careerFilter.favorites=true;careerPage=1;careerView();break;case'careerReset':careerView(true);break;case'careerToggle':if(careerToggle(v))careerView();break;case'careerDetailToggle':if(careerToggle(v))careerDetail(v);break;case'careerDetail':careerDetail(v);break;case'careerBack':careerView();break;case'careerPage':careerPage=Number(v);careerRenderResults();$('careerResults')?.scrollIntoView?.({block:'start'});break;case'ixLobby':interactiveLobby();break;case'ixStart':interactiveStart(v==='repeat');break;case'ixTF':case'ixAdd':case'ixRemove':case'ixCheck':case'ixNext':interactiveAction(a,v);break;case'adaptive058':adaptiveSubject058='all';adaptiveView058();break;case'adaptiveStart058':adaptiveStart058();break;case'adaptiveTopic058':adaptiveStart058(v);break;case'backup057':pendingBackup057=null;backupView057();break;case'backupExport057':exportBackup057();break;case'backupApply057':if(pendingBackup057&&confirm('Mevcut kayıtların yerine bu yedek yüklensin mi?')){if(applyBackup057()){if(s.done)home();else if(s.started)resume();else welcome()}else backupView057('Yerel kayıt başarısız. Önceki kayıtlar korundu.','error')}break;case'backupBack057':pendingBackup057=null;if(s.done){tab='Profil';home()}else welcome();break;case'progress057':progressView057();break;case'welcome':welcome();break;case'auth':auth();break;case'google':case'apple':msg('Bu sağlayıcı henüz bağlı değil.');break;case'email':mode='login';email();break;case'toggle':mode=mode==='login'?'register':'login';email();break;case'show':for(const k of ['pw','pw2'])if($(k))$(k).type=$(k).type==='password'?'text':'password';break;case'phone':phone();break;case'sms':msg('SMS servisi bağlı değil; kod gönderilmedi.');break;case'recover':set(header('Hesap kurtarma')+btn('E-posta','recoverBlocked')+btn('Telefon','recoverBlocked')+btn('Geri','auth','plain')+err);break;case'recoverBlocked':msg('Kurtarma servisi bağlı değil.');break;case'policy':msg('Taslak: misafir verisi yalnız cihazda tutulur. Nihai politika ve koşullar henüz yayınlanmadı.');break;case'guest':guest();break;case'start':if(!s.started)s=fresh();s.started=true;save();setup();break;case'resume':setup();break;case'restart':if(confirm('Kurulum taslağı silinsin mi?')){if(cancelNewProfile()){tab='Profil';home()}else{s=fresh();save();welcome()}}break;case'pick':capture();if(b.dataset.k==='level'&&s.profiles[v])return msg('Bu profil zaten var. Vazgeçip Profil ekranından geçiş yap.');s[b.dataset.k]=v;if(b.dataset.k==='level'&&v!=='Lisans')s.year='';save();setup();break;case'back':capture();if(s.step>0){s.step--;save();setup()}else if(cancelNewProfile()){tab='Profil';home()}else guest();break;case'next':capture();if(valid())return msg(valid());s.step++;save();setup();break;case'finish':s.done=true;s.draftOrigin='';save();tab='Ana sayfa';home();break;case'tab':leaveEducation();tab=v;home();break;case'lessons':leaveEducation();tab='Dersler';home();break;case'feature':if(v==='Soru çöz')quizLobby();else if(v==='Bilgi kartları')cardsView();else if(v==='Laboratuvar')labLobby();else featureView(v);break;case'notes':notesView();break;case'noteOpen':noteView(v);break;case'noteLesson':noteView(v,'lesson');break;case'noteBack':noteBack();break;case'noteSave':if(saveNote(noteTopic,$('noteText').value))noteBack();else msg('Not kaydedilemedi.');break;case'noteDelete':if(confirm('Bu not silinsin mi?')){saveNote(noteTopic,'');noteBack()}break;case'cards':cardsView();break;case'cardsStart':startCards();break;case'cardReveal':if(cardSession){cardSession.revealed=true;renderCard()}break;case'cardRate':nextCard(v);break;case'cardNew':cardEditor();break;case'cardEdit':cardEditor(v);break;case'cardSave':if(upsertCard(editCardId,$('cardTopic').value,$('cardFront').value,$('cardBack').value))manageCards();else msg('Konu, soru ve cevap gerekli; kart sınırlarını kontrol et.');break;case'cardManage':manageCards();break;case'cardDelete':if(confirm('Kart silinsin mi?')&&deleteCard(v))manageCards();break;case'math':mathView();break;case'course':mathView(v);break;case'courseReset':courseQuery='';courseStatus='all';mathView();break;case'filterStart':startFiltered();break;case'classicPick':classicPick(+v);break;case'classicClear':classicPick(null);break;case'classicJump':classicJump(+v);break;case'classicFinish':classicConfirm();break;case'coachStart':{const n=v==='watch'?120:Number($(v==='focus'?'focusMins':'breakMins')?.value);if(coachStart(v,n))home();else msg('Geçerli bir süre seç.');break}case'coachPause':if(coachPause())home();break;case'coachResume':if(coachResume())home();break;case'coachFinish':if(coachFinish())home();break;case'coachDiscard':if(confirm('Sayaç kaydedilmeden sıfırlansın mı?')&&coachDiscard())home();break;case'coachTask':if(coachToggle(v))home();break;case'examStart':if(startExam(v))renderExam();else{showExamLobby();if(!storageOK)msg('Deneme başlatılamadı: cihaz kaydı başarısız.');}break;case'examResume':renderExam();break;case'examLobby':showExamLobby();break;case'examPick':case'examClear':case'examJump':case'examFlag':{const z=activeExam();if(z&&!remainingExam(z)){renderExam();break}const changed=examChange(a==='examJump'?'jump':a==='examFlag'?'flag':'pick',a==='examClear'?null:Number(v));renderExam();if(!changed&&!storageOK&&activeExam()&&remainingExam(activeExam()))msg('Değişiklik kaydedilemedi; önceki cevap korundu.');break}case'examFinish':confirmExam();break;case'examSubmit':{const result=finishExam(activeExam());if(result)renderExamResult(result);else examSaveFailed0716();break;}case'examResult':renderExamResult(examHistory()[Number(v)]);break;case'classicSubmit':submitClassic();break;case'classicContinue':renderClassic();break;case'classicExit':if(confirm('Test bırakılacak; henüz cevaplar kaydedilmedi.'))quizLobby();break;case'lesson':openLesson(v);break;case'lessonNext':moveLesson(1);break;case'lessonPrev':moveLesson(-1);break;case'lessonFinish':finishLesson();break;case'quizLobby':quizLobby();break;case'quizStart':startQuiz(v);break;case'quizPick':if(quizSession&&!quizSession.answered&&/^[0-4]$/.test(v)){quizSession.selected=+v;renderQuiz()}break;case'quizHint':if(quizSession&&!quizSession.answered){quizSession.hint=true;renderQuiz()}break;case'quizCheck':checkQuiz();break;case'quizNext':nextQuiz();break;case'reviewView':reviewFilter='all';reviewView();break;case'reviewStart':startReview();break;case'reviewOne':startReview(v);break;case'reviewPick':if(reviewSession&&!reviewSession.result&&/^[0-4]$/.test(v)){reviewSession.selected=+v;renderReview()}break;case'reviewCheck':reviewCheck();break;case'reviewNext':reviewNext();break;case'labRecord':labRecordExperiment();break;case'scope035':scopeView035();break;case'sources':sourcesView();break;case'mapTab':if(mapSetMode(v))redrawMap(false);break;case'mapProvince':if(provinceSelect(v))redrawMap();break;case'mapZoom':if(v==='0')mapZoom=1;else mapSetZoom(Number(v));redrawMap(false);break;case'humanPick':humanPick(v);if(labMode==='map')redrawMap();else labRender();break;case'humanText':if($('humanText')&&$('humanText').value.trim()){humanPick($('humanText').value);labRender()}break;case'humanNext':humanNext();labRender();break;case'labLobby':labLobby();break;case'labOpen':labOpen(v);break;case'labPick':labOrderPick(v);labRender();break;case'labNext':labOrder={index:(labOrder.index+1)%labProblems.length,step:0,message:''};labRender();break;case'labLesson':labMode='';openLesson(v);break;case'notice':set(header('Bildirimler')+'<div class="empty-feature"><h2>Henüz bildirimin yok.</h2><p>Gerçek bildirim servisi bağlı değil.</p></div>'+btn('Ana sayfaya dön','goHome','wide plain')+nav());break;case'search':searchView();break;case'other':set(header('Diğer özellikler')+['Sıralama','Arkadaşlar','Mağaza','Ayarlar'].map(x=>btn(x,x==='Ayarlar'?'profileGo':'pending')).join('')+err+btn('Geri','goHome','plain')+nav());break;case'pending':msg('Bu modül henüz bağlı değil.');break;case'profileGo':tab='Profil';home();break;case'goHome':leaveEducation();tab='Ana sayfa';home();break;case'tourNext':tour++;if(tour>=3){s.tour=true;save();home()}else home();break;case'tourEnd':s.tour=true;save();home();break;case'edit':editGoals();break;case'saveEdit':commitEdit();break;case'cancelEdit':tab='Profil';home();break;case'theme':s.theme=s.theme==='dark'?'light':'dark';save();home();break;case'switchProfile':cardFilter=cardStatus='all';cardSession=null;if(switchProfile(v)){tour=0;home()}break;case'newProfile':if(newProfile(v)){tour=0;setup()}break;case'cancelNew':if(cancelNewProfile()){tab='Profil';home()}break;case'preset':if($(b.dataset.k)){$(b.dataset.k).value=v;capture();setup()}break;case'reset':if(confirm('Bu cihazdaki profil ve kurulum silinsin mi?')){s=fresh();tab='Ana sayfa';tour=0;save();welcome()}break}});
+function keepControl0731(control,render,retainScroll=true){
+ const y=Number(window.scrollY)||0;
+ const wasFocused=document.activeElement===control;
+ const {a,v}=control.dataset;
+ render();
+ if(retainScroll)window.scrollTo(0,y);
+ if(wasFocused){
+  const selector=a==='tab'?'nav.nav [data-a="tab"]':'[data-a]';
+  const target=Array.from(app.querySelectorAll?.(selector)||[]).find(node=>
+   node.dataset.a===a&&node.dataset.v===v&&!node.disabled);
+  target?.focus?.({preventScroll:true});
+ }
+}
+app.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;if(focusAction0719(a,v)||examReviewAction076(a,v)||topicAction072(a,v)||progressAction071(a,v)||routeAction070(a,v)||labAction069(a,v)||labAction068(a,v)||recoveryAction067(a,v)||mobileAction066(a,v)||analysisAction(a,v)||studioAction(a,v))return;switch(a){case'lessonJump064':lessonJump064(v);break;case'examType064':setExamFilter064('type',v);break;case'examReset064':examType064='all';examStatus064='all';showExamLobby();break;case'careerAll':careerFilter.favorites=false;careerPage=1;careerView();break;case'careerFavView':careerFilter.favorites=true;careerPage=1;careerView();break;case'careerReset':careerView(true);break;case'careerToggle':if(careerToggle(v))careerView();break;case'careerDetailToggle':if(careerToggle(v))careerDetail(v);break;case'careerDetail':careerDetail(v);break;case'careerBack':careerView();break;case'careerPage':careerPage=Number(v);careerRenderResults();$('careerResults')?.scrollIntoView?.({block:'start'});break;case'ixLobby':interactiveLobby();break;case'ixStart':interactiveStart(v==='repeat');break;case'ixTF':case'ixAdd':case'ixRemove':case'ixCheck':case'ixNext':interactiveAction(a,v);break;case'adaptive058':adaptiveSubject058='all';adaptiveView058();break;case'adaptiveStart058':adaptiveStart058();break;case'adaptiveTopic058':adaptiveStart058(v);break;case'backup057':pendingBackup057=null;backupView057();break;case'backupExport057':exportBackup057();break;case'backupApply057':if(pendingBackup057&&confirm('Mevcut kayıtların yerine bu yedek yüklensin mi?')){if(applyBackup057()){if(s.done)home();else if(s.started)resume();else welcome()}else backupView057('Yerel kayıt başarısız. Önceki kayıtlar korundu.','error')}break;case'backupBack057':pendingBackup057=null;if(s.done){tab='Profil';home()}else welcome();break;case'progress057':progressView057();break;case'welcome':welcome();break;case'auth':auth();break;case'google':case'apple':msg('Bu sağlayıcı henüz bağlı değil.');break;case'email':mode='login';email();break;case'toggle':mode=mode==='login'?'register':'login';email();break;case'show':for(const k of ['pw','pw2'])if($(k))$(k).type=$(k).type==='password'?'text':'password';break;case'phone':phone();break;case'sms':msg('SMS servisi bağlı değil; kod gönderilmedi.');break;case'recover':set(header('Hesap kurtarma')+btn('E-posta','recoverBlocked')+btn('Telefon','recoverBlocked')+btn('Geri','auth','plain')+err);break;case'recoverBlocked':msg('Kurtarma servisi bağlı değil.');break;case'policy':msg('Taslak: misafir verisi yalnız cihazda tutulur. Nihai politika ve koşullar henüz yayınlanmadı.');break;case'guest':guest();break;case'start':if(!s.started)s=fresh();s.started=true;save();setup();break;case'resume':setup();break;case'restart':if(confirm('Kurulum taslağı silinsin mi?')){if(cancelNewProfile()){tab='Profil';home()}else{s=fresh();save();welcome()}}break;case'pick':capture();if(b.dataset.k==='level'&&s.profiles[v])return msg('Bu profil zaten var. Vazgeçip Profil ekranından geçiş yap.');s[b.dataset.k]=v;if(b.dataset.k==='level'&&v!=='Lisans')s.year='';save();setup();break;case'back':capture();if(s.step>0){s.step--;save();setup()}else if(cancelNewProfile()){tab='Profil';home()}else guest();break;case'next':capture();if(valid())return msg(valid());s.step++;save();setup();break;case'finish':s.done=true;s.draftOrigin='';save();tab='Ana sayfa';home();break;case'tab':keepControl0731(b,()=>{leaveEducation();tab=v;home()},false);break;case'lessons':leaveEducation();tab='Dersler';home();break;case'feature':if(v==='Soru çöz')quizLobby();else if(v==='Bilgi kartları')cardsView();else if(v==='Laboratuvar')labLobby();else featureView(v);break;case'notes':notesView();break;case'noteOpen':noteView(v);break;case'noteLesson':noteView(v,'lesson');break;case'noteBack':noteBack();break;case'noteSave':if(saveNote(noteTopic,$('noteText').value))noteBack();else msg('Not kaydedilemedi.');break;case'noteDelete':if(confirm('Bu not silinsin mi?')){saveNote(noteTopic,'');noteBack()}break;case'cards':cardsView();break;case'cardsStart':startCards();break;case'cardReveal':if(cardSession){cardSession.revealed=true;renderCard()}break;case'cardRate':nextCard(v);break;case'cardNew':cardEditor();break;case'cardEdit':cardEditor(v);break;case'cardSave':if(upsertCard(editCardId,$('cardTopic').value,$('cardFront').value,$('cardBack').value))manageCards();else msg('Konu, soru ve cevap gerekli; kart sınırlarını kontrol et.');break;case'cardManage':manageCards();break;case'cardDelete':if(confirm('Kart silinsin mi?')&&deleteCard(v))manageCards();break;case'math':mathView();break;case'course':mathView(v);break;case'courseReset':courseQuery='';courseStatus='all';mathView();break;case'filterStart':startFiltered();break;case'classicPick':case'classicClear':keepControl0731(b,()=>classicPick(a==='classicClear'?null:+v));break;case'classicJump':classicJump(+v);break;case'classicFinish':classicConfirm();break;case'coachStart':{const n=v==='watch'?120:Number($(v==='focus'?'focusMins':'breakMins')?.value);if(coachStart(v,n))home();else msg('Geçerli bir süre seç.');break}case'coachPause':if(coachPause())home();break;case'coachResume':if(coachResume())home();break;case'coachFinish':if(coachFinish())home();break;case'coachDiscard':if(confirm('Sayaç kaydedilmeden sıfırlansın mı?')&&coachDiscard())home();break;case'coachTask':if(coachToggle(v))home();break;case'examStart':if(startExam(v))renderExam();else{showExamLobby();if(!storageOK)msg('Deneme başlatılamadı: cihaz kaydı başarısız.');}break;case'examResume':renderExam();break;case'examLobby':showExamLobby();break;case'examPick':case'examClear':case'examJump':case'examFlag':{const z=activeExam();if(z&&!remainingExam(z)){renderExam();break}const changed=examChange(a==='examJump'?'jump':a==='examFlag'?'flag':'pick',a==='examClear'?null:Number(v));if(a==='examJump')renderExam();else keepControl0731(b,renderExam);if(!changed&&!storageOK&&activeExam()&&remainingExam(activeExam()))msg('Değişiklik kaydedilemedi; önceki cevap korundu.');break}case'examFinish':confirmExam();break;case'examSubmit':{const result=finishExam(activeExam());if(result)renderExamResult(result);else examSaveFailed0716();break;}case'examResult':renderExamResult(examHistory()[Number(v)]);break;case'classicSubmit':submitClassic();break;case'classicContinue':renderClassic();break;case'classicExit':if(confirm('Test bırakılacak; henüz cevaplar kaydedilmedi.'))quizLobby();break;case'lesson':openLesson(v);break;case'lessonNext':moveLesson(1);break;case'lessonPrev':moveLesson(-1);break;case'lessonFinish':finishLesson();break;case'quizLobby':quizLobby();break;case'quizStart':startQuiz(v);break;case'quizPick':if(quizSession&&!quizSession.answered&&/^[0-4]$/.test(v))keepControl0731(b,()=>{quizSession.selected=+v;renderQuiz()});break;case'quizHint':if(quizSession&&!quizSession.answered){quizSession.hint=true;renderQuiz()}break;case'quizCheck':checkQuiz();break;case'quizNext':nextQuiz();break;case'reviewView':reviewFilter='all';reviewView();break;case'reviewStart':startReview();break;case'reviewOne':startReview(v);break;case'reviewPick':if(reviewSession&&!reviewSession.result&&/^[0-4]$/.test(v))keepControl0731(b,()=>{reviewSession.selected=+v;renderReview()});break;case'reviewCheck':reviewCheck();break;case'reviewNext':reviewNext();break;case'labRecord':labRecordExperiment();break;case'scope035':scopeView035();break;case'sources':sourcesView();break;case'mapTab':if(mapSetMode(v))redrawMap(false);break;case'mapProvince':if(provinceSelect(v))redrawMap();break;case'mapZoom':if(v==='0')mapZoom=1;else mapSetZoom(Number(v));redrawMap(false);break;case'humanPick':humanPick(v);if(labMode==='map')redrawMap();else labRender();break;case'humanText':if($('humanText')&&$('humanText').value.trim()){humanPick($('humanText').value);labRender()}break;case'humanNext':humanNext();labRender();break;case'labLobby':labLobby();break;case'labOpen':labOpen(v);break;case'labPick':labOrderPick(v);labRender();break;case'labNext':labOrder={index:(labOrder.index+1)%labProblems.length,step:0,message:''};labRender();break;case'labLesson':labMode='';openLesson(v);break;case'notice':set(header('Bildirimler')+'<div class="empty-feature"><h2>Henüz bildirimin yok.</h2><p>Gerçek bildirim servisi bağlı değil.</p></div>'+btn('Ana sayfaya dön','goHome','wide plain')+nav());break;case'search':searchView();break;case'other':set(header('Diğer özellikler')+['Sıralama','Arkadaşlar','Mağaza','Ayarlar'].map(x=>btn(x,x==='Ayarlar'?'profileGo':'pending')).join('')+err+btn('Geri','goHome','plain')+nav());break;case'pending':msg('Bu modül henüz bağlı değil.');break;case'profileGo':tab='Profil';home();break;case'goHome':leaveEducation();tab='Ana sayfa';home();break;case'tourNext':tour++;if(tour>=3){s.tour=true;save();home()}else home();break;case'tourEnd':s.tour=true;save();home();break;case'edit':editGoals();break;case'saveEdit':commitEdit();break;case'cancelEdit':tab='Profil';home();break;case'theme':s.theme=s.theme==='dark'?'light':'dark';save();home();break;case'switchProfile':cardFilter=cardStatus='all';cardSession=null;if(switchProfile(v)){tour=0;home()}break;case'newProfile':if(newProfile(v)){tour=0;setup()}break;case'cancelNew':if(cancelNewProfile()){tab='Profil';home()}break;case'preset':if($(b.dataset.k)){$(b.dataset.k).value=v;capture();setup()}break;case'reset':if(confirm('Bu cihazdaki profil ve kurulum silinsin mi?')){s=fresh();tab='Ana sayfa';tour=0;save();welcome()}break}});
 app.addEventListener('keydown',e=>{if(e.target.dataset.a==='analysisCity'&&['Enter',' '].includes(e.key)){e.preventDefault();analysisAction('analysisCity',e.target.dataset.v);return}if(e.target.dataset.a==='mapProvince'&&['Enter',' '].includes(e.key)){e.preventDefault();if(provinceSelect(e.target.dataset.v))redrawMap()}});
 function boot() {
   function showStartScreen() {
@@ -21504,7 +22019,8 @@ function boot() {
     else welcome();
   }
 
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  if (motion.matches) {
     setTimeout(showStartScreen, 0);
     return;
   }
@@ -21519,7 +22035,22 @@ function boot() {
   const splash = app.querySelector('.splash');
   const skip = splash.querySelector('.splash-skip');
 
+  let timer;
+  let finished = false;
+  function keySkip(event) {
+    if(event.key !== 'Escape' || event.defaultPrevented)return;
+    event.preventDefault();
+    finish(true);
+  }
+  function motionChanged(event) {
+    if(event.matches)finish(document.activeElement===skip);
+  }
   function finish(focusHeading) {
+    if(finished)return;
+    finished=true;
+    clearTimeout(timer);
+    document.removeEventListener?.('keydown',keySkip);
+    motion.removeEventListener?.('change',motionChanged);
     showStartScreen();
     if (focusHeading) {
       const heading = app.querySelector('h1');
@@ -21530,14 +22061,13 @@ function boot() {
     }
   }
 
-  let timer = setTimeout(() => {
+  timer = setTimeout(() => {
     splash.classList.add('door');
     timer = setTimeout(() => finish(document.activeElement === skip), doorMs);
   }, animationMs);
-  skip.addEventListener('click', () => {
-    clearTimeout(timer);
-    finish(true);
-  }, {once: true});
+  skip.addEventListener('click',()=>finish(true),{once:true});
+  document.addEventListener?.('keydown',keySkip);
+  motion.addEventListener?.('change',motionChanged);
 }
 s = load();
 boot();
