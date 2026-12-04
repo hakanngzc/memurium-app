@@ -29,13 +29,7 @@ const lessons070=[
 ];
 for(const [id,title,text,rule,example,steps,pitfall] of lessons070)topicBy(id).sections.push({title,text,rule,example,steps,pitfall});
 // Route derives only from the current profile and actual first-attempt, exam and review records.
-function routeRows070(rows,weak=[]){
- const w=new Set(weak);
- return [...rows].sort((a,b)=>{
-  const score=r=>{const n=r.answered+r.examSeen;return n>=3?Math.round(100*(1-(r.right+r.examRight)/n)):n?45:40;};
-  return Number(b.due>0)-Number(a.due>0)||score(b)-score(a)||Number(w.has(b.topic.subject))-Number(w.has(a.topic.subject))||b.due-a.due||Number(a.lesson)-Number(b.lesson)||a.topic.title.localeCompare(b.topic.title,'tr');
- });
-}
+function routeRows070(rows,weak=[]){return routeRank0731(rows,weak);}
 function route070(){
  reviewSync();const st=studyStats(),remaining={minutes:Math.max(0,s.minutes-st.minutes),questions:Math.max(0,s.questions-st.questions),topics:Math.max(0,s.topics-st.topics),quota:Math.max(0,50-todayQuota())};
  const ready=reviewRows().filter(r=>r.ready),rows=routeRows070(adaptiveRows058(),s.weak),tasks=[];
@@ -48,7 +42,7 @@ function route070(){
  if(remaining.topics>0&&lesson&&budget>=5){const minutes=Math.min(10,budget);add({kind:'lesson',title:lesson.topic.title,id:lesson.topic.id,minutes,reason:partial?'Yarım kalan ders':s.weak.includes(lesson.topic.subject)?'Seçtiğin zorlandığın derslerden biri':'Tamamlanmamış konu'});}
  const limit=Math.min(10,remaining.questions,remaining.quota,Math.floor(budget/2));
  const priority=lesson&&tasks.some(t=>t.kind==='lesson')?[lesson,...rows.filter(r=>r!==lesson)]:rows;
- const ids=adaptiveIds058(priority,limit);
+ const ids=routePracticeIds0731(priority,limit);
  if(ids.length)add({kind:'quiz',title:ids.length+' yeni soru',ids,minutes:ids.length*2,reason:'Kalan hedef ve ücretsiz kota'});
  return {remaining,tasks,ready:ready.length,estimated:remaining.minutes-budget,unallocated:budget};
 }

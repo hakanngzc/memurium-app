@@ -17,4 +17,14 @@ const examRows=[
 ['ex15','Matematik','Kesirler','Bir yolun 3/8’i yürünmüştür. Kalan yol 25 km ise yolun tamamı kaç km?','40','30|35|45|64','Kalan 5/8 =25 ise tamamı 25×8/5=40.']];
 const examQuestions=examRows.map(([id,subject,topic,prompt,correct,wrong,solution],i)=>{const answer=(i*3+1)%5,options=wrong.split('|');options.splice(answer,0,correct);return{id,subject,topic,prompt,options,answer,solution}});
 const exams=[{id:'mini01',title:'Genel mini deneme 01',type:'Mini',minutes:12,ids:examQuestions.slice(0,10).map(q=>q.id)},{id:'math01',title:'Matematik branş denemesi 01',type:'Branş',minutes:8,ids:examQuestions.slice(10).map(q=>q.id)}];
-const examBy=id=>exams.find(x=>x.id===id),examQ=id=>examQuestions.find(x=>x.id===id);
+const examBy=id=>exams.find(x=>x.id===id);
+const examQuestionIndex=new Map();
+let indexedExamQuestions=0;
+function examQ(id){
+ // Content modules append questions; corrections edit their properties in place.
+ while(indexedExamQuestions<examQuestions.length){
+  const item=examQuestions[indexedExamQuestions++];
+  if(!examQuestionIndex.has(item.id)) examQuestionIndex.set(item.id,item);
+ }
+ return examQuestionIndex.get(id);
+}

@@ -328,13 +328,24 @@ const careerAreasFor=period=>period==='2025/1'?careerAreas25:period==='2026/1'?c
 const careerBy=id=>careerBank.find(r=>r.id===id);
 function cleanCareer(raw){if(!Array.isArray(raw))return [];const seen=new Set();return raw.filter(x=>{const row=careerBy(x?.id),key=x?.level+'|'+x?.id;if(!row||row.level!==x.level||seen.has(key))return false;seen.add(key);return true}).map(({id,level})=>({id,level}))}
 const careerFold=x=>String(x??'').toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+const careerSearchCache=new WeakMap();
+function careerSearchText(row){
+ let text=careerSearchCache.get(row);
+ if(text===undefined){
+  const descriptions=careerDescriptionsFor(row.period);
+  text=careerFold([row.institution,row.city,row.title,row.code,row.district,row.employment,
+   ...row.codes,...row.codes.map(code=>descriptions[code]||'')].join(' '));
+  careerSearchCache.set(row,text);
+ }
+ return text;
+}
 const careerTitle=x=>x.toLocaleLowerCase('tr').replace(/(^|\s)\S/g,z=>z.toLocaleUpperCase('tr'));
 const careerScore=x=>x===null?'Yerleşen yok':Number(x).toFixed(5).replace('.',',');
 let careerFilter={},careerPage=1,careerLevel='';
 function careerDefaults(){return {query:'',city:'',institution:'',title:'',code:'',score:'',period:'',sort:'low',favorites:false,education:'',special:''}}
 function careerFav(id){return s.career.some(x=>x.level===s.level&&x.id===id)}
 function careerToggle(id){const row=careerBy(id);if(!row||row.level!==s.level)return false;if(careerFav(id))s.career=s.career.filter(x=>!(x.level===s.level&&x.id===id));else s.career.push({id,level:s.level});save();return true}
-function careerRows(level,filter={}){const f={...careerDefaults(),...filter},q=careerFold(f.query.trim());const score=f.score===''?null:Number(f.score);if(score!==null&&(!Number.isFinite(score)||score<0||score>100))return [];return careerBank.filter(r=>r.level===level&&(!f.period||r.period===f.period)&&(!f.city||r.city===f.city)&&(!f.institution||r.institution===f.institution)&&(!f.title||r.title===f.title)&&(!f.code||r.codes.includes(f.code))&&(score===null||(r.min!==null&&r.min<=score))&&(!f.favorites||careerFav(r.id))&&analysisSpecial(r,f.special)&&(!f.education||studioEducation(r,studioProfile())===f.education)&&(!q||careerFold([r.institution,r.city,r.title,r.code,r.district,r.employment,...r.codes,...r.codes.map(c=>careerDescriptionsFor(r.period)[c]||'')].join(' ')).includes(q))).sort((a,b)=>f.sort==='high'?(b.min??-Infinity)-(a.min??-Infinity)||a.code.localeCompare(b.code):f.sort==='quota'?b.quota-a.quota||a.code.localeCompare(b.code):(a.min??Infinity)-(b.min??Infinity)||a.code.localeCompare(b.code))}
+function careerRows(level,filter={}){const f={...careerDefaults(),...filter},q=careerFold(f.query.trim());const score=f.score===''?null:Number(f.score);if(score!==null&&(!Number.isFinite(score)||score<0||score>100))return [];return careerBank.filter(r=>r.level===level&&(!f.period||r.period===f.period)&&(!f.city||r.city===f.city)&&(!f.institution||r.institution===f.institution)&&(!f.title||r.title===f.title)&&(!f.code||r.codes.includes(f.code))&&(score===null||(r.min!==null&&r.min<=score))&&(!f.favorites||careerFav(r.id))&&analysisSpecial(r,f.special)&&(!f.education||studioEducation(r,studioProfile())===f.education)&&(!q||careerSearchText(r).includes(q))).sort((a,b)=>f.sort==='high'?(b.min??-Infinity)-(a.min??-Infinity)||a.code.localeCompare(b.code):f.sort==='quota'?b.quota-a.quota||a.code.localeCompare(b.code):(a.min??Infinity)-(b.min??Infinity)||a.code.localeCompare(b.code))}
 function careerOptions(rows,k){return [...new Set(rows.map(r=>r[k]))].sort((a,b)=>a.localeCompare(b,'tr'))}
 function careerSelect(id,label,options,value){return '<label for="'+id+'">'+label+'</label><select id="'+id+'"><option value="">Tümü</option>'+options.map(x=>'<option value="'+esc(x)+'" '+(value===x?'selected':'')+'>'+esc(careerTitle(x))+'</option>').join('')+'</select>'}
 function careerView(reset=false){leaveEducation();if(reset||careerLevel!==s.level){careerLevel=s.level;careerFilter=careerDefaults();careerPage=1}const f=careerFilter,base=careerBank.filter(r=>r.level===s.level);set(eduBtn('‹ Ana sayfa','goHome','','plain')+'<div class="edu-head"><small>TERCİH STÜDYOSU</small><h1>Atanma rehberi</h1><p>'+esc(s.level)+' · Geçmiş yerleştirmeler</p></div><section class="career-banner"><div><strong>'+base.length+'</strong><small>Arşivdeki kadro</small></div><div><strong>'+new Set(base.map(r=>r.city)).size+'</strong><small>İl</small></div><div><strong>'+s.career.filter(x=>x.level===s.level).length+'</strong><small>Favori</small></div></section><p class="career-disclaimer">2025/1 ve 2026/1 tam sonuç arşivi. Güncel ilan değildir.</p>'+studioToolbar()+eduBtn('İllere göre atama analizi','analysisOpen','','wide')+'<div class="row career-tabs"><button class="choice" data-a="careerAll" aria-pressed="'+!f.favorites+'">Tüm kadrolar</button><button class="choice" data-a="careerFavView" aria-pressed="'+f.favorites+'">♡ Favoriler</button></div><div class="card career-filter"><label for="careerQuery">Kadro, kurum veya şehir ara</label><input id="careerQuery" type="search" value="'+esc(f.query)+'" placeholder="Örn. memur, Ankara"><div class="grid career-pair"><div>'+careerSelect('careerPeriod','Dönem',careerOptions(base,'period'),f.period)+'</div><div>'+careerSelect('careerCity','İl',careerOptions(base,'city'),f.city)+'</div></div><details '+(f.institution||f.title||f.code||f.special||f.score!==''?'open':'')+'><summary>Diğer filtreler</summary>'+careerSelect('careerInstitution','Kurum',careerOptions(base,'institution'),f.institution)+careerSelect('careerTitle','Kadro unvanı',careerOptions(base,'title'),f.title)+careerSelect('careerCode','Nitelik kodu',[...new Set(base.flatMap(r=>r.codes))].sort(),f.code)+'<label for="careerSpecial">Ek şartlar</label><select id="careerSpecial"><option value="">Tümü</option><option value="none" '+(f.special==='none'?'selected':'')+'>Yalnız öğrenim kodları</option><option value="any" '+(f.special==='any'?'selected':'')+'>Ek koşul kodu olanlar</option>'+[...new Set(base.filter(r=>!f.period||r.period===f.period).flatMap(r=>r.codes.filter(c=>c[0]!==studioUniversal[r.level]?.[0])))].sort().map(c=>'<option value="'+c+'" '+(f.special===c?'selected':'')+'>'+esc(c+' · '+(careerCodeDescriptions[c]||''))+'</option>').join('')+'</select><label for="careerScore">En fazla taban puan</label><input id="careerScore" type="number" min="0" max="100" step="0.00001" value="'+esc(f.score)+'" placeholder="Örn. 80"><small>Yalnız geçmiş taban puan karşılaştırmasıdır; nitelik uygunluğu anlamına gelmez.</small></details><label for="careerEducation">Mezuniyet filtresi</label><select id="careerEducation"><option value="">Tümü</option><option value="match" '+(f.education==='match'?'selected':'')+'>Eşleşenler</option><option value="unknown" '+(f.education==='unknown'?'selected':'')+'>Belirsiz olanlar</option></select><div class="career-sort"><label for="careerSort">Sırala</label><select id="careerSort"><option value="low" '+(f.sort==='low'?'selected':'')+'>En düşük taban puan</option><option value="high" '+(f.sort==='high'?'selected':'')+'>En yüksek taban puan</option><option value="quota" '+(f.sort==='quota'?'selected':'')+'>Kontenjan</option></select><button class="plain" data-a="careerReset">Temizle</button></div></div><div id="careerResults" aria-live="polite"></div>');careerRenderResults()}
@@ -8793,7 +8804,17 @@ const examRows=[
 ['ex15','Matematik','Kesirler','Bir yolun 3/8’i yürünmüştür. Kalan yol 25 km ise yolun tamamı kaç km?','40','30|35|45|64','Kalan 5/8 =25 ise tamamı 25×8/5=40.']];
 const examQuestions=examRows.map(([id,subject,topic,prompt,correct,wrong,solution],i)=>{const answer=(i*3+1)%5,options=wrong.split('|');options.splice(answer,0,correct);return{id,subject,topic,prompt,options,answer,solution}});
 const exams=[{id:'mini01',title:'Genel mini deneme 01',type:'Mini',minutes:12,ids:examQuestions.slice(0,10).map(q=>q.id)},{id:'math01',title:'Matematik branş denemesi 01',type:'Branş',minutes:8,ids:examQuestions.slice(10).map(q=>q.id)}];
-const examBy=id=>exams.find(x=>x.id===id),examQ=id=>examQuestions.find(x=>x.id===id);
+const examBy=id=>exams.find(x=>x.id===id);
+const examQuestionIndex=new Map();
+let indexedExamQuestions=0;
+function examQ(id){
+ // Content modules append questions; corrections edit their properties in place.
+ while(indexedExamQuestions<examQuestions.length){
+  const item=examQuestions[indexedExamQuestions++];
+  if(!examQuestionIndex.has(item.id)) examQuestionIndex.set(item.id,item);
+ }
+ return examQuestionIndex.get(id);
+}
 // MODULE: exam031.js
 // Two short branch exams, independent of ordinary question bank.
 const exam031=[
@@ -20378,13 +20399,7 @@ const lessons070=[
 ];
 for(const [id,title,text,rule,example,steps,pitfall] of lessons070)topicBy(id).sections.push({title,text,rule,example,steps,pitfall});
 // Route derives only from the current profile and actual first-attempt, exam and review records.
-function routeRows070(rows,weak=[]){
- const w=new Set(weak);
- return [...rows].sort((a,b)=>{
-  const score=r=>{const n=r.answered+r.examSeen;return n>=3?Math.round(100*(1-(r.right+r.examRight)/n)):n?45:40;};
-  return Number(b.due>0)-Number(a.due>0)||score(b)-score(a)||Number(w.has(b.topic.subject))-Number(w.has(a.topic.subject))||b.due-a.due||Number(a.lesson)-Number(b.lesson)||a.topic.title.localeCompare(b.topic.title,'tr');
- });
-}
+function routeRows070(rows,weak=[]){return routeRank0731(rows,weak);}
 function route070(){
  reviewSync();const st=studyStats(),remaining={minutes:Math.max(0,s.minutes-st.minutes),questions:Math.max(0,s.questions-st.questions),topics:Math.max(0,s.topics-st.topics),quota:Math.max(0,50-todayQuota())};
  const ready=reviewRows().filter(r=>r.ready),rows=routeRows070(adaptiveRows058(),s.weak),tasks=[];
@@ -20397,7 +20412,7 @@ function route070(){
  if(remaining.topics>0&&lesson&&budget>=5){const minutes=Math.min(10,budget);add({kind:'lesson',title:lesson.topic.title,id:lesson.topic.id,minutes,reason:partial?'Yarım kalan ders':s.weak.includes(lesson.topic.subject)?'Seçtiğin zorlandığın derslerden biri':'Tamamlanmamış konu'});}
  const limit=Math.min(10,remaining.questions,remaining.quota,Math.floor(budget/2));
  const priority=lesson&&tasks.some(t=>t.kind==='lesson')?[lesson,...rows.filter(r=>r!==lesson)]:rows;
- const ids=adaptiveIds058(priority,limit);
+ const ids=routePracticeIds0731(priority,limit);
  if(ids.length)add({kind:'quiz',title:ids.length+' yeni soru',ids,minutes:ids.length*2,reason:'Kalan hedef ve ücretsiz kota'});
  return {remaining,tasks,ready:ready.length,estimated:remaining.minutes-budget,unallocated:budget};
 }
@@ -21024,9 +21039,6 @@ const newIds0722=[];const heritage0722="https://ogmmateryal.eba.gov.tr/panel/upl
 for(const [i,[topic,prompt,correct,wrong,solution]] of practice0722.entries()){const id='q0722'+String(i+1).padStart(3,'0'),answer=(i*2+3)%5,options=wrong.split('|');options.splice(answer,0,correct);if(!topicBy(topic)||questionBank.some(q=>q.id===id)||new Set(options).size!==5)throw Error(id);const factual=topic==='worldHeritage';questionBank.push({id,topic,prompt,options,answer,solution,hint:factual?'Miras alanını bulunduğu ille eşleştir.':'Sözcüğün bağlamını ve ilgili dil kuralını incele.',feedback:options.map((_,j)=>j===answer?'':solution),difficulty:i===15?'Orta':'Kolay',difficultyBasis:'editorial-estimate',sourceStatus:factual?'official-answer-reference':'original-language-reasoning',sourceEvidence:solution,sourceRefs:factual?[heritage0722,...officialTopicSources[topic].map(x=>x[0]).filter(x=>x!==heritage0722)]:officialTopicSources[topic].map(x=>x[0])});newIds0722.push(id);}
 const lessons0722=[["spelling","Bağlaç ve ek ayrımı","Bağlaç olan de ayrı, bulunma durum eki sözcüğe bitişik yazılır.","Ben de / evde","“Kutuda defter de var.” iki de nasıl ayrılır?",["Kutuda: bulunma eki.","Defter de: bağlaç."],"Her de ifadesini ayrı yazma."],["punctuation","Açıklama ve iki nokta","Bir açıklama veya örnek listesi öncesinde iki nokta kullanılabilir.","Yargı: açıklama","“Çantamda şunlar var( ) kitap ve kalem.” hangi işaret?",["Ardından liste geliyor.","İki nokta kullanılır."],"İki nokta ile noktalı virgülü karıştırma."],["capitals","Belirli ve belirsiz tarih","Ay ve gün adları belirli bir tarihi bildiriyorsa büyük harfle başlar.","3 Nisan / her nisan","“Her pazartesi yürürüm.” gün adı nasıl yazılır?",["Belirli tarih verilmemiştir.","pazartesi küçük harfle başlar."],"Gün adını her durumda büyük yazma."],["worldHeritage","İl ve kültürel alan eşleştirme","Bir miras alanının adı ile bulunduğu ili ayrı öğrenmek coğrafi eşleştirmeyi kolaylaştırır.","Bergama ve Efes → İzmir","Bergama ve Efes aynı ilde midir?",["Bergama İzmir'dedir.","Efes de İzmir'dedir."],"Antik kentin adı ile il adını karıştırma."]];for(const [id,title,text,rule,example,steps,pitfall] of lessons0722)topicBy(id).sections.push({title,text,rule,example,steps,pitfall});
 const audited0722=[["full075068","Düzenli askerî güç oluşturma","https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/tarih/10/unite3/icerik/TAR10S79.2/index.html","Orhan Gazi döneminde yaya ve müsellemler fetihler için gerekli düzenli birlikler olarak kuruldu."],["full078071","Defterdar","https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/konu-pekistirme/ayt/tarih/files/basic-html/page115.html","Çözümlü MEB sorusu defterdarın mali alanda görev aldığını açıklar."]];for(const [id,answer,url,evidence] of audited0722){const q=examQ(id);if(!q||q.options[q.answer]!==answer||q.sourceStatus!=='topic-reference'||!approvedEducationalSource(url))throw Error('0722 source '+id);q.sourceStatus='official-answer-reference';q.sourceEvidence=evidence;q.sourceRefs=[...new Set([url,...q.sourceRefs])];const list=officialTopicSources[q.topicId];if(!list.some(x=>x[0]===url))list.push([url,'MEB · V0.7.22 cevap dayanağı']);}validateOfficialTopicSources();
-// Preserve due-review priority and daily time/quota constraints. Latest mock is only a tie-breaker after due reviews.
-const routeRowsBefore0722=routeRows070;routeRows070=function(rows,weak=[]){const sorted=routeRowsBefore0722(rows,weak),focus=examFocus0719(examHistory()[0])?.priorities||[],ranks=new Map(focus.map((t,i)=>[t.id,i])),rank=r=>ranks.get(r.topic.id)??99;return sorted.sort((a,b)=>Number(b.due>0)-Number(a.due>0)||rank(a)-rank(b));};
-const routeBefore0722=route070;route070=function(){const plan=routeBefore0722(),focus=examFocus0719(examHistory()[0])?.priorities||[],ids=new Set(focus.map(t=>t.id));for(const task of plan.tasks){if(task.kind==='lesson'&&ids.has(task.id)&&lessonStep(task.id)===0)task.reason='Son denemede yanlış veya boş bıraktığın konulardan biri';if(task.kind==='quiz'){const matched=task.ids.filter(id=>ids.has(questionBank.find(q=>q.id===id)?.topic)).length;if(matched)task.reason=matched+'/'+task.ids.length+' soru son deneme önceliklerinden; süre ve kota korundu';}}return plan;};
 const pack0722=packBackup057;packBackup057=function(){return {...pack0722(),appVersion:'0.7.22'};};
 // MODULE: update0723.js
 // V0.7.23 — two independent full-length original GY–GK mocks.
@@ -21433,6 +21445,52 @@ for (const [examIndex, {id, title, minutes, items}] of mathematicsPractice0730.e
     ids.push(questionId);
   }
   exams.push({id, title, type:'Branş', minutes, ids});
+}
+// MODULE: coach-route0731.js
+// Latest result from up to three distinct exams in the active profile.
+function routeEvidence0731(history=examHistory(),level=s.level) {
+ const attempts=history.filter(row=>row.level===level&&Number.isFinite(row.ended)).sort((a,b)=>b.ended-a.ended);
+ const seenExams=new Set(),seenQuestions=new Set(),topics=new Map();
+ for(const row of attempts){
+  const exam=examBy(row.exam);
+  if(!exam||seenExams.has(exam.id)||!Array.isArray(row.answers)||row.answers.length!==exam.ids.length) continue;
+  const weight=3-seenExams.size;
+  seenExams.add(exam.id);
+  for(const [i,id] of exam.ids.entries()){
+   const q=examQ(id);
+   if(!q||seenQuestions.has(id)) continue;
+   seenQuestions.add(id);
+   const item=topics.get(q.topicId)??{total:0,loss:0};
+   item.total+=weight;
+   if(row.answers[i]!==q.answer) item.loss+=weight*(row.answers[i]===null?.8:1);
+   topics.set(q.topicId,item);
+  }
+  if(seenExams.size===3) break;
+ }
+ return topics;
+}
+function routeRank0731(rows,weak=[],evidence=routeEvidence0731()) {
+ const weakSubjects=new Set(weak);
+ return rows.map(row=>{
+  const recent=evidence.get(row.topic.id);
+  const score=(row.answered-row.right+(recent?.loss??0)+.8)/(row.answered+(recent?.total??0)+2);
+  return {row,score};
+ }).sort((a,b)=>Number(b.row.due>0)-Number(a.row.due>0)||b.score-a.score||b.row.due-a.row.due||
+  Number(weakSubjects.has(b.row.topic.subject))-Number(weakSubjects.has(a.row.topic.subject))||
+  Number(a.row.lesson)-Number(b.row.lesson)||a.row.topic.title.localeCompare(b.row.topic.title,'tr')).map(x=>x.row);
+}
+function routePracticeIds0731(rows,limit){
+ const queues=rows.filter(row=>row.remaining.length).map(row=>({ids:row.remaining,cursor:0}));
+ const chosen=new Set();
+ while(chosen.size<limit&&queues.some(q=>q.cursor<q.ids.length)){
+  for(let offset=0;offset<queues.length&&chosen.size<limit;offset+=3){
+   const slice=queues.slice(offset,offset+3);
+   for(let pass=0;pass<2&&chosen.size<limit;pass++){
+    for(const q of slice) if(chosen.size<limit&&q.cursor<q.ids.length) chosen.add(q.ids[q.cursor++]);
+   }
+  }
+ }
+ return [...chosen];
 }
 // MODULE: controller.js
 let tour=0;function resume(){set(header('Kaldığın yerden devam et')+'<p>Kurulum taslağın cihazında kayıtlı.</p>'+btn('Devam et','resume','wide primary')+btn('Baştan başla','restart'))}
